@@ -1,3 +1,7 @@
+= Design-Thinking
+:toc:
+:toc-title:
+
 Vorbereitung und Ergebnisse der 6 Phasen des Double-Diamond-Prozesses
 
 include::Phase1.adoc[Phase 1 Verstehen]
