@@ -1,0 +1,9 @@
+== Phase 6 - Testen
+
+Prototypen mit Zielgruppe austesten
+
+* Nutzer-Feedback hinterfragen
+* Wiederholungen mit angepassten Prototypen
+* Mind. 2 Teams
+	. Beobachtung des aktuellen Prototypen
+	. Prototyp-Verbesserung basierend auf vorherigem Feedback (flexibel reagieren)

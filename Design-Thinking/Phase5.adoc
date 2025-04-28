@@ -1,0 +1,6 @@
+== Phase 5 - Prototyping
+
+Lösungsideen veranschaulichen
+
+* Paper-Prototyping, um Aufwand zu reduzieren oder Wireframes, Rollenspiele, Storiesboards,...
+* Standard-Darstellungsfläche (z. B. Screen = A4-Blatt)

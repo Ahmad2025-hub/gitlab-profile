@@ -1,0 +1,17 @@
+== Phase 1 - Verstehen
+
+=== Was soll neu entwickelt werden?
+
+Gemeinsames Verständnis in Text ausdrücken
+
+=== Für wen soll entwickelt werden?
+
+Nutzergruppen erkennen
+
+=== Welche Rahmenbedingungen berücksichtigen?
+
+Nicht-funktionale Anforderungen notieren
+
+=== Endzustand der Lösung?
+
+Beschreibung der Idealwirkung

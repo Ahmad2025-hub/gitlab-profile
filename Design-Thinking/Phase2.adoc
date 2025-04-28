@@ -1,0 +1,17 @@
+== Phase 2 - Beobachten
+
+=== Allgemeine Fragen
+
+==== Wie gehen Nutzer aktuell vor (in realer Umgebung)?
+
+==== Welche Verbesserungen werden gewünscht?
+
+==== Welche Wünsche haben die Nutzer?
+
+==== Was würden sich die Nutzer (nicht die Devs!) als einen Idealzustand vorstellen?
+
+=== Spezifische Fragen
+
+==== Welche Datenquellen werden verwendet?
+
+==== Welche Informationen fehlen?

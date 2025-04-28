@@ -1,0 +1,13 @@
+Vorbereitung und Ergebnisse der 6 Phasen des Double-Diamond-Prozesses
+
+include::Phase1.adoc[Phase 1 Verstehen]
+
+include::Phase2.adoc[Phase 2 Beobachten]
+
+include::Phase3.adoc[Phase 3 - Synthese]
+
+include::Phase4.adoc[Phase 4 - Lösungsideen]
+
+include::Phase5.adoc[Phase 5 - Prototyping]
+
+include::Phase6.adoc[Phase 6 - Prototyping]
