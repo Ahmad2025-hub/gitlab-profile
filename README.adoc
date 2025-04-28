@@ -5,6 +5,9 @@
 Die Betreuungsintelligenz soll den Arbeitsalltag von rechtlichen Betreuer– durch digitale
 Innovation, rechtliche Sicherheit und effiziente Prozessgestaltung revolutionieren.
 
+== Projektsponsor
+Ideengeber des Projekts ist das Betreuungsbüro *Rechtliche Betreuung Hauk*, in welchem Vater (vom Amtsgericht bestellter Betreuer) und Sohn (Sozialpädagoge i.A.) gemeinsam arbeiten. Sie betreuen aktuell ca. 85 Menschen. Sie sind in verschiedensten regionalen und überregionalen Netzwerken unterwegs. Die Arbeit hat sich in den letzten Jahren extrem verkompliziert durch steigende Anforderungen auf behördlicher, sozialer aber auch juristischer Ebene.
+
 == Mitglieder
 
 link:Projektabrechnung[]
