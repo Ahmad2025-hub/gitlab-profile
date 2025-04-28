@@ -1,6 +1,6 @@
 = Projektbericht: 1. Sprint
-
 :toc:
+:toc-title:
 
 == Daniel Kretschmer
 
