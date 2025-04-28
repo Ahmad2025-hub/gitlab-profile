@@ -1,0 +1,37 @@
+= Betreuungsintelligenz – Die KI für rechtliche Betreuer
+:toc:
+:toc-title:
+
+Die Betreuungsintelligenz soll den Arbeitsalltag von rechtlichen Betreuer– durch digitale
+Innovation, rechtliche Sicherheit und effiziente Prozessgestaltung revolutionieren.
+
+== Mitglieder
+
+link:Projektabrechnung[]
+
+[cols="1,1,1"]
+|===
+|Name |GitLab-ID |Kontrolle
+
+|Daniel Kretschmer
+|1514
+|
+
+|
+|
+|
+|===
+
+== link:Design-Thinking[]
+
+=== Problemdefinition
+
+=== Prototypen
+
+=== Anforderungen
+
+==== Funktional
+
+==== Nicht-Funktional
+
+=== Statusbericht
