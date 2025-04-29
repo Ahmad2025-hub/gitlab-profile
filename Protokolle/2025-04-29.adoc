@@ -2,100 +2,112 @@
 
 == Aufgaben
 
-Alle:
-- 5 Fragen pro Person für Quiz vorbereiten
-Florian:
-- Projektsponsor in GitLab Gruppe einladen
-- GitLab Branchrichtlinien konfigurieren
-Daniel:
-- Nachbereitung Protokoll
-- Google Drive geteilten Ordner anlegen
-Mose:
-- Vorstellungsfrage überlegen
-- Klebeband und Stift mitbringen
-Sponsor:
-- Themenübersicht zuschicken
+=== Alle
+
+* 5 Fragen pro Person für Quiz vorbereiten
+
+=== Florian
+
+* Projektsponsor in GitLab Gruppe einladen
+* GitLab Branchrichtlinien konfigurieren
+
+=== Daniel
+
+* Nachbereitung Protokoll
+* Google Drive geteilten Ordner anlegen
+
+=== Mose
+
+* Vorstellungsfrage überlegen
+* Klebeband und Stift mitbringen
+
+=== Sponsor
+
+* Themenübersicht zuschicken
 
 == Ergebnisse
 
 === Beschlüsse
-- Kommunikationskanal
-    - Mattermost: kurze Fragen
-    - GitLab: thematische Diskussionen
-- Kommunikation mit Sponsor
-    - Durch die Master
-    - Zunächst per Mail
-    - Telefonnummern werden noch ausgetauscht
-- Treffen
-    - Vorort
-    - Zu eingeplanten Zeiten
+
+* Kommunikationskanal
+    ** Mattermost: kurze Fragen
+    ** GitLab: thematische Diskussionen
+* Kommunikation mit Sponsor
+    ** Durch die Master
+    ** Zunächst per Mail
+    ** Telefonnummern werden noch ausgetauscht
+* Treffen
+    ** Vorort
+    ** Zu eingeplanten Zeiten
 
 === Termine
 
-- 12.05. bis 18.05. Sponsor im Urlaub
+* 12.05. bis 18.05. Sponsor im Urlaub
 
 ==== 07.05. Problemraum erörtern
 
 Treffen mit Sponsor ab 15:50 bis Open End
-	- Vielleicht mit weiteren Betreuern
+
+* Vielleicht mit weiteren Betreuern
 
 ==== 21.05. Lösungsideen testen
 
 Treffen mit Sponsor ab 13:45 bis Open End
-	- Vielleicht mit weiteren Personen
+
+* Vielleicht mit weiteren Personen
 
 === Erstgespräch mit Sponsor
-- Vertreten durch Samuel
-    - Studiert selbst noch
-    - Soziale Arbeit und Sozialmanagement als Studium
-    - 24 Jahre
-    - Fährt gerne Fahrrad
-    - Sehr engagiert im Job
-- 2 Angestellte im Betreuungsbüro
-- Vertreten 80 bis 90 Personen
-	- Alt
-	- Psychisch erkrankt
-	- Körperlich erkrankt
-- Geben keine praktische Hilfe, sondern helfen beim Organisieren (auch finanziell)
-- Werden zum Ansprechpartner für Externe
-    - Physio
-	- Psychologie
-	- Krankenhaus
-	- Heim
-	- Friseur
-- Vom Amtsgericht gestellt, die kontrollieren auch
-- Meist von Staatskasse (Amtsgericht) bezahlt
-- Tagesablauf
-	- Mails, Anrufe, Post checken
-	- Tagesgeschäft einteilen
-- Sehen betreute Personen nur alle 3 Monate
-- Verschiedene Betreuungsweisen (mütterlich bis abstrakt)
-    - Abgrenzung von nicht zuständigen Tätigkeiten ist wichtig
-    - Umfang entscheidet darüber wie viele Personen betreut werden können
-- Weg zur Betreuung
-    - Angehörige melden sich beim Amtsgericht
-	- Betreuungsbehörde prüft Fall
-- Verschiedene Betreuertypen
-    - Ehrenamt für ganz einfache Fälle
-		- Machen die meisten Fehler
-		- Fachfremd
-	- Berufsbetreuer
-		- Meist in Büros organisiert
-		- Teils in Vereinen, aber nur wenige
-		- Vergütung seit 2009 nicht erhöht, Anforderungen dagegen schon
-			- Hohes Risiko
-	- Pro Betreuer 35-40 etwa Fälle
-		- Ab 35 Fällen sind Betreuer oft überfordert
-- Betreuungssoftware sehr alt/langsam
-    - Bietet Information von Personen und Anbindung an verschiedene Systeme
-    - Daten nur lokal
-- Es besteht ein großes Netzwerk mit anderen Betreuern
-    - Insgesamt ist die Zahl der bundesweiten Betreuer überschaubar
-- Begleitung eines Besuchs im Heim für Alkoholkranke wäre möglich
-- Kosten für Server, APIs, etc. können in einem gewissen Rahmen übernommen werden
-- Sozialforschung zur Nutzung von KI in der Betreuung ist in Planung
-	- Kleinere Version in der Betreuungszeitung erschienen
-- Wünscht Zugang zu GitLab und Mattermost
-- Handbuch mit Vorlagen und Hilfen wurde leihweise übergeben
+* Vertreten durch Samuel
+    ** Studiert selbst noch
+    ** Soziale Arbeit und Sozialmanagement als Studium
+    ** 24 Jahre
+    ** Fährt gerne Fahrrad
+    ** Sehr engagiert im Job
+* 2 Angestellte im Betreuungsbüro
+* Vertreten 80 bis 90 Personen
+	** Alt
+	** Psychisch erkrankt
+	** Körperlich erkrankt
+* Geben keine praktische Hilfe, sondern helfen beim Organisieren (auch finanziell)
+* Werden zum Ansprechpartner für Externe
+    ** Physio
+	** Psychologie
+	** Krankenhaus
+	** Heim
+	** Friseur
+* Vom Amtsgericht gestellt, die kontrollieren auch
+* Meist von Staatskasse (Amtsgericht) bezahlt
+* Tagesablauf
+	** Mails, Anrufe, Post checken
+	** Tagesgeschäft einteilen
+* Sehen betreute Personen nur alle 3 Monate
+* Verschiedene Betreuungsweisen (mütterlich bis abstrakt)
+    ** Abgrenzung von nicht zuständigen Tätigkeiten ist wichtig
+    ** Umfang entscheidet darüber wie viele Personen betreut werden können
+* Weg zur Betreuung
+    ** Angehörige melden sich beim Amtsgericht
+	** Betreuungsbehörde prüft Fall
+* Verschiedene Betreuertypen
+    ** Ehrenamt für ganz einfache Fälle
+		*** Machen die meisten Fehler
+		*** Fachfremd
+	** Berufsbetreuer
+		*** Meist in Büros organisiert
+		*** Teils in Vereinen, aber nur wenige
+		*** Vergütung seit 2009 nicht erhöht, Anforderungen dagegen schon
+			**** Hohes Risiko
+	** Pro Betreuer 35-40 etwa Fälle
+		*** Ab 35 Fällen sind Betreuer oft überfordert
+* Betreuungssoftware sehr alt/langsam
+    ** Bietet Information von Personen und Anbindung an verschiedene Systeme
+    ** Daten nur lokal
+* Es besteht ein großes Netzwerk mit anderen Betreuern
+    ** Insgesamt ist die Zahl der bundesweiten Betreuer überschaubar
+* Begleitung eines Besuchs im Heim für Alkoholkranke wäre möglich
+* Kosten für Server, APIs, etc. können in einem gewissen Rahmen übernommen werden
+* Sozialforschung zur Nutzung von KI in der Betreuung ist in Planung
+	** Kleinere Version in der Betreuungszeitung erschienen
+* Wünscht Zugang zu GitLab und Mattermost
+* Handbuch mit Vorlagen und Hilfen wurde leihweise übergeben
 
 == Planung
