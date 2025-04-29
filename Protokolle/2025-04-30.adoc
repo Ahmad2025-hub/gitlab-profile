@@ -1,0 +1,72 @@
+= Protokoll 2025-04-30
+
+== Aufgaben
+
+== Ergebnisse
+
+== Planung
+
+=== Vorstellungsrunde Master
+
+=== Kennenlern Fragen (Rangeverteilung)
+
+- Tabs oder Spaces
+- Fronted oder Backend
+- Mac, Linux oder Windows
+- VI bis IDE
+- Programmiererfahrung
+
+=== Vorstellungsrunde Bachelor
+
+Dabei Anwesenheit abhaken
+Themenvorschläge:
+- Name
+- Herkunft
+- Semester
+- Motivation
+- Flo: Lieblingsdino
+- Daniel: Lieblingsserie/-Film
+- Mose...?
+
+=== Quiz (3x 5 Fragen)
+
+Aufteilung in 3 Teams
+Ein Master stellt seine Fragen, andere Master können mitraten
+
+=== Projektthemen
+
+==== Organisatorisches
+- Alle in Opal in die Gruppe eingetragen?
+- Alle Zugriff auf das GitLab?
+- Alle Teil der Gruppe in Mattermost?
+- Treffen nach vorgegebenen Terminen und zunächst immer Vorort
+    - Wird auch im OPAL in den Kalender eingetragen, bei Änderungen schreiben wir eine Mail
+- Kommunikation (intern)
+    - Mattermost: kurze Fragen
+    - GitLab: thematische Diskussionen
+- Kommunikation mit Sponsor
+    - Durch die Master
+
+==== Bericht vom ersten Sponsortreffen
+
+==== Hausaufgaben
+
+1. GitLab
+    1.1 Namen und GitLab-ID in README.adoc eingetragen
+    1.2 Issue erstellen
+    1.3 Zugehörigen Branch erstellen
+    1.4 Merge-Request erstellen (Master als Reviewer)
+2. Design-Thinking
+    2.1 Fragen für die Findung des Problemraums überlegen
+
+==== Planung
+
+- Nächster Termin ist der 07.05.
+    - Zusammentragen der Ergebnisse für die Findung des Problemraums
+    - Danach Anwendung der Fragen durch Master, um den Problemraum zu finden
+        - Bachelor können freiwillig dabei sein
+        - Vielleicht weitere Betreuer neben dem Sponsor
+
+=== Fragen der Bachelor
+
+=== Ausklang
