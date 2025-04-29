@@ -51,13 +51,13 @@ Ein Master stellt seine Fragen, andere Master können mitraten
 
 ==== Hausaufgaben
 
-1. GitLab
-    1.1 Namen und GitLab-ID in README.adoc eingetragen
-    1.2 Issue erstellen
-    1.3 Zugehörigen Branch erstellen
-    1.4 Merge-Request erstellen (Master als Reviewer)
-2. Design-Thinking
-    2.1 Fragen für die Findung des Problemraums überlegen
+. GitLab
+    .. Namen und GitLab-ID in README.adoc eingetragen
+    .. Issue erstellen
+    .. Zugehörigen Branch erstellen
+    .. Merge-Request erstellen (Master als Reviewer)
+. Design-Thinking
+    .. Fragen für die Findung des Problemraums überlegen
 
 ==== Planung
 
