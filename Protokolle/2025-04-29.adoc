@@ -20,6 +20,7 @@
 
 * Vorstellungsfrage überlegen
 * Klebeband und Stift mitbringen
+* Einladung an Bachelor verschicken
 
 === Sponsor
 
@@ -58,6 +59,7 @@ Treffen mit Sponsor ab 13:45 bis Open End
 
 === Erstgespräch mit Sponsor
 * Vertreten durch Samuel
+    ** Direkt das Du angeboten
     ** Studiert selbst noch
     ** Soziale Arbeit und Sozialmanagement als Studium
     ** 24 Jahre
@@ -111,3 +113,32 @@ Treffen mit Sponsor ab 13:45 bis Open End
 * Handbuch mit Vorlagen und Hilfen wurde leihweise übergeben
 
 == Planung
+
+=== Statusbericht
+
+* GitLab angelegt
+	** Leute eingeladen
+	** Design Thinking Einträge
+* GitLab Link im Opal Kurs eingereicht
+
+=== Organisatorisches
+
+* Kommunikationskanal festlegen
+    ** Discord, WhatsApp, Mattermost, Mail oder GitLab
+* Art, Zeit und Ort der kommenden Treffen planen
+
+=== Treffen mit Sponsor vorbereiten
+
+* Weitere Treffen planen
+    ** Für Problemraum Erörterung
+    ** Für Tests der Lösungsideen
+* Fragen an ihn überlegen
+    ** Gewünschter Kommunikationskanal
+    ** Zugang zu GitLab
+    ** Verfügbarkeit von weiteren Personen für Feedback
+
+=== Treffen mit Bachelorn planen
+
+* Ablauf
+* Kennenlernspiele
+* Hausaufgaben
