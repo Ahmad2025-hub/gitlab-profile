@@ -87,6 +87,10 @@ link:Projektabrechnung[]
 |Mate Varadi
 |1320
 |
+
+|Jonas Schwabe
+|1828
+|
 |===
 
 == link:Design-Thinking[]
