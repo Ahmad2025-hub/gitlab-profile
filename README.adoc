@@ -75,6 +75,10 @@ link:Projektabrechnung[]
 |Moritz Schulz
 |1796
 |
+
+|Ramon Hinke
+|1825
+|
 |===
 
 == link:Design-Thinking[]
