@@ -13,7 +13,7 @@
 
 === Daniel
 
-* Nachbereitung Protokoll
+* Protokoll nachbereiten
 * Google Drive geteilten Ordner anlegen
 
 === Mose
@@ -25,6 +25,7 @@
 === Sponsor
 
 * Themenübersicht zuschicken
+* Priorisierung der erzählten Anforderungen vornehmen
 
 == Ergebnisse
 
