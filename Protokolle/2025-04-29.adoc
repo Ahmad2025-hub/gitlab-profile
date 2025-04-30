@@ -112,6 +112,13 @@ Treffen mit Sponsor ab 13:45 bis Open End
 * Wünscht Zugang zu GitLab und Mattermost
 * Handbuch mit Vorlagen und Hilfen wurde leihweise übergeben
 
+== Teilnehmer
+
+* Daniel Kretschmer
+* Mose Schmiedel
+* Florian Wolf
+* Samuel Hauk
+
 == Planung
 
 === Statusbericht
