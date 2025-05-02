@@ -28,9 +28,15 @@ link:Projektabrechnung[]
 |764
 |
 
+|Florian Wolf
+|1515
+|
+
+|Parnian Hajian
+|1800
+
 |Ahmad Alkhatib
 |1195
-|
 |===
 
 == link:Design-Thinking[]
