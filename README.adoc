@@ -31,6 +31,15 @@ link:Projektabrechnung[]
 |Julia Liese
 |1098
 |
+
+|Florian Wolf
+|1515
+|
+
+|Parnian Hajian
+|1800
+
+|
 |===
 
 == link:Design-Thinking[]
