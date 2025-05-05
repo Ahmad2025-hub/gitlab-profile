@@ -28,11 +28,18 @@ link:Projektabrechnung[]
 |764
 |
 
+|Florian Wolf
+|1515
+|
+
+|Parnian Hajian
+|1800
+|
+
 |Jakob Glück
 |83719
 |
 |===
-
 == link:Design-Thinking[]
 
 === Problemdefinition
