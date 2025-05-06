@@ -35,6 +35,10 @@ link:Projektabrechnung[]
 |Parnian Hajian
 |1800
 |
+
+|Wanda Silberhorn
+|1129
+|
 |===
 
 == link:Design-Thinking[]
