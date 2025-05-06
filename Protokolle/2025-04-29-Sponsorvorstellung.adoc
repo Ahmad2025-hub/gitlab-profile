@@ -1,4 +1,10 @@
-= Protokoll 2025-04-29
+= Protokoll 2025-04-29 Sponsorvorstellung
+
+== Zeit
+15:30 bis 19:00 Uhr
+
+== Ort
+LI113-S
 
 == Aufgaben
 
@@ -8,13 +14,13 @@
 
 === Florian
 
-* Projektsponsor in GitLab Gruppe einladen
+* Projektsponsor in GitLab Gruppe einladen link:#1[]
 * GitLab Branchrichtlinien konfigurieren
 
 === Daniel
 
-* Protokoll nachbereiten
-* Google Drive geteilten Ordner anlegen
+* Protokoll nachbereiten link:#9[]
+* Google Drive geteilten Ordner anlegen link:#2[]
 
 === Mose
 
@@ -115,10 +121,10 @@ Treffen mit Sponsor ab 13:45 bis Open End
 
 == Teilnehmer
 
-* Daniel Kretschmer
-* Mose Schmiedel
-* Florian Wolf
-* Samuel Hauk
+. Daniel Kretschmer
+. Mose Schmiedel
+. Florian Wolf
+. Samuel Hauk
 
 == Planung
 
