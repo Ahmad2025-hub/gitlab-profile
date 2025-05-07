@@ -4,13 +4,19 @@
 
 Die Betreuungsintelligenz soll den Arbeitsalltag von rechtlichen Betreuern durch digitale Innovation, rechtliche Sicherheit und effiziente Prozessgestaltung revolutionieren.
 
+== Links
+
 https://mattermost.dit.htwk-leipzig.de/projekt2025-h-betreuungsintelligenz/[Mattermost]
 
 https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/48865050636/BusinessGroup/48865017879[Opal Gruppe]
 
-== Projektsponsor
+link:../../wikis/Fachwissen[Fachwissen]
+
+== Projektursprung
 
 Ideengeber des Projekts ist das Betreuungsbüro *Rechtliche Betreuung Hauk*, in welchem Vater (vom Amtsgericht bestellter Betreuer) und Sohn (Sozialpädagoge i.A.) gemeinsam arbeiten. Sie betreuen aktuell ca. 85 Menschen. Sie sind in verschiedensten regionalen und überregionalen Netzwerken unterwegs. Die Arbeit hat sich in den letzten Jahren extrem verkompliziert durch steigende Anforderungen auf behördlicher, sozialer aber auch juristischer Ebene.
+
+Die Projektidee traf in einer Vorstellungsrunde auf sehr positives Feedback, der hierfür verwendete Pitch ist hier zu finden: link:../../wikis/Fachwissen/Pitch[Pitch]
 
 == Mitglieder
 
