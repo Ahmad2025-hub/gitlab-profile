@@ -63,11 +63,6 @@ link:Projektabrechnung[]
 |Kevin Viehweger 
 |1771
 |
-
-|
-|
-|
-
 |===
 
 == link:Design-Thinking[]
