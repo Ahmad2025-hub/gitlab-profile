@@ -180,32 +180,32 @@
 ** Was spricht gegen bestehende Software?
 * Was würdest du an bestehender Software sofort ändern?
 * Gibt es bereits bestehende Prozesse z.B. zum Bearbeiten von Anträgen?
-
+ +
 * Wer soll die Software benutzen?
 ** Was ist die primäre Zielgruppe?
 ** Werden bereits KI-Tools von Betreuern verwendet?
 *** Welche? Und wie?
 ** Wie vertraut sind Betreuer im Umgang mit KI
-
+ +
 * Wie werden Quellen verifiziert?
 * Wer kontrolliert die Arbeit der Betreuer?
 * Wie ist das Wissen unter den Betreuern verteilt?
 ** Wie wird Wissen ausgetauscht?
 * Wie bleiben die Betreuer informiert?
-
+ +
 * Gibt es Prozesse zum Einarbeiten von Betreuern?
-
+ +
 * Welche Zuständigkeiten für den Betreuer treten am meisten auf?
-
+ +
 * Woher kommt der Wunsch nach einer KI-Lösung?
-
+ +
 * Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
 ** Was für Probleme entstehen dadurch in der Arbeit der Betreuer?
 ** Was für Maßnahmen gibt es bereits für die übergreifende Arbeit?
 ** Was für Plattformen stellen Informationen bereit?
 ** Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
 ** Wie kann man das Selbstvertrauen in die eigene Arbeit verbessern?
-
+ +
 * Angenommen dein Problem wäre gelöst, woran würdest du das festmachen?
 ** Wie würdest du dir die ideale Betreuung vorstellen?
 * Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
