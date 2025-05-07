@@ -55,6 +55,10 @@ link:Projektabrechnung[]
 |Jakob Glück
 |1860
 |
+
+|Judith Schmiedchen
+|1777
+|
 |===
 
 == link:Design-Thinking[]
