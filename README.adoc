@@ -83,7 +83,6 @@ link:Projektabrechnung[]
 |Mate Varadi
 |1320
 |
-
 |===
 
 == link:Design-Thinking[]
