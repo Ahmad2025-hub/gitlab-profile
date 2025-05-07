@@ -45,6 +45,10 @@ link:Projektabrechnung[]
 |Wanda Silberhorn
 |1129
 |
+
+|Jakob Glück
+|1860
+|
 |===
 
 == link:Design-Thinking[]
