@@ -4,14 +4,34 @@
 
 Gemeinsames Verständnis in Text ausdrücken
 
+Eine digitale Assistenzplattform für rechtliche Betreuer, inklusive einer lernfähigen und bereits gezielt aus hochrelevanten Quellen wie Leitfäden, Gerichtsurteilen und Praxisbeispielen für diesen Bereich trainierten KI.
+
 === Für wen soll entwickelt werden?
 
 Nutzergruppen erkennen
+
+* Primär
+** Selbstständige Betreuer
+** Ehrenamtliche Betreuer
+** Betreuungsvereine
+* Sekundär
+** Rechtspfleger der Betreuungsgerichte
+** Mitarbeiter der Betreuungsbehörden
+* Zusätzlich
+** Vormünder, die ähnliche rechtliche Unterstützung benötigen
 
 === Welche Rahmenbedingungen berücksichtigen?
 
 Nicht-funktionale Anforderungen notieren
 
+* Vollständig responsive Webapp/Plattform
+** Optimiert für Desktop-Nutzung
+** Ohne die Notwendigkeit einer separaten App
+* Login-System
+* Schnelle und fundierte Antworten auf ihre Fragen
+
 === Endzustand der Lösung?
 
 Beschreibung der Idealwirkung
+
+Den Arbeitsalltag von rechtlichen Betreuer– durch digitale Innovation, rechtliche Sicherheit und effiziente Prozessgestaltung revolutionieren
