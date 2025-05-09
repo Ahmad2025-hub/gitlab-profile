@@ -4,13 +4,13 @@
 
 === Person
 
-- Beruflicher Betreuer
-- Ca. 15 Jahre Berufserfahrung
-- Studierter Sozialpädagoge
-- Alter Ende 40
-- Sehr modern im Arbeitsalltag
-- Technisch sehr fit
-- Aktiv in verschiedenen fachlichen Netzwerken
+* Beruflicher Betreuer
+* Ca. 15 Jahre Berufserfahrung
+* Studierter Sozialpädagoge
+* Alter Ende 40
+* Sehr modern im Arbeitsalltag
+* Technisch sehr fit
+* Aktiv in verschiedenen fachlichen Netzwerken
 
 === Arbeitsalltag
 
@@ -99,3 +99,90 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 * #Mehr Freiraum, Zeit für Regeneration und Privatleben.#
 
 == Schriftliches Feedback Person B
+
+=== Person
+
+* Beruflicher Betreuer
+* Ca. 5 Jahre Berufserfahrung
+* Aktuell in Aus- bzw. Weiterbildung zum Betreuer
+* Studierte BWL
+* Alter Anfang 40
+* Privat technisch versiert, aber Arbeitsalltag wenig digitalisiert (Betreuungssoftware wird kaum verwendet)
+* Wenig Aktivität in Netzwerken, eher ein Einzelkämpfer
+
+==== Was frustriert dich am meisten im Arbeitsprozess?
+
+* #Umfang & Komplexität des Sozialrechts#
+
+[quote]
+____
+„Ich habe alle Module gemacht […] und trotzdem ist alles immer noch wie ein Fragezeichen.“
+____
+
+* #Überforderung durch Anforderungen#
+** #Täglicher Arbeitsalltag besteht darin, Informationen überhaupt erst zu beschaffen#
+** #Themenvielfalt ist zu hoch, Versuch auf dem Laufenden zu bleiben scheitert#
+** #Fachwissen wird aus vielen, sehr unterschiedlichen Bereichen erwartet#
+* #Überhöhte Erwartungen an Betreuer#
+** Gesetzgeber setzt vollständige Fachkenntnis voraus
+** Realität: Weiterbildung nur oberflächlich, oft mit Zeitdruck
+* #Fehlende Übersicht & Unterstützung#
+** Betreuungssoftware wird nur noch für Vergütungsabrechnungen genutzt
+** Verwaltung der Klientendaten ist chaotisch, Überblick fehlt
+
+==== Welche Probleme treten auf bei der Benutzung bestehender Software?
+
+* #Mangelnde Übersichtlichkeit#
+** Informationen nicht gebündelt darstellbar
+** Kein intuitives Verständnis der Benutzeroberfläche
+
+==== Was wären Wünsche an eine neue Softwarelösung?
+
+* #Informationen auf einen Blick#
+* #Bessere Verständlichkeit#
+* #Mehr Übersichtlichkeit#
+* #Ein "Tool", das alle Informationen hat#
+* #Gesamtüberblick über das Betreuungsbüro#
+* #Eine Maschine, die mitdenkt – wie eine Assistenz neben mir#
+* #Intuitive Software, die das alles in eine bessere Form bringt#
+
+==== Werden bereits KI-Tools von Betreuern verwendet? Welche? Und wie? Wie vertraut sind Betreuer im Umgang mit KI
+
+* Aktuell keine KI-Nutzung im Beruf
+* #Privat: Spielerischer Umgang mit KI – gewisse Offenheit vorhanden#
+
+==== Wie ist das Wissen unter den Betreuern verteilt? Wie wird Wissen ausgetauscht? Wie bleiben die Betreuer informiert?
+
+* #Sehr ungleich verteilt#
+* #Wissen stammt meist aus:#
+** Vorausbildung
+** Berufserfahrung
+** Selten: strukturierte Weiterbildung (oft oberflächlich)
+** Netzwerken (Telegram Gruppen etc.)
+
+==== Welche Quellen werden genutzt? Wie wird sich weitergebildet?
+
+* #Kostspielige Weiterbildungen#
+* #Peer-to-Peer-Wissen#
+** Austausch in Supervisionen, mit Kollegen, über Telegram-Gruppen
+* #Oft ein Gefühl des Einzelkämpfertums#
+
+==== Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
+
+* Keine Unterschiede bekannt in Dokumenten oder Rechtslage
+
+==== Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
+
+* #Gut, weil alles verifiziert wird#
+* #Im Sozialrecht kann man Entscheidungen auch nachträglich verbessern#
+* #Fehlerfreundliches Mindset:#
+** Lieber handeln als stagnieren
+** Niemand kann alles wissen – akzeptiert
+
+===== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
+
+* „Mir fehlt das Tool, was die ganzen Infos hat.“
+* „Ich scanne alles, was ins Büro kommt.“
+* „Gesamtüberblick über das Betreuungsbüro fehlt.“
+* „Sicherheitsgefühl fehlt – irgendeine Maschine, die für mich nachdenkt und wie eine Büroassistenz ist, die neben mir sitzt und einen Überblick über meine Betreuungen hat.“
+* „Intuitive Software bringt das alles in eine bessere Form.“

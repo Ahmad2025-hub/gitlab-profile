@@ -4,12 +4,13 @@
 
 === Person
 
-- Beruflicher Betreuer
-- 3 Jahre Berufserfahrung
-- Studiert soziale Arbeit & soziales Management
-- 24 Jahre alt
-- Technisch bewandert und interessiert
-- Arbeitsalltag stark digitalisiert
+* Beruflicher Betreuer
+* Ca. 3 Jahre Berufserfahrung
+* Studiert soziale Arbeit & soziales Management
+* 24 Jahre alt
+* Technisch bewandert und interessiert
+* Arbeitsalltag stark digitalisiert
+* Aktiv in Netzwerken
 
 === Arbeitsalltag
 
