@@ -30,15 +30,15 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 * Fehlende Digitalisierung in Behörden – z. B. Rückkehr zu Faxkommunikation, nachdem E-Mail abgeschafft wurde.
 * Zunehmende Komplexität der Verwaltungsprozesse erschwert die Bearbeitung.
 * #Bei fachlichen Fragen oft nur gesetzliche Querverweise – keine konkreten Handlungsrichtlinien.#
-#* Unklare Zuständigkeiten führen zu langen Recherchezeiten, insbesondere bei Rechtsmitteln und Widersprüchen.#
+* #Unklare Zuständigkeiten führen zu langen Recherchezeiten, insbesondere bei Rechtsmitteln und Widersprüchen.#
 
 ===== Wo treten die meisten Probleme auf (z.B Antrag stellen)?
 
 * #Zuständigkeitsverschiebung durch Überlastung der Behörden.#
 * #Betreuer sind gezwungen, behördliches Handeln aktiv durchzusetzen – teilweise durch Klage.#
 * #Fehlende fachliche und rechtliche Abgrenzung der Rolle von Betreuern.#
-* Umfangreiche Eigenrecherche (z. B. nach Urteilen) notwendig zur Absicherung.
-* Bescheide sind oft unverständlich und inhaltlich komplex – Prüfung sehr zeitaufwändig, insbesondere bei Mietkosten, Kinderzuschlägen usw.
+* #Umfangreiche Eigenrecherche (z. B. nach Urteilen) notwendig zur Absicherung.#
+* #Bescheide sind oft unverständlich und inhaltlich komplex – Prüfung sehr zeitaufwändig, insbesondere bei Mietkosten, Kinderzuschlägen usw.#
 
 ==== Welche Probleme treten auf bei der Benutzung bestehender Software?
 
@@ -50,8 +50,8 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 ==== Wie oder von wem wird die Arbeit von Betreuern kontrolliert?
 
 * Kontrolle erfolgt durch das Amtsgericht: jährliche Überprüfung der laufenden Prozesse (Genehmigungen, Finanzen etc.).
-* Pflichtverletzungen bleiben oft unentdeckt.
-* Vollständige Kontrolle nicht realistisch möglich.
+* #Pflichtverletzungen bleiben oft unentdeckt.#
+* #Vollständige Kontrolle nicht realistisch möglich.#
 * Kontrolle erfolgt häufig nach subjektiven, personenbezogenen Maßstäben.
 
 ==== Gibt es Prozesse zum Einarbeiten von Betreuern?
@@ -66,17 +66,17 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 ==== Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
 
 * Markt ist intransparent, Unterschiede zwischen Betreuern sind gravierend.
-* Austausch unter Betreuern gering – oft aufgrund von Überlastung oder Unsicherheit.
-* In übernommenen Fällen zeigt sich regelmäßig, dass grundlegende Pflichten (z. B. Steuererklärungspflicht) nicht erfüllt wurden.
-* Probleme bleiben oft unbemerkt, bis es zu gravierenden Folgen kommt (z. B. Haftung).
-* Hohe Komplexität und Arbeitsmenge überfordert viele – gute Arbeit erfordert unverhältnismäßig viel Zeit (Recherche etc.) bei gleichzeitig unzureichender Bezahlung.
+* #Austausch unter Betreuern gering – oft aufgrund von Überlastung oder Unsicherheit.#
+* #In übernommenen Fällen zeigt sich regelmäßig, dass grundlegende Pflichten (z. B. Steuererklärungspflicht) nicht erfüllt wurden.#
+* #Probleme bleiben oft unbemerkt, bis es zu gravierenden Folgen kommt (z. B. Haftung).#
+* #Hohe Komplexität und Arbeitsmenge überfordert viele – gute Arbeit erfordert unverhältnismäßig viel Zeit (Recherche etc.) bei gleichzeitig unzureichender Bezahlung.#
 
 ===== Wie kann man das Selbstvertrauen in die eigene Arbeit verbessern? (Handlungssicherheit)
 
 * Geringes Vertrauen in digitale Hilfsmittel; Nutzung beschränkt sich häufig auf oberflächliche Recherchen.
-* Hoher Aufwand durch notwendige Querprüfungen.
-* Fehleranfälligkeit bei Onlinerecherche ist hoch.
-* Höhere Sicherheit durch juristischen Fokus und Arbeit mit klaren Urteilen und Gesetzesgrundlagen.
+* #Hoher Aufwand durch notwendige Querprüfungen.#
+* #Fehleranfälligkeit bei Onlinerecherche ist hoch.#
+* #Höhere Sicherheit durch juristischen Fokus und Arbeit mit klaren Urteilen und Gesetzesgrundlagen.#
 
 ==== Angenommen dein Problem wäre gelöst, woran würdest du das festmachen?
 
@@ -88,14 +88,14 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 ==== Wie ist das Wissen unter den Betreuern verteilt? Wie wird Wissen ausgetauscht? Wie bleiben die Betreuer informiert?
 
 * Einige etablierte Marktführer vorhanden.
-* Zahlreiche Beratungsplattformen, allerdings mit teils zweifelhafter Qualität (z. B. Facebook-Gruppen).
+* #Zahlreiche Beratungsplattformen, allerdings mit teils zweifelhafter Qualität (z. B. Facebook-Gruppen).#
 
 ===== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
 
-* Standardisierte, sich wiederholende Prozesse werden automatisiert.
+* #Standardisierte, sich wiederholende Prozesse werden automatisiert.#
 * Prozesse werden nurnoch in Auftrag gegeben.
 * Aufgaben werden delegiert statt manuell durchgeführt.
-* Software ersetzt klassische Büroassistenz.
-* Mehr Freiraum, Zeit für Regeneration und Privatleben.
+* #Software ersetzt klassische Büroassistenz.#
+* #Mehr Freiraum, Zeit für Regeneration und Privatleben.#
 
 == Schriftliches Feedback Person B
