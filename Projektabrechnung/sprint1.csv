@@ -1,0 +1,158 @@
+Title,Description,Issue ID,URL,State,Author,Author Username,Assignee,Assignee Username,Confidential,Locked,Due Date,Created At (UTC),Updated At (UTC),Closed At (UTC),Milestone,Weight,Labels,Time Estimate,Time Spent,Epic ID,Epic Title
+Gitlab-Zugang für Projektsponsor,"Samuel Hauk
+samu.musik@gmail.com",1,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/1,Open,Daniel Kretschmer,daniel.kretschmer,Florian Wolf,florian.wolf.1,No,No,,2025-04-29 16:27:31,2025-05-02 13:59:46,,Sprint 1,,Organisation,0,0,,
+Treffen 2025-05-21 Lösungsideen,"",12,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/12,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-21,2025-04-30 08:30:03,2025-05-09 07:56:14,,Sprint 1,,Meeting,0,0,,
+Protokoll '2025-05-21 Lösungsideen' schreiben,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/wikis/Protokolle/2025-05-21,13,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/13,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-22,2025-04-30 08:30:15,2025-05-09 07:53:48,,Sprint 1,,Protokoll,0,300,,
+Treffen 2025-05-14 Synthese,"",14,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/14,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-14,2025-04-30 08:36:59,2025-05-09 07:55:52,,Sprint 1,,Meeting,0,0,,
+Treffen 2025-05-15 Prototyping,"",15,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/15,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-15,2025-04-30 08:37:29,2025-05-09 07:56:01,,Sprint 1,,Meeting,0,0,,
+Treffen 2025-05-22 Sprint Review & Retrospective,"",16,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/16,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-22,2025-04-30 08:39:09,2025-05-09 07:56:21,,Sprint 1,,Meeting,0,0,,
+Namen Eintragen,"",19,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/19,Open,Benjamin Klopf,benjamin.klopf,Benjamin Klopf,benjamin.klopf,No,No,2025-05-07,2025-04-30 13:58:21,2025-05-09 06:37:25,,Sprint 1,,Hausaufgabe,0,0,,
+Name in README eintragen,"",20,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/20,Open,Kevin Viehweger,kevin.viehweger,Kevin Viehweger,kevin.viehweger,No,No,2025-05-07,2025-04-30 13:58:26,2025-05-09 06:37:20,,Sprint 1,,Hausaufgabe,0,0,,
+Ahmad Alkhatib in Readme anlegen,.,21,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/21,Open,Ahmad Al Khatib,ahmad.al_khatib,Ahmad Al Khatib,ahmad.al_khatib,No,No,2025-05-07,2025-04-30 13:59:51,2025-05-09 06:37:16,,Sprint 1,,Hausaufgabe,0,0,,
+Matthes Böttcher - Readme anlegen,Test beim ersten Treffen,22,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/22,Open,Matthes Böttcher,matthes.boettcher,Matthes Böttcher,matthes.boettcher,No,No,2025-05-07,2025-04-30 13:59:52,2025-05-09 06:37:09,,Sprint 1,,Hausaufgabe,0,0,,
+Yannick Poitzsch - Readme hinzufügen,Test Text Lorem Ipsum,23,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/23,Open,Yannick Poitzsch,yannick.poitzsch,Yannick Poitzsch,yannick.poitzsch,No,No,2025-05-07,2025-04-30 14:05:34,2025-05-09 06:37:04,,Sprint 1,,Hausaufgabe,0,0,,
+Ramon in README eintragen,"",24,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/24,Open,Ramón Hinke,ramon.hinke,Ramón Hinke,ramon.hinke,No,No,2025-05-07,2025-04-30 14:05:44,2025-05-09 06:36:59,,Sprint 1,,Hausaufgabe,0,0,,
+Jonas Schwabe in README eintragen,"",25,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/25,Open,Jonas Schwabe,jonas.schwabe,Jonas Schwabe,jonas.schwabe,No,No,2025-05-07,2025-04-30 14:05:48,2025-05-09 06:36:54,,Sprint 1,,Hausaufgabe,0,0,,
+Namen & GitLab-IDs aller Teammitglieder in README.adoc ergänzen,"1. Issue erstellen
+2. Zugehörigen Branch erstellen und auschecken
+3. Namen und GitLab-ID in Organisation/README.adoc eintragen
+4. Merge-Request erstellen (Alle Master als Reviewer auswählen)",27,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/27,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-06,2025-04-30 16:27:40,2025-05-09 11:27:50,,Sprint 1,,Hausaufgabe,0,0,,
+Abgabe: Sprint 1: GitLab,"Am Ende dieses Sprints (also am 23.05.2025, 23:59 Uhr) muss das Tag ""sprint1"" in allen Git Repositorys des Projektteams gesetzt werden (vgl. https://www.atlassian.com/de/git/tutorials/inspecting-a-repository/git-tag).
+
+Daten im Hauptrepository:
+ 
+a) README.adoc
+Im Root-Verzeichnis dieses Git-Repository muss eine Datei README.adoc (AsciiDoctor-Format) existieren, die mindestens die Inhalte enthält bzw. verlinkt, welche nachfolgend dargestellt sind (bitte nutzen Sie ADOC-Überschriften zur Strukturierung und das TOC Macro).
+Beachten Sie dafür die Vorlage, in welcher die minimalen Informationen vorgeschrieben sind. Weitere Inhalte dürfen gerne erfasst werden.
+ 
+b) Issues 
+Bis zum o. g. Datum müssen alle aktuellen GitLab-Issues (also genau diejenigen, die im aktuellen Sprint bearbeitet wurde) hier abgelegt werden. Diese exportieren Sie auf Ihrer Issues-Seite (https://gitlab.imn.htwk-leipzig.de/<group>/<project>/-/issues, Export-Button). Starten Sie diesen Prozess nicht zu spät, da der Versand an Ihre E-Mail-Adresse erfolgt. Legen Sie diese Datei mit dem Namen sprint1.csv im Ordner ""Projektabrechnung"" (in Ihrem Haupt-Repository) ab.
+Vorbedingungen:
+Alle Issues des Sprint 1 müssen dem GitLab-Milestone ""Sprint 1"" hinzugefügt werden (vgl. https://docs.gitlab.com/ee/user/project/milestones/). Dieser kann dann auch leicht zum Filtern der Issues genutzt werden kann. Alle Issues, die erst im nachfolgenden oder späteren Sprint bearbeitet werden sollen, müssen entsprechend dem GitLab-Milestone ""Sprint 2"" usw. zugeordnet sein.
+Erfassen Sie Ihre Zeitaufwände in Minuten in dem Feld ""Time Spent"" zu jedem Issue, siehe https://docs.gitlab.com/ee/user/project/time_tracking.html. Hinweis: Dies wird für den Sprint 1 nicht durch die Dozenten ausgewertet und dient vorerst Ihrer eigenen Kontrolle bzw. Gewöhnung an den Prozess.
+Hinweis: Nur die so erfassten Issues und deren Inhalte (z. B. verlinkten Commits usw.) werden später in die Bewertung einbezogen.
+ 
+c) Projektbericht:
+Legen Sie die Datei sprint1-Projektbericht.adoc im Ordner ""Projektabrechnung"" mit den folgenden Inhalten ab. 
+Überschrift 1. Ordnung: ""Projektbericht: 1. Sprint""
+TOC-Makro (sodass alle nachfolgenden Namen automatisch im Inhaltsverzeichnis darstellt werden)
+Danach muss für jedes aktive Teammitglied eine Überschrift 2. Ordnung angelegt sein. In dem nachfolgenden Abschnitt  müssen folgende Inhalte abgelegt sein:
+Der erfasste Zeitaufwand in Stunden (nur die selbst geleisteten Stunden)
+Eine Tabelle mit 3 Spalten:
+Thema (Es ist gewünscht, die zusammenhängenden Aufgaben zu einem Thema zusammenzufassen und kompakt, aber verständlich dazustellen)
+Issues (Formt: #..., sodass sie klickbar sind)
+Logischerweise können hier nur Issues genannt werden, die auch in der Issue-Tabelle (s. o.) genannt und dieser Person zugeordnet sind.
+Prozentangabe (prozentualer Anteil der abgerechneten Sprint-Stunden dieser Person, die für das Thema aufgewendet wurden)",31,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/31,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:19:50,2025-05-09 11:37:23,,Sprint 1,,Abgabe,0,0,,
+Sprint 1 Tags für Abgabe setzen,"Am Ende dieses Sprints (also am 23.05.2025, 23:59 Uhr) muss das Tag ""sprint1"" in allen Git Repositorys des Projektteams gesetzt werden (vgl. https://www.atlassian.com/de/git/tutorials/inspecting-a-repository/git-tag).",32,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/32,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:20:33,2025-05-09 06:33:47,,Sprint 1,,Abgabe,0,0,,
+README.adoc bereitstellen,"Im Root-Verzeichnis dieses Git-Repository muss eine Datei README.adoc (AsciiDoctor-Format) existieren, die mindestens die Inhalte enthält bzw. verlinkt, welche nachfolgend dargestellt sind (bitte nutzen Sie ADOC-Überschriften zur Strukturierung und das TOC Macro).
+Beachten Sie dafür die Vorlage, in welcher die minimalen Informationen vorgeschrieben sind. Weitere Inhalte dürfen gerne erfasst werden.
+
+Die Datei README.adoc im Root-Verzeichnis Ihres Haupt-Git-Projektes soll mindestens folgende folgenden Inhalte enthalten:
+ 
+1. Name des Projektes
+2. Eine Tabelle mit 3 Spalten: 1. alle aktiven Teammitglieder mit vollständigem Namen, 2. deren GitLab-ID als Listen-Aufzählung, 3. Kontrolle, ob die Commits mit der korrekten Identität durchgeführt werden.
+3. Direkte Links zu den Ergebnissen des Design-Thinking-Prozesses (typischerweise ebenso AsciiDoctor-Dateien):
+3.1 Eine nachvollziehbare Problemdefinition für Ihr Projektthema  (Ergebnis von Schritt 3 des Design-Thinking-Prozesses, siehe Vorlesung)
+3.2 So viele Design-Thinking-Prototypen wie möglich, welche von den Projektsponsoren bestätigt wurden (Ergebnis von Schritt 6 des Design-Thinking-Prozesses). Inklusive einer Beschreibung, welcher dieser Design-Thinking-Prototypen favorisiert wird, mit einer aussagekräftigen, nachvollziehbaren Begründung.
+3.3 Eine Liste der wichtigsten abgeleiteten funktionale und nicht-funktionalen Anforderungen in Form von User Stories.
+3.4 Der aktuelle Stand der Projektbeschreibung  (diese wird noch nicht zur Bewertung herangezogen, sondern kann am Ende des Semesters bzw. 3. Sprint aktualisiert werden). Hier ist ein nachvollziehbarer Text nötig.
+4. Link zum Ordner Projektabrechnung.
+ 
+Anmerkung: Entsprechend müssen alle verlinkten Daten im Git Repository abgelegt werden. Erlaubt sind Markdown- oder PDF-Dateien für die geforderten Ergebnisse. Es wird aber generell empfohlen, AsciiDoctor-Dateienzu nutzen .",33,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/33,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:21:45,2025-05-09 11:12:58,,Sprint 1,,Abgabe,0,0,,
+README.adoc Mitgliedertabelle hinzufügen,"Eine Tabelle mit 3 Spalten: 
+1. alle aktiven Teammitglieder mit vollständigem Namen
+2. deren GitLab-ID als Listen-Aufzählung
+3. Kontrolle, ob die Commits mit der korrekten Identität durchgeführt werden",38,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/38,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:27:15,2025-05-09 06:33:47,,Sprint 1,,Abgabe,0,0,,
+README.adoc direkte Links zu den Ergebnissen des Design-Thinking-Prozesses hinzufügen,,39,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/39,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:31:20,2025-05-09 11:11:25,,Sprint 1,,Abgabe,0,0,,
+README.adoc eine nachvollziehbare Problemdefinition für Ihr Projektthema hinzufügen,"Ergebnis von Schritt 3 des Design-Thinking-Prozesses, siehe Vorlesung",40,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/40,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:32:48,2025-05-09 11:11:20,,Sprint 1,,Abgabe,0,0,,
+README.adoc Design-Thinking-Prototypen hinzufügen,"So viele Design-Thinking-Prototypen wie möglich, welche von den Projektsponsoren bestätigt wurden (Ergebnis von Schritt 6 des Design-Thinking-Prozesses). Inklusive einer Beschreibung, welcher dieser Design-Thinking-Prototypen favorisiert wird, mit einer aussagekräftigen, nachvollziehbaren Begründung.",41,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/41,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:34:12,2025-05-09 11:11:15,,Sprint 1,,Abgabe,0,0,,
+README.adoc eine Liste der wichtigsten funktionalen Anforderungen hinzufügen,Eine Liste der wichtigsten abgeleiteten funktionale Anforderungen in Form von User Stories.,42,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/42,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:35:27,2025-05-09 11:11:10,,Sprint 1,,Abgabe,0,0,,
+README.adoc eine Liste der wichtigsten nicht-funktionalen Anforderungen hinzufügen,Eine Liste der wichtigsten abgeleiteten nicht-funktionalen Anforderungen in Form von User Stories.,43,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/43,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:35:36,2025-05-09 11:11:05,,Sprint 1,,Abgabe,0,0,,
+README.adoc den aktuellen Stand Projektbeschreibung hinzufügen,"Der aktuelle Stand der Projektbeschreibung  (diese wird noch nicht zur Bewertung herangezogen, sondern kann am Ende des Semesters bzw. 3. Sprint aktualisiert werden). Hier ist ein nachvollziehbarer Text nötig.",44,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/44,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:37:08,2025-05-09 11:11:00,,Sprint 1,,Abgabe,0,0,,
+Projektbericht bereitstellen,"Legen Sie die Datei sprint1-Projektbericht.adoc im Ordner ""Projektabrechnung"" mit den folgenden Inhalten ab. 
+Überschrift 1. Ordnung: ""Projektbericht: 1. Sprint""
+TOC-Makro (sodass alle nachfolgenden Namen automatisch im Inhaltsverzeichnis darstellt werden)
+Danach muss für jedes aktive Teammitglied eine Überschrift 2. Ordnung angelegt sein. In dem nachfolgenden Abschnitt  müssen folgende Inhalte abgelegt sein:
+Der erfasste Zeitaufwand in Stunden (nur die selbst geleisteten Stunden)
+Eine Tabelle mit 3 Spalten:
+Thema (Es ist gewünscht, die zusammenhängenden Aufgaben zu einem Thema zusammenzufassen und kompakt, aber verständlich dazustellen)
+Issues (Formt: #..., sodass sie klickbar sind)
+Logischerweise können hier nur Issues genannt werden, die auch in der Issue-Tabelle (s. o.) genannt und dieser Person zugeordnet sind.
+Prozentangabe (prozentualer Anteil der abgerechneten Sprint-Stunden dieser Person, die für das Thema aufgewendet wurden)",46,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/46,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:40:06,2025-05-09 11:34:21,,Sprint 1,,Abgabe,0,0,,
+sprint1-Projektbericht.adoc für jedes aktive Teammitglied einen Abschnitt anlegen,"Danach muss für jedes aktive Teammitglied eine Überschrift 2. Ordnung angelegt sein. In dem nachfolgenden Abschnitt  müssen folgende Inhalte abgelegt sein:
+- Der erfasste Zeitaufwand in Stunden (nur die selbst geleisteten Stunden)
+- Eine Tabelle mit 3 Spalten:
+1. Thema (Es ist gewünscht, die zusammenhängenden Aufgaben zu einem Thema zusammenzufassen und kompakt, aber verständlich dazustellen)
+2. Issues (Formt: #..., sodass sie klickbar sind)
+Logischerweise können hier nur Issues genannt werden, die auch in der Issue-Tabelle (s. o.) genannt und dieser Person zugeordnet sind.
+2. Prozentangabe (prozentualer Anteil der abgerechneten Sprint-Stunden dieser Person, die für das Thema aufgewendet wurden)",50,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/50,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:42:59,2025-05-09 11:18:27,,Sprint 1,,Abgabe,0,0,,
+Ordnungssystem mit Labels für Issues zur besseren Übersicht erstellen,"Aktuell ist die Übersicht im Issue-Tracker nicht wirklich gut. Man muss jeden Issue-Titel einzeln genau lesen um festzustellen worum es geht. Eine mögliche Verbesserung hierfür wäre der Einsatz von verschiedenen Labels, welche einige Grundinformationen schon anzeigen.
+
+## Vorschläge für Labels
+- Diskussion: Um anzuzeigen, dass Klärungsbedarf besteht.
+- Dringend: Um ein Issue hervorzuheben, dass möglichst zeitnah bearbeitet werden muss. Sollte mit Vorsicht und nicht zu inflationär benutzt werden.
+- Bug: Issue, welcher einen bestehenden Fehler beschreibt.
+- Feature: Issue, welcher neue Funktionalität beschreibt.
+
+## Offene Fragen
+- ~~Sollen wir den Schwierigkeitsgrad eines Issues auch in Labels anzeigen? Also z.B. eine Unterteilung in `Leicht`, `Mittel`, `Schwer` oder so?~~
+- Weitere Vorschläge für Labels?",53,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/53,Open,Mose Schmiedel,mose.schmiedel,"Daniel Kretschmer, Florian Wolf, Mose Schmiedel","daniel.kretschmer, florian.wolf.1, mose.schmiedel",No,No,,2025-05-02 12:37:32,2025-05-06 07:51:59,,Sprint 1,,"Diskussion,Organisation",0,0,,
+"Ideen, Informationen & Anforderungen des Projektsponsors sind nicht für alle verfügbar","Da die bisherige Kommunikation des Sponsors zu einem merklichen Teil per Mail erfolgte, haben nicht alle Zugriff auf die so bereitgestellten Information",55,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/55,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,,2025-05-02 16:29:34,2025-05-05 11:34:02,,Sprint 1,,"Bug,Organisation",0,0,,
+Template für Bug-Issue anlegen,"The following discussion from !17 should be addressed:
+
+- [ ] @mose.schmiedel started a [discussion](https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/merge_requests/17#note_148904):  (+6 comments)
+
+    > Wollen wir eigentlich noch weitere Issue-Templates hinzufügen? Wenn ja, würde ich diesen Branch noch nicht das Issue #29 schließen lassen.
+
+In der referenzierten Diskussion wurde festgestellt, dass wir für die Code-Repositories gerne eine Vorlage für ein Issue, welches einen Bug beschreibt haben wollen. Dazu können Vorlagen aus diesem Repo https://github.com/stevemao/github-issue-templates/ als Inspiration genutzt werden.
+
+Das Issue sollte alle relevanten Informationen beinhalten, welche zum Reproduzieren und Lösen des Bugs benötigt werden. Folgende Struktur soll beim Erstellen des Issues dazu beitragen:
+
+## Vorschlag Issue-Struktur
+1. Erwartetes Verhalten
+2. Tatsächliches Verhalten
+    - mglw. mit Screenshots
+3. Anleitung um Bug zu Reproduzieren
+4. Welche Version der Software wurde eingesetzt?
+    - Branch/Commit
+    - Compiler/Interpreter Version
+    - Betriebssystem",57,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/57,Open,Mose Schmiedel,mose.schmiedel,"Daniel Kretschmer, Florian Wolf, Mose Schmiedel","daniel.kretschmer, florian.wolf.1, mose.schmiedel",No,No,,2025-05-03 11:04:04,2025-05-05 15:18:30,,Sprint 2,,"Diskussion,Organisation",0,0,,
+Welche Themen/Issues werden in welchem Repository bearbeitet?,"In !17 wurde festgestellt, dass wir verschiedene Repositories haben werden, welche mit unterschiedlichen Issues gefüllt werden. Hier stellt sich nun die Frage, welche Themen sollen in welchem Repository angesprochen werden?
+
+Um dafür eine Struktur vorzugeben, soll diese Struktur in diesem Issue erarbeitet werden und dann als Dokumentation im Organisations-Repository abgelegt werden.
+
+## Vorschlag Themensortierung
+### Themen im Organisations-Repo (`projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile`)
+- Treffen + Protokolle
+### Themen in Code-Repositories",58,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/58,Open,Mose Schmiedel,mose.schmiedel,"Daniel Kretschmer, Florian Wolf, Mose Schmiedel","daniel.kretschmer, florian.wolf.1, mose.schmiedel",No,No,,2025-05-03 11:15:16,2025-05-06 07:54:55,,Sprint 1,,"Diskussion,Organisation",0,0,,
+Template für Feature-Issue anlegen,"The following discussion from !17 should be addressed:
+
+- [ ] @mose.schmiedel started a [discussion](https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/merge_requests/17#note_148904):  (+6 comments)
+
+    > Wollen wir eigentlich noch weitere Issue-Templates hinzufügen? Wenn ja, würde ich diesen Branch noch nicht das Issue #29 schließen lassen.
+
+In der referenzierten Diskussion wurde festgestellt, dass wir für die Code-Repositories gerne eine Vorlage für ein Issue, welches einen Bug beschreibt haben wollen. Dazu können Vorlagen aus diesem Repo https://github.com/stevemao/github-issue-templates/ als Inspiration genutzt werden.
+
+Das Issue sollte alle relevanten Informationen beinhalten, welche zum Reproduzieren und Lösen des Bugs benötigt werden. Folgende Struktur soll beim Erstellen des Issues dazu beitragen:
+
+## Vorschlag Issue-Struktur
+1. Erwartetes Verhalten
+    - möglichst mit Mockup/Paper-Prototype o.ä.
+3. Bisheriges Verhalten
+4. Welche Systeme sind von den Änderungen betroffen?
+5. Definition of Done",59,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/59,Open,Mose Schmiedel,mose.schmiedel,"Mose Schmiedel, Daniel Kretschmer, Florian Wolf","mose.schmiedel, daniel.kretschmer, florian.wolf.1",No,No,,2025-05-03 11:17:36,2025-05-05 11:32:20,,Sprint 2,,"Diskussion,Organisation",0,0,,
+Omar in README eintragen,"",60,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/60,Open,Mohammed Ahmed Ali Omar,mohammed_ahmed_ali.omar,Mohammed Ahmed Ali Omar,mohammed_ahmed_ali.omar,No,No,2025-05-07,2025-05-03 19:59:41,2025-05-09 06:36:50,,Sprint 1,,Hausaufgabe,0,0,,
+Mate Varadi in README eintragen,"",61,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/61,Open,Máté Károly Váradi,mate_karoly.varadi,"","",No,No,2025-05-07,2025-05-05 15:33:19,2025-05-09 06:36:18,,Sprint 1,,Hausaufgabe,0,0,,
+Moritz Schulz in README eintragen,"",66,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/66,Open,Moritz Schulz,moritz.schulz,Moritz Schulz,moritz.schulz,No,No,2025-05-07,2025-05-07 14:43:44,2025-05-09 11:27:50,,Sprint 1,,Hausaufgabe,0,0,,
+Protokoll '2025-05-14 Synthese' schreiben,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/wikis/Protokolle/2025-05-14,72,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/72,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-15,2025-05-09 06:40:33,2025-05-09 07:53:28,,Sprint 1,,Protokoll,0,0,,
+Protokoll '2025-05-15 Prototyping' schreiben,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/wikis/Protokolle/2025-05-15,73,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/73,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-16,2025-05-09 06:40:42,2025-05-09 07:53:22,,Sprint 1,,Protokoll,0,0,,
+Protokoll '2025-05-22 Sprint Review & Retrospective' schreiben,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/wikis/Protokolle/2025-05-22,74,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/74,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-09 06:41:00,2025-05-09 07:53:14,,Sprint 1,,Protokoll,0,0,,
+Abschnitt für 'Daniel Kretschmer' in sprint1-Projektbericht.adoc einfügen,"Für jedes aktive Teammitglied muss eine Überschrift 2. Ordnung angelegt sein. In dem nachfolgenden Abschnitt müssen folgende Inhalte abgelegt sein:
+
+* Der erfasste Zeitaufwand in Stunden (nur die selbst geleisteten Stunden)
+* Eine Tabelle mit 3 Spalten:
+
+1. Thema (Es ist gewünscht, die zusammenhängenden Aufgaben zu einem Thema zusammenzufassen und kompakt, aber verständlich dazustellen)
+2. Issues (Formt: #..., sodass sie klickbar sind) Logischerweise können hier nur Issues genannt werden, die auch in der Issue-Tabelle (s. o.) genannt und dieser Person zugeordnet sind.
+3. Prozentangabe (prozentualer Anteil der abgerechneten Sprint-Stunden dieser Person, die für das Thema aufgewendet wurden)",79,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/79,Open,Daniel Kretschmer,daniel.kretschmer,Daniel Kretschmer,daniel.kretschmer,No,No,2025-05-21,2025-05-09 11:18:27,2025-05-09 11:31:48,,Sprint 1,,Hausaufgabe,0,0,,
+Issues bereitstellen,"Issues Bis zum o. g. Datum müssen alle aktuellen GitLab-Issues (also genau diejenigen, die im aktuellen Sprint bearbeitet wurde) hier abgelegt werden. Diese exportieren Sie auf Ihrer Issues-Seite (https://gitlab.imn.htwk-leipzig.de///-/issues, Export-Button). Starten Sie diesen Prozess nicht zu spät, da der Versand an Ihre E-Mail-Adresse erfolgt. Legen Sie diese Datei mit dem Namen sprint1.csv im Ordner ""Projektabrechnung"" (in Ihrem Haupt-Repository) ab. Vorbedingungen: Alle Issues des Sprint 1 müssen dem GitLab-Milestone ""Sprint 1"" hinzugefügt werden (vgl. https://docs.gitlab.com/ee/user/project/milestones/). Dieser kann dann auch leicht zum Filtern der Issues genutzt werden kann. Alle Issues, die erst im nachfolgenden oder späteren Sprint bearbeitet werden sollen, müssen entsprechend dem GitLab-Milestone ""Sprint 2"" usw. zugeordnet sein. Erfassen Sie Ihre Zeitaufwände in Minuten in dem Feld ""Time Spent"" zu jedem Issue, siehe https://docs.gitlab.com/ee/user/project/time_tracking.html. Hinweis: Dies wird für den Sprint 1 nicht durch die Dozenten ausgewertet und dient vorerst Ihrer eigenen Kontrolle bzw. Gewöhnung an den Prozess. Hinweis: Nur die so erfassten Issues und deren Inhalte (z. B. verlinkten Commits usw.) werden später in die Bewertung einbezogen.",80,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/80,Open,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-09 11:36:16,2025-05-09 11:37:37,,Sprint 1,,Abgabe,0,0,,
