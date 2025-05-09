@@ -181,8 +181,8 @@ ____
 
 ===== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
 
-* „Mir fehlt das Tool, was die ganzen Infos hat.“
-* „Ich scanne alles, was ins Büro kommt.“
-* „Gesamtüberblick über das Betreuungsbüro fehlt.“
-* „Sicherheitsgefühl fehlt – irgendeine Maschine, die für mich nachdenkt und wie eine Büroassistenz ist, die neben mir sitzt und einen Überblick über meine Betreuungen hat.“
-* „Intuitive Software bringt das alles in eine bessere Form.“
+„Mir fehlt das Tool, was die ganzen Infos hat.“
+„Ich scanne alles, was ins Büro kommt.“
+„Gesamtüberblick über das Betreuungsbüro fehlt.“
+„Sicherheitsgefühl fehlt – irgendeine Maschine, die für mich nachdenkt und wie eine Büroassistenz ist, die neben mir sitzt und einen Überblick über meine Betreuungen hat.“
+„Intuitive Software bringt das alles in eine bessere Form.“
