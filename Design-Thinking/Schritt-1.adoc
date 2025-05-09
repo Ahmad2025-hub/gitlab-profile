@@ -1,4 +1,4 @@
-== Phase 1 - Verstehen
+== Schritt 1 - Verstehen
 
 === Was soll neu entwickelt werden?
 
