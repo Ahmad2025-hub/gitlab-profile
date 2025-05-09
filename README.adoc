@@ -115,4 +115,4 @@ include::Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition]
 
 ==== Nicht-Funktional
 
-=== Statusbericht
+=== Beschreibung
