@@ -12,3 +12,190 @@
 |
 |
 |===
+
+== Florian Wolf
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Mose Schmiedel
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Parnian Hajian
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Matthes Böttcher
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Kevin Viehweger
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Julia Liese
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Jakob Glück
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Ramón Hinke
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Wanda Silberhorn
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Benjamin Klopf
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Jonas Schwabe
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Mohammed Ahmed Ali Omar
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Ahmad Al Khatib
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Judith Schmiedchen
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Moritz Schulz
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Yannick Poitzsch
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Máté Károly Váradi
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
