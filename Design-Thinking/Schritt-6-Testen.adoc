@@ -1,4 +1,4 @@
-== Phase 6 - Testen
+== Schritt 6 - Testen
 
 Prototypen mit Zielgruppe austesten
 

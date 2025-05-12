@@ -1,6 +1,16 @@
-= Phase 2 - Beobachten
+= Schritt 2 - Beobachten
 
 == Gespräch zum Erschließen des Problemraums
+
+=== Person
+
+* Beruflicher Betreuer
+* Ca. 3 Jahre Berufserfahrung
+* Studiert soziale Arbeit & soziales Management
+* 24 Jahre alt
+* Technisch bewandert und interessiert
+* Arbeitsalltag stark digitalisiert
+* Aktiv in Netzwerken
 
 === Arbeitsalltag
 
@@ -166,53 +176,3 @@
 * Dauerhaft präsente Wissensquelle, die einfach zugänglich und nutzbar ist, sodass Recherchezeit wegfällt und schneller agiert werden kann
 * Schneller bzw. Direkter Zugriff auf Informationen
 * Ein System für alles, statt viele Insellösungen
-
-= Fragen zum Erschließen des Problemraums
-
-== Arbeitsablauf
-
-* Wie sieht dein aktueller Arbeitsablauf aus?
-* Was frustriert am meisten im Arbeitsprozess?
-** Wo treten die meisten Probleme auf (z.B Antrag stellen)?
-** Welche Umwege müssen gegangen werden zum Lösen?
-** Welche Prozesse benötigen besonders viel Zeit?
-* Was sind die Herausforderungen im Arbeitsalltag eines rechtlichen Betreuers?
-* Welche Probleme treten auf bei der Benutzung bestehender Software?
-** Was fehlt bei bestehender Software?
-** Was spricht gegen bestehende Software?
-* Was würdest du an bestehender Software sofort ändern?
-* Gibt es bereits bestehende Prozesse z.B. zum Bearbeiten von Anträgen?
-* Welche Zuständigkeiten für den Betreuer treten am meisten auf?
-
-== Zielgruppe
-
-* Wer soll die Software benutzen?
-** Was ist die primäre Zielgruppe?
-** Werden bereits KI-Tools von Betreuern verwendet?
-*** Welche? Und wie?
-** Wie vertraut sind Betreuer im Umgang mit KI
-
-== Wissensverteilung
-
-* Wie werden Quellen verifiziert?
-* Wer kontrolliert die Arbeit der Betreuer?
-* Wie ist das Wissen unter den Betreuern verteilt?
-** Wie wird Wissen ausgetauscht?
-* Wie bleiben die Betreuer informiert?
-* Gibt es Prozesse zum Einarbeiten von Betreuern?
-
-== Umgebungsfaktoren
-
-* Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
-** Was für Probleme entstehen dadurch in der Arbeit der Betreuer?
-** Was für Maßnahmen gibt es bereits für die übergreifende Arbeit?
-** Was für Plattformen stellen Informationen bereit?
-** Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
-** Wie kann man das Selbstvertrauen in die eigene Arbeit verbessern?
-
-== Wunschvorstellung
-
-* Woher kommt der Wunsch nach einer KI-Lösung?
-* Angenommen dein Problem wäre gelöst, woran würdest du das festmachen?
-** Wie würdest du dir die ideale Betreuung vorstellen?
-* Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
