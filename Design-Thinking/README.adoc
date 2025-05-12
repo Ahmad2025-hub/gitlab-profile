@@ -2,7 +2,7 @@
 :toc:
 :toc-title:
 
-Vorbereitung und Ergebnisse der 6 Phasen des Double-Diamond-Prozesses
+Vorbereitung und Ergebnisse der 6 Schritte (2 Phasen) des Double-Diamond-Prozesses
 
 include::Schritt-1-Verstehen.adoc[]
 
