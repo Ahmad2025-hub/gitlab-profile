@@ -10,6 +10,8 @@ include::Schritt-2-Fragen.adoc[]
 
 include::Schritt-2-Gespraech.adoc[]
 
+include::Schritt-2-Feedbacks.adoc[]
+
 include::Schritt-3-Synthese.adoc[]
 
 include::Schritt-4-Loesungsideen.adoc[]
