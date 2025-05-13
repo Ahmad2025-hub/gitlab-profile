@@ -48,6 +48,7 @@ link:Projektabrechnung[]
 
 |Ahmad Alkhatib
 |1195
+|
 
 |Wanda Silberhorn
 |1129
@@ -55,7 +56,6 @@ link:Projektabrechnung[]
 
 |Jakob Glück
 |1860
-
 |
 |===
 
