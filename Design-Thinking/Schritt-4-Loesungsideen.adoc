@@ -40,7 +40,7 @@
 
 === Suchmaschine mit Intelligenz
 
-* Nicht nur Stichwortsuche, sondern durch “Kontext”
+* Nicht nur Stichwortsuche, sondern auch “Kontext” einbeziehen
 
 === Digitale Version vom Handbuch
 
