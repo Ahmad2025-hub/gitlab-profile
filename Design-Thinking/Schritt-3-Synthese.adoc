@@ -6,6 +6,7 @@ Durch das Feedback des Kundens (link:Schritt-2-Gespraech.adoc[Kundengespräch], 
 
 Eines der zwei Probleme ist auf eine schlechte, bis gar  nicht vorhandene Verfügbarkeit von Wissen in der Rechtsbetreuungsbranche zurückzuführen.
 Dabei kann das Wissen grob in zwei Bereiche unterteilt werden:
+
 * Basiswissen
 * spezifisches Fachwissen (Expertenwissen)
 
@@ -25,6 +26,7 @@ Dies trägt nicht zu einer Verbesserung der Handlungssicherheit einzelner Betreu
 In konkreten Situationen mangelt es immer wieder an der Verfügbarkeit von relevantem Fachwissen.
 Mit Fachwissen sind Handlungsempfehlungen, welche sich aus Gerichtsurteilen, Gesetzestexten, andere Präzedenzfällen, etc. ableiten, gemeint.
 Hierbei erschweren verschiedene Faktoren die Verfügbarkeit:
+
 * Wissen verändert sich stetig -> aktuelle Gerichtsurteile, neue Gesetze, etc.
 * Informationen sind an vielen Orten verteilt
 * Wissen ist nur in kostspieliger Fachliterator oder durch Weiterbildungen verfügbar
