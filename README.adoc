@@ -79,6 +79,10 @@ link:Projektabrechnung[]
 |Ramon Hinke
 |1825
 |
+
+|Mate Varadi
+|1320
+|
 |===
 
 == link:Design-Thinking[]
