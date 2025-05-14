@@ -36,6 +36,7 @@ link:Projektabrechnung[]
 |764
 |
 
+<<<<<<< HEAD
 |Julia Liese
 |1098
 |
@@ -74,6 +75,10 @@ link:Projektabrechnung[]
 
 |Kevin Viehweger 
 |1771
+=======
+|Ahmad Alkhatib
+|1195
+>>>>>>> 64c6354 (User-id added in Readme)
 |
 
 |Moritz Schulz
