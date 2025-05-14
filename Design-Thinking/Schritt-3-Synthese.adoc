@@ -41,8 +41,6 @@ Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://
 Außerdem werden viele repetiven Büroarbeiten (z.B. Antragsvorlage mit persönlichen Daten füllen) immer noch händisch durch Abtippen erledigt.
 Dies liegt unter anderem an nicht vorhandener Copy&Paste-Funktionalität in den gängigen Softwares.
 
-
-
 IMPORTANT: Mangel an Qualität der Betreuung oder Quantität der zu betreuenden Klienten (Vergütung)
 
 === Personas
