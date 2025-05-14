@@ -56,12 +56,12 @@ link:Projektabrechnung[]
 |1800
 |
 
-|Wanda Silberhorn
-|1129
-|
-
 |Ahmad Alkhatib
 |1195
+|
+
+|Wanda Silberhorn
+|1129
 |
 
 |Jakob Glück
@@ -86,6 +86,10 @@ link:Projektabrechnung[]
 
 |Mate Varadi
 |1320
+|
+
+|Jonas Schwabe
+|1828
 |
 |===
 
