@@ -36,8 +36,15 @@ link:Projektabrechnung[]
 |764
 |
 
+<<<<<<< HEAD
 |Julia Liese
 |1098
+=======
+|Benjamin Klopf
+|1121
+|
+
+>>>>>>> 2eb7e52 (Namen eintragen in README.adoc)
 |
 
 |Yannick Poitzsch
