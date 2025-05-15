@@ -18,7 +18,9 @@ include::Schritt-2-Feedbacks.adoc[]
 
 == Schritt 3 - Synthese
 
-include::Schritt-3-Synthese.adoc[]
+include::Schritt-3-Problemdefinition.adoc[]
+
+include::Schritt-3-Personas.adoc[]
 
 == Schritt 4 - Lösungsideen
 
