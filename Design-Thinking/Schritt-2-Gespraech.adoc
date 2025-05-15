@@ -1,8 +1,6 @@
-= Schritt 2 - Beobachten
+=== Gespräch zum Erschließen des Problemraums
 
-== Gespräch zum Erschließen des Problemraums
-
-=== Person
+==== Person
 
 * Beruflicher Betreuer
 * Ca. 3 Jahre Berufserfahrung
@@ -12,9 +10,9 @@
 * Arbeitsalltag stark digitalisiert
 * Aktiv in Netzwerken
 
-=== Arbeitsalltag
+==== Arbeitsalltag
 
-==== Wie sieht dein aktueller Arbeitsablauf aus?
+===== Wie sieht dein aktueller Arbeitsablauf aus?
 
 * Post empfangen
 * Anrufe landen auf dem Anrufbeantworter, zur Vorsortierung
@@ -34,7 +32,7 @@
 ** Status
 ** Dringlichkeit
 
-==== Was frustriert dich am meisten im Arbeitsprozess?
+===== Was frustriert dich am meisten im Arbeitsprozess?
 
 * Sehr viel ist nicht im Zuständigkeitsbereich, aber fachliche Begründung und genaue Abgrenzung ist teils schwierig
 ** Gerichtsurteile oder SGB sind passend
@@ -45,14 +43,14 @@
 ** Immer noch 60-80 Schreiben täglich, die mit vielen “Bausteinen” gefüllt werden müssen (individuelle Informationen)
 * Mehr Zeit, um betreute Personen zu sehen wäre schön*
 
-===== Wo treten die meisten Probleme auf (z.B Antrag stellen)?
+====== Wo treten die meisten Probleme auf (z.B Antrag stellen)?
 
 * Pflichten bzw. Zuständigkeiten bei Berufsbetreuern
 ** Berufsanfänger müssen von Beginn an voll arbeiten, keine Aufwärmzeit
 ** Fehlendes Wissen
 * Fachliche Defizite bei Ehrenamtbetreuern*
 
-==== Welche Probleme treten auf bei der Benutzung bestehender Software?
+===== Welche Probleme treten auf bei der Benutzung bestehender Software?
 
 * Nur lokale Daten (ein Rechner)
 * Kann viel, aber sehr langsam, träge und benötigt viele Schritte
@@ -69,7 +67,7 @@
 ** Anbindung Sparkasse direkt, ansonsten mittels StarMoney für andere Banken
 * Intuitivität und Übersichtlichkeit fehlt*
 
-==== Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
+===== Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
 
 * Inhalt ist gleich
 ** Betreuungsrecht überall gleich
@@ -77,7 +75,7 @@
 *** Aber Leistungen unterschiedlich benannt
 * Aber Austausch ist eher nicht sinnvoll, da regionales Wissen oft relevant ist (Austausch über praktische Beispiele)*
 
-==== Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
+===== Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
 
 * Unterschiedliches Verhalten
 ** Teils optimistisch, ist aber gefährlich
@@ -85,16 +83,16 @@
 * Ohne Erfahrung nicht existent, kommt mit der Zeit
 * Fachliches Verständnis und Wissen fehlt, weil zu umfangreich*
 
-===== Wie kann man das Selbstvertrauen in die eigene Arbeit verbessern? (Handlungssicherheit)
+====== Wie kann man das Selbstvertrauen in die eigene Arbeit verbessern? (Handlungssicherheit)
 
 * Bessere Zugänglichkeit zu (verbindlichen, vertrauenswürdigen) Informationen
 * Am besten direkte Ansprechpartner mit Erfahrung (Mentor)
 ** Zuversicht wichtiger als sicheres Wissen
 * Aktuelles (jährlich), umfangreiches Lexikon zum Nachschlagen für Experten, da nicht unbedingt niederschwellig*
 
-=== Zielgruppe
+==== Zielgruppe
 
-==== Wer soll die Software benutzen? Was ist die primäre Zielgruppe?
+===== Wer soll die Software benutzen? Was ist die primäre Zielgruppe?
 
 * 45-55 Jahre alt
 * Nicht besonders technik-versiert
@@ -112,7 +110,7 @@
 ** Juristen gut strukturiert und sorgfältig
 ** Soziale nicht genauer beschreibbar, da sehr unterschiedlich*
 
-==== Werden bereits KI-Tools von Betreuern verwendet? Welche? Und wie? Wie vertraut sind Betreuer im Umgang mit KI
+===== Werden bereits KI-Tools von Betreuern verwendet? Welche? Und wie? Wie vertraut sind Betreuer im Umgang mit KI
 
 * Ja, als “bessere” Suchmaschine, Wissen, dass etwas existiert, aber Auffindung ist schwierig
 ** Suche nach Primärquellen, um dort selbst Informationen sicher richtig nachzulesen
@@ -122,13 +120,13 @@
 * Generelle Gruppe \~15% verwenden eine, aber nur für einfachste Anfragen. Eher noch privat als beruflich
 ** Nutzung nimmt zu (\>800 Leute in 90 Minuten Meeting für 145€)*
 
-==== Wie werden Informationen verifiziert? Wie werden Quellen verifiziert? Wer kontrolliert die Arbeit der Betreuer?
+===== Wie werden Informationen verifiziert? Wie werden Quellen verifiziert? Wer kontrolliert die Arbeit der Betreuer?
 
 * Betreuer bemerken Fehler nicht sofort, oft erst nach einem Jahr, wenn Bericht fällig ist oder gar nicht, erst im Zweifelsfall
 * Wenn im Netzwerk (Facebook) oder Recherche Fachliteratur
 * In passenden Fällen bei Gericht oder Behörde, aber eher selten
 
-==== Wie ist das Wissen unter den Betreuern verteilt? Wie wird Wissen ausgetauscht? Wie bleiben die Betreuer informiert?
+===== Wie ist das Wissen unter den Betreuern verteilt? Wie wird Wissen ausgetauscht? Wie bleiben die Betreuer informiert?
 
 * Ungerecht
 * Teils hinter (teurer) Paywall
@@ -144,13 +142,13 @@
 * Weiterbildungen bei verschiedenen Instituten
 ** Gewisse Anzahl ist verpflichtet
 
-==== Gibt es Prozesse zum Einarbeiten von Betreuern?
+===== Gibt es Prozesse zum Einarbeiten von Betreuern?
 
 * Offiziell keine, Zulassung nötig sonst nichts, praktisch selbsterarbeitete
 * Ausbildung als Berufsbetreuer wird erst eingeführt, Voraussetzung betrifft aber gar nicht alle rechtlichen Betreuer (Ehrenamt etc.)
 ** Betreuungsrecht
 
-==== Woher kommt der Wunsch nach einer KI-Lösung?
+===== Woher kommt der Wunsch nach einer KI-Lösung?
 
 * Umfangreiches Lexikon auf Website mit Suchfunktion und Aktualität würde auch reichen
 * Aber KI bzw. Chatbot klingt ansprechender und zugänglicher
@@ -158,7 +156,7 @@
 ** Banale Fragen werden gestellt
 * Persönliches Interesse
 
-==== Angenommen dein Problem wäre gelöst, woran würdest du das festmachen?
+===== Angenommen dein Problem wäre gelöst, woran würdest du das festmachen?
 
 * Mehr Freizeit (Zeitersparnis)
 * Aktivität im Facebooknetzwerk sinkt
@@ -168,7 +166,7 @@
 * (Verbesserung) der Statistik zu Anträgen, aber eher zu individuell
 * Eindruck bei Gericht wird besser, durch weniger Anfragen an das Gericht über Zuständigkeiten
 
-===== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
+====== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
 
 * Programm mit Zugriff auf alle Daten, sodass nur noch neue Anfragen weitergegeben werden. Zum Beispiel Bescheid überprüfen ohne weitere Angaben als den Bescheid selbst.
 ** Änderungen selbstständig vorschlagen, wenn Daten das suggerieren

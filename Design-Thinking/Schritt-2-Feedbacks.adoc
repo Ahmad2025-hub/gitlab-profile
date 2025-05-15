@@ -1,8 +1,6 @@
-= Phase 2 - Beobachten
+=== Schriftliches Feedback Person A
 
-== Schriftliches Feedback Person A
-
-=== Person
+==== Beschreibung
 
 * Beruflicher Betreuer
 * Ca. 15 Jahre Berufserfahrung
@@ -12,9 +10,9 @@
 * Technisch sehr fit
 * Aktiv in verschiedenen fachlichen Netzwerken
 
-=== Arbeitsalltag
+==== Arbeitsalltag
 
-==== Wie sieht dein aktueller Arbeitsablauf aus?
+===== Wie sieht dein aktueller Arbeitsablauf aus?
 
 * Öffnen von To-Do, E-Mails, EBO.
 * Abarbeiten von E-Mails oder Umwandlung in Aufgaben innerhalb von To-Do.
@@ -22,7 +20,7 @@
 
 Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 
-==== Was frustriert dich am meisten im Arbeitsprozess?
+===== Was frustriert dich am meisten im Arbeitsprozess?
 
 * Wiederholte Rückfragen bei Behörden notwendig (teilweise 5–8 Mal), da Arbeit im System nicht erledigt wird.
 * #Zunahme an Aufgaben, die außerhalb der eigentlichen Zuständigkeit liegen, ohne klare Abgrenzung der Verantwortlichkeit.#
@@ -32,7 +30,7 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 * #Bei fachlichen Fragen oft nur gesetzliche Querverweise – keine konkreten Handlungsrichtlinien.#
 * #Unklare Zuständigkeiten führen zu langen Recherchezeiten, insbesondere bei Rechtsmitteln und Widersprüchen.#
 
-===== Wo treten die meisten Probleme auf (z.B Antrag stellen)?
+====== Wo treten die meisten Probleme auf (z.B Antrag stellen)?
 
 * #Zuständigkeitsverschiebung durch Überlastung der Behörden.#
 * #Betreuer sind gezwungen, behördliches Handeln aktiv durchzusetzen – teilweise durch Klage.#
@@ -40,30 +38,30 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 * #Umfangreiche Eigenrecherche (z. B. nach Urteilen) notwendig zur Absicherung.#
 * #Bescheide sind oft unverständlich und inhaltlich komplex – Prüfung sehr zeitaufwändig, insbesondere bei Mietkosten, Kinderzuschlägen usw.#
 
-==== Welche Probleme treten auf bei der Benutzung bestehender Software?
+===== Welche Probleme treten auf bei der Benutzung bestehender Software?
 
 * Mehr Modernität.
 * Höhere Geschwindigkeit.
 * Intuitive, vereinfachte Bedienung.
 * Plattformunabhängige Nutzung auf allen Geräten.
 
-==== Wie oder von wem wird die Arbeit von Betreuern kontrolliert?
+===== Wie oder von wem wird die Arbeit von Betreuern kontrolliert?
 
 * Kontrolle erfolgt durch das Amtsgericht: jährliche Überprüfung der laufenden Prozesse (Genehmigungen, Finanzen etc.).
 * #Pflichtverletzungen bleiben oft unentdeckt.#
 * #Vollständige Kontrolle nicht realistisch möglich.#
 * Kontrolle erfolgt häufig nach subjektiven, personenbezogenen Maßstäben.
 
-==== Gibt es Prozesse zum Einarbeiten von Betreuern?
+===== Gibt es Prozesse zum Einarbeiten von Betreuern?
 
 * Keine verpflichtenden oder strukturierten Einarbeitungsprozesse vorhanden.
 * Wenn überhaupt, erfolgt Einarbeitung auf freiwilliger Basis.
 
-==== Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
+===== Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
 
 * Keine relevanten Unterschiede bezüglich Dokumenten oder Rechtslage erkennbar.
 
-==== Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
+===== Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
 
 * Markt ist intransparent, Unterschiede zwischen Betreuern sind gravierend.
 * #Austausch unter Betreuern gering – oft aufgrund von Überlastung oder Unsicherheit.#
@@ -71,26 +69,26 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 * #Probleme bleiben oft unbemerkt, bis es zu gravierenden Folgen kommt (z. B. Haftung).#
 * #Hohe Komplexität und Arbeitsmenge überfordert viele – gute Arbeit erfordert unverhältnismäßig viel Zeit (Recherche etc.) bei gleichzeitig unzureichender Bezahlung.#
 
-===== Wie kann man das Selbstvertrauen in die eigene Arbeit verbessern? (Handlungssicherheit)
+====== Wie kann man das Selbstvertrauen in die eigene Arbeit verbessern? (Handlungssicherheit)
 
 * Geringes Vertrauen in digitale Hilfsmittel; Nutzung beschränkt sich häufig auf oberflächliche Recherchen.
 * #Hoher Aufwand durch notwendige Querprüfungen.#
 * #Fehleranfälligkeit bei Onlinerecherche ist hoch.#
 * #Höhere Sicherheit durch juristischen Fokus und Arbeit mit klaren Urteilen und Gesetzesgrundlagen.#
 
-==== Angenommen dein Problem wäre gelöst, woran würdest du das festmachen?
+===== Angenommen dein Problem wäre gelöst, woran würdest du das festmachen?
 
 * Rückgang einfacher Rückfragen durch das Gericht.
 * Deutliche Zeiteinsparung, z. B. durch automatisierte Bescheidprüfung.
 * Zunahme an erfolgreichen Widersprüchen oder Klagen, da Fachwissen steigt.
 * Rückgang an unsachlichen oder unqualifizierten Anfragen – fachlich fundierte Kommunikation führt zu höherer Akzeptanz und geringerer Gegenwehr.
 
-==== Wie ist das Wissen unter den Betreuern verteilt? Wie wird Wissen ausgetauscht? Wie bleiben die Betreuer informiert?
+===== Wie ist das Wissen unter den Betreuern verteilt? Wie wird Wissen ausgetauscht? Wie bleiben die Betreuer informiert?
 
 * Einige etablierte Marktführer vorhanden.
 * #Zahlreiche Beratungsplattformen, allerdings mit teils zweifelhafter Qualität (z. B. Facebook-Gruppen).#
 
-===== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
+====== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
 
 * #Standardisierte, sich wiederholende Prozesse werden automatisiert.#
 * Prozesse werden nurnoch in Auftrag gegeben.
@@ -98,9 +96,9 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 * #Software ersetzt klassische Büroassistenz.#
 * #Mehr Freiraum, Zeit für Regeneration und Privatleben.#
 
-== Schriftliches Feedback Person B
+=== Schriftliches Feedback Person B
 
-=== Person
+==== Beschreibung
 
 * Beruflicher Betreuer
 * Ca. 5 Jahre Berufserfahrung
@@ -110,7 +108,7 @@ Ziel: Alle Aufgaben für den aktuellen Tag aus To-Do erledigen.
 * Privat technisch versiert, aber Arbeitsalltag wenig digitalisiert (Betreuungssoftware wird kaum verwendet)
 * Wenig Aktivität in Netzwerken, eher ein Einzelkämpfer
 
-==== Was frustriert dich am meisten im Arbeitsprozess?
+===== Was frustriert dich am meisten im Arbeitsprozess?
 
 * #Umfang & Komplexität des Sozialrechts#
 
@@ -130,13 +128,13 @@ ____
 ** Betreuungssoftware wird nur noch für Vergütungsabrechnungen genutzt
 ** Verwaltung der Klientendaten ist chaotisch, Überblick fehlt
 
-==== Welche Probleme treten auf bei der Benutzung bestehender Software?
+===== Welche Probleme treten auf bei der Benutzung bestehender Software?
 
 * #Mangelnde Übersichtlichkeit#
 ** Informationen nicht gebündelt darstellbar
 ** Kein intuitives Verständnis der Benutzeroberfläche
 
-==== Was wären Wünsche an eine neue Softwarelösung?
+===== Was wären Wünsche an eine neue Softwarelösung?
 
 * #Informationen auf einen Blick#
 * #Bessere Verständlichkeit#
@@ -146,12 +144,12 @@ ____
 * #Eine Maschine, die mitdenkt – wie eine Assistenz neben mir#
 * #Intuitive Software, die das alles in eine bessere Form bringt#
 
-==== Werden bereits KI-Tools von Betreuern verwendet? Welche? Und wie? Wie vertraut sind Betreuer im Umgang mit KI
+===== Werden bereits KI-Tools von Betreuern verwendet? Welche? Und wie? Wie vertraut sind Betreuer im Umgang mit KI
 
 * Aktuell keine KI-Nutzung im Beruf
 * #Privat: Spielerischer Umgang mit KI – gewisse Offenheit vorhanden#
 
-==== Wie ist das Wissen unter den Betreuern verteilt? Wie wird Wissen ausgetauscht? Wie bleiben die Betreuer informiert?
+===== Wie ist das Wissen unter den Betreuern verteilt? Wie wird Wissen ausgetauscht? Wie bleiben die Betreuer informiert?
 
 * #Sehr ungleich verteilt#
 * #Wissen stammt meist aus:#
@@ -160,18 +158,18 @@ ____
 ** Selten: strukturierte Weiterbildung (oft oberflächlich)
 ** Netzwerken (Telegram Gruppen etc.)
 
-==== Welche Quellen werden genutzt? Wie wird sich weitergebildet?
+===== Welche Quellen werden genutzt? Wie wird sich weitergebildet?
 
 * #Kostspielige Weiterbildungen#
 * #Peer-to-Peer-Wissen#
 ** Austausch in Supervisionen, mit Kollegen, über Telegram-Gruppen
 * #Oft ein Gefühl des Einzelkämpfertums#
 
-==== Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
+===== Wie unterscheiden sich die Bundesländer in der Betreuung? (Dokumente, Rechtslage)
 
 * Keine Unterschiede bekannt in Dokumenten oder Rechtslage
 
-==== Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
+===== Wie hoch ist das Vertrauen in die eigenen Fähigkeiten der Betreuer? (Entscheidungszuversicht)
 
 * #Gut, weil alles verifiziert wird#
 * #Im Sozialrecht kann man Entscheidungen auch nachträglich verbessern#
@@ -179,7 +177,7 @@ ____
 ** Lieber handeln als stagnieren
 ** Niemand kann alles wissen – akzeptiert
 
-===== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
+====== Wie würdest du dir die ideale Unterstützung vorstellen? Was unterscheidet den derzeitigen Workflow vom idealen Workflow?
 
 [quote]
 ____

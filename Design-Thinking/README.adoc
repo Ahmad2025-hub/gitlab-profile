@@ -4,7 +4,11 @@
 
 Vorbereitung und Ergebnisse der 6 Schritte (2 Phasen) des Double-Diamond-Prozesses
 
+== Schritt 1 - Verstehen
+
 include::Schritt-1-Verstehen.adoc[]
+
+== Schritt 2 - Beobachten
 
 include::Schritt-2-Fragen.adoc[]
 
@@ -12,10 +16,18 @@ include::Schritt-2-Gespraech.adoc[]
 
 include::Schritt-2-Feedbacks.adoc[]
 
+== Schritt 3 - Synthese
+
 include::Schritt-3-Synthese.adoc[]
+
+== Schritt 4 - Lösungsideen
 
 include::Schritt-4-Loesungsideen.adoc[]
 
+== Schritt 5 - Prototyping
+
 include::Schritt-5-Prototyping.adoc[]
+
+== Schritt 6 - Testen
 
 include::Schritt-6-Testen.adoc[]
