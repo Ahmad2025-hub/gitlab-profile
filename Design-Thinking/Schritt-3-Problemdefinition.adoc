@@ -2,7 +2,7 @@
 
 === Problemdefinition
 
-Durch das Feedback des Kundens (link:Schritt-2-Gespraech.adoc[Kundengespräch], link:Schritt-2-Feedbacks.adoc[Feedback von weiteren rechtlichen Betreuern]) konnten folgende zwei Probleme ermittelt werden.
+Durch das Feedback des Kunden (link:Schritt-2-Gespraech.adoc[Kundengespräch], link:Schritt-2-Feedbacks.adoc[Feedback von weiteren rechtlichen Betreuern]) konnten folgende zwei Probleme ermittelt werden.
 
 ==== Verfügbarkeit von Wissen
 
@@ -14,7 +14,7 @@ Dabei kann das Wissen grob in zwei Bereiche unterteilt werden:
 
 ===== Basiswissen
 
-Aktuell gibt es keine, bzw. kaum notwendige Qualifikationen, welche eine Person erfüllen muss um als rechtlicher Betreuer tätig zu werden.
+Aktuell gibt es keine, bzw. kaum notwendige Qualifikationen, die eine Person erfüllen muss, um als rechtlicher Betreuer tätig zu werden.
 Dies zeigt sich insbesondere in einer hohen Streuung der Arbeitsqualität innerhalb der Branche.
 Selbst die inzwischen angebotene Ausbildung schafft es nicht viele, im Alltag auftretende, Fälle abzudecken.
 Dies resultiert in einer geringen Handlungssicherheit, auch schon bei simpleren Fällen.
@@ -31,15 +31,15 @@ Hierbei erschweren verschiedene Faktoren die Verfügbarkeit:
 
 * Wissen verändert sich stetig -> aktuelle Gerichtsurteile, neue Gesetze, etc.
 * Informationen sind an vielen Orten verteilt
-* Wissen ist nur in kostspieliger Fachliterator oder durch Weiterbildungen verfügbar
-* Neuigkeiten verbreiten sich nur durch inoffizielle Kanäle wie z.B. Facebook -> Zuverlässigkeit der Informationen ist hier auch fragwürdig
-* Mangel an Experten, welche als Mentor anderen Betreuern zur Seite stehen können
+* Wissen ist nur in kostspieliger Fachliteratur oder durch Weiterbildungen verfügbar
+* Neuigkeiten verbreiten sich nur durch inoffizielle Kanäle wie z. B. Facebook -> Zuverlässigkeit der Informationen ist hier auch fragwürdig
+* Mangel an Experten, die als Mentoren anderen Betreuern zur Seite stehen können
 
 ===== (Fehlende) Prozessdigitalisierung
 
 In der Branche der rechtlichen Betreuung schreitet die Digitalisierung ausgesprochen langsam voran.
 Oft wird auf den Einsatz von spezifischer Betreuungssoftware verzichtet und selbst die Verwaltung von Dokumenten findet in vielen Fällen noch analog statt.
 Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen, wie unter anderem Cloudsynchronisation.
-Außerdem werden viele repetiven Büroarbeiten (z.B. Antragsvorlage mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
+Außerdem werden viele repetitiven Büroarbeiten (z.B. Antragsvorlagen mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
 
 IMPORTANT: Mangel an Qualität der Betreuung oder Quantität der zu betreuenden Klienten (Vergütung)
