@@ -35,7 +35,7 @@ Hierbei erschweren verschiedene Faktoren die Verfügbarkeit:
 * Neuigkeiten verbreiten sich nur durch inoffizielle Kanäle wie z. B. Facebook -> Zuverlässigkeit der Informationen ist hier auch fragwürdig
 * Mangel an Experten, die als Mentoren anderen Betreuern zur Seite stehen können
 
-===== (Fehlende) Prozessdigitalisierung
+==== (Fehlende) Prozessdigitalisierung
 
 In der Branche der rechtlichen Betreuung schreitet die Digitalisierung ausgesprochen langsam voran.
 Oft wird auf den Einsatz von spezifischer Betreuungssoftware verzichtet und selbst die Verwaltung von Dokumenten findet in vielen Fällen noch analog statt.
