@@ -1,7 +1,73 @@
 ===
 
-Lösungsideen finden
+=== Newsticker für aktuelle und relevante Fälle
 
-* Brainstorming durchführen
-* Analogien suchen (ähnliche Produkte der Konkurrenz oder Produkte aus anderen Anwendungsdomänen)
-* Effizienz, Umsetzbarkeit oder Wirtschaftlichkeit sind hier nachrangig
+* Gerichtsurteile
+* Entscheidungen
+* Expertenwissen
+
+=== Kontaktvermittlung
+
+* Örtliche Vernetzung
+* Karte mit Ansprechspersonen im Umfeld
+
+=== Forum
+
+* Teilen von Anträgen
+* Rückmeldung zu Anträgen
+* Rückmeldung zu Ergebnissen (Anmerkung wie bei StackOverflow)
+* Auch Rückmeldung über Misserfolg hilfreich
+* Abonnieren von Beiträgen
+
+=== Dashboard / Digitales Deckblatt für Klienten
+
+* Übersicht über Daten von Personen
+* Anstehende Termine, Personaldaten, etc.
+* Erinnerungen, To-Dos
+* Emails bzw. Post einbinden
+
+=== Klientenverwaltung mit guter Suchfunktion
+
+* Dokumentenverwaltung
+* Abfrage von Standarddaten bei neuen Klienten (Wizard)
+
+=== Wissenslexikon
+
+* “Wikipedia” für Betreuuer
+* Beinhaltet relevante Grundlagen für die Arbeit als Betreuer
+* Erweiterbar durch “Suchmaschine mit Intelligenz”
+* Verweis auf Anträge
+
+=== Suchmaschine mit Intelligenz
+
+* Nicht nur Stichwortsuche, sondern auch “Kontext” einbeziehen
+
+=== Digitale Version vom Handbuch
+
+* Anträge direkt aufrufbar
+* Automatisches Ausfüllen durch Bestandsdaten
+* Hinzuziehen von bereits ausgefüllten Anträgen
+* Vorlagenanpassung
+
+=== Mentor durch Chatbot
+
+* Dauerhafte Verfügbarkeit mit Expertenwissen
+
+=== Kontrolle durch KI
+
+* Kontrolle Eingang
+* Kontrolle Ausgang
+* Kontrolle Zuständigkeit
+
+=== Leitfaden / Tutorial / Cheatsheet / Interaktiver Kurs / Trainer
+
+* Vor allem für den Einstieg in die rechtliche Betreuung
+* Clippy / Karl Klammer
+
+=== Intelligenter Posteingang
+
+* Wird mit zusätzlichen Informationen aufbereitet
+* Automatische Recherche
+* Links zu Gerichtsurteilen
+* Priorisierung
+* Zuständigkeit
