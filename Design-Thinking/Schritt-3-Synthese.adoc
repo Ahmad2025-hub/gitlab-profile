@@ -1,7 +1,110 @@
+=== Problembeschreibung
+
+Durch das Feedback des Kundens (link:Schritt-2-Gespraech.adoc[Kundengespräch], link:Schritt-2-Feedbacks.adoc[Feedback von weiteren Rechtsbetreuern]) konnten folgende zwei Probleme ermittelt werden.
+
+==== Verfügbarkeit von Wissen
+
+Eines der zwei Probleme ist auf eine schlechte, bis gar  nicht vorhandene Verfügbarkeit von Wissen in der Rechtsbetreuungsbranche zurückzuführen.
+Dabei kann das Wissen grob in zwei Bereiche unterteilt werden:
+* Basiswissen
+* spezifisches Fachwissen (Expertenwissen)
+
+===== Basiswissen
+
+Aktuell gibt es keine, bzw. kaum notwendige Qualifikationen, welche eine Person erfüllen muss um als Rechtsbetreuer tätig zu werden.
+Dies zeigt sich insbesondere in einer hohen Streuung der Arbeitsqualität innerhalb der Branche.
+Selbst die inzwischen angebotene Ausbildung schafft es nicht viele, im Alltag auftretende, Fälle abzudecken.
+Dies resultiert in einer geringen Handlungssicherheit, auch schon bei simpleren Fällen.
+Außerdem sind Zuständigkeiten häufig unklar, insbesondere Ehrenamtlichen fällt es schwer ihren Zuständigkeitsbereich klar abzugrenzen.
+
+Die Arbeit in der Rechtsbetreuung wird lediglich durch das Amtsgericht in zeitlich großen Abständen kontrolliert, somit fallen Fehler häufig erst zu spät auf.
+Dies trägt nicht zu einer Verbesserung der Handlungssicherheit einzelner Betreuer bei.
+
+===== Fachwissen
+
+In konkreten Situationen mangelt es immer wieder an der Verfügbarkeit von relevantem Fachwissen.
+Mit Fachwissen sind Handlungsempfehlungen, welche sich aus Gerichtsurteilen, Gesetzestexten, andere Präzedenzfällen, etc. ableiten, gemeint.
+Hierbei erschweren verschiedene Faktoren die Verfügbarkeit:
+* Wissen verändert sich stetig -> aktuelle Gerichtsurteile, neue Gesetze, etc.
+* Informationen sind an vielen Orten verteilt
+* Wissen ist nur in kostspieliger Fachliterator oder durch Weiterbildungen verfügbar
+* Neuigkeiten verbreiten sich nur durch inoffizielle Kanäle wie z.B. Facebook -> Zuverlässigkeit der Informationen ist hier auch fragwürdig
+* Mangel an Experten, welche als Mentor anderen Betreuern zur Seite stehen können
+
+===== (Fehlende) Prozessdigitalisierung
+
+Die Digitalisierung in der Rechtsbetreuungsbranche schreitet langsam voran.
+In vielen Fällen wird auf den Einsatz von spezifischer Betreuungssoftware verzichtet und selbst die Verwaltung von Dokumenten findet in vielen Fällen noch analog statt.
+Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen, wie unter anderem Cloudsynchronisation.
+Außerdem werden viele repetiven Büroarbeiten (z.B. Antragsvorlage mit persönlichen Daten füllen) immer noch händisch durch Abtippen erledigt.
+Dies liegt unter anderem an nicht vorhandener Copy&Paste-Funktionalität in den gängigen Softwares.
+
+
+
+IMPORTANT: Mangel an Qualität der Betreuung oder Quantität der zu betreuenden Klienten (Vergütung)
+
 === Personas
 
-==== Persona A
+==== Persona 1: Maximilian
 
-==== Persona B
+* Mechatroniker
+* 24 Jahre alt
+* Ehrenamtlich
+* Überfordert durch anspruchsvolle Arbeit
+* Sehr unsicher in seiner Arbeit
+* KI wird spaßeshalber Zuhause verwendet
+* Manchmal auch im Betreuungskontext (große Unsicherheit bei Resultaten)
+* Hat keine festgelegten Prozesse
+* Ca. 3 Klienten
+* Keine guten Quellen und Ansprechpartner
 
-==== Persona C
+==== Persona 2: Andreas
+
+* 50 Jahre alt
+* 30 Jahre Erfahrung
+* Viele detaillierte Prozesse
+* Nutzt kaum Technik
+* Nur für E-Mails
+* Alle Dokumente werden auch nochmal analog abgelegt
+* Datenschutz skeptisch
+* Recherchiert analog (Gesetzesbücher)
+* Hat breites Netzwerk
+* Ca. 40 Klienten
+* Keine Lust auf neue, geänderte Prozesse
+
+==== Persona 3: Samantha
+
+* 25 Jahre alt
+* Abgeschlossenes Studium der Sozialarbeit
+* 3-4 Jahre Berufserfahrung
+* Brennt für den Beruf
+* Ist aber frustriert weil viel Ineffizienz bei der Arbeit
+* Möchte Prozesse verbessern, offen für neues
+* Hat geschulten Umgang mit KI
+* Braucht lange, weil sie sehr sorgfältig arbeitet
+* Hat theoretisches Wissen, aber musste konkreten Umgang mit Bürokratie erst in der Praxis lernen
+* 25 Klienten
+* Gut vernetzt, arbeit aktiv im Netzwerk
+* Holt sich öfters 2. Oder 3. Meinungen ein
+
+==== Persona 4: Katja
+
+* 23 Jahre alt
+* Abgeschlossenes Informatikstudium
+* Digitale Prozesse gewohnt → Überforderung in deutscher Bürokratielandschaft
+* Nicht gut vernetzt, weil Quereinstieg → Einzelkämpferisch
+* Technikaffin
+* Nutzt KI für alles (hohes/blindes Vertrauen)
+
+==== Persona 5: Gertrude
+
+* 68 Jahre alt
+* Rentnerin
+* Ehrenamtlich
+* Persönlicher Kontakt ist wichtig
+* Übernimmt auch Aufgaben, die sie gar nicht machen müsste
+* 5-7 Klienten
+* Früher bereits als Sekretärin gearbeitet
+* Wunsch nach sehr einfach Lösungen
+* Beschränkt im Umgang mit Computern
+* Holt sich Informationen aus der WhatsApp-Gruppe mit Erna
