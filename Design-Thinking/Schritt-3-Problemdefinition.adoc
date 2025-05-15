@@ -42,4 +42,4 @@ Oft wird auf den Einsatz von spezifischer Betreuungssoftware verzichtet und selb
 Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen wie unter anderem Cloudsynchronisation.
 Außerdem werden viele repetitiven Büroarbeiten (z.B. Antragsvorlagen mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
 
-IMPORTANT: In der Folge kommt es entweder zu einer verminderten Betreuungsqualität oder zu einer Begrenzung der Anzahl betreuter Klienten, was direkte finanzielle Auswirkungen hat.
+IMPORTANT: Das Ergebnis ist eine verminderte Betreuungsqualität oder Einschränkungen bei der Anzahl betreuter Klienten.
