@@ -2,66 +2,85 @@
 
 === Personas
 
-==== Persona 1: Maximilian
+[cols="6*", options="header"]
+|===
+|Name |Maximilian |Andreas |Samantha |Katja |Gertrude
+|Alter
+|24 Jahre alt
+|50 Jahre alt
+|25 Jahre alt
+|23 Jahre alt
+|68 Jahre alt +
+ +
+ +
 
-* Mechatroniker
-* 24 Jahre alt
-* Ehrenamtlich
-* Überfordert durch anspruchsvolle Arbeit
-* Sehr unsicher in seiner Arbeit
-* KI wird spaßeshalber Zuhause verwendet
-* Manchmal auch im Betreuungskontext (große Unsicherheit bei Resultaten)
-* Hat keine festgelegten Prozesse
-* Ca. 3 Klienten
-* Keine guten Quellen und Ansprechpartner
+|Berufsstatus
+|Ehrenamtlich
+|Berufsbetreuer
+|Berufsbetreuer
+|Berufsbetreuer
+|Ehrenamtlich
+|Ausbildung
+|Mechatroniker
+|30 Jahre Erfahrung
+|Abgeschlossenes Studium der Sozialarbeit +
+3-4 Jahre Berufserfahrung
+|Abgeschlossenes Informatikstudium +
+ +
+ +
 
-==== Persona 2: Andreas
+|Rentnerin. Früher bereits als Sekretärin gearbeitet
+|Klienten
+|3 Klienten
+|40 Klienten
+|25 Klienten
+|
+|6 Klienten
+|Arbeitsalltag
+|Überfordert durch anspruchsvolle Arbeit +
+Sehr unsicher in seiner Arbeit Hat keine festgelegten Prozesse
+|Viele detaillierte Prozesse
+|Brennt für den Beruf +
+Ist aber frustriert weil viel Ineffizienz bei der Arbeit +
+Möchte Prozesse verbessern, offen für neues. Braucht lange, weil sie sehr sorgfältig arbeitet +
+ +
+ +
+Hat theoretisches Wissen, aber musste konkreten Umgang mit Bürokratie erst in der Praxis lernen
+|Digitale Prozesse gewohnt → Überforderung in deutscher Bürokratielandschaft
+|Persönlicher Kontakt ist wichtig +
+Übernimmt auch Aufgaben, die sie gar nicht machen müsste
+|Wissensquellen
+|Keine guten Quellen und Ansprechpartner
+|Recherchiert analog (Gesetzesbücher) +
+Hat breites Netzwerk
+|Gut vernetzt, arbeit aktiv im Netzwerk +
+Holt sich öfters 2. Oder 3. Meinungen ein
+|Nicht gut vernetzt, weil Quereinstieg → Einzelkämpferisch
+|Holt sich Informationen aus der WhatsApp-Gruppe mit Erna
+|Technikaffinität
+|KI wird spaßeshalber Zuhause verwendet +
+Manchmal auch im Betreuungskontext (große Unsicherheit bei Resultaten)
+|Nutzt kaum Technik +
+Nur für E-Mails +
+Alle Dokumente werden auch nochmal analog abgelegt +
+Datenschutz skeptisch
+|Hat geschulten Umgang mit KI
+|Technikaffin +
+ +
+ +
+Nutzt KI für alles (hohes/blindes Vertrauen) +
+ +
+ +
+ +
+ +
+ +
+ +
 
-* 50 Jahre alt
-* 30 Jahre Erfahrung
-* Viele detaillierte Prozesse
-* Nutzt kaum Technik
-* Nur für E-Mails
-* Alle Dokumente werden auch nochmal analog abgelegt
-* Datenschutz skeptisch
-* Recherchiert analog (Gesetzesbücher)
-* Hat breites Netzwerk
-* Ca. 40 Klienten
-* Keine Lust auf neue, geänderte Prozesse
-
-==== Persona 3: Samantha
-
-* 25 Jahre alt
-* Abgeschlossenes Studium der Sozialarbeit
-* 3-4 Jahre Berufserfahrung
-* Brennt für den Beruf
-* Ist aber frustriert weil viel Ineffizienz bei der Arbeit
-* Möchte Prozesse verbessern, offen für neues
-* Hat geschulten Umgang mit KI
-* Braucht lange, weil sie sehr sorgfältig arbeitet
-* Hat theoretisches Wissen, aber musste konkreten Umgang mit Bürokratie erst in der Praxis lernen
-* 25 Klienten
-* Gut vernetzt, arbeit aktiv im Netzwerk
-* Holt sich öfters 2. Oder 3. Meinungen ein
-
-==== Persona 4: Katja
-
-* 23 Jahre alt
-* Abgeschlossenes Informatikstudium
-* Digitale Prozesse gewohnt → Überforderung in deutscher Bürokratielandschaft
-* Nicht gut vernetzt, weil Quereinstieg → Einzelkämpferisch
-* Technikaffin
-* Nutzt KI für alles (hohes/blindes Vertrauen)
-
-==== Persona 5: Gertrude
-
-* 68 Jahre alt
-* Rentnerin
-* Ehrenamtlich
-* Persönlicher Kontakt ist wichtig
-* Übernimmt auch Aufgaben, die sie gar nicht machen müsste
-* 5-7 Klienten
-* Früher bereits als Sekretärin gearbeitet
-* Wunsch nach sehr einfach Lösungen
-* Beschränkt im Umgang mit Computern
-* Holt sich Informationen aus der WhatsApp-Gruppe mit Erna
+|Beschränkt im Umgang mit Computern
+|
+|
+|Keine Lust auf neue, geänderte Prozesse
+|
+|
+|Wunsch nach sehr einfach Lösungen
+|===
