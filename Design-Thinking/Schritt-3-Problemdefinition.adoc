@@ -37,10 +37,9 @@ Hierbei erschweren verschiedene Faktoren die Verfügbarkeit:
 
 ===== (Fehlende) Prozessdigitalisierung
 
-Die Digitalisierung in der Branche der rechtlichen Betreuung schreitet langsam voran.
-In vielen Fällen wird auf den Einsatz von spezifischer Betreuungssoftware verzichtet und selbst die Verwaltung von Dokumenten findet in vielen Fällen noch analog statt.
+In der Branche der rechtlichen Betreuung schreitet die Digitalisierung ausgesprochen langsam voran.
+Oft wird auf den Einsatz von spezifischer Betreuungssoftware verzichtet und selbst die Verwaltung von Dokumenten findet in vielen Fällen noch analog statt.
 Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen, wie unter anderem Cloudsynchronisation.
-Außerdem werden viele repetiven Büroarbeiten (z.B. Antragsvorlage mit persönlichen Daten füllen) immer noch händisch durch Abtippen erledigt.
-Dies liegt unter anderem an nicht vorhandener Copy&Paste-Funktionalität in den gängigen Softwares.
+Außerdem werden viele repetiven Büroarbeiten (z.B. Antragsvorlage mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
 
 IMPORTANT: Mangel an Qualität der Betreuung oder Quantität der zu betreuenden Klienten (Vergütung)
