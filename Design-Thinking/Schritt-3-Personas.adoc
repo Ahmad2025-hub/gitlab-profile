@@ -6,36 +6,35 @@
 |===
 |Name |Maximilian |Andreas |Samantha |Katja |Gertrude
 |Alter
-|24 Jahre alt
-|50 Jahre alt
-|25 Jahre alt
-|23 Jahre alt
-|68 Jahre alt +
- +
- +
+|24 Jahre
+|50 Jahre
+|25 Jahre
+|23 Jahre
+|68 Jahre
 
-|Berufsstatus
+|Betreuerstatus
 |Ehrenamtlich
 |Berufsbetreuer
 |Berufsbetreuer
 |Berufsbetreuer
 |Ehrenamtlich
+
 |Ausbildung
 |Mechatroniker
-|30 Jahre Erfahrung
+|30 Jahre Berufserfahrung
 |Abgeschlossenes Studium der Sozialarbeit +
-3-4 Jahre Berufserfahrung
-|Abgeschlossenes Informatikstudium +
- +
- +
+3 Jahre Berufserfahrung
+|Abgeschlossenes Informatikstudium
+|Rentnerin +
+Früher bereits als Sekretärin gearbeitet
 
-|Rentnerin. Früher bereits als Sekretärin gearbeitet
 |Klienten
 |3 Klienten
 |40 Klienten
 |25 Klienten
 |
 |6 Klienten
+
 |Arbeitsalltag
 |Überfordert durch anspruchsvolle Arbeit +
 Sehr unsicher in seiner Arbeit Hat keine festgelegten Prozesse
@@ -43,12 +42,11 @@ Sehr unsicher in seiner Arbeit Hat keine festgelegten Prozesse
 |Brennt für den Beruf +
 Ist aber frustriert weil viel Ineffizienz bei der Arbeit +
 Möchte Prozesse verbessern, offen für neues. Braucht lange, weil sie sehr sorgfältig arbeitet +
- +
- +
 Hat theoretisches Wissen, aber musste konkreten Umgang mit Bürokratie erst in der Praxis lernen
 |Digitale Prozesse gewohnt → Überforderung in deutscher Bürokratielandschaft
 |Persönlicher Kontakt ist wichtig +
 Übernimmt auch Aufgaben, die sie gar nicht machen müsste
+
 |Wissensquellen
 |Keine guten Quellen und Ansprechpartner
 |Recherchiert analog (Gesetzesbücher) +
@@ -57,6 +55,7 @@ Hat breites Netzwerk
 Holt sich öfters 2. Oder 3. Meinungen ein
 |Nicht gut vernetzt, weil Quereinstieg → Einzelkämpferisch
 |Holt sich Informationen aus der WhatsApp-Gruppe mit Erna
+
 |Technikaffinität
 |KI wird spaßeshalber Zuhause verwendet +
 Manchmal auch im Betreuungskontext (große Unsicherheit bei Resultaten)
@@ -66,17 +65,9 @@ Alle Dokumente werden auch nochmal analog abgelegt +
 Datenschutz skeptisch
 |Hat geschulten Umgang mit KI
 |Technikaffin +
- +
- +
-Nutzt KI für alles (hohes/blindes Vertrauen) +
- +
- +
- +
- +
- +
- +
-
+Nutzt KI für alles (hohes/blindes Vertrauen)
 |Beschränkt im Umgang mit Computern
+
 |
 |
 |Keine Lust auf neue, geänderte Prozesse
