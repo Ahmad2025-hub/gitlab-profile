@@ -61,13 +61,13 @@
 
 === Leitfaden / Tutorial / Cheatsheet / Interaktiver Kurs / Trainer
 
-* Vor allem für den Einstieg ins Betreuungsgame
+* Vor allem für den Einstieg in die rechtliche Betreuung
 * Clippy / Karl Klammer
 
 === Intelligenter Posteingang
 
 * Wird mit zusätzlichen Informationen aufbereitet
-* autom. Recherche
+* Automatische Recherche
 * Links zu Gerichtsurteilen
 * Priorisierung
 * Zuständigkeit
