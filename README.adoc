@@ -105,7 +105,7 @@ link:Projektabrechnung[]
 
 //=== Problemdefinition
 
-include::Schritt-3-Problemdefinition.adoc[Problemdefinition]
+include::Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition]
 
 === Prototypen
 
