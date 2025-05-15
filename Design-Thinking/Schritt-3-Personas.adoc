@@ -2,7 +2,7 @@
 
 === Personas
 
-[cols="6*", options="header"]
+[cols="1h,5*", options="header"]
 |===
 |Name |Maximilian |Andreas |Samantha |Katja |Gertrude
 |Alter
