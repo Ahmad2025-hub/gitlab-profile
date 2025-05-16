@@ -1,7 +1,0 @@
-=== Personas
-
-==== Persona A
-
-==== Persona B
-
-==== Persona C

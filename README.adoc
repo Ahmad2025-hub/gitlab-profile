@@ -76,7 +76,7 @@ link:Projektabrechnung[]
 |1777
 |
 
-|Kevin Viehweger 
+|Kevin Viehweger
 |1771
 |
 
@@ -103,7 +103,9 @@ link:Projektabrechnung[]
 
 == link:Design-Thinking[]
 
-=== Problemdefinition
+//=== Problemdefinition
+
+include::Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition]
 
 === Prototypen
 
