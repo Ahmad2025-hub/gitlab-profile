@@ -21,14 +21,19 @@
 |Ehrenamtlich
 |Bereufsbetreuer & Angestellter Büromitarbeiter
 
-|Ausbildung
+|Berufserfahrung
+|
+|30 Jahre
+|3 Jahre
+|1 Jahr
+|
+
+|Ausbildung / Beruf
 |Mechatroniker
-|30 Jahre Berufserfahrung
-|Abgeschlossenes Studium der Sozialarbeit +
-3 Jahre Berufserfahrung
-|Abgeschlossenes Informatikstudium + Weiterbildung zur Betreuerin
-|Rentnerin +
-Früher bereits als Sekretärin gearbeitet
+|
+|Abgeschlossenes Studium der Sozialarbeit
+|Abgeschlossenes Studium der Informatik + Weiterbildung zur Betreuerin
+|Rentnerin (vorher als Sekretärin gearbeitet)
 |Jurist & Bürokaufmann
 
 |Betreute Personen
@@ -40,48 +45,49 @@ Früher bereits als Sekretärin gearbeitet
 |80 Klienten
 
 |Arbeitsalltag
-|Überfordert durch anspruchsvolle Arbeit +
-Sehr unsicher in seiner Arbeit +
-Hat keine festgelegten Prozesse
-|Viele detaillierte Prozesse
-|Brennt für den Beruf +
-Ist aber frustriert weil viel Ineffizienz bei der Arbeit +
-Möchte Prozesse verbessern, offen für neues. Braucht lange, weil sie sehr sorgfältig arbeitet +
-Hat theoretisches Wissen, aber musste konkreten Umgang mit Bürokratie erst in der Praxis lernen
-|Digitale Prozesse gewohnt → Überforderung in deutscher Bürokratielandschaft
-|Persönlicher Kontakt ist wichtig +
-Übernimmt auch Aufgaben, die sie gar nicht machen müsste
-|Gemeinsames Betreuungsbüro +
-Peter ist Angestellter und macht alle administrativen Aufgaben +
-Bernd bestätigt lediglich mit seiner Unterschrift
+a|* Überfordert durch anspruchsvolle Arbeit
+* Sehr unsicher in seiner Arbeit
+* Hat keine festgelegten Prozesse
+a|* Viele detaillierte Prozesse
+a|* Brennt für den Beruf
+* Ist aber frustriert weil viel Ineffizienz bei der Arbeit
+* Möchte Prozesse verbessern, offen für neues. Braucht lange, weil sie sehr sorgfältig arbeitet
+* Hat theoretisches Wissen, aber musste konkreten Umgang mit Bürokratie erst in der Praxis lernen
+a|* Digitale Prozesse gewohnt → Überforderung in deutscher Bürokratielandschaft
+a|* Persönlicher Kontakt ist wichtig
+* Übernimmt auch Aufgaben, die sie gar nicht machen müsste
+a|* Gemeinsames Betreuungsbüro
+** Peter ist Angestellter
+*** Macht alle administrativen Aufgaben
+** Bernd bestätigt lediglich mit seiner Unterschrift
 
 |Wissensquellen
-|Keine guten Quellen und Ansprechpartner
-|Recherchiert analog (Gesetzesbücher) +
-Hat breites Netzwerk
-|Gut vernetzt, arbeit aktiv im Netzwerk +
-Holt sich öfters weitere Meinungen ein
-|Nicht gut vernetzt, weil Quereinstieg → Einzelkämpferisch
-|Holt sich Informationen aus der WhatsApp-Gruppe mit Erna
-|Bernd hat umfangreiches Rechtswissen +
-Peter fragt Bernd bei sämtlichen Fachfragen
+a|* Keine guten Quellen und Ansprechpartner
+a|* Recherchiert analog (Gesetzesbücher)
+* Hat breites Netzwerk
+a|* Gut vernetzt, arbeit aktiv im Netzwerk
+* Holt sich öfters weitere Meinungen ein
+a|* Nicht gut vernetzt, weil Quereinstieg → Einzelkämpferisch
+a|* Holt sich Informationen aus der WhatsApp-Gruppe mit Erna
+a|* Bernd hat umfangreiches Rechtswissen
+* Peter fragt Bernd bei sämtlichen Fachfragen
 
 |Technikaffinität
-|KI wird spaßeshalber Zuhause verwendet +
-Manchmal auch im Betreuungskontext (große Unsicherheit bei Resultaten)
-|Nutzt kaum Technik +
-Nur für E-Mails +
-Alle Dokumente werden auch nochmal analog abgelegt +
-Datenschutz skeptisch
-|Hat geschulten Umgang mit KI
-|Technikaffin +
-Nutzt KI für alles (hohes/blindes Vertrauen)
-|Beschränkt im Umgang mit Computern
+a|* KI wird spaßeshalber Zuhause verwendet
+* Manchmal auch im Betreuungskontext (große Unsicherheit bei Resultaten)
+a|* Nutzt kaum Technik
+* Nur für E-Mails
+* Alle Dokumente werden auch nochmal analog abgelegt
+* Datenschutz skeptisch
+a|* Hat geschulten Umgang mit KI
+a|* Technikaffin
+* Nutzt KI für alles (hohes/blindes Vertrauen)
+a|* Beschränkt im Umgang mit Computern
 |
 
 |Prozessanpassungen
 |
-|Keine Lust auf neue, geänderte Prozesse
+|Keine Lust auf neue oder geänderte Prozesse
 |
 |
 |Wunsch nach sehr einfach Lösungen
