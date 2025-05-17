@@ -110,8 +110,20 @@ Erfasster Zeitaufwand: 20,75h
 |===
 |Thema |Issues |Prozentangabe
 
+|Projektabrechnung
+|link:{issues-base}87[#87]
 |
-|
+
+|Prototyping Forum, Dashboard, Klientenverwaltung
+|link:{issues-base}96[#96], link:{issues-base}95[#95], link:{issues-base}94[#94], link:{issues-base}15[#15]
+|33%
+
+|Namen in README eintragen
+|link:{issues-base}17[#17]
+|100%
+
+|Meetings
+|link:{issues-base}6[#6],link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}16[#16], link:{issues-base}65[#65], link:{issues-base}75[#75], link:{issues-base}76[#76], link:{issues-base}77[#77], link:{issues-base}86[#86]
 |
 |===
 
