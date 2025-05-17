@@ -30,7 +30,7 @@ link:Projektabrechnung[]
 
 |Daniel Kretschmer
 |1514
-|
+|✅☑☑️
 
 |Mose Schmiedel
 |764
@@ -80,7 +80,7 @@ link:Projektabrechnung[]
 |1771
 |
 
-|Mohammed Ahmed Ali Omar 
+|Mohammed Ahmed Ali Omar
 |1185
 |
 
