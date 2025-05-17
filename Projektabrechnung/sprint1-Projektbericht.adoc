@@ -7,12 +7,14 @@
 
 == Daniel Kretschmer
 
+Erfasster Zeitaufwand: 100h
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
+|Meetings
+|link:../../../issues/6[#6], link:../../../issues/8[#8], link:../../../issues/10[#10], link:../../../issues/12[#12], link:../../../issues/14[#14], link:../../../issues/15[#15], link:../../../issues/16[#16], link:../../../issues/65[#65], link:../../../issues/75[#75], link:../../../issues/76[#76], link:../../../issues/77[#77], link:../../../issues/86[#86]
 |
 |===
 
