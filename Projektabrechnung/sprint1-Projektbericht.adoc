@@ -173,9 +173,21 @@ Erfasster Zeitaufwand: 21,75h
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Kennenlernen Team
+|#6
+|15%
+
+|Eintragen in Projektstruktur
+|#10
+|5%
+
+|Ausarbeiten von Fragen zum Problemraum
+|#18
+|35%
+
+|Lösungsideen ausarbeiten zu Forum, Dashboard und Klientenverwaltung
+|#96, #95, #94, #14
+|45%
 |===
 
 == Benjamin Klopf
