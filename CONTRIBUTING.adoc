@@ -1,0 +1,28 @@
+== Workflow
+
+Zum Überprüfen und Sicherstellen von Konventionen und Standards ist kein direktes Arbeiten am 'main'-Branch möglich.
+Stattdessen werden alle Änderungen mittels Issues bzw. Tasks und Merge-Requests (MR) dokumentiert und umgesetzt.
+Der Ablauf sieht wie folgt aus:
+
+. Erstellen eines Issues.
+.. Dem Issue einen sinnvollen Titel geben.
+.. Dem Issue eine Beschreibung geben.
+.. Dem Issue notwendige Eigenschaften (Meta-Daten) geben.
+.. Gegebenenfalls dem Issue direkt eine zuständige Person zuweisen.
+. Erstellen eines Merge-Requests.
++
+Der Merge-Request soll direkt basierend auf dem Issue erstellt werden.
+Dies bringt einige Vorteile mit sich:
+
+* Merge-Request und Issue werden direkt einander zugeordnet.
+* Der Merge-Request übernimmt die Meta-Daten des Issues.
+* Es wird ein sinnvoll benannter Branch erstellt.
+
+.. Sich selbst als zuständige Person zuweisen.
+. Änderungen im Branch vornehmen.
+.. Änderungen im Branch committen.
+.. Änderungen im Branch pushen.
+. Merge-Request als 'ready' markieren.
+. Merge-Request manuell mergen oder das automatische Mergen aktivieren.
+
+Alle Schritte gelten analog auch für Tasks, also "kleinere" Issues.
