@@ -3,6 +3,7 @@
 = Projektbericht: 1. Sprint
 :toc:
 :toc-title:
+:issues-base: ../../../issues/
 
 == Daniel Kretschmer
 
@@ -116,13 +117,27 @@ Erfasster Zeitaufwand: 20,75h
 
 == Jakob Glück
 
+Erfasster Zeitaufwand: 18h 40m 
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings 
+|link:{issues-base}6[#6],link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
+|77,68%
+
+|Paper-Prototyps entwickeln: Suchmaschine mit Intelligenz, Digitale Version vom Handbuch
+|link:{issues-base}98[#98], link:{issues-base}99[#99]
+|14,73%
+
+|Name in README eintragen (Hausaufgabe)
+|link:{issues-base}28[#28]
+|2,23%
+
+|Time-Management und Issues in "sprint1-Projektbericht.adoc" dokumentieren (Hausaufgabe)
+|link:{issues-base}111[#111], 
+|5,36%
 |===
 
 == Ramón Hinke
