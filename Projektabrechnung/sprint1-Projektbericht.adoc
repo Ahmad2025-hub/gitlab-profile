@@ -9,7 +9,7 @@
 
 Erfasster Zeitaufwand: 100 h
 
-[cols="1,1,1"]
+[cols="4*"]
 |===
 |Thema |Issues |Zeitaufwand |Prozentangabe
 
