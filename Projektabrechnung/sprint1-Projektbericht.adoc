@@ -124,10 +124,10 @@ Erfasster Zeitaufwand: 18h 40m
 |Thema |Issues |Prozentangabe
 
 |Meetings 
-|link:{issues-base}6[#6],link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
 |77,68%
 
-|Paper-Prototyps entwickeln: Suchmaschine mit Intelligenz, Digitale Version vom Handbuch
+|Paper-Prototypes entwickeln: Suchmaschine mit Intelligenz, Digitale Version vom Handbuch
 |link:{issues-base}98[#98], link:{issues-base}99[#99]
 |14,73%
 
