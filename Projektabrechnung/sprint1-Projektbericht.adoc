@@ -40,27 +40,27 @@
 
 == Parnian Hajian
 
-Erfasster Zeitaufwand: 12h
+Erfasster Zeitaufwand: 20h
 
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
 |Meetings
-|link:{issues-base}6[#6], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
-|77%
+|link:{issues-base}6[#6], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}16[#16], link:{issues-base}65[#65]
+|75%
 
 |Paper-Prototyps: Wissenslexikon, Leitfaden/Tutorial/Cheatsheet/Interaktiver Kurs/Trainer
 |link:{issues-base}97[#97], link:{issues-base}102[#102]
-|13%
+|10%
 
 |Name in README eintragen
 |link:{issues-base}26[#26]
-|2%
+|5%
 
 |Time-Management und Issues in "sprint1-Projektbericht.adoc" dokumentieren
 |link:{issues-base}115[#115]
-|8%
+|10%
 |===
 
 == Matthes Böttcher
