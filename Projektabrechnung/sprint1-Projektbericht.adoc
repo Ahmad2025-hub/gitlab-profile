@@ -169,25 +169,31 @@ Erfasster Zeitaufwand: 21,75h
 
 == Wanda Silberhorn
 
+Erfasster Zeitaufwand: 23 h
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|Kennenlernen Team
-|#6
-|15%
+|Projektabrechnung
+|link:{issues-base}106[#106]
+|5%
 
 |Eintragen in Projektstruktur
-|#10
+|link:{issues-base}10[#10]
 |5%
 
 |Ausarbeiten von Fragen zum Problemraum
-|#18
-|35%
+|link:{issues-base}18[#18]
+|25%
 
 |Lösungsideen ausarbeiten zu Forum, Dashboard und Klientenverwaltung
-|#96, #95, #94, #14
-|45%
+|link:{issues-base}96[#96], link:{issues-base}95[#95], link:{issues-base}94[#94]
+|25%
+
+|Meetings
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
+|40%
 |===
 
 == Benjamin Klopf
