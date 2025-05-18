@@ -131,8 +131,24 @@
 |===
 |Thema |Issues |Prozentangabe
 
+|Kennenlernen Team
+|#6
 |
+
+|Eintragen in Projektstruktur
+|#25
 |
+
+|Problemraum beschreiben
+|#10
+|
+
+|Synthese/Prototypen ausarbeiten zu digitales Handbuch und intelligente Suchmaschine
+|#14, #15, #98, #99
+|
+
+|Lösungsideen/Sprint Review & Restrospective
+|#12, #16
 |
 |===
 
