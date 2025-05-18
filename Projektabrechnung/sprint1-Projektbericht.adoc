@@ -136,7 +136,7 @@ Erfasster Zeitaufwand: 18h 40m
 |2,23%
 
 |Time-Management und Issues in "sprint1-Projektbericht.adoc" dokumentieren (Hausaufgabe)
-|link:{issues-base}111[#111], 
+|link:{issues-base}112[#112], 
 |5,36%
 |===
 
