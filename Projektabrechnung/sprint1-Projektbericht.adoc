@@ -127,13 +127,19 @@ Erfasster Zeitaufwand: 20,75h
 
 == Ramón Hinke
 
+|Erfaster Zeitaufwand: 14h
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
+|12h
+
+|Gitlab Übungen
+|links:{issues-base}[#24], link{issues-base}[#147]
+|2h
 |===
 
 == Wanda Silberhorn
