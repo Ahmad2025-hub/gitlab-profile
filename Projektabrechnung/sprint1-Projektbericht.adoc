@@ -386,7 +386,6 @@ Erfasster Zeitaufwand: 14 h
 | %
 
 |Teammeetings: Austausch und Entscheidungen
-|link:{issues-base}6[#6],link:{issues-base}10[#10], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
 | %
-
 |===
