@@ -1,0 +1,31 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/prototypen/ansichten
+
+= 12 - Intelligenter Briefkasten
+
+== Version 1
+
+=== Beschreibung
+
+* Wird mit zusätzlichen Informationen aufbereitet
+* Automatische Recherche
+* Links zu Gerichtsurteilen
+* Priorisierung
+* Zuständigkeit
+
+=== Ansichten
+
+image::Intelligenter_Briefkasten_1-View_1_Dokument_hochladen.png"[]
+
+image::Intelligenter_Briefkasten_1-View_2_Dokumentenkorrektur.png[]
+
+image::Intelligenter_Briefkasten_1-View_3_Emailpostfach.png[]
+
+image::Intelligenter_Briefkasten_1-View_4_Label_erstellen.png[]
+
+image::Intelligenter_Briefkasten_1-View_5_Neue_Email.png[]
+
+
+=== Feedback
+
+:imagesdir: {imagesdir-old}
