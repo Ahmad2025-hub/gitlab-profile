@@ -1,7 +1,8 @@
+:issues-base: ../../../issues/
+
 = Projektbericht: 1. Sprint
 :toc:
 :toc-title:
-:issues-base: ../../../issues/
 
 == Daniel Kretschmer
 
