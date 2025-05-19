@@ -127,29 +127,39 @@
 
 == Jonas Schwabe
 
+Erfasster Zeitaufwand: 15h
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
 |Kennenlernen Team
-|#6
-|
+|link:{issues-base}6[#6]
+|2h
 
 |Eintragen in Projektstruktur
-|#25
-|
+|link:{issues-base}25[#25]
+|1h
 
 |Problemraum beschreiben
-|#10
-|
+|link:{issues-base}10[#10]
+|4h
+
+|GitLab Konventionen
+|link:{issues-base}65[#65]
+|1,5h
 
 |Synthese/Prototypen ausarbeiten zu digitales Handbuch und intelligente Suchmaschine
-|#14, #15, #98, #99
-|
+|link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}98[#98], link:{issues-base}99[#99]
+|5,5h
 
 |Lösungsideen/Sprint Review & Restrospective
-|#12, #16
+|link:{issues-base}12[#12], link:{issues-base}16[#16]
 |
+
+|Projektabrechnung
+|link:{issues-base}113[#113]
+|1h
 |===
 
 == Mohammed Ahmed Ali Omar
