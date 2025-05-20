@@ -70,7 +70,7 @@ link:Papier-Prototypen/10-Mentor-Chatbot.adoc[Papier-Prototyp]
 
 === Intelligenter Posteingang
 
-link:prototypen/12-intelligenter-briefkasten.adoc[Prototyp]
+link:prototypen/12-intelligenter-briefkasten.adoc[Papier-Prototyp]
 
 * Wird mit zusätzlichen Informationen aufbereitet
 * Automatische Recherche
