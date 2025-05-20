@@ -116,17 +116,17 @@ Erfasster Zeitaufwand: 23,5h
 |link:{issues-base}87[#87]
 |6%
 
-|Prototyping Forum, Dashboard, Klientenverwaltung
-|link:{issues-base}96[#96], link:{issues-base}95[#95], link:{issues-base}94[#94], link:{issues-base}15[#15]
-|11%
+|Prototyping Forum, Dashboard, Klientenverwaltung (Meeting #15)
+|link:{issues-base}96[#96], link:{issues-base}95[#95], link:{issues-base}94[#94]
+|0%
 
 |Namen in README eintragen
 |link:{issues-base}17[#17]
 |6%
 
 |Meetings
-|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
-|77%
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15] link:{issues-base}16[#16], link:{issues-base}65[#65]
+|88%
 |===
 
 == Jakob Glück
