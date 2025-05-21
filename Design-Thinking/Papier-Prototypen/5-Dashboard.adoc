@@ -1,0 +1,27 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 5 - Dashboard
+
+== Version 1
+
+=== Beschreibung
+
+* Übersicht über alle Funktionen
+* Ansicht Tasks die anstehen
+* ...
+
+=== Ansichten
+
+==== View 1
+
+image::"[View 1]
+
+==== View 2
+
+image::"[View 2]
+
+=== Feedback
+
+:imagesdir: {imagesdir-old}
+
