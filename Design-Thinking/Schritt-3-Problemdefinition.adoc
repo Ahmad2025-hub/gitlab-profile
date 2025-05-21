@@ -15,7 +15,7 @@ Dabei kann das Wissen grob in zwei Bereiche unterteilt werden:
 ===== Basiswissen
 
 Bis zum 31.12.2022 gab es keine, bzw. kaum notwendige Qualifikationen, die eine Person erfüllen muss, um als rechtlicher Betreuer tätig zu werden.
-Seit dem 01.01.2023 ist eine Ausbildung für Neueinsteiger Pflicht, es sei denn, sie haben vorher ein Studium oder eine Ausbildung im Bereich soziale Arbeit absolviert. 
+Seit dem 01.01.2023 ist eine Ausbildung für Neueinsteiger Pflicht, es sei denn, sie haben vorher ein Studium im Bereich soziale Arbeit oder Jura absolviert. 
 Betreuer, die vor 2020 schon tätig waren, müssen keine Nachweise bieten (Bestandsschutz). Betreuer zwischen 2020 und 2023 müssen einzlene Module nachholen, abhängig vom Abschluss. 
 Eine Ausnahme dafür sind die ehrenamtlichen Betreuer, die weiterhin ohne spezifische Qualifikation Betreuer werden können.
 Diese unterschiedlichen Qualifikationen zeigen sich insbesondere in einer hohen Streuung der Arbeitsqualität innerhalb der Branche.
@@ -41,7 +41,7 @@ Hierbei erschweren verschiedene Faktoren die Verfügbarkeit:
 ==== (Fehlende) Prozessdigitalisierung
 
 In der Branche der rechtlichen Betreuung schreitet die Digitalisierung ausgesprochen langsam voran.
-Obwohl die Nutzung von spezieller Betreuungssoftware im Allgemeinen Pflicht ist, um Abrechnungn oder Anträge an Gerichte zu senden, werden viele andere Funktionen wie die Verwaltung von Dokumenten in dem meisten Fällen noch analog durchgeführt.
+Obwohl die Nutzung von spezieller Betreuungssoftware notwendig ist, um Abrechnungn oder Anträge an Gerichte zu senden, werden viele andere Funktionen wie die Verwaltung von Dokumenten in dem meisten Fällen noch analog durchgeführt.
 Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen. Die kleinere Software Butler unterstützt hingegen zu BdB zumindest mittlerweile Cloudsynchronisation.
 Außerdem werden viele repetitiven Büroarbeiten (z.B. Antragsvorlagen mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
 
