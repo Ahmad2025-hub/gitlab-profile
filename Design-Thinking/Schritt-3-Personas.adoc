@@ -51,7 +51,9 @@ Hat theoretisches Wissen, aber musste konkreten Umgang mit Bürokratie erst in d
 |Digitale Prozesse gewohnt → Überforderung in deutscher Bürokratielandschaft
 |Persönlicher Kontakt ist wichtig +
 Übernimmt auch Aufgaben, die sie gar nicht machen müsste
-|gemeinsames Berteuungsbüro + Peter ist Angestellter und macht alle administrativen Aufgaben, Bernd "unterschreibt nur noch"
+|Gemeinsames Betreuungsbüro +
+Peter ist Angestellter und macht alle administrativen Aufgaben +
+Bernd bestätigt lediglich mit seiner Unterschrift
 
 |Wissensquellen
 |Keine guten Quellen und Ansprechpartner
@@ -61,7 +63,8 @@ Hat breites Netzwerk
 Holt sich öfters weitere Meinungen ein
 |Nicht gut vernetzt, weil Quereinstieg → Einzelkämpferisch
 |Holt sich Informationen aus der WhatsApp-Gruppe mit Erna
-|Bernd hat umfangreiches Rechtswissen + Peter fragt Bernd bei allen sämtlichen konkreten Fachfragen
+|Bernd hat umfangreiches Rechtswissen +
+Peter fragt Bernd bei sämtlichen Fachfragen
 
 |Technikaffinität
 |KI wird spaßeshalber Zuhause verwendet +
@@ -82,5 +85,5 @@ Nutzt KI für alles (hohes/blindes Vertrauen)
 |
 |
 |Wunsch nach sehr einfach Lösungen
-|Peter will Bernd nicht bei allen Fragen mehr belasten
+|Peter will Bernd bei weniger Fragen belasten
 |===
