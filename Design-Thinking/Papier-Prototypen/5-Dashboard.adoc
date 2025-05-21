@@ -55,3 +55,47 @@ Brauchen die schon bestehende Software für die Abrechnung.
 
 Tasks und Klientenverwaltung aber schön als optionaler Baustein, im Idealfall Anbindung der Clientdata aus der alten Software.
 
+== Version 2
+
+=== Beschreibung
+
+* Dashboard_v1 startet mit KI Chat-Eingabefeld, oder Anlegen von neuem Client
+* Seitenleiste:
+** Chatbot
+** Wiki (mit Suchfunktion)
+** Tasks
+** Klienten
+*** Hier wird ein Feld erschaffen für jeden angelegten Client
+*** Für jeden angelegten Klienten bekommt man angezeigt: Letzte Chats, hochgeladene Dokumente, von KI angelegte/ausgefüllte Dokumente
+** Allgemein
+*** Archiv von verschiedenen Chats losgelöst von Clients
+*** Möglichkeit diese Chats an Clients anzuheften
+
+* Dashboard_v2[View4]
+** Hat Tasks, Fristen und den Chatbot
+** Letzte Gespräche werden in Kacheln unten aufgeführt
+** Fristen aus hochgeladenen Dokumenten werden automatisch in Tasks aufgenommen
+
+=== Ansichten
+
+==== View 3
+
+image::Dashboard-Start-Chatbot-1.png"[View 3]
+
+==== View 4
+
+image::Dashboard-Start-Chatbot-2.png"[View 4]
+
+==== View 5
+
+image::Dashboard-Wiki.png"[View 5]
+
+==== View 6
+
+image::Dashboard-Tasks.png"[View 6]
+
+==== View 7
+
+image::Dashboard-Client.png"[View 7]
+
+=== Feedback
