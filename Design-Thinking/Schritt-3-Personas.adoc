@@ -16,7 +16,7 @@
 |Ehrenamtlich
 |Berufsbetreuer
 |Berufsbetreuer
-|Berufsbetreuer
+|Berufsbetreuer (nebenberuflich)
 |Ehrenamtlich
 
 |Ausbildung
@@ -24,7 +24,7 @@
 |30 Jahre Berufserfahrung
 |Abgeschlossenes Studium der Sozialarbeit +
 3 Jahre Berufserfahrung
-|Abgeschlossenes Informatikstudium
+|Abgeschlossenes Informatikstudium + Weiterbildung zur Betreuerin
 |Rentnerin +
 Früher bereits als Sekretärin gearbeitet
 
@@ -32,7 +32,7 @@ Früher bereits als Sekretärin gearbeitet
 |3 Klienten
 |40 Klienten
 |25 Klienten
-|
+|20 Klienten
 |6 Klienten
 
 |Arbeitsalltag
