@@ -71,7 +71,7 @@ Tasks und Klientenverwaltung aber schön als optionaler Baustein, im Idealfall A
 *** Archiv von verschiedenen Chats losgelöst von Clients
 *** Möglichkeit diese Chats an Clients anzuheften
 
-* Dashboard_v2[View4]
+* Dashboard_v2
 ** Hat Tasks, Fristen und den Chatbot
 ** Letzte Gespräche werden in Kacheln unten aufgeführt
 ** Fristen aus hochgeladenen Dokumenten werden automatisch in Tasks aufgenommen
@@ -80,22 +80,22 @@ Tasks und Klientenverwaltung aber schön als optionaler Baustein, im Idealfall A
 
 ==== View 3
 
-image::Dashboard-Start-Chatbot-1.png"[View 3]
+image::Dashboard-Start-Chatbot-1.JPG"[View 3]
 
 ==== View 4
 
-image::Dashboard-Start-Chatbot-2.png"[View 4]
+image::Dashboard-Start-Chatbot-2.JPG"[View 4]
 
 ==== View 5
 
-image::Dashboard-Wiki.png"[View 5]
+image::Dashboard-Wiki.JPG"[View 5]
 
 ==== View 6
 
-image::Dashboard-Tasks.png"[View 6]
+image::Dashboard-Tasks.JPG"[View 6]
 
 ==== View 7
 
-image::Dashboard-Client.png"[View 7]
+image::Dashboard-Client.JPG"[View 7]
 
 === Feedback
