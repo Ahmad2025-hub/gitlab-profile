@@ -1,0 +1,45 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 6 - Klientenverwaltung mit Intelligenter Suchfunktion
+
+== Version 1
+
+=== Beschreibung
+
+* Übericht für jede*n Klient*in mit wichtigsten Infos, letzten Handlungen, Tasks die diese Klientin betreffen, Dokumente
+* Files, die diese Klientin betreffen, können einzeln abgerufen und angezeigt werden
+* in den Files können die wichtigsten Infos markiert werden, die dann in der Kurzansicht verschlagwortet werden
+* Anzeige der Akte der Klientin, ebenfalls mit Markierfunktion für Schlagworte
+* Suchfunktion für Dokumente
+
+=== Ansichten
+
+==== View 1
+
+image::Prototyp1A.JPG"[View 1]
+
+==== View 2
+
+image::Prototyp1B.JPG"[View 2]
+
+==== View 3
+
+image::Prototyp1C.JPG"[View 3]
+
+
+
+=== Feedback
+
+<Feedback des Kunden>
+
+== Version 2
+
+=== Beschreibung
+
+=== Ansichten
+
+=== Feedback
+
+== Version X
+...
