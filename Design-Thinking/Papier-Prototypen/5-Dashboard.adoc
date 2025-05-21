@@ -99,3 +99,18 @@ image::Dashboard-Tasks.JPG"[View 6]
 image::Dashboard-Client.JPG"[View 7]
 
 === Feedback
+
+* Simples Dashoboard findet er gut
+* Aufgabenmanager mag er
+** Tasks aus chats rausnehmen top 
+** Fristen einblenden beim öffnen des Clienten -> Wie Kalendererinnerungen als Popups
+
+
+* Wiki fliegt raus (Wird zu groß)
+
+* Alle Chats sollen als riesiges Netzwerk fungieren -> Zugriff auf alle Chats von Überall
+* Gute Übersichtlichkeit mit der Auflistung der Bisherigen Chats pro Klient
+
+Entwurf 2: 
+Layout sagt ihm nicht zu, er will eigentlich ein Chat GPT Layout
+
