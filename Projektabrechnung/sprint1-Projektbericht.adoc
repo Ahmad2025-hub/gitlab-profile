@@ -117,7 +117,7 @@ Erfasster Zeitaufwand: 20,75h
 
 == Jakob Glück
 
-Erfasster Zeitaufwand: 20h 20m 
+Erfasster Zeitaufwand: 24h 48m 
 
 [cols="1,1,1"]
 |===
@@ -125,11 +125,15 @@ Erfasster Zeitaufwand: 20h 20m
 
 |Meetings 
 |link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
-|70,08%
+|69,72%
+
+|Vorbereitung zu Meetings
+|link:{issues-base}10[#10], link:{issues-base}15[#15]
+|8,06%
 
 |Paper-Prototypes entwickeln: Suchmaschine mit Intelligenz, Digitale Version vom Handbuch
 |link:{issues-base}98[#98], link:{issues-base}99[#99]
-|13,52%
+|7,30%
 
 |Paper-Prototypes verstehen und Feedback dazu geben: 
 |link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}100[#100], link:{issues-base}102[#102], link:{issues-base}103[#103]
@@ -137,11 +141,11 @@ Erfasster Zeitaufwand: 20h 20m
 
 |Name in README eintragen (Hausaufgabe)
 |link:{issues-base}28[#28]
-|2,05%
+|1,68%
 
 |Time-Management und Issues in "sprint1-Projektbericht.adoc" dokumentieren (Hausaufgabe)
 |link:{issues-base}112[#112]
-|6,15%
+|5,04%
 |===
 
 == Ramón Hinke
