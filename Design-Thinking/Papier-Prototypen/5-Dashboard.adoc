@@ -9,9 +9,9 @@
 
 * (Konfigurierbares) Dashboard mit Kacheln für verschiedene Funktionen
 * Ansicht Tasks die anstehen, aufgeteilt in A, B und C Relevanz
-    * Click auf einen Task: entsprechender Client und zugehörige Tasks werden gehighlighted
-    * Click auf einen Client: Entsprechende Tasks werden gehighlighted
-    * Filtermöglichkeit der Liste nach Clients
+** Click auf einen Task: entsprechender Client und zugehörige Tasks werden gehighlighted
+** Click auf einen Client: Entsprechende Tasks werden gehighlighted
+** Filtermöglichkeit der Liste nach Clients
 * Client Übersicht
 * Mail?
 * Forum
