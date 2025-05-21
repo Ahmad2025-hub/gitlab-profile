@@ -6,12 +6,12 @@
 |===
 |Name |Maximilian |Andreas |Samantha |Katja |Gertrude |Bernd & Peter
 |Alter
-|24 Jahre
-|50 Jahre
-|25 Jahre
-|23 Jahre
-|68 Jahre
-|45 & 35 Jahre
+|24 Jahre
+|50 Jahre
+|25 Jahre
+|23 Jahre
+|68 Jahre
+|45 & 35 Jahre
 
 |Betreuerstatus
 |Ehrenamtlich
@@ -19,13 +19,13 @@
 |Berufsbetreuer
 |Berufsbetreuer (nebenberuflich)
 |Ehrenamtlich
-|Bereufsbetreuer & Angestellter Büromitarbeiter
+|Bereufsbetreuer & angestellter Büromitarbeiter
 
 |Berufserfahrung
 |Keine
-|30 Jahre
-|3 Jahre
-|1 Jahr
+|30 Jahre
+|3 Jahre
+|1 Jahr
 |Keine
 
 |Ausbildung / Beruf
@@ -37,12 +37,12 @@
 |Jurist & Bürokaufmann
 
 |Betreute Personen
-|3 Klienten
-|40 Klienten
-|25 Klienten
-|20 Klienten
-|6 Klienten
-|80 Klienten
+|3 Klienten
+|40 Klienten
+|25 Klienten
+|20 Klienten
+|6 Klienten
+|80 Klienten
 
 |Arbeitsalltag
 a|* Überfordert durch anspruchsvolle Arbeit
