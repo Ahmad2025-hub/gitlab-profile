@@ -7,11 +7,10 @@
 
 === Beschreibung
 
-* Teilen von Anträgen
-* Rückmeldung zu Anträgen
-* Rückmeldung zu Ergebnissen (Anmerkung wie bei StackOverflow)
-* Auch Rückmeldung über Misserfolg hilfreich
-* Abonnieren von Beiträgen
+* Teilen von Anträgen oder Stellen von wichtigen oder allgemeinen Fragen
+* Rückmeldung zu den Posts (Kommentare, Hilfreich, nicht Hilfreich)
+* Rückmeldung zu Ergebnissen - ob erfolgreich oder nicht (Anmerkung wie bei StackOverflow)
+* Abonnieren und Speichern von Beiträgen
 
 
 === Ansichten
