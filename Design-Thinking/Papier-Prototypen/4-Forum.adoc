@@ -32,6 +32,8 @@ Test
 
 * Er kann sich nicht vorstellen, wie die leute drauf umsteigen würden, weil die alle Gewohnheitstiere sind
 
+* findet alle Funktionen sehr gut, würde aber nicht den Fokus drauf legen
+
 * Hürde um darauf umzusteigen ist eventuell zu groß
 
 :imagesdir: {imagesdir-old}
