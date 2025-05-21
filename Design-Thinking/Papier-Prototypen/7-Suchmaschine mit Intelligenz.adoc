@@ -1,0 +1,32 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 6 - Klientenverwaltung mit Intelligenter Suchfunktion
+
+== Version 1
+
+=== Beschreibung
+
+* Nicht nur Stichwortsuche, sondern auch “Kontext” einbeziehen
+
+=== Ansichten
+
+==== View 1
+
+image::Suchmaschine-Suchseite-version-1.png"[View 1]
+
+==== View 2
+
+image::Suchmaschine-Ergebnisseite-version-1.png"[View 2]
+
+=== Feedback
+
+<Feedback des Kunden>
+
+== Version 2
+
+=== Beschreibung
+
+=== Ansichten
+
+=== Feedback
