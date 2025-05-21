@@ -229,7 +229,7 @@ Erfasster Zeitaufwand: 24h
 Erfasster Zeitaufwand: 11 h 15 m
 Kommentar: link:{issues-base}6[#6] und link:{issues-base}15[#15] und somit auch das Papier-Prototyping link:{issues-base}92[#92], link:{issues-base}93[#93] habe ich wegen krank verpasst.
 
-[cols="1,1,1"]
+[cols="4*"]
 |===
 |Thema |Issues |Zeitaufwand |Prozentangabe
 
