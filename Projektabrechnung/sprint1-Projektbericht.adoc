@@ -226,13 +226,22 @@ Erfasster Zeitaufwand: 24h
 
 == Moritz Schulz
 
+Erfasster Zeitaufwand: 11 h 15 m
+Kommentar: link:{issues-base}6[#6] und link:{issues-base}15[#15] und somit auch das Papier-Prototyping link:{issues-base}92[#92], link:{issues-base}93[#93] habe ich wegen krank verpasst.
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings
+|link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
+|7 h 15 m
+| %
+
+|Übungsaufgaben
+|link:{issues-base}66[#66], link:{issues-base}153[#153],
+|4 h
+| %
 |===
 
 == Yannick Poitzsch
