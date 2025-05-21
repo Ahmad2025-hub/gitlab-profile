@@ -265,7 +265,7 @@ Erfasster Zeitaufwand: 16h 25m
 
 == Yannick Poitzsch
 
-Erfasster Zeitaufwand: 49 h 16 m
+Erfasster Zeitaufwand: 23 h 0 m
 
 [cols="4*"]
 |===
