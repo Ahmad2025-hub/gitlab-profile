@@ -2,15 +2,16 @@
 
 === Personas
 
-[cols="1h,5*", options="header"]
+[cols="1h,6*", options="header"]
 |===
-|Name |Maximilian |Andreas |Samantha |Katja |Gertrude
+|Name |Maximilian |Andreas |Samantha |Katja |Gertrude |Bernd / Peter
 |Alter
 |24 Jahre
 |50 Jahre
 |25 Jahre
 |23 Jahre
 |68 Jahre
+|45 / 35 Jahre
 
 |Betreuerstatus
 |Ehrenamtlich
@@ -18,6 +19,7 @@
 |Berufsbetreuer
 |Berufsbetreuer (nebenberuflich)
 |Ehrenamtlich
+|Bereufsbetreuer / Angestellter Büromitarbeiter
 
 |Ausbildung
 |Mechatroniker
@@ -27,6 +29,7 @@
 |Abgeschlossenes Informatikstudium + Weiterbildung zur Betreuerin
 |Rentnerin +
 Früher bereits als Sekretärin gearbeitet
+|Jurist / Bürokaufmann
 
 |Betreute Personen
 |3 Klienten
@@ -34,6 +37,7 @@ Früher bereits als Sekretärin gearbeitet
 |25 Klienten
 |20 Klienten
 |6 Klienten
+|80 Klienten
 
 |Arbeitsalltag
 |Überfordert durch anspruchsvolle Arbeit +
@@ -47,6 +51,7 @@ Hat theoretisches Wissen, aber musste konkreten Umgang mit Bürokratie erst in d
 |Digitale Prozesse gewohnt → Überforderung in deutscher Bürokratielandschaft
 |Persönlicher Kontakt ist wichtig +
 Übernimmt auch Aufgaben, die sie gar nicht machen müsste
+|gemeinsames Berteuungsbüro + Peter ist Angestellter und macht alle administrativen Aufgaben, Bernd "unterschreibt nur noch"
 
 |Wissensquellen
 |Keine guten Quellen und Ansprechpartner
@@ -56,6 +61,7 @@ Hat breites Netzwerk
 Holt sich öfters weitere Meinungen ein
 |Nicht gut vernetzt, weil Quereinstieg → Einzelkämpferisch
 |Holt sich Informationen aus der WhatsApp-Gruppe mit Erna
+|Bernd hat umfangreiches Rechtswissen + Peter fragt Bernd bei allen sämtlichen konkreten Fachfragen
 
 |Technikaffinität
 |KI wird spaßeshalber Zuhause verwendet +
@@ -68,6 +74,7 @@ Datenschutz skeptisch
 |Technikaffin +
 Nutzt KI für alles (hohes/blindes Vertrauen)
 |Beschränkt im Umgang mit Computern
+|
 
 |Prozessanpassungen
 |
@@ -75,4 +82,5 @@ Nutzt KI für alles (hohes/blindes Vertrauen)
 |
 |
 |Wunsch nach sehr einfach Lösungen
+|Peter will Bernd nicht bei allen Fragen mehr belasten
 |===
