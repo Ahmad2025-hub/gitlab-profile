@@ -31,4 +31,27 @@ image::Dashboard-2.png"[View 2]
 
 === Feedback
 
-...
+* Tasks: 
+** Mag er, dass Tasks gehighlighted werden
+** Mag die Übersicht der Tasks, dass auch visuell so überischtlich ist
+** Mag er, dass andere Tasks auch gehighlighted werden
+** Dass man sich auch Listen mit Fristen erstellen kann und sich diese ausdrucken zu können
+** Sollte aber grundsätzlich nicht im Fokus stehen
+* Klienten-Baustein:
+** ev. zu viel, Klientenverwaltung im klassischen Sinne nicht nötig
+** Soll keine Klientensoftware ersetzen
+* Mail:
+** eher nicht?
+Forum:
+** prinzipiell interessant, aber unklar ob Facebook Gruppe dadurch abgelöst werden kann
+*Newsticker:
+** macht keinen Sinn
+
+Look and feel zu überwältigend, zu viele Dinge passieren.  
+Er will auf dem Dashboard eher ne Mische aus Forum, Wiki und KI.  
+Es soll eher um Wissen gehen, weniger um die Klienten.  
+
+Brauchen die schon bestehende Software für die Abrechnung.  
+
+Tasks und Klientenverwaltung aber schön als optionaler Baustein, im Idealfall Anbindung der Clientdata aus der alten Software.
+
