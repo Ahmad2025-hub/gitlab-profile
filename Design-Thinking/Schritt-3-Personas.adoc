@@ -5,6 +5,7 @@
 [cols="1h,6*", options="header"]
 |===
 |Name |Maximilian |Andreas |Samantha |Katja |Gertrude |Bernd & Peter
+
 |Alter
 |24 Jahre
 |50 Jahre
