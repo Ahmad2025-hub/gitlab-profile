@@ -7,7 +7,12 @@
 
 === Beschreibung
 
-* 
+* Teilen von Anträgen
+* Rückmeldung zu Anträgen
+* Rückmeldung zu Ergebnissen (Anmerkung wie bei StackOverflow)
+* Auch Rückmeldung über Misserfolg hilfreich
+* Abonnieren von Beiträgen
+
 
 === Ansichten
 
@@ -21,6 +26,8 @@ image::Forum-2.png"[View 2]
 
 
 === Feedback
+
+Test
 
 :imagesdir: {imagesdir-old}
 
