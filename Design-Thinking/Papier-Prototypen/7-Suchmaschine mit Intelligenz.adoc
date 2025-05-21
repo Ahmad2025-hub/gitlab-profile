@@ -1,7 +1,7 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
 
-= 6 - Klientenverwaltung mit Intelligenter Suchfunktion
+= 7 - Klientenverwaltung mit Intelligenter Suchfunktion
 
 == Version 1
 
@@ -21,7 +21,11 @@ image::Suchmaschine-Ergebnisseite-version-1.png"[View 2]
 
 === Feedback
 
-<Feedback des Kunden>
+* Sorge -> konkrete Eingabe in die Suchleiste, aber Ergebnis ist nur zum Download verfügbar -> keine sonstigen Erklärungen aus Prozentzahl 
+** Frage, wie kriege ich erklärt was ich brauche, warum und in wie fern
+* Schnittstelle zu Anträgen (Digitales Handbuch)
+* Schnittstelle zu bestehenden Software
+* Testausgabe mit Erklärung warum Ergebnis relevant ist
 
 == Version 2
 
