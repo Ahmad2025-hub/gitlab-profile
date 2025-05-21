@@ -4,14 +4,14 @@
 
 [cols="1h,6*", options="header"]
 |===
-|Name |Maximilian |Andreas |Samantha |Katja |Gertrude |Bernd / Peter
+|Name |Maximilian |Andreas |Samantha |Katja |Gertrude |Bernd & Peter
 |Alter
 |24 Jahre
 |50 Jahre
 |25 Jahre
 |23 Jahre
 |68 Jahre
-|45 / 35 Jahre
+|45 & 35 Jahre
 
 |Betreuerstatus
 |Ehrenamtlich
@@ -19,7 +19,7 @@
 |Berufsbetreuer
 |Berufsbetreuer (nebenberuflich)
 |Ehrenamtlich
-|Bereufsbetreuer / Angestellter Büromitarbeiter
+|Bereufsbetreuer & Angestellter Büromitarbeiter
 
 |Ausbildung
 |Mechatroniker
@@ -29,7 +29,7 @@
 |Abgeschlossenes Informatikstudium + Weiterbildung zur Betreuerin
 |Rentnerin +
 Früher bereits als Sekretärin gearbeitet
-|Jurist / Bürokaufmann
+|Jurist & Bürokaufmann
 
 |Betreute Personen
 |3 Klienten
