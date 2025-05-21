@@ -13,15 +13,11 @@
 
 ==== View 1
 
-image::"[View 1]
+image::Forum-1.png"[View 1]
 
 ==== View 2
 
-image::"[View 2]
-
-==== View 3
-
-image::"[View 3]
+image::Forum-2.png"[View 2]
 
 
 === Feedback
