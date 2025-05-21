@@ -28,5 +28,11 @@ image::Forum-2.png"[View 2]
 
 Test
 
+* Idee findet er super vorallem weil es sicherer als Facebook mit den Daten ist
+
+* Er kann sich nicht vorstellen, wie die leute drauf umsteigen würden, weil die alle Gewohnheitstiere sind
+
+* Hürde um darauf umzusteigen ist eventuell zu groß
+
 :imagesdir: {imagesdir-old}
 
