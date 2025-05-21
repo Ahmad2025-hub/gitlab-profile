@@ -15,11 +15,11 @@
 
 ==== View 1
 
-image::"[View 1]
+image::Dashboard-1.png"[View 1]
 
 ==== View 2
 
-image::"[View 2]
+image::Dashboard-2.png"[View 2]
 
 === Feedback
 
