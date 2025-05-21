@@ -15,8 +15,8 @@ Dabei kann das Wissen grob in zwei Bereiche unterteilt werden:
 ===== Basiswissen
 
 Bis zum 31.12.2022 gab es keine, bzw. kaum notwendige Qualifikationen, die eine Person erfüllen muss, um als rechtlicher Betreuer tätig zu werden.
-Seit dem 01.01.2023 ist eine Ausbildung für Neueinsteiger Pflicht, es sei denn, sie haben vorher ein Studium im Bereich soziale Arbeit oder Jura absolviert. 
-Betreuer, die vor 2020 schon tätig waren, müssen keine Nachweise bieten (Bestandsschutz). Betreuer zwischen 2020 und 2023 müssen einzlene Module nachholen, abhängig vom Abschluss. 
+Seit dem 01.01.2023 ist eine Ausbildung für Neueinsteiger Pflicht, es sei denn, sie haben vorher ein Studium im Bereich soziale Arbeit oder Jura absolviert.
+Betreuer, die vor 2020 schon tätig waren, müssen keine Nachweise bieten (Bestandsschutz). Betreuer zwischen 2020 und 2023 müssen einzlene Module nachholen, abhängig vom Abschluss.
 Eine Ausnahme dafür sind die ehrenamtlichen Betreuer, die weiterhin ohne spezifische Qualifikation Betreuer werden können.
 Diese unterschiedlichen Qualifikationen zeigen sich insbesondere in einer hohen Streuung der Arbeitsqualität innerhalb der Branche.
 Selbst die inzwischen angebotene Ausbildung schafft es nicht viele, im Alltag auftretende, Fälle abzudecken.
@@ -35,14 +35,15 @@ Hierbei erschweren verschiedene Faktoren die Verfügbarkeit:
 * Wissen verändert sich stetig -> aktuelle Gerichtsurteile, neue Gesetze, etc.
 * Informationen sind an vielen Orten verteilt
 * Wissen ist nur in kostspieliger Fachliteratur oder durch Weiterbildungen verfügbar
-* Neuigkeiten verbreiten sich nur durch inoffizielle Kanäle wie z. B. Facebook -> Zuverlässigkeit der Informationen ist hier auch fragwürdig
+* Neuigkeiten verbreiten sich nur durch inoffizielle Kanäle wie z. B. Facebook -> Zuverlässigkeit der Informationen ist hier auch fragwürdig
 * Mangel an Experten, die als Mentoren anderen Betreuern zur Seite stehen können
 
 ==== (Fehlende) Prozessdigitalisierung
 
 In der Branche der rechtlichen Betreuung schreitet die Digitalisierung ausgesprochen langsam voran.
-Obwohl die Nutzung von spezieller Betreuungssoftware notwendig ist, um Abrechnungn oder Anträge an Gerichte zu senden, werden viele andere Funktionen wie die Verwaltung von Dokumenten in dem meisten Fällen noch analog durchgeführt.
-Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen. Die kleinere Software Butler unterstützt hingegen zu BdB zumindest mittlerweile Cloudsynchronisation.
-Außerdem werden viele repetitiven Büroarbeiten (z.B. Antragsvorlagen mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
+Obwohl die Nutzung von spezieller Betreuungssoftware notwendig ist, um Abrechnungn oder Anträge an Gerichte zu senden, werden andere Funktionen wie die Verwaltung von Dokumenten in vielen Fällen noch analog durchgeführt.
+Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen.
+Wobei die weniger verbreitete Software Butler im Gegensatz zu BdB at work mittlerweile zumindest Cloudsynchronisation unterstützt.
+Außerdem werden viele repetitive Büroarbeiten (z. B. Antragsvorlagen mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
 
-IMPORTANT: Das Ergebnis ist eine verminderte Betreuungsqualität oder Einschränkungen bei der Anzahl betreuter Klienten.
+IMPORTANT: Das Ergebnis ist eine verminderte Betreuungsqualität oder Einschränkungen bei der Anzahl der Klienten.
