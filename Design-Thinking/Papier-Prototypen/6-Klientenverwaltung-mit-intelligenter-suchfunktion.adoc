@@ -17,7 +17,7 @@
 
 ==== View 1
 
-image::Prototyp1A.JPG"[View 1]
+image::Prototyp1C.JPG"[View 1]
 
 ==== View 2
 
@@ -25,7 +25,7 @@ image::Prototyp1B.JPG"[View 2]
 
 ==== View 3
 
-image::Prototyp1C.JPG"[View 3]
+image::Prototyp1A.JPG"[View 3]
 
 
 
