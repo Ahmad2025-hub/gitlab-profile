@@ -231,7 +231,7 @@ Kommentar: link:{issues-base}6[#6] und link:{issues-base}15[#15] und somit auch 
 
 [cols="1,1,1"]
 |===
-|Thema |Issues |Prozentangabe
+|Thema |Issues |Zeitaufwand |Prozentangabe
 
 |Meetings
 |link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
