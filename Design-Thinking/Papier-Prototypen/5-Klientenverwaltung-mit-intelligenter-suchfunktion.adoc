@@ -34,14 +34,3 @@ image::Prototyp1A.JPG"[View 3]
 
 Spiegelt Funktionalität der Betreuungssoftware der Client Datenverwaltung. Fokus sollte nicht auf Client Daten sein, sollten zwar auf Abruf zur Verfügung stehen, aber es geht nicht um die Verwaltung und Darstellung.
 Eher Anbindung an die schon vorhandene Software. Wäre zwar eigentlich ein absoluter Traum die Daten noch mal schön aufbereitet zu haben, aber für diese Runde sollte der Fokus woanders liegen. 
-
-== Version 2
-
-=== Beschreibung
-
-=== Ansichten
-
-=== Feedback
-
-== Version X
-...
