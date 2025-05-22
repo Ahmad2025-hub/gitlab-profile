@@ -1,9 +1,11 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
 
-= 6 - Klientenverwaltung mit Intelligenter Suchfunktion
+= 5 - Klientenverwaltung mit Intelligenter Suchfunktion
 
 == Version 1
+
+Verworfen nach Runde 1
 
 === Beschreibung
 
