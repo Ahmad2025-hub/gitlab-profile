@@ -24,8 +24,6 @@ include::Schritt-3-Personas.adoc[]
 
 == Schritt 4 - Lösungsideen
 
-== Schritt 4 - Lösungsideen
-
 include::Schritt-4-Loesungsideen.adoc[]
 
 == Schritt 5 - Prototyping
