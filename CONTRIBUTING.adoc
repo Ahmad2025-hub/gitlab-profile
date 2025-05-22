@@ -91,6 +91,8 @@ git push --force-with-lease
 ----
 
 == Arbeiten mit Git
+
+=== Konfiguration
 Man kann für Git in seinem Home-Verzeichnis eine globale Konfigurationsdatei anlegen.
 Diese muss sich entweder unter `$HOME/.gitconfig` oder `$HOME/.config/git/config` befinden.
 In dieser Datei kann man viele nützliche Einstellungen vornehmen.
@@ -105,5 +107,15 @@ anstelle von `git commit` nur noch `git c` schreiben.
 
 Im Stammverzeichnis des Repositories ist eine `.gitconfig` Datei mit einigen hilfreichen Aliasen und Einstellungen hinterlegt.
 Diese kann bei Bedarf benutzt und auch für die eigenen Zwecke erweitert werden.
+
+=== GUI
+Wenn man eine graphische Übersicht aller Branches sich anzeigen lassen möchte, kann dies auch mit dem auf den meisten Systemen installierten Tool `gitk` gelingen.
+Dazu muss man einfach im jeweiligen Repository folgendes Kommando ausführen:
+[source,shell]
+----
+gitk --all&
+----
+Dies startet `gitk` mit einer Übersicht aller Branches im Hintergrund (man kann weiter Kommandos in der Shell ausführen).
+Natürlich kann man auch die Visualisierung in VS Code oder in der GitLab-UI benutzen.
 
 IMPORTANT: Alle Schritte gelten analog auch für Tasks, also "kleinere" Issues.
