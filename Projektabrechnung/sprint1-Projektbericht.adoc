@@ -226,7 +226,7 @@ Erfasster Zeitaufwand: 24h
 
 == Moritz Schulz
 
-Erfasster Zeitaufwand: 18 h 25 m
+Erfasster Zeitaufwand: 16 h 25 m
 
 
 [cols="1,1,1"]
@@ -234,12 +234,12 @@ Erfasster Zeitaufwand: 18 h 25 m
 |Thema |Issues |Prozentangabe
 
 |Meetings
-|link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
-|77 %
+|link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16]
+|74 %
 
 |Übungsaufgaben
 |link:{issues-base}66[#66], link:{issues-base}153[#153]
-|22 %
+|25 %
 
 |Diskussionen
 |link:{issues-base}150[#150]
