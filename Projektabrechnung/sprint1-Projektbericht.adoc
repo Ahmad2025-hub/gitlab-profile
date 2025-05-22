@@ -67,7 +67,6 @@ Erfasster Zeitaufwand: 25.5 h
 [cols="1,1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
-|Thema |Issues |Zeit |Prozentangabe
 
 |
 |
