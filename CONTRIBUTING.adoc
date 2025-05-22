@@ -1,5 +1,24 @@
 == Workflow
 
+=== Commit Messages
+Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
+Für die Formulierung halten wir uns an die Richtlinien von [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich groß, also zum Beispiel: `Feat: Add button for user login`.
+
+==== Commit-Typen
+
+* `Feat`: Eine neue Funktion oder ein neues Feature wurde hinzugefügt.
+* `Fix`: Ein Fehler wurde behoben.
+* `Chore`: Änderungen, welche nicht zu einem Feature oder einem Fix gehören, aber auch nicht `src/` oder `test/` Dateien betreffen (z. B. Änderungen an den Projektabhängigkeiten).
+* `Docs`: Dokumentation wurde aktualisiert.
+* `Style`: Code-Stil wurde verbessert, ohne dass sich die Funktionalität ändert.
+* `Refactor`: Code wurde refaktorisiert, ohne dass sich die Funktionalität ändert.
+* `Test`: Tests wurden hinzugefügt oder verbessert.
+* `Build`: Build-Prozess wurde verbessert.
+* `Ci`: Continuous Integration-Prozess wurde verbessert.
+
+=== Erstellen und Arbeiten mit einem Merge-Request
+
 Zum Überprüfen und Sicherstellen von Konventionen und Standards ist kein direktes Arbeiten am 'main'-Branch möglich.
 Stattdessen werden alle Änderungen mittels Issues bzw. Tasks und Merge-Requests (MR) dokumentiert und umgesetzt.
 Der Ablauf sieht wie folgt aus:
