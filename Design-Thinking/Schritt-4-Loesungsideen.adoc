@@ -41,6 +41,8 @@ link:Papier-Prototypen/5-Klientenverwaltung-mit-intelligenter-Suchfunktion.adoc[
 
 === Wissenslexikon
 
+Link:Papier-Prototypen/7-Wissenslexikon.adoc[Papier-Prototyp]
+
 * “Wikipedia” für Betreuuer
 * Beinhaltet relevante Grundlagen für die Arbeit als Betreuer
 * Erweiterbar durch “Suchmaschine mit Intelligenz”
