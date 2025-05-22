@@ -53,6 +53,8 @@
 
 === Mentor durch Chatbot
 
+link:Papier-Prototypen/10-Mentor-Chatbot.adoc[Papier-Prototyp]
+
 * Dauerhafte Verfügbarkeit mit Expertenwissen
 
 === Kontrolle durch KI
