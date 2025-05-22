@@ -79,7 +79,7 @@ Erfasster Zeitaufwand: 20.75 h
 |23%
 
 |Orga und Todos (Projektabrechnung, Projektstruktur, Techstack)
-|link:{issues-base}106[#106], link:{issues-base}18[#18], link:{issues-base}150[#150]
+|link:{issues-base}154[#154], link:{issues-base}18[#18], link:{issues-base}150[#150]
 |50 m
 |3%
 
