@@ -1,3 +1,5 @@
+:issues-base: ../../../issues/
+
 = Projektbericht: 1. Sprint
 :toc:
 :toc-title:
