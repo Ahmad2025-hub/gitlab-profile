@@ -1,5 +1,6 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+:issues-base: ../../../../issues/
 
 = 7 - Klientenverwaltung mit Intelligenter Suchfunktion
 
@@ -22,7 +23,7 @@ image::Suchmaschine-Ergebnisseite-version-1.png"[View 2]
 === Feedback
 
 * Sorge -> konkrete Eingabe in die Suchleiste, aber Ergebnis ist nur zum Download verfügbar -> keine sonstigen Erklärungen aus Prozentzahl 
-** Frage, wie kriege ich erklärt was ich brauche, warum und in wie fern
+* Frage, wie kriege ich erklärt was ich brauche, warum und in wie fern
 * Schnittstelle zu Anträgen (Digitales Handbuch)
 * Schnittstelle zu bestehenden Software
 * Testausgabe mit Erklärung warum Ergebnis relevant ist
@@ -31,6 +32,20 @@ image::Suchmaschine-Ergebnisseite-version-1.png"[View 2]
 
 === Beschreibung
 
-=== Ansichten
+* Das Feedback zum Prototypen wurde überarbeitet. 
+* Ausserdem wird der Prototyp link:{issues-base}99[#99] mit in den Prototypen überführt.
+
+==== View 1 - Ansicht mit LLM -Text oben
+
+image::Suchmaschine-Ergebnisseite-version-2_a.png"[View 1]
+
+==== View 2 -  
+
+image::Suchmaschine-Ergebnisseite-version-2_b.png"[View 2]
 
 === Feedback
+
+* Punkt rechts fällt raus, weil linke Historie und Angaben sind Kundenspezifisch
+* Filter entfallen durch Nachfrage an den Chatbot
+* Anmerkungen: Zahlen angaben zu Wahrscheinlichkieten immer noch sehr interessiert. 
+* Gefällt W-Fragen zum aufklappen und Ordner Struktur in der linken Sidebar 
