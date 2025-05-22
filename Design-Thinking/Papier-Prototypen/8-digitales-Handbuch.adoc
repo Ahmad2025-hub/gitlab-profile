@@ -1,0 +1,24 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 8 - digitales Handbuch
+
+== Version 1
+
+=== Beschreibung
+
+*Anträge direkt aufrufbar
+*Automatisches Ausfüllen durch Bestandsdaten
+*Hinzuziehen von bereits ausgefüllten Anträgen
+*Vorlagenanpassung
+
+=== View 1
+image::8-digitales-handbuch-version-1.png
+
+=== Resultat
+Es ist eine bereits gute Konstruktion, v.A. dass die Anträge auf Basis der gespeicherten Kundeninformationen automatisch ausgefüllt werden, aber: der Verweis auf den entsprechenenden Antrag kann direkt durch die Suchmaschine erfolgen. Daher mit Intelligenter Suchmaschine zusammengesetzt und diesen Prototyp abgeschlossen
+
+
+== Version 2
+Wurde mit "Intelligente Suchmaschine" (siehe Issue link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/98[!98]) vereint
+
