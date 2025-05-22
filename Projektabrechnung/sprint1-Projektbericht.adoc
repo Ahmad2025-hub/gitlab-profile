@@ -367,7 +367,7 @@ Erfasster Zeitaufwand: 25h 0m
 
 == Máté Károly Váradi
 
-Erfasster Zeitaufwand: 14 h
+Erfasster Zeitaufwand: 23 h
 
 [cols="1,1,1"]
 |===
@@ -375,17 +375,17 @@ Erfasster Zeitaufwand: 14 h
 
 |Persönlichen Berichtabschnitt in "sprint1-Projektbericht.adoc" dokumentieren
 |link:{issues-base}111[#111]
-| %
+|5%
 
 |Prototyp entwickeln: Leitfaden / Tutorial / Cheatsheet / Interaktiver Kurs / Trainer
-|link:{issues-base}102[#102]
-| %
+|link:{issues-base}97[#97], link:{issues-base}102[#102]
+|12%
 
 |"README"-Erweiterung: Name eintragen
 |link:{issues-base}61[#61]
-| %
+|4%
 
 |Teammeetings: Austausch und Entscheidungen
-|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
-| %
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}16[#16], link:{issues-base}65[#65]
+|79%
 |===
