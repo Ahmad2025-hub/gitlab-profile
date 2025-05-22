@@ -1,0 +1,88 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 11 - Intelligenter Briefkasten
+
+== Version 1
+
+=== Beschreibung
+
+* Wird mit zusätzlichen Informationen aufbereitet
+* Automatische Recherche
+* Links zu Gerichtsurteilen
+* Priorisierung
+* Zuständigkeit
+
+=== Ansichten
+
+==== View 1
+
+image::Intelligenter_Briefkasten_1-View_1_Dokument_hochladen.png[View 1]
+
+==== View 2
+
+image::Intelligenter_Briefkasten_1-View_2_Dokumentenkorrektur.png[View 2]
+
+==== View 3
+
+image::Intelligenter_Briefkasten_1-View_3_Emailpostfach.png[View 3]
+
+==== View 4
+
+image::Intelligenter_Briefkasten_1-View_4_Label_erstellen.png[View 4]
+
+==== View 5
+
+image::Intelligenter_Briefkasten_1-View_5_Neue_Email.png[View 5]
+
+=== Feedback
+
+- Gericht versendet häufig per Post oder digitalen Briefkasten (E-Post)
+    - mglw. nur PDF erzeugen
+- integrierter KI-Chat super!
+    - wo Kontext übergeben?
+    - nur klientenbezogene Fragen möglich?
+    - auch generelle Fragen möglich?
+- Dokumentenüberprüfung gut
+    - Anbindung an Datenbank mit Personendaten?
+- Idee sehr gut, aber unerwartet
+- Prioritätensortierung
+    - Wie kann die Priorisierung möglichst benutzerdefiniert sein?
+    - vielleicht manuelle Priorisierung ermöglichen?
+
+== Version 2
+
+=== Ansichten
+
+==== View 1
+
+image::Intelligenter_Briefkasten_2-View_1_Dokument_hochladen.jpg[View 1]
+
+==== View 2
+
+entfällt
+
+==== View 3
+
+image::Intelligenter_Briefkasten_2-View_3_Dokumentenansicht.jpg[View 3]
+
+==== View 4
+
+entfällt
+
+==== View 5
+
+image::Intelligenter_Briefkasten_2-View_5_Neues_Dokument.jpg[View 5]
+
+==== View 6
+
+image::Intelligenter_Briefkasten_2-View_6_Einstellung_Dokumentenanbieter.jpg[View 6]
+
+=== Feedback
+
+- sehr cool, dass verschiede Quellen als einheitliche Dokumnte dargestellt werden
+- Overview ist erste einfache Übersicht
+- Link zu Chatview für genauere Nachfragen/detailiertes Erstellen von Antworten zu Dokumenten
+- einheitliche Antwort wichtig - gleiche Dokumentenstruktur wie in Chat
+
+:imagesdir: {imagesdir-old}
