@@ -40,7 +40,7 @@
 
 == Parnian Hajian
 
-Erfasster Zeitaufwand: 20h
+Erfasster Zeitaufwand: 22h 
 
 [cols="1,1,1"]
 |===
@@ -48,11 +48,11 @@ Erfasster Zeitaufwand: 20h
 
 |Meetings
 |link:{issues-base}6[#6], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}16[#16], link:{issues-base}65[#65]
-|75%
+|70%
 
 |Paper-Prototyps: Wissenslexikon, Leitfaden/Tutorial/Cheatsheet/Interaktiver Kurs/Trainer
 |link:{issues-base}97[#97], link:{issues-base}102[#102]
-|10%
+|15%
 
 |Name in README eintragen
 |link:{issues-base}26[#26]
