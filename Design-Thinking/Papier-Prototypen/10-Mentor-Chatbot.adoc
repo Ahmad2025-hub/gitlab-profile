@@ -1,0 +1,42 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 10 - Mentor durch Chatbot
+
+== Version 1
+
+=== Beschreibung
+
+* Dauerhafte Verfügbarkeit mit Expertenwissen
+ 
+=== Ansichten
+
+==== View 1
+
+image::Mentor_Chatbot_1-View_1_Chatansicht.jpg[View 1]
+
+==== View 2
+
+image::Mentor_Chatbot_1-View_2_Klientenkategorien.jpg[View 2]
+
+=== Feedback
+
+== Version 2
+
+=== Ansichten
+
+==== View 1
+
+image::Mentor_Chatbot_2-View_1_Chatansicht.jpg[View 1]
+
+==== View 2
+
+entfällt
+
+=== Feedback
+
+
+== Version 3
+
+
+:imagesdir: {imagesdir-old}
