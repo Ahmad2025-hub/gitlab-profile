@@ -1,6 +1,6 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
-:issues-base: ../../../../issues/
+:issues-base: ../../../-/issues/
 
 = 7 - Klientenverwaltung mit Intelligenter Suchfunktion
 
