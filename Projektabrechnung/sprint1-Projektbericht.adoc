@@ -72,24 +72,24 @@ Erfasster Zeitaufwand: 20,92 h
 |Thema |Issues |Prozentangabe
 
 |Meetings
-|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
-|81,28%
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}16[#16], link:{issues-base}65[#65]
+|83,96%
 
 |Paper-Prototypes entwickeln: Suchmaschine mit Intelligenz; digitale Version des Handbuches
 |link:{issues-base}98[#98], link:{issues-base}99[#99]
-|1,59%
+|1,37%
 
 |Paper-Prototypes verstehen und Feedback dazu geben: 
 |link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}100[#100]
-|2,79%
+|2,39%
 
 |Time-Management und Issues in "sprint1-Projektbericht.adoc" dokumentieren (Hausaufgabe)
 |link:{issues-base}112[#112]
-|4,78%
+|4,10%
 
 |Name in README eintragen (Hausaufgabe)
 |link:{issues-base}22[#22]
-|9,56%
+|8,19%
 |===
 
 == Kevin Viehweger
