@@ -1,0 +1,121 @@
+== Commit Messages
+Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
+Für die Formulierung halten wir uns an die Richtlinien von [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich groß, also zum Beispiel: `Feat: Add button for user login`.
+
+=== Commit-Typen
+
+* `Feat`: Eine neue Funktion oder ein neues Feature wurde hinzugefügt.
+* `Fix`: Ein Fehler wurde behoben.
+* `Chore`: Änderungen, welche nicht zu einem Feature oder einem Fix gehören, aber auch nicht `src/` oder `test/` Dateien betreffen (z. B. Änderungen an den Projektabhängigkeiten).
+* `Docs`: Dokumentation wurde aktualisiert.
+* `Style`: Code-Stil wurde verbessert, ohne dass sich die Funktionalität ändert.
+* `Refactor`: Code wurde refaktorisiert, ohne dass sich die Funktionalität ändert.
+* `Test`: Tests wurden hinzugefügt oder verbessert.
+* `Build`: Build-Prozess wurde verbessert.
+* `Ci`: Continuous Integration-Prozess wurde verbessert.
+
+== Workflow
+
+=== Erstellen und Arbeiten mit einem Merge-Request
+
+Zum Überprüfen und Sicherstellen von Konventionen und Standards ist kein direktes Arbeiten am 'main'-Branch möglich.
+Stattdessen werden alle Änderungen mittels Issues bzw. Tasks und Merge-Requests (MR) dokumentiert und umgesetzt.
+Der Ablauf sieht wie folgt aus:
+
+. Erstellen eines Issues.
+.. Dem Issue einen sinnvollen Titel geben.
+.. Dem Issue eine Beschreibung geben.
+.. Dem Issue notwendige Eigenschaften (Meta-Daten) geben.
+.. Gegebenenfalls dem Issue direkt eine zuständige Person zuweisen.
+. Erstellen eines Merge-Requests.
+.. Sich selbst als zuständige Person zuweisen.
++
+Der Merge-Request soll direkt basierend auf dem Issue erstellt werden.
+Dies bringt einige Vorteile mit sich:
+
+* Merge-Request und Issue werden direkt einander zugeordnet.
+* Der Merge-Request übernimmt die Meta-Daten des Issues.
+* Es wird ein sinnvoll benannter Branch erstellt.
+
+. Änderungen im Branch vornehmen.
+.. Änderungen im Branch committen.
+.. Änderungen im Branch pushen.
+. Merge-Request als 'ready' markieren.
+. Merge-Request manuell mergen oder das automatische Mergen aktivieren.
+.. Dazu muss der Branch von dem zuständigen Entwickler (Ersteller des MR) mit `git rebase main` lokal auf den aktuellen Stand des `main` Branches geupdated werden.
+
+IMPORTANT: Alle Schritte gelten analog auch für Tasks, also "kleinere" Issues.
+
+=== Rebase
+
+Das Rebasen ist eine der Möglichkeiten, um einen Branch auf den aktuellen Stand des `main` Branches zu bringen.
+Selbstverständlich müssen vorher noch Änderungen, welche inzwischen nach `main` gemerged wurden, per `git pull` in den lokalen `main` Branch übertragen werden.
+Dazu muss erst `main` ausgecheckt werden:
+
+[source,shell]
+----
+git checkout main
+----
+
+Dann neue Änderungen herunterladen:
+
+[source,shell]
+----
+git pull
+----
+
+Und dann wieder in den aktuellen Feature-Branch zurückwechseln:
+
+[source,shell]
+----
+git checkout <42-feature-branch-hier-eintragen>
+----
+
+Zuletzt kann dann der eigentliche Rebase durchgeführt werden, dies geschieht entweder unter Verwendung der CLI:
+
+[source,shell]
+----
+git rebase main
+----
+
+oder mit Hilfe von VS Code. Dabei kann folgender Blog-Artikel zur Hilfe genommen werden:
+link:https://medium.com/@lahiruchandika/git-rebase-using-vs-code-e4eada8ad0d0[].
+
+Um die Änderungen des Rebase in den `remote` Branch zu überführen muss nun ein Force-Push durchgeführt werden.
+Da hierbei prinzipiell auch Änderungen überschrieben werden und somit verloren gehen können, sollte dies mit besonderer Vorsicht geschehen.
+Die Entwickler von `git` haben dieses Problem selber bemerkt und die CLI-Option `--force-with-lease` eingeführt.
+Diese sorgt dafür, dass nur `remote` Branches überschrieben werden, von welchen der Stand lokal bekannt ist (also vorher bei einem `git fetch` schon einmal heruntergeladen wurde).
+Das Kommando zum Pushen sieht dann wie folgt aus:
+[source,shell]
+----
+git push --force-with-lease
+----
+
+== Arbeiten mit Git
+
+=== Konfiguration
+Man kann für Git in seinem Home-Verzeichnis eine globale Konfigurationsdatei anlegen.
+Diese muss sich entweder unter `$HOME/.gitconfig` oder `$HOME/.config/git/config` befinden.
+In dieser Datei kann man viele nützliche Einstellungen vornehmen.
+Besonders hilfreich sind dabei die sogenannten Aliase, welche es einem ermöglichen, Abkürzungen für oft benutzte Kommandos zu definieren.
+So muss man mit der Option:
+[source,gitconfig]
+----
+[alias]
+c = commit
+----
+anstelle von `git commit` nur noch `git c` schreiben.
+
+Im Stammverzeichnis des Repositories ist eine `.gitconfig` Datei mit einigen hilfreichen Aliasen und Einstellungen hinterlegt.
+Diese kann bei Bedarf benutzt und auch für die eigenen Zwecke erweitert werden.
+
+=== GUI
+Wenn man eine graphische Übersicht aller Branches sich anzeigen lassen möchte, kann dies auch mit dem auf den meisten Systemen installierten Tool `gitk` gelingen.
+Dazu muss man einfach im jeweiligen Repository folgendes Kommando ausführen:
+[source,shell]
+----
+gitk --all&
+----
+Dies startet `gitk` mit einer Übersicht aller Branches im Hintergrund (man kann weiter Kommandos in der Shell ausführen).
+Natürlich kann man auch die Visualisierung in VS Code oder in der GitLab-UI benutzen.

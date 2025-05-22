@@ -1,0 +1,69 @@
+[color]
+    branch = auto
+    diff = auto
+    status = auto
+    ui = true
+
+[alias]
+    an = add -N
+    ap = add -p
+    b = branch
+    amend = commit --amend --verbose
+    c = commit -v
+    ca = commit -av
+    cam = commit -am
+    cav = commit -av
+    cm = commit -m
+    cv = commit -v
+    fixup = commit --fixup
+    co = checkout
+    cob = checkout -B
+    c-p = cherry-pick
+    ff = merge --ff
+    r = remote
+    l = log --oneline
+    st = status
+    push-with-lease = push --force-with-lease
+    pwl = push-with-lease
+    rb = rebase # rebase
+    rbi = rebase --interactive
+    rb-con = rebase --continue # rebase --continue
+    wc = whatchanged
+    p = diff --cached
+    dm = "! git branch --merged | rg -v 'master|develop|dev|main|staging' | if [ ${#1} -gt 0 ]; then git branch -d \"$1\"; fi"
+    delete-merged = "! git branch --merged | rg -v 'master|develop|dev|main|staging' | if [ ${#1} -gt 0 ]; then git branch -d \"$1\"; fi"
+
+[core]
+    autocrlf = input
+
+[push]
+    default = upstream
+    autoSetupRemote = true
+
+[rebase]
+    autosquash = true
+
+[branch]
+    # https://stackoverflow.com/a/22147540
+    autoSetupRebase = always
+    autosetupmerge = true
+
+[merge]
+    ff = false
+    conflictstyle = diff3
+
+[status]
+    showUntrackedFiles = all
+
+[pull]
+    rebase = true
+    ff = only
+
+[interactive]
+    singleKey = true
+
+[fetch]
+    prune = true
+
+[diff]
+    compactionHeuristic = true
