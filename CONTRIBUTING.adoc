@@ -10,6 +10,7 @@ Der Ablauf sieht wie folgt aus:
 .. Dem Issue notwendige Eigenschaften (Meta-Daten) geben.
 .. Gegebenenfalls dem Issue direkt eine zuständige Person zuweisen.
 . Erstellen eines Merge-Requests.
+.. Sich selbst als zuständige Person zuweisen.
 +
 Der Merge-Request soll direkt basierend auf dem Issue erstellt werden.
 Dies bringt einige Vorteile mit sich:
@@ -18,7 +19,6 @@ Dies bringt einige Vorteile mit sich:
 * Der Merge-Request übernimmt die Meta-Daten des Issues.
 * Es wird ein sinnvoll benannter Branch erstellt.
 
-.. Sich selbst als zuständige Person zuweisen.
 . Änderungen im Branch vornehmen.
 .. Änderungen im Branch committen.
 .. Änderungen im Branch pushen.
