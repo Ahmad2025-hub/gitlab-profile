@@ -43,5 +43,30 @@ Dies bringt einige Vorteile mit sich:
 .. Änderungen im Branch pushen.
 . Merge-Request als 'ready' markieren.
 . Merge-Request manuell mergen oder das automatische Mergen aktivieren.
+.. Dazu muss der Branch von dem zuständigen Entwickler (Ersteller des MR) mit `git rebase main` lokal auf den aktuellen Stand des `main` Branches geupdated werden.
+Selbstverständlich müssen vorher noch Änderungen, welche inzwischen nach `main` gemerged wurden, per `git pull` in den lokalen `main` Branch übertragen werden.
+Dazu muss erst `main` ausgecheckt werden:
+[source,shell]
+----
+git checkout main
+----
+Dann neue Änderungen herunterladen:
+[source,shell]
+----
+git pull
+----
+Und dann wieder in den aktuellen Feature-Branch zurückwechseln:
+[source,shell]
+----
+git checkout <42-feature-branch-hier-eintragen>
+----
+Zuletzt kann dann der eigentliche Rebase durchgeführt werden, dies geschieht entweder unter Verwendung der CLI:
+[source,shell]
+----
+git rebase main
+----
+oder mit Hilfe von VS Code. Dabei kann folgender Blog-Artikel zur Hilfe genommen werden:
+link:https://medium.com/@lahiruchandika/git-rebase-using-vs-code-e4eada8ad0d0[].
 
-Alle Schritte gelten analog auch für Tasks, also "kleinere" Issues.
+
+IMPORTANT: Alle Schritte gelten analog auch für Tasks, also "kleinere" Issues.
