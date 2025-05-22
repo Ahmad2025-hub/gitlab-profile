@@ -8,7 +8,7 @@
 === Beschreibung
 
 * Dauerhafte Verfügbarkeit mit Expertenwissen
- 
+
 === Ansichten
 
 ==== View 1
@@ -20,6 +20,10 @@ image::Mentor_Chatbot_1-View_1_Chatansicht.jpg[View 1]
 image::Mentor_Chatbot_1-View_2_Klientenkategorien.jpg[View 2]
 
 === Feedback
+
+- Idee, die von Anfang an im Kopf war
+- Chat pro Person sinnvoll, trotzdem auch neutrale Anfragen ermöglichen
+- automatisch im Chat erkennen, dass es um einen Klienten geht -> visuelles Feedback, mit Frage ob es tatsächlich um Klient geht
 
 == Version 2
 
@@ -35,6 +39,19 @@ entfällt
 
 === Feedback
 
+- Popup ist gut
+- Account ist wichtig
+    - Accounts sollen manuell freigeschaltet werden
+    - Erstellung muss mit Urkunde sein
+    - Automatisch erstellen, es muss aber innerhalb X Tage mit Urkund everifiziert werden
+- Vielleicht Vorschau zu Chat aber ohne Themen
+- ca 300 Nutzer wäre "spitze"
+- Idee: Kontingent für X-Anzahl
+- Für Chat
+    - Schreiben muss gleich sein (professionell)
+        - gleicher Kopf
+    - Chat soll Rückfragen stellen können, ob Dokument ausgespuckt werden soll
+        - kann aber auch direkt
 
 == Version 3
 
