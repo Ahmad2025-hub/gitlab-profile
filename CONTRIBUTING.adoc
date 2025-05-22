@@ -1,11 +1,9 @@
-== Workflow
-
-=== Commit Messages
+== Commit Messages
 Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
 Für die Formulierung halten wir uns an die Richtlinien von [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich groß, also zum Beispiel: `Feat: Add button for user login`.
 
-==== Commit-Typen
+=== Commit-Typen
 
 * `Feat`: Eine neue Funktion oder ein neues Feature wurde hinzugefügt.
 * `Fix`: Ein Fehler wurde behoben.
@@ -16,6 +14,8 @@ Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich gr
 * `Test`: Tests wurden hinzugefügt oder verbessert.
 * `Build`: Build-Prozess wurde verbessert.
 * `Ci`: Continuous Integration-Prozess wurde verbessert.
+
+== Workflow
 
 === Erstellen und Arbeiten mit einem Merge-Request
 
@@ -80,5 +80,30 @@ git rebase main
 oder mit Hilfe von VS Code. Dabei kann folgender Blog-Artikel zur Hilfe genommen werden:
 link:https://medium.com/@lahiruchandika/git-rebase-using-vs-code-e4eada8ad0d0[].
 
+Um die Änderungen des Rebase in den `remote` Branch zu überführen muss nun ein Force-Push durchgeführt werden.
+Da hierbei prinzipiell auch Änderungen überschrieben werden und somit verloren gehen können, sollte dies mit besonderer Vorsicht geschehen.
+Die Entwickler von `git` haben dieses Problem selber bemerkt und die CLI-Option `--force-with-lease` eingeführt.
+Diese sorgt dafür, dass nur `remote` Branches überschrieben werden, von welchen der Stand lokal bekannt ist (also vorher bei einem `git fetch` schon einmal heruntergeladen wurde).
+Das Kommando zum Pushen sieht dann wie folgt aus:
+[source,shell]
+----
+git push --force-with-lease
+----
+
+== Arbeiten mit Git
+Man kann für Git in seinem Home-Verzeichnis eine globale Konfigurationsdatei anlegen.
+Diese muss sich entweder unter `$HOME/.gitconfig` oder `$HOME/.config/git/config` befinden.
+In dieser Datei kann man viele nützliche Einstellungen vornehmen.
+Besonders hilfreich sind dabei die sogenannten Aliase, welche es einem ermöglichen, Abkürzungen für oft benutzte Kommandos zu definieren.
+So muss man mit der Option:
+[source,gitconfig]
+----
+[alias]
+c = commit
+----
+anstelle von `git commit` nur noch `git c` schreiben.
+
+Im Stammverzeichnis des Repositories ist eine `.gitconfig` Datei mit einigen hilfreichen Aliasen und Einstellungen hinterlegt.
+Diese kann bei Bedarf benutzt und auch für die eigenen Zwecke erweitert werden.
 
 IMPORTANT: Alle Schritte gelten analog auch für Tasks, also "kleinere" Issues.
