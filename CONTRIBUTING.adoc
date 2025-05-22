@@ -45,6 +45,8 @@ Dies bringt einige Vorteile mit sich:
 . Merge-Request manuell mergen oder das automatische Mergen aktivieren.
 .. Dazu muss der Branch von dem zuständigen Entwickler (Ersteller des MR) mit `git rebase main` lokal auf den aktuellen Stand des `main` Branches geupdated werden.
 
+IMPORTANT: Alle Schritte gelten analog auch für Tasks, also "kleinere" Issues.
+
 === Rebase
 
 Das Rebasen ist eine der Möglichkeiten, um einen Branch auf den aktuellen Stand des `main` Branches zu bringen.
@@ -117,5 +119,3 @@ gitk --all&
 ----
 Dies startet `gitk` mit einer Übersicht aller Branches im Hintergrund (man kann weiter Kommandos in der Shell ausführen).
 Natürlich kann man auch die Visualisierung in VS Code oder in der GitLab-UI benutzen.
-
-IMPORTANT: Alle Schritte gelten analog auch für Tasks, also "kleinere" Issues.
