@@ -1,7 +1,7 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
 
-= 5 - Dashboard
+= 4 - Dashboard
 
 == Version 1
 
