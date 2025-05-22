@@ -215,31 +215,31 @@ Erfasster Zeitaufwand: 24h
 
 == Judith Schmiedchen
 
-Erfasster Zeitaufwand: 18 h 35 m
+Erfasster Zeitaufwand: 18h 35m
 
 [cols="4*"]
 |===
 |Thema |Issues |Zeitaufwand |Prozentangabe
 
 |Meetings
-|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}16[#16], link:{issues-base}65[#65]
-|17 h
-|92 %
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
+|15h
+|81%
 
 |Prototyp
-|link:{issues-base}97[#97], link:{issues-base}102[#102]
-|
-| %
+|link:{issues-base}97[#97], link:{issues-base}102[#102], link:{issues-base}15[#15]
+|2h
+|11%
 
 |GitLab Übungen
 |link:{issues-base}67[#67], link:{issues-base}114[#114]
-|1 h 30 m
-|8 %
+|1h 30m
+|8%
 
 |GitLab Diskussion
 |link:{issues-base}150[#150]
-|5 m
-| %
+|5m
+|0.5%
 |===
 
 == Moritz Schulz
