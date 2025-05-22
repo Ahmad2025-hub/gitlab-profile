@@ -43,10 +43,10 @@ entfällt
 - Account ist wichtig
     - Accounts sollen manuell freigeschaltet werden
     - Erstellung muss mit Urkunde sein
-    - Automatisch erstellen, es muss aber innerhalb X Tage mit Urkund everifiziert werden
+    - Automatisch erstellen, es muss aber innerhalb X Tage mit Urkunde verifiziert werden
 - Vielleicht Vorschau zu Chat aber ohne Themen
 - ca 300 Nutzer wäre "spitze"
-- Idee: Kontingent für X-Anzahl
+- Idee: Kontingent von maximal x Anfragen
 - Für Chat
     - Schreiben muss gleich sein (professionell)
         - gleicher Kopf
