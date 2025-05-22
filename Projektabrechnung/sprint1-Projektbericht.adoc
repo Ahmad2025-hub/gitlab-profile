@@ -61,16 +61,13 @@
 
 == Kevin Viehweger
 
-[cols="1,1,1"]
-Erfasster Zeitaufwand: 25.5 h
+Erfasster Zeitaufwand: 20.75 h
 
 [cols="1,1,1,1"]
 |===
-|Thema |Issues |Prozentangabe
+|Thema |Issues |Zeit |Prozentangabe
 
-|
-|
-|
+
 |Problemraum erörtern
 |link:{issues-base}10[#10]
 |5 h
@@ -85,7 +82,6 @@ Erfasster Zeitaufwand: 25.5 h
 |link:{issues-base}106[#106], link:{issues-base}18[#18], link:{issues-base}150[#150]
 |50 m
 |3%
-
 
 |Meetings (Kennenlernen, Lösungsideen, Synthese,...)
 |link:{issues-base}6[#6], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
