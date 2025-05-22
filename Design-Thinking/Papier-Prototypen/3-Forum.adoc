@@ -2,7 +2,7 @@
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
 
 = 3 - Forum
-=== Idee Verworfen nach Runde 1
+== Idee Verworfen nach Runde 1
 
 == Version 1
 
