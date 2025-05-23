@@ -15,11 +15,11 @@
 
 ==== View 1
 
-image::Leitfaden_Tutorial_1-View_1_Anleitung_für_Einstieiger.png[View 1 – Anleitung für Einstieiger]
+image::Leitfaden_Tutorial_1-View_1_Anleitung_fuer_Einstieiger.png[View 1 – Anleitung für Einstieiger]
 
 ==== View 2
 
-image::Leitfaden_Tutorial_2-View_1_Unbekanntes_Begriff.png[View 2 – Begriffserklärung im Kontext]
+image::Leitfaden_Tutorial_2-View_1_Unbekanntes_Begriff.png[View 2 – Begriffserklaerung im Kontext]
 
 ==== View 3
 
@@ -42,15 +42,15 @@ image::Leitfaden_Tutorial_3-View_1_Allgemeine_Hilfestellung.png[View 3 – Allge
 
 ==== View 1
 
-image::Leitfaden_Tutorial_1-View_2_Anleitung_für_Einstieiger_und_Hilfsbutton.png[View 1 - Tutorial mit erweiterten Funktionen und minimalistischem Design]
+image::Leitfaden_Tutorial_1-View_2_Anleitung_fuer_Einstieiger_und_Hilfsbutton.png[View 1 - Tutorial mit erweiterten Funktionen und minimalistischem Design]
 
 ==== View 2
 
-image::Leitfaden_Tutorial_2-View_2_Automatisches_Ausfüllen_von_Anträgen.png[View 2 - Formular mit Kundendaten]
+image::Leitfaden_Tutorial_2-View_2_Automatisches_Ausfuellen_von_Antraegen.png[View 2 - Formular mit Kundendaten]
 
 ==== View 3
 
-image::Leitfaden_Tutorial_3-View_2_Automatisches_Ausfüllen_von_Anträgen.png[View 3 - Formular mit Kundendaten]
+image::Leitfaden_Tutorial_3-View_2_Automatisches_Ausfuellen_von_Antraegen.png[View 3 - Formular mit Kundendaten]
 
 === Feedback
 
