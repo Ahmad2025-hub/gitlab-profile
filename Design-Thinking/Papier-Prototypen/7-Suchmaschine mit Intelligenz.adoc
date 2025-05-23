@@ -31,7 +31,10 @@ image::Suchmaschine-Ergebnisseite-version-1.png[View 2]
 
 === Beschreibung
 
-* Das Feedback zum Prototypen wurde überarbeitet. 
+* Die Sideleiste wurde überarbeitet und eine Ordnerstruktur eingefügt.
+* Erklärungen sowie W-Fragen werden für jedes Ergebnis mittels einer Drop-Down Anzeige dargestellt.
+* Dieser Text hilft dem Nutzer, zu verstehen, dass die KI seine Anfrage interpretiert hat und nun in einer verständlichen Weise die Ergebnisse präsentiert.
+* Der Antragserstellungs Mechanismus wurde von link:../../../-/issues/99[#99] übernommen.
 * Ausserdem wird der Prototyp link:../../../-/issues/99[#99] mit in den Prototypen überführt.
 
 ==== View 1 - Ansicht mit LLM -Text oben
