@@ -226,13 +226,23 @@ Erfasster Zeitaufwand: 24h
 
 == Moritz Schulz
 
+Erfasster Zeitaufwand: 16h 25m
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings
+|link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16]
+|74%
+
+|Übungsaufgaben
+|link:{issues-base}66[#66], link:{issues-base}153[#153]
+|25%
+
+|Diskussionen
+|link:{issues-base}150[#150]
+|1%
 |===
 
 == Yannick Poitzsch
