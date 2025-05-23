@@ -7,10 +7,10 @@
 
 === Beschreibung
 
-*Anträge direkt aufrufbar
-*Automatisches Ausfüllen durch Bestandsdaten
-*Hinzuziehen von bereits ausgefüllten Anträgen
-*Vorlagenanpassung
+* Anträge direkt aufrufbar
+* Automatisches Ausfüllen durch Bestandsdaten
+* Hinzuziehen von bereits ausgefüllten Anträgen
+* Vorlagenanpassung
 
 === View 1
 image::8-digitales-handbuch-version-1.png
@@ -20,5 +20,5 @@ Es ist eine bereits gute Konstruktion, v.A. dass die Anträge auf Basis der gesp
 
 
 == Version 2
-Wurde mit "Intelligente Suchmaschine" (siehe Issue link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/98[!98]) vereint
+Wurde mit "Intelligente Suchmaschine" (siehe Issue link:../../../issues/98[#98]) vereint
 

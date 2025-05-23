@@ -50,6 +50,8 @@ link:Papier-Prototypen/7-Suchmaschine-mit-Intelligenz.adoc[Papier-Prototyp]
 
 === Digitale Version vom Handbuch
 
+link:Papier-Prototypen/8-Digitales-Handbuch.adoc[Papier-Prototyp]
+
 * Anträge direkt aufrufbar
 * Automatisches Ausfüllen durch Bestandsdaten
 * Hinzuziehen von bereits ausgefüllten Anträgen
