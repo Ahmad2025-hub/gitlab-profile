@@ -127,7 +127,7 @@ Erfasster Zeitaufwand: 20,75h
 
 == Ramón Hinke
 
-|Erfasster Zeitaufwand: 21,75h
+Erfasster Zeitaufwand: 21,75h
 
 [cols="1,1,1,1"]
 |===
