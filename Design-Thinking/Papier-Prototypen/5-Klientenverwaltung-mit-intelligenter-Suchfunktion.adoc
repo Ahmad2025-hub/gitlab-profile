@@ -17,15 +17,15 @@
 
 ==== View 1
 
-image::Klientenverwaltung-mit-suchfunktion_1-View_1_Uebersicht.JPG[View 1]
+image::Klientenverwaltung-mit-Suchfunktion_1-View_1_Uebersicht.jpg[View 1]
 
 ==== View 2
 
-image::Klientenverwaltung-mit-suchfunktion_1-View_2_Dateiverwaltung.JPG[View 2]
+image::Klientenverwaltung-mit-Suchfunktion_1-View_2_Dateiverwaltung.jpg[View 2]
 
 ==== View 3
 
-image::Klientenverwaltung-mit-suchfunktion_1-View_3_Aktenansicht.JPG[View 3]
+image::Klientenverwaltung-mit-Suchfunktion_1-View_3_Aktenansicht.jpg[View 3]
 
 === Feedback
 
