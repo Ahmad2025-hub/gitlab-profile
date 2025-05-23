@@ -23,15 +23,14 @@ Daher wird unser Lösungsansatz nur auf Symptome dieses Problems eingehen könne
 
 Durch die geringe Beschränkung der rechtlichen Betreuung für ehrenamtliche Betreuer sind selbst Grundkenntnisse nicht immer gegeben.
 Das fehlende Wissen resultiert wiederum in einer geringen Handlungssicherheit, auch schon bei simpleren Fällen.
-Beispielsweise Zuständigkeiten sind häufig unklar, insbesondere Ehrenamtlichen fällt es schwer ihren Zuständigkeitsbereich klar abzugrenzen.
+Insbesondere Zuständigkeiten sind häufig unklar, dadurch fällt es Ehrenamtlichen beispielsweise schwer diese klar abzugrenzen.
 
 Die Arbeit in der rechtlichen Betreuung wird lediglich durch das Amtsgericht in zeitlich großen Abständen kontrolliert, somit fallen Fehler häufig erst zu spät auf.
 Dies trägt nicht zu einer Verbesserung der Handlungssicherheit einzelner Betreuer bei.
 
 Die Veränderung der Qualifikationsanforderungen liegt nicht in unserem effektiven Wirkungsbereich.
 Jedoch zielen wir zur Lösung dieses Problems darauf ab, den Qualitätsstandard in der Betreuungsbranche zu erhöhen.
-Dies geschieht einerseits durch die Verbesserung der verfügbaren Werkzeuge.
-Andererseits zielen wir auf die Erhöhung des abrufbaren Wissens des Nutzer bei regelmäßiger Nutzung ab.
+Dies geschieht einerseits durch die Verbesserung der verfügbaren Werkzeuge, andererseits zielen wir auf die Erhöhung des abrufbaren Wissens des Nutzer bei regelmäßiger Nutzung ab.
 
 ===== Fachwissen
 
@@ -49,13 +48,12 @@ Mit einer Lösung, welche gleichzeitig Zugriff auf geprüftes Expertenwissen hat
 ==== (Fehlende) Prozessdigitalisierung
 
 In der Branche der rechtlichen Betreuung schreitet die Digitalisierung ausgesprochen langsam voran.
-Dies liegt zum einen an einem kleinen Angebot für Betreuungssoftware, aber auch an dem Mehrwert welche diese ihren Nutzern gegenüber analogen Methoden bieten können.
+Dies liegt zum einen an einem kleinen Angebot für Betreuungssoftware, aber auch an dem geringen Mehrwert welche diese ihren Nutzern gegenüber analogen Methoden bieten können.
 Nicht zuletzt trägt hier auch die negative Einstellung gegenüber Arbeitsprozessveränderungen von langjährigen Betreuern zur Problematik bei.
 Obwohl die Nutzung von spezieller Betreuungssoftware notwendig ist, um Abrechnungen oder Anträge an Gerichte zu senden, werden andere Funktionen wie die Verwaltung von Dokumenten in vielen Fällen noch analog durchgeführt.
 Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen.
 Außerdem werden viele repetitive Büroarbeiten (z. B. Antragsvorlagen mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
 
-Der gewählte Lösungsansatz muss einerseits einen sichtbaren Mehrwert zu analogen Methoden bieten.
-Andererseits sollte die Verwendung der Lösung so wenig Veränderungen wie möglich für bestehende Arbeitsprozesse erzeugen.
+Der gewählte Lösungsansatz muss gleichzeitig einen sichtbaren Mehrwert zu analogen Methoden bieten, als auch sollte die Verwendung der Lösung so wenig Veränderungen wie möglich für bestehende Arbeitsprozesse erzeugen.
 
 IMPORTANT: Das Ergebnis ist eine verminderte Betreuungsqualität oder Einschränkungen bei der Anzahl der Klienten.
