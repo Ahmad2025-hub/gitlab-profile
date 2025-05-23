@@ -15,15 +15,15 @@
 
 ==== View 1
 
-image::TutorialFunction_v1.png"[View 1]
+image::Leitfaden_Tutorial_1-view_1_Anleitung_für_Einsteiger.png"[View 1]
 
 ==== View 2
 
-image::SmartChatbot_HelpHandler_v1.png"[View 2]
+image::Leitfaden_Tutorial_2-view_1_Unbekanntes_Begriff.png"[View 2]
 
 ==== View 3
 
-image::SmartFormFiller_v1.png"[View 3]
+image::Leitfaden_Tutorial_3-view_1_Allgemeine_Hilfestellung.png"[View 3]
 
 === Feedback
 
@@ -42,15 +42,15 @@ image::SmartFormFiller_v1.png"[View 3]
 
 ==== View 1
 
-image::TutorialFunction_V2.png"[View 1 – Tutorial mit erweiterten Funktionen und minimalistischem Design]
+image::Leitfaden_Tutorial_1-view_2_Anleitung_für_Einstieger_und_Hilfsbutton.png"[View 1]
 
 ==== View 2
 
-image::SmartFormFiller_v2_2_.png"[View 2 – Formular mit Kundendaten]
+image::Leitfaden_Tutorial_2-view_2_Automatisches_Ausfüllen_von_Anträgen.png"[View 2]
 
 ==== View 3
 
-image::SmartFormFiller_v2.png"[View 3 – Formular mit Kundendaten]
+image::Leitfaden_Tutorial_3-view_2_Automatisches_Ausfüllen_von_Anträgen.png"[View 3]
 
 === Feedback
 
