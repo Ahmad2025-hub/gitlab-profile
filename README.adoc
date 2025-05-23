@@ -117,12 +117,14 @@ include::Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition]
 
 === Beschreibung
 
-Dieses Projekt zielt darauf ab, die Arbeit von rechtlichen Betreuern zu unterstützen und zu erleichtern.
-Denn wie in der Problemdefinition beschrieben, ist die Arbeit von rechtlichen Betreuern sehr komplex und zeitaufwendig.
-Insbesondere ehrenamtliche Betreuer haben oft Probleme aus Situationen Handlungsschritte abzuleiten oder ihre Zuständigkeit zu erkennen und abzugrenzen.
-In den meisten Fällen ist dieses auf fehlendes Wissen zurückzuführen, da dieses nur schwer zugänglich ist.
-Entsprechend soll mit dem Projekt Betreuungsintelligenz eine Plattform geschaffen werden auf der rechtliche Betreuer ihre Fragen mit natürlich Sprache stellen können, damit ein niedrigschwelliger Zugang geboten wird, um Unterstützung in ihrem Arbeitsalltag zu erhalten.
-Das Ziel ist es für möglichst viele Personen zugänglich zu sein und dennoch einen breiten Benutzerkreis zu unterstützen.
-Als Umsetzung ist die Entwickung eines LLM-Chatbots als Kernkomponente geplant, welche Anfragen der rechtlichen Betreuer in Textform entgegen nimmt, diese können auch mit weiteren Informationen in Form von Dokumenten erweitert werden und mit konkreten Handlungsempfehlungen oder hilfreichen Information antwortet.
-Für die Erreichung dieser Antwortqualität sollen positive Einflüsse auf die verschiedenen Schritte des LLMs genommen werden.
-Sichergestellt wird die Erfüllung dieser Vorgaben durch einen Testprozess, der die Qualität der Antworten überprüft.
+Ziel dieses Projekts ist es, die anspruchsvolle und oft zeitintensive Arbeit rechtlicher Betreuer wirksam zu unterstützen.
+Wie in der Problemdefinition dargelegt, stehen insbesondere ehrenamtliche Betreuer vor großen Herausforderungen: Sie haben häufig Schwierigkeiten, aus komplexen Situationen konkrete Handlungsschritte abzuleiten oder ihre eigenen Zuständigkeiten klar zu erkennen und abzugrenzen. 
+Eine Hauptursache hierfür ist in vielen Fällen der erschwerte Zugang zu relevantem Fachwissen. 
+Das Projekt Betreuungsintelligenz setzt genau hier an: Es soll eine digitale Plattform entstehen, die rechtlichen Betreuern ermöglicht, ihre Fragen in natürlicher Sprache zu stellen. 
+So soll ein niedrigschwelliger Zugang geschaffen werden, der ihnen im Alltag gezielt weiterhilft.
+Im Zentrum der Umsetzung steht die Entwicklung eines Chatbots auf Basis eines Large Language Models (LLM), der Anfragen in Textform entgegennimmt. 
+Die Nutzer sollen ihre Eingaben durch Dokumente ergänzen können, um Kontext und Detailtiefe zu verbessern.
+Die Antworten sollen konkrete Handlungsempfehlungen oder hilfreiche Informationen liefern.
+Um eine hohe Antwortqualität zu erreichen, soll gezielt auf verschiedene Optimierungsschritte im LLM-Prozess eingewirkt werden. 
+Die Einhaltung dieser Qualitätsstandards muss durch ein begleitendes Testverfahren sichergestellt werden, das die Antworten systematisch überprüft.
+Das langfristige Ziel ist es, eine möglichst breite Nutzergruppe zu erreichen und sowohl berufliche als auch ehrenamtliche Betreuer effektiv zu entlasten.
