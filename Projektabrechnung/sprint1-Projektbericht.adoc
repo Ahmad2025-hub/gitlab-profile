@@ -239,7 +239,7 @@ Erfasster Zeitaufwand: 18h 35m
 |GitLab Diskussion
 |link:{issues-base}150[#150]
 |5m
-|0.5%
+|0,5%
 |===
 
 == Moritz Schulz
