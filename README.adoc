@@ -116,3 +116,13 @@ include::Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition]
 ==== Nicht-Funktional
 
 === Beschreibung
+
+Dieses Projekt zielt darauf ab, die Arbeit von rechtlichen Betreuern zu unterstützen und zu erleichtern.
+Denn wie in der Problemdefinition beschrieben, ist die Arbeit von rechtlichen Betreuern sehr komplex und zeitaufwendig.
+Insbesondere ehrenamtliche Betreuer haben oft Probleme aus Situationen Handlungsschritte abzuleiten oder ihre Zuständigkeit zu erkennen und abzugrenzen.
+In den meisten Fällen ist dieses auf fehlendes Wissen zurückzuführen, da dieses nur schwer zugänglich ist.
+Entsprechend soll mit dem Projekt Betreuungsintelligenz eine Plattform geschaffen werden auf der rechtliche Betreuer ihre Fragen mit natürlich Sprache stellen können, damit ein niedrigschwelliger Zugang geboten wird, um Unterstützung in ihrem Arbeitsalltag zu erhalten.
+Das Ziel ist es für möglichst viele Personen zugänglich zu sein und dennoch einen breiten Benutzerkreis zu unterstützen.
+Als Umsetzung ist die Entwickung eines LLM-Chatbots als Kernkomponente geplant, welche Anfragen der rechtlichen Betreuer in Textform entgegen nimmt, diese können auch mit weiteren Informationen in Form von Dokumenten erweitert werden und mit konkreten Handlungsempfehlungen oder hilfreichen Information antwortet.
+Für die Erreichung dieser Antwortqualität sollen positive Einflüsse auf die verschiedenen Schritte des LLMs genommen werden.
+Sichergestellt wird die Erfüllung dieser Vorgaben durch einen Testprozess, der die Qualität der Antworten überprüft.
