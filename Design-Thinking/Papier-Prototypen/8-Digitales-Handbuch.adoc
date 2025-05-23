@@ -14,7 +14,7 @@
 
 === View 1
 
-image::Digitales_Handbuch_1-View_1_Verwaltung_Antrage.png[]
+image::Digitales_Handbuch_1-View_1_Verwaltung_Antraege.png[]
 
 === Resultat
 
@@ -23,6 +23,6 @@ Es ist eine bereits gute Konstruktion, v.A. dass die Anträge auf Basis der gesp
 
 == Version 2
 
-Wurde mit "Intelligente Suchmaschine" (siehe Issue link:../../../issues/98[#98]) vereint
+Wurde mit link:7-Suchmaschine-mit-Intelligenz.adoc["Intelligente Suchmaschine"] vereint
 
 :imagesdir: {imagesdir-old}
