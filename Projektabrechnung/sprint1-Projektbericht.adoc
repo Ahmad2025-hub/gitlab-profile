@@ -364,7 +364,7 @@ Erfasster Zeitaufwand: 14h 10m
 
 |Time-Management und Issues in "sprint1-Projektbericht.adoc" dokumentieren
 |link:{issues-base}157[#157]
-|10,59
+|10,59%
 |===
 
 == Ahmad Al Khatib
