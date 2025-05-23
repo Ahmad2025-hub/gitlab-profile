@@ -7,7 +7,7 @@
 
 === Beschreibung
 
-* “Wikipedia” für Betreuuer
+* Wikipedia für Betreuuer
 * Beinhaltet relevante Grundlagen für die Arbeit als Betreuer
 * Erweiterbar durch link:7-Suchmaschine-mit-Intelligenz.adoc["Suchmaschine mit Intelligenz"].
 
