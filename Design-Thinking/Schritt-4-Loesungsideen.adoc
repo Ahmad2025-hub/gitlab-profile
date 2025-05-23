@@ -4,6 +4,8 @@
 
 === Newsticker für aktuelle und relevante Fälle
 
+link:Papier-Prototypen/1-Newsticker.adoc[Papier-Prototyp]
+
 * Gerichtsurteile
 * Entscheidungen
 * Expertenwissen
