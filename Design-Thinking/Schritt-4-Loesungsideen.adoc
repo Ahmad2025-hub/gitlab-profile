@@ -44,7 +44,7 @@ link:Papier-Prototypen/3-Forum.adoc[Papier-Prototyp]
 
 === Suchmaschine mit Intelligenz
 
-link:7-Suchmaschine-mit-Intelligenz.adoc[Papier-Prototyp]
+link:Papier-Prototypen/7-Suchmaschine-mit-Intelligenz.adoc[Papier-Prototyp]
 
 * Nicht nur Stichwortsuche, sondern auch “Kontext” einbeziehen
 
