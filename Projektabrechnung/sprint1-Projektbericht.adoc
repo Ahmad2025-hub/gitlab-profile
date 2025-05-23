@@ -169,7 +169,7 @@ Erfasster Zeitaufwand: 21,75h
 
 == Wanda Silberhorn
 
-Erfasster Zeitaufwand: 25.5h
+Erfasster Zeitaufwand: 25,5h
 
 [cols="1,1,1,1"]
 |===
