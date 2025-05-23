@@ -1,0 +1,35 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 7 - Wissenslexikon
+
+== Version 1
+
+=== Beschreibung
+
+* Wikipedia für Betreuuer
+* Beinhaltet relevante Grundlagen für die Arbeit als Betreuer
+* Erweiterbar durch link:7-Suchmaschine-mit-Intelligenz.adoc["Suchmaschine mit Intelligenz"].
+
+* Verweis auf Anträge
+
+=== Ansichten
+
+==== View 1
+
+image::Wissenslexikon_1-View_1_Betreuer_Enzyklopaedie.png[View 1 – Startseite des Betreuer-Wissenslexikons]
+
+==== View 2
+
+image::Wissenslexikon_2-View_1_Suchfunktion.png[View 2 – Intelligente Suchfunktion für Fachbegriffe]
+
+==== View 3
+
+image::Wissenslexikon_3-View_1_Artikeluebersicht.png[View 3 – Übersicht und Navigation zu Fachartikeln]
+
+
+=== Feedback
+
+* Das Wissenslexikon wurde nicht besonders gut aufgenommen, da es bereits ähnliche Betreuungslexika auf dem Markt gibt. Zudem wurde es als zu niederschwellig empfunden, während die Informationsdichte gleichzeitig überfordernd wirken kann. Spezifische Informationen zu finden, ist aufwendig und anstrengend. Daher stellt dieser Prototyp keine optimale Lösung dar, wurde verworfen und wird nicht weiterentwickelt.
+
+:imagesdir: {imagesdir-old}
