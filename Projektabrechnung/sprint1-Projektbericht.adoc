@@ -107,7 +107,7 @@ Erfasster Zeitaufwand: 22h 57m
 |2%
 
 |Issues erstellen
-|link:{issues_base}93[#93], link:{issues_base}92[#92], link:{issues_base}94[#94], link:{issues_base}95[#95], link:{issues_base}96[#96], link:{issues_base}97[#97], link:{issues_base}98[#98], link:{issues_base}99[#99], link:{issues_base}100[#100], link:{issues_base}101[#101], link:{issues_base}102[#102], link:{issues_base}103[#103
+|link:{issues_base}93[#93], link:{issues_base}92[#92], link:{issues_base}94[#94], link:{issues_base}95[#95], link:{issues_base}96[#96], link:{issues_base}97[#97], link:{issues_base}98[#98], link:{issues_base}99[#99], link:{issues_base}100[#100], link:{issues_base}101[#101], link:{issues_base}102[#102], link:{issues_base}103[#103]
 |36m
 |3%
 |===
@@ -153,7 +153,7 @@ Erfasster Zeitaufwand: 20,92 h
 |link:{issues-base}98[#98], link:{issues-base}99[#99]
 |1,37%
 
-|Paper-Prototypes verstehen und Feedback dazu geben: 
+|Paper-Prototypes verstehen und Feedback dazu geben:
 |link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}100[#100]
 |2,39%
 
