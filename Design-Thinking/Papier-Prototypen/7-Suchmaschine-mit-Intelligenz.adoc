@@ -21,7 +21,7 @@ image::Suchmaschine-mit-Intelligenz_1-View_2_Ergebnisseite.png[View 2]
 
 === Feedback
 
-* Sorge -> konkrete Eingabe in die Suchleiste, aber Ergebnis ist nur zum Download verfügbar -> keine sonstigen Erklärungen aus Prozentzahl 
+* Sorge: konkrete Eingabe in die Suchleiste, aber Ergebnis ist nur zum Download verfügbar -> keine sonstigen Erklärungen aus Prozentzahl 
 * Frage, wie kriege ich erklärt was ich brauche, warum und in wie fern
 * Schnittstelle zu Anträgen (Digitales Handbuch)
 * Schnittstelle zu bestehenden Software
@@ -31,7 +31,7 @@ image::Suchmaschine-mit-Intelligenz_1-View_2_Ergebnisseite.png[View 2]
 
 === Beschreibung
 
-* Die Sideleiste wurde überarbeitet und eine Ordnerstruktur eingefügt.
+* Die Seitenleiste wurde überarbeitet und eine Ordnerstruktur eingefügt.
 * Erklärungen sowie W-Fragen werden für jedes Ergebnis mittels einer Drop-Down Anzeige dargestellt.
 * Dieser Text hilft dem Nutzer, zu verstehen, dass die KI seine Anfrage interpretiert hat und nun in einer verständlichen Weise die Ergebnisse präsentiert.
 * Der Antragserstellungs Mechanismus wurde von link:../../../-/issues/99[#99] übernommen.
