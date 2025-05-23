@@ -80,18 +80,41 @@ Erfasster Zeitaufwand: 48h 17m
 
 == Mose Schmiedel
 
-[cols="1,1,1"]
-|===
-|Thema |Issues |Prozentangabe
+Erfasster Zeitaufwand: 22h 57m
 
-|
-|
-|
+[cols="4*"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|Meetings (inkl. Vor- und Nachbereitung)
+|link:{issues_base}12[#12], link:{issues_base}14[#14], link:{issues_base}15[#15], link:{issues_base}16[#16], link:{issues_base}65[#65], link:{issues_base}86[#86]
+|17h 15m
+|74%
+
+|Organisatorisches
+|link:{issues_base}53[#53], link:{issues_base}81[#81], link:{issues_base}83[#83]
+|1h 4m
+|5%
+
+|Design-Thinking
+|link:{issues_base}88[#88], link:{issues_base}103[#103], link:{issues_base}91[#91], link:{issues_base}40[#40]
+|3h 35m
+|16%
+
+|Reviews
+|link:{issues_base}152[#152], link:{issues_base}153[#153], link:{issues_base}116[#116], link:{issues_base}114[#114], link:{issues_base}112[#112], link:{issues_base}108[#108], link:{issues_base}106[#106], link:{issues_base}147[#147], link:{issues_base}154[#154], link:{issues_base}115[#115], link:{issues_base}113[#113], link:{issues_base}97[#97], link:{issues_base}40[#40]
+|27m
+|2%
+
+|Issues erstellen
+|link:{issues_base}93[#93], link:{issues_base}92[#92], link:{issues_base}94[#94], link:{issues_base}95[#95], link:{issues_base}96[#96], link:{issues_base}97[#97], link:{issues_base}98[#98], link:{issues_base}99[#99], link:{issues_base}100[#100], link:{issues_base}101[#101], link:{issues_base}102[#102], link:{issues_base}103[#103
+|36m
+|3%
 |===
 
 == Parnian Hajian
 
-Erfasster Zeitaufwand: 22h 
+Erfasster Zeitaufwand: 22h
 
 [cols="1,1,1"]
 |===
@@ -204,13 +227,13 @@ Erfasster Zeitaufwand: 24,5h
 
 == Jakob Glück
 
-Erfasster Zeitaufwand: 24h 48m 
+Erfasster Zeitaufwand: 24h 48m
 
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|Meetings 
+|Meetings
 |link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
 |69,72%
 
@@ -222,7 +245,7 @@ Erfasster Zeitaufwand: 24h 48m
 |link:{issues-base}98[#98], link:{issues-base}99[#99]
 |7,30%
 
-|Paper-Prototypes verstehen und Feedback dazu geben: 
+|Paper-Prototypes verstehen und Feedback dazu geben:
 |link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}100[#100], link:{issues-base}102[#102], link:{issues-base}103[#103]
 |8,20%
 
@@ -311,7 +334,7 @@ Erfasster Zeitaufwand: 24h
 |link:{issues-base}25[#25]
 |4.1%
 
-|Paper-Prototypes verstehen: 
+|Paper-Prototypes verstehen:
 |link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}100[#100]
 |6.3%
 
