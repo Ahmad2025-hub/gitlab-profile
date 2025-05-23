@@ -2,45 +2,58 @@
 
 === Problemdefinition
 
-Durch das Feedback des Kunden (link:Schritt-2-Gespraech.adoc[Kundengespräch], link:Schritt-2-Feedbacks.adoc[Feedback von weiteren rechtlichen Betreuern]) konnten folgende zwei Probleme ermittelt werden.
+Die rechtliche Betreuung ist ein Rechtsinstrument zur Unterstützung von Erwachsenen, die aufgrund einer Krankheit oder Behinderung ihre rechtlichen Angelegenheiten nicht oder nicht mehr selbst wahrnehmen können.
+Man unterscheidet zwei Arten von Betreuern: Berufsbetreuer und ehrenamtliche Betreuer.
+Ehrenamtliche Betreuer benötigen keine spezifische Qualifikation.
+Lange waren auch für rechtliche Betreuer kaum Qualifikationen vorgeschrieben, seit 2023 ist für Neueinsteiger jedoch, außer bei fachlich passendem Studium, eine Ausbildung verpflichtend.
+Aufgrund dieses Umstands variiert die Arbeitsqualität in Folge des unterschiedlichen Wissens stark.
 
-==== Verfügbarkeit von Wissen
+Durch das Feedback von rechtlichen Betreuern (link:Schritt-2-Gespraech.adoc[Kundengespräch], link:Schritt-2-Feedbacks.adoc[Feedback von weiteren rechtlichen Betreuern]) konnten folgende zwei Probleme ermittelt werden.
 
-Eines der zwei Probleme ist auf eine schlechte bis gar nicht vorhandene Verfügbarkeit von Wissen im Bereich der rechtlichen Betreuung zurückzuführen.
-Dabei kann das Wissen grob in zwei Bereiche unterteilt werden:
+==== Zugänglichkeit zu Wissen
 
-* Basiswissen
-* spezifisches Fachwissen (Expertenwissen)
+Durch den engen Bezug der rechtlichen Betreuung zu aktuellen Gesetzen, deren Auslegung und der Rechtsprechung ist das Wissen in diesem Bereich ständig im Wandel.
+Hinzukommt eine inhärente Verteilung der Informationsquellen durch die Föderalstruktur Deutschlands auf Bundes- und Landesebene zusätzlich zu aufgeteilten Zuständigkeiten der Behörden.
+Das resultiert in einer schlechten bis gar nicht vorhandenen Zugänglichkeit zu Wissen, wobei das Wissen noch in zwei Kategorien unterteilt werden kann.
+
+Im Rahmen dieses Projekts können wir die Verteiltheit und Schnelllebigkeit von Wissen im Betreuungsrecht nicht beeinflussen.
+Daher wird unser Lösungsansatz nur auf Symptome dieses Problems eingehen können.
 
 ===== Basiswissen
 
-Bis 2023 waren für rechtliche Betreuer kaum Qualifikationen vorgeschrieben.
-Seitdem ist eine Ausbildung für Neueinsteiger verpflichtend, außer bei fachlich passendem Studium.
-Ehrenamtliche benötigen weiterhin keine spezifische Qualifikation, wodurch die Arbeitsqualität stark variiert.
-Selbst die inzwischen angebotene Ausbildung schafft es nicht viele, im Alltag auftretende, Fälle abzudecken.
-Dies resultiert in einer geringen Handlungssicherheit, auch schon bei simpleren Fällen.
-Außerdem sind Zuständigkeiten häufig unklar, insbesondere Ehrenamtlichen fällt es schwer ihren Zuständigkeitsbereich klar abzugrenzen.
+Durch die geringe Beschränkung der rechtlichen Betreuung für ehrenamtliche Betreuer sind selbst Grundkenntnisse nicht immer gegeben.
+Das fehlende Wissen resultiert wiederum in einer geringen Handlungssicherheit, auch schon bei simpleren Fällen.
+Insbesondere Zuständigkeiten sind häufig unklar, dadurch fällt es Ehrenamtlichen beispielsweise schwer diese klar abzugrenzen.
 
 Die Arbeit in der rechtlichen Betreuung wird lediglich durch das Amtsgericht in zeitlich großen Abständen kontrolliert, somit fallen Fehler häufig erst zu spät auf.
 Dies trägt nicht zu einer Verbesserung der Handlungssicherheit einzelner Betreuer bei.
 
+Die Veränderung der Qualifikationsanforderungen liegt nicht in unserem effektiven Wirkungsbereich.
+Jedoch zielen wir zur Lösung dieses Problems darauf ab, den Qualitätsstandard in der Betreuungsbranche zu erhöhen.
+Dies geschieht einerseits durch die Verbesserung der verfügbaren Werkzeuge, andererseits zielen wir auf die Erhöhung des abrufbaren Wissens des Nutzer bei regelmäßiger Nutzung ab.
+
 ===== Fachwissen
 
+Sogar die inzwischen angebotene Ausbildung schafft es nicht viele, im Alltag auftretende, Fälle abzudecken, weil die Breite an Situationen einfach zu groß ist.
 In konkreten Situationen mangelt es immer wieder an der Verfügbarkeit von relevantem Fachwissen.
 Mit Fachwissen sind Handlungsempfehlungen, welche sich aus Gerichtsurteilen, Gesetzestexten, andere Präzedenzfällen, etc. ableiten, gemeint.
-Hierbei erschweren verschiedene Faktoren die Verfügbarkeit:
+Hierbei ergeben sich verschiedene zugrundeliegende Probleme welche die Verfügbarkeit einschränken:
 
-* Wissen verändert sich stetig -> aktuelle Gerichtsurteile, neue Gesetze, etc.
-* Informationen sind an vielen Orten verteilt
 * Wissen ist nur in kostspieliger Fachliteratur oder durch Weiterbildungen verfügbar
 * Neuigkeiten verbreiten sich nur durch inoffizielle Kanäle wie z. B. Facebook -> Zuverlässigkeit der Informationen ist hier auch fragwürdig
 * Mangel an Experten, die als Mentoren anderen Betreuern zur Seite stehen können
 
+Mit einer Lösung, welche gleichzeitig Zugriff auf geprüftes Expertenwissen hat und dieses fallspezifisch Anwenden kann, soll dieses Problem gelöst werden.
+
 ==== (Fehlende) Prozessdigitalisierung
 
 In der Branche der rechtlichen Betreuung schreitet die Digitalisierung ausgesprochen langsam voran.
+Dies liegt zum einen an einem kleinen Angebot für Betreuungssoftware, aber auch an dem geringen Mehrwert welche diese ihren Nutzern gegenüber analogen Methoden bieten können.
+Nicht zuletzt trägt hier auch die negative Einstellung gegenüber Arbeitsprozessveränderungen von langjährigen Betreuern zur Problematik bei.
 Obwohl die Nutzung von spezieller Betreuungssoftware notwendig ist, um Abrechnungen oder Anträge an Gerichte zu senden, werden andere Funktionen wie die Verwaltung von Dokumenten in vielen Fällen noch analog durchgeführt.
 Die wenigen produktiv eingesetzten Softwaresysteme, beispielsweise link:https://www.datensysteme.de/atwork[BdB at work] und link:https://www.betreuungssoftware.de/[Butler], sind umständlich zu bedienen und mangeln an modernen Komfortfunktionen.
 Außerdem werden viele repetitive Büroarbeiten (z. B. Antragsvorlagen mit persönlichen Daten ausfüllen) immer noch händisch durch Abtippen erledigt, da die eingesetzte Software teilweise sogar Basisfunktionalität wie das Einfügen der Zwischenablage verhindert.
+
+Der gewählte Lösungsansatz muss gleichzeitig einen sichtbaren Mehrwert zu analogen Methoden bieten, als auch sollte die Verwendung der Lösung so wenig Veränderungen wie möglich für bestehende Arbeitsprozesse erzeugen.
 
 IMPORTANT: Das Ergebnis ist eine verminderte Betreuungsqualität oder Einschränkungen bei der Anzahl der Klienten.
