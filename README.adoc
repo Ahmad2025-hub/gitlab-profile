@@ -107,7 +107,7 @@ link:Projektabrechnung[]
 
 include::Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition]
 
-=== include::Design-Thinking/Papier-Prototypen[Prototypen]
+=== Prototypen
 
 include::Design-Thinking/Schritt-6-Testen.adoc[Finaler Prototyp]
 
