@@ -30,75 +30,75 @@ link:Projektabrechnung[]
 
 |Daniel Kretschmer
 |1514
-|
+|✅
 
 |Mose Schmiedel
 |764
-|
+|✅
 
 |Julia Liese
 |1098
-|
+|✅
 
 |Benjamin Klopf
 |1121
-|
+|✅
 
 |Matthes Böttcher
 |1375
-|
+|✅
 
 |Yannick Poitzsch
 |1751
-|
+|✅
 
 |Florian Wolf
 |1515
-|
+|✅
 
 |Parnian Hajian
 |1800
-|
+|✅
 
 |Ahmad Alkhatib
 |1195
-|
+|✅
 
 |Wanda Silberhorn
 |1129
-|
+|✅
 
 |Jakob Glück
 |1860
-|
+|✅
 
 |Judith Schmiedchen
 |1777
-|
+|✅
 
 |Kevin Viehweger
 |1771
-|
+|✅
 
 |Mohammed Ahmed Ali Omar
 |1185
-|
+|✅
 
 |Moritz Schulz
 |1796
-|
+|✅
 
 |Ramon Hinke
 |1825
-|
+|✅
 
 |Mate Varadi
 |1320
-|
+|✅
 
 |Jonas Schwabe
 |1828
-|
+|✅
 |===
 
 == link:Design-Thinking[]
