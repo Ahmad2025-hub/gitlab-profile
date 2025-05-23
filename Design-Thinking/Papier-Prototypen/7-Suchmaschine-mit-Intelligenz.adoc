@@ -50,4 +50,6 @@ image::Suchmaschine-mit-Intelligenz_2-View_2_Ergebnisseite_mit_Drop_Down_Infos.p
 * Punkt rechts fällt raus, weil linke Historie und Angaben sind kundenspezifisch
 * Filter entfallen durch Nachfrage an den Chatbot
 * Anmerkungen: Zahlenangaben zu Wahrscheinlichkeiten immer noch sehr interessiert. 
-* Gefällt W-Fragen zum aufklappen und Ordnerstruktur in der linken Sidebar 
+* Gefällt W-Fragen zum aufklappen und Ordnerstruktur in der linken Sidebar
+
+:imagesdir: {imagesdir-old}
