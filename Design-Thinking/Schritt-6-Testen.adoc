@@ -1,11 +1,35 @@
+:prototype-dir: Design-Thinking/Papier-Prototypen/
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
 //== Schritt 6 - Testen
 
-===
+=== Finaler Prototyp
 
-Prototypen mit Zielgruppe austesten
+Der finale Prototyp ist durch das Zusammenlegen von folgenden Lösungsideen entstanden:
 
-* Nutzer-Feedback hinterfragen
-* Wiederholungen mit angepassten Prototypen
-* Mind. 2 Teams
-	. Beobachtung des aktuellen Prototypen
-	. Prototyp-Verbesserung basierend auf vorherigem Feedback (flexibel reagieren)
+* link:{prototype-dir}4-Dashboard.adoc[Dashboard]
+* link:{prototype-dir}8-Digitales-Handbuch.adoc[Digitales Handbuch]
+* link:{prototype-dir}10-Mentor-Chatbot.adoc[Chatbot als Mentor]
+
+==== Anforderungen
+Die zugehörigen Anforderungen sind in der link:README.adoc[README.adoc] aufgelistet und nachzulesen.
+
+==== Ansichten
+Für den weiteren Verlauf des Projektes hat der Projektsponsor sich mit dem Team auf folgende Prototypenansichten geeinigt:
+
+===== LLM-Chat
+image::prototyp_1.jpg[]
+
+image::prototyp_2.jpg[]
+
+===== Stammdatenverwaltung
+image::prototyp_3.jpg[]
+
+===== Kontoverwaltung
+image::prototyp_4.jpg[]
+
+===== Antragserstellung
+image::prototyp_5.jpg[]
+
+:imagesdir: {imagesdir-old}
