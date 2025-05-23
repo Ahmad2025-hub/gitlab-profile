@@ -15,15 +15,15 @@
 
 ==== View 1
 
-image::Leitfaden_Tutorial_1-view_1_Anleitung_für_Einsteiger.png"[View 1]
+image::Leitfaden_Tutorial_1-view_1_Anleitung_für_Einsteiger.png"[View 1 – Anleitung für Einsteiger]
 
 ==== View 2
 
-image::Leitfaden_Tutorial_2-view_1_Unbekanntes_Begriff.png"[View 2]
+image::Leitfaden_Tutorial_2-view_1_Unbekanntes_Begriff.png"[View 2 – Begriffserklärung im Kontext]
 
 ==== View 3
 
-image::Leitfaden_Tutorial_3-view_1_Allgemeine_Hilfestellung.png"[View 3]
+image::Leitfaden_Tutorial_3-view_1_Allgemeine_Hilfestellung.png"[View 3 – Allgemeine Hilfestellungen und FAQs]
 
 === Feedback
 
@@ -42,15 +42,15 @@ image::Leitfaden_Tutorial_3-view_1_Allgemeine_Hilfestellung.png"[View 3]
 
 ==== View 1
 
-image::Leitfaden_Tutorial_1-view_2_Anleitung_für_Einstieger_und_Hilfsbutton.png"[View 1]
+image::Leitfaden_Tutorial_1-view_2_Anleitung_für_Einstieger_und_Hilfsbutton.png"[View 1 - Tutorial mit erweiterten Funktionen und minimalistischem Design]
 
 ==== View 2
 
-image::Leitfaden_Tutorial_2-view_2_Automatisches_Ausfüllen_von_Anträgen.png"[View 2]
+image::Leitfaden_Tutorial_2-view_2_Automatisches_Ausfüllen_von_Anträgen.png"[View 2 - Formular mit Kundendaten]
 
 ==== View 3
 
-image::Leitfaden_Tutorial_3-view_2_Automatisches_Ausfüllen_von_Anträgen.png"[View 3]
+image::Leitfaden_Tutorial_3-view_2_Automatisches_Ausfüllen_von_Anträgen.png"[View 3 - Formular mit Kundendaten]
 
 === Feedback
 
