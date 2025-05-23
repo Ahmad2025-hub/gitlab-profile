@@ -113,18 +113,38 @@ include::Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition]
 
 ==== Funktional
 
+. Als rechtlicher Betreuer muss ich fachliche Fragen an den LLM-Chatbot stellen können, damit ich Informationen oder Handlungsempfehlungen erhalte.
+. Als Betreuer muss ich Dokumente und strukturierte Klientendaten in den Kontext einbinden können, damit der LLM-Chatbot diese konkreten Informationen verarbeiten und für seine Antworten benutzen kann.
+. Als Betreuer sollte ich Themen anlegen können, welche eine Sammlung von Chats und Informationen zu einem Klienten oder Thema sind, damit für weitere Anfragen diese als Kontext genutzt werden können, um die Antworten auf ein Thema zu fokussieren.
+. Als Plattform sollte ich Zugangsbeschränkung durch ein Kontosystem bieten, damit nur verifizierte Betreuer den vollständigen Funktionsumfang nutzen können.
+. Als angemeldeter Benutzer sollte ich nur meine zuletzt gestellten Anfragen sehen können, um mit diesen weiter zu arbeiten.
+. Als Plattformbetreiber werde ich nicht bestehende Betreuungssoftware nachbauen, um mit diesen nicht zu konkurrieren.
+. Als Betreuer möchte ich bei Antragsprozessen durch die Software unterstützt und bei einfachen Aufgaben vollständig entlastet werden, damit die Bearbeitung effizient, korrekt und teilweise automatisiert erfolgen kann.
+. Als Betreuer möchte ich aus den verschiedenen Arbeitsprozessen Aufgaben automatisch erstellen lassen, um notwendige Nacharbeiten, Zwischenstände oder Fristen systematisch zu verfolgen.
+
 ==== Nicht-Funktional
+
+. Als LLM-Chatbot müssen meine Antworten hilfreicher als vergleichbare, öffentlich zugängliche Chatbots sein, damit sie meinen Nutzern einen Mehrwert bieten.
+. Als Plattform muss ich alle Funktionen, Texte und Hinweise vollständig auf Deutsch anbieten, damit mich deutschsprachige Betreuer ohne Sprachbarriere verstehen.
+. Als Software muss ich wartbar sein, damit Entwickler neue Funktionen schnell implementieren oder Fehler beheben können, ohne andere Teile unbeabsichtigt zu beeinflussen.
+. Als rechtlicher Betreuer muss ich konkrete Handlungsempfehlungen erhalten, wenn ich explizit danach frage, um meinen Arbeitsprozess zu beschleunigen.
+. Als LLM-Chatbot müssen meine Antworten immer einen Hinweis auf die fehlende Rechtsverbindlichkeit geben, damit keine Haftungsansprüche gegenüber dem Betreiber der Plattform entstehen.
+. Als Plattform müssen meine generierten LLM-API-Anfragen von marktüblichen Moderations-APIs als ungefährlich eingestuft werden, damit diese nicht zu einer Nutzungsverweigerung der LLM-APIs führen.
+. Als LLM-Chatbot sollte ich für die Beantwortung von Anfragen nicht deutlich länger als vergleichbare, öffentlich zugängliche Chatbots brauchen, damit meine potentiellen Nutzer mich verwenden.
+. Als beeinträchtigter Betreuer sollte ich herkömmliche Barrierefreiheitswerkzeuge zur Nutzung der Software einsetzen können, damit die Software mir einen Nutzen bringt.
 
 === Beschreibung
 
 Ziel dieses Projekts ist es, die anspruchsvolle und oft zeitintensive Arbeit rechtlicher Betreuer wirksam zu unterstützen.
-Wie in der Problemdefinition dargelegt, stehen insbesondere ehrenamtliche Betreuer vor großen Herausforderungen: Sie haben häufig Schwierigkeiten, aus komplexen Situationen konkrete Handlungsschritte abzuleiten oder ihre eigenen Zuständigkeiten klar zu erkennen und abzugrenzen. 
-Eine Hauptursache hierfür ist in vielen Fällen der erschwerte Zugang zu relevantem Fachwissen. 
-Das Projekt Betreuungsintelligenz setzt genau hier an: Es soll eine digitale Plattform entstehen, die rechtlichen Betreuern ermöglicht, ihre Fragen in natürlicher Sprache zu stellen. 
+Wie in der Problemdefinition dargelegt, stehen insbesondere ehrenamtliche Betreuer vor großen Herausforderungen: Sie haben häufig Schwierigkeiten, aus komplexen Situationen konkrete Handlungsschritte abzuleiten oder ihre eigenen Zuständigkeiten klar zu erkennen und abzugrenzen.
+Eine Hauptursache hierfür ist in vielen Fällen der erschwerte Zugang zu relevantem Fachwissen.
+Das Projekt Betreuungsintelligenz setzt genau hier an: Es soll eine digitale Plattform entstehen, die rechtlichen Betreuern ermöglicht, ihre Fragen in natürlicher Sprache zu stellen.
 So soll ein niedrigschwelliger Zugang geschaffen werden, der ihnen im Alltag gezielt weiterhilft.
-Im Zentrum der Umsetzung steht die Entwicklung eines Chatbots auf Basis eines Large Language Models (LLM), der Anfragen in Textform entgegennimmt. 
+Im Zentrum der Umsetzung steht die Entwicklung eines Chatbots auf Basis eines Large Language Models (LLM), der Anfragen in Textform entgegennimmt.
 Die Nutzer sollen ihre Eingaben durch Dokumente ergänzen können, um Kontext und Detailtiefe zu verbessern.
 Die Antworten sollen konkrete Handlungsempfehlungen oder hilfreiche Informationen liefern.
-Um eine hohe Antwortqualität zu erreichen, soll gezielt auf verschiedene Optimierungsschritte im LLM-Prozess eingewirkt werden. 
+Um eine hohe Antwortqualität zu erreichen, soll gezielt auf verschiedene Optimierungsschritte im LLM-Prozess eingewirkt werden.
 Die Einhaltung dieser Qualitätsstandards muss durch ein begleitendes Testverfahren sichergestellt werden, das die Antworten systematisch überprüft.
 Das langfristige Ziel ist es, eine möglichst breite Nutzergruppe zu erreichen und sowohl berufliche als auch ehrenamtliche Betreuer effektiv zu entlasten.
+
+=== Statusbericht
