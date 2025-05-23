@@ -265,13 +265,26 @@ Erfasster Zeitaufwand: 16h 25m
 
 == Yannick Poitzsch
 
-[cols="1,1,1"]
-|===
-|Thema |Issues |Prozentangabe
+Erfasster Zeitaufwand: 25h 0m
 
-|
-|
-|
+[cols="4*"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|Meetings
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}16[#16],link:{issues-base}65[#65]
+|20h 30m
+|82%
+
+|Hausaufgaben (Git-ID, Projektbericht, Tech-Stack)
+|link:{issues-base}23[#23], link:{issues-base}150[#150], link:{issues-base}152[#152]
+|3h 0m
+|12%
+
+|Papier-Prototypen (Forum, Dashboard, Klienten)
+|link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96]
+|1h 30m
+|6%
 |===
 
 == Máté Károly Váradi
