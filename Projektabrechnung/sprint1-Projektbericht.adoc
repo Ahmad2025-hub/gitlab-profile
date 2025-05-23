@@ -51,13 +51,31 @@ Erfasster Zeitaufwand: 68h 41m
 
 == Florian Wolf
 
-[cols="1,1,1"]
+Erfasster Zeitaufwand: 48h 17m
+
+[cols="3*"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Projektabrechnung
+|link:{issues-base}132[#132]
+|4,2%
+
+|Organisatorisches
+|link:{issues-base}1[#1], link:{issues-base}52[#52], link:{issues-base}53[#53], link:{issues-base}57[#57], link:{issues-base}59[#59], link:{issues-base}81[#81], link:{issues-base}105[#105], link:{issues-base}[#150]
+|3,1%
+
+|Meetings
+|link:{issues-base}6[#6], link:{issues-base}8[#8], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65], link:{issues-base}76[#76], link:{issues-base}86[#86], link:{issues-base}[#16]
+|88,2%
+
+|MR-Reviews
+|link:{issues-base}18[#18], link:{issues-base}19[#19], link:{issues-base}20[#20], link:{issues-base}21[#21], link:{issues-base}22[#22], link:{issues-base}23[#23], link:{issues-base}24[#24], link:{issues-base}25[#25], link:{issues-base}26[#26], link:{issues-base}40[#40], link:{issues-base}56[#56], link:{issues-base}60[#60], link:{issues-base}62[#62], link:{issues-base}66[#66], link:{issues-base}67[#67], link:{issues-base}68[#68], link:{issues-base}82[#82], link:{issues-base}84[#84], link:{issues-base}91[#91], link:{issues-base}109[#109]
+|2,9%
+
+|Papier-Prototypen
+|link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}98[#98], link:{issues-base}99[#99], link:{issues-base}103[#103], 
+|1,5%
 |===
 
 == Mose Schmiedel
