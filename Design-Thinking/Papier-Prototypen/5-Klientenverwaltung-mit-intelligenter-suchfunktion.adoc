@@ -5,32 +5,33 @@
 
 == Version 1
 
-Verworfen nach Runde 1
-
 === Beschreibung
 
 * Übersicht für jede_n Klient_in mit wichtigsten Infos, letzten Handlungen, Tasks die diese Person betreffen
-* Files, die diese Klientin betreffen, können einzeln abgerufen und angezeigt werden
-* in den Files können die wichtigsten Infos markiert werden, die dann in der Patientenübersicht verschlagwortet werden
-* Clickt man auf die Akte erhält man eine Anzeige der Akte der Klientin, ebenfalls mit Markierfunktion für Schlagworte
+* Dateien, die diese Klientin betreffen, können einzeln abgerufen und angezeigt werden
+* In den Files können die wichtigsten Infos markiert werden, die dann in der Patientenübersicht verschlagwortet werden
+* Klickt man auf die Akte erhält man eine Anzeige der Akte der Klientin, ebenfalls mit Markierfunktion für Schlagworte
 * Suchfunktion für Dokumente
 
 === Ansichten
 
 ==== View 1
 
-image::Prototyp1C.JPG"[View 1]
+image::Klientenverwaltung-mit-suchfunktion_1-View_1_Uebersicht.JPG[View 1]
 
 ==== View 2
 
-image::Prototyp1B.JPG"[View 2]
+image::Klientenverwaltung-mit-suchfunktion_1-View_2_Dateiverwaltung.JPG[View 2]
 
 ==== View 3
 
-image::Prototyp1A.JPG"[View 3]
-
+image::Klientenverwaltung-mit-suchfunktion_1-View_3_Aktenansicht.JPG[View 3]
 
 === Feedback
 
 Spiegelt Funktionalität der Betreuungssoftware der Client Datenverwaltung. Fokus sollte nicht auf Client Daten sein, sollten zwar auf Abruf zur Verfügung stehen, aber es geht nicht um die Verwaltung und Darstellung.
-Eher Anbindung an die schon vorhandene Software. Wäre zwar eigentlich ein absoluter Traum die Daten noch mal schön aufbereitet zu haben, aber für diese Runde sollte der Fokus woanders liegen. 
+Eher Anbindung an die schon vorhandene Software. Wäre zwar eigentlich ein absoluter Traum die Daten noch mal schön aufbereitet zu haben, aber für diese Runde sollte der Fokus woanders liegen.
+
+Verworfen nach Runde 1
+
+:imagesdir: {imagesdir-old}
