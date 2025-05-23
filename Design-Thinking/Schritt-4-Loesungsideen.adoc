@@ -25,6 +25,8 @@ link:Papier-Prototypen/3-Forum.adoc[Papier-Prototyp]
 
 === Dashboard / Digitales Deckblatt für Klienten
 
+link:Papier-Prototypen/4-Dashboard.adoc[Papier-Prototyp]
+
 * Übersicht über Daten von Personen
 * Anstehende Termine, Personaldaten, etc.
 * Erinnerungen, To-Dos

@@ -1,0 +1,115 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 4 - Dashboard
+
+== Version 1
+
+=== Beschreibung
+
+* (Konfigurierbares) Dashboard mit Kacheln für verschiedene Funktionen
+* Ansicht Tasks die anstehen, aufgeteilt in A, B und C Relevanz
+** Klick auf einen Task: entsprechender Klient und zugehörige Tasks werden markiert
+** Klick auf einen Klient: Entsprechende Tasks werden markiert
+** Filtermöglichkeit der Liste nach Klienten
+* Klient Übersicht
+* Mail?
+* Forum
+* Wiki mit Suchfunktion
+* "Clippy"-Notes mit KI Kommunikation
+* Newsticker
+
+=== Ansichten
+
+==== View 1
+
+image::Dashboard_1-View_1_Uebersicht.png[View 1]
+
+==== View 2
+
+image::Dashboard_1-View_2_Taskansicht.png[View 2]
+
+=== Feedback
+
+* Tasks: 
+** Mag er, dass Tasks markiert werden
+** Mag die Übersicht der Tasks, dass auch visuell so übersichtlich ist
+** Mag er, dass andere Tasks auch markiert werden
+** Dass man sich auch Listen mit Fristen erstellen kann und sich diese ausdrucken kann
+** Sollte aber grundsätzlich nicht im Fokus stehen
+* Klienten-Baustein:
+** ev. zu viel, Klientenverwaltung im klassischen Sinne nicht nötig
+** Soll keine Klientensoftware ersetzen
+* Mail:
+** eher nicht?
+Forum:
+** prinzipiell interessant, aber unklar ob Facebook Gruppe dadurch abgelöst werden kann
+* Newsticker:
+** macht keinen Sinn
+
+Look and Feel zu überwältigend, zu viele Dinge passieren.  
+Er will auf dem Dashboard eher eine Mischung aus Forum, Wiki und KI.  
+Es soll eher um Wissen gehen, weniger um die Klienten.  
+
+Brauchen die schon bestehende Software für die Abrechnung.  
+
+Tasks und Klientenverwaltung aber schön als optionaler Baustein, im Idealfall Anbindung der Klientendaten aus der alten Software.
+
+== Version 2
+
+=== Beschreibung
+
+In dieser Iteration wurde zwei Entwürfen vorbereitet
+
+==== Variante 1 (View 3)
+
+* Dashboard startet in der ersten Variante mit KI Chat-Eingabefeld, oder Anlegen von neuen Klienten
+* Seitenleiste
+** Chatbot
+** Wiki (mit Suchfunktion)
+** Tasks
+** Klienten
+*** Hier wird ein Feld erschaffen für jeden angelegten Klienten
+*** Für jeden angelegten Klienten bekommt man angezeigt: Letzte Chats, hochgeladene Dokumente, von KI angelegte/ausgefüllte Dokumente
+** Allgemein
+*** Archiv von verschiedenen Chats losgelöst von Klienten
+*** Möglichkeit diese Chats an Klienten anzuheften
+
+==== Variante 2 (View 4)
+
+** Dashboard in der zweiten Variante hat Tasks, Fristen und den Chatbot
+** Letzte Gespräche werden in Kacheln unten aufgeführt
+** Fristen aus hochgeladenen Dokumenten werden automatisch in Tasks aufgenommen
+
+=== Ansichten
+
+==== View 3
+
+image::Dashboard_1-View_3_Start-Chatbot-1.jpg[View 3]
+
+==== View 4
+
+image::Dashboard_1-View_4_Start-Chatbot-2.jpg[View 4]
+
+==== View 5
+
+image::Dashboard_1-View_5_Wiki.jpg[View 5]
+
+==== View 6
+
+image::Dashboard_1-View_6_Tasks.jpg[View 6]
+
+==== View 7
+
+image::Dashboard_1-View_7_Klientenansicht.jpg[View 7]
+
+=== Feedback
+
+* Simples Dashboard aus Variante 1 findet er gut
+* Aufgabenmanager mag er
+** Tasks aus Chats rausnehmen top 
+** Fristen einblenden beim Öffnen des Klienten -> wie Kalendererinnerungen als Popups
+* Wiki fliegt raus (wird zu groß)
+* Alle Chats sollen als riesiges Netzwerk fungieren -> Zugriff auf alle Chats von Überall im System
+* Gute Übersichtlichkeit mit der Auflistung der bisherigen Chats pro Klient
+* Layout in Variante 2 sagt ihm nicht zu, er will eigentlich ein typisches Chatbot Layout
