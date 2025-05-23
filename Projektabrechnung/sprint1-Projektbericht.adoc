@@ -169,15 +169,15 @@ Erfasster Zeitaufwand: 21,75h
 
 == Wanda Silberhorn
 
-Erfasster Zeitaufwand: 25.5 h
+Erfasster Zeitaufwand: 25.5h
 
 [cols="1,1,1,1"]
 |===
-|Thema |Issues |Zeit |Prozentangabe
+|Thema |Issues |Zeitaufwand |Prozentangabe
 
 |Problemraum erörtern
 |link:{issues-base}10[#10]
-|5 h
+|5h
 |20%
 
 |Lösungsideen ausarbeiten zu Forum, Dashboard und Klientenverwaltung, Meeting Prototyping
@@ -187,7 +187,7 @@ Erfasster Zeitaufwand: 25.5 h
 
 |Orga und Todos (Projektabrechnung, Projektstruktur, Techstack)
 |link:{issues-base}106[#106], link:{issues-base}18[#18], link:{issues-base}150[#150]
-|50 m
+|50m
 |3%
 
 
