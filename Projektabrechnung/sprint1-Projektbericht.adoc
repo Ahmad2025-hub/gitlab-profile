@@ -127,13 +127,27 @@
 
 == Jonas Schwabe
 
+Erfasster Zeitaufwand: 24h
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}65[#65], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}98[#98], link:{issues-base}99[#99], link:{issues-base}12[#12], link:{issues-base}16[#16]
+|83.3%
+
+|Eintragen in Projektstruktur
+|link:{issues-base}25[#25]
+|4.1%
+
+|Paper-Prototypes verstehen: 
+|link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}100[#100]
+|6.3%
+
+|Projektabrechnung
+|link:{issues-base}113[#113]
+|6.3%
 |===
 
 == Mohammed Ahmed Ali Omar
