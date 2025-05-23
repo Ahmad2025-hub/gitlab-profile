@@ -1,0 +1,55 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 7 - Klientenverwaltung mit Intelligenter Suchfunktion
+
+== Version 1
+
+=== Beschreibung
+
+* Nicht nur Stichwortsuche, sondern auch “Kontext” einbeziehen
+
+=== Ansichten
+
+==== View 1 - Suchseite
+
+image::Suchmaschine-mit-Intelligenz_1-View_1_Suchseite.png[View 1]
+
+==== View 2 - Ergebnisseite 
+
+image::Suchmaschine-mit-Intelligenz_1-View_2_Ergebnisseite.png[View 2]
+
+=== Feedback
+
+* Sorge: konkrete Eingabe in die Suchleiste, aber Ergebnis ist nur zum Download verfügbar -> keine sonstigen Erklärungen aus Prozentzahl 
+* Frage, wie kriege ich erklärt was ich brauche, warum und in wie fern
+* Schnittstelle zu Anträgen (Digitales Handbuch)
+* Schnittstelle zu bestehenden Software
+* Testausgabe mit Erklärung warum Ergebnis relevant ist
+
+== Version 2
+
+=== Beschreibung
+
+* Die Seitenleiste wurde überarbeitet und eine Ordnerstruktur eingefügt.
+* Erklärungen sowie W-Fragen werden für jedes Ergebnis mittels einer Drop-Down Anzeige dargestellt.
+* Dieser Text hilft dem Nutzer, zu verstehen, dass die KI seine Anfrage interpretiert hat und nun in einer verständlichen Weise die Ergebnisse präsentiert.
+* Der Antragserstellungs Mechanismus wurde von link:../../../-/issues/99[#99] übernommen.
+* Ausserdem wird der Prototyp link:../../../-/issues/99[#99] mit in den Prototypen überführt.
+
+==== View 1 - Ansicht mit LLM-Vortext oben
+
+image::Suchmaschine-mit-Intelligenz_2-View_2_Ergebnisseite_mit_LLM_Vortext.png[View 1]
+
+==== View 2 -  
+
+image::Suchmaschine-mit-Intelligenz_2-View_2_Ergebnisseite_mit_Drop_Down_Infos.png[View 2]
+
+=== Feedback
+
+* Punkt rechts fällt raus, weil linke Historie und Angaben sind kundenspezifisch
+* Filter entfallen durch Nachfrage an den Chatbot
+* Anmerkungen: Zahlenangaben zu Wahrscheinlichkeiten immer noch sehr interessiert. 
+* Gefällt W-Fragen zum aufklappen und Ordnerstruktur in der linken Sidebar
+
+:imagesdir: {imagesdir-old}
