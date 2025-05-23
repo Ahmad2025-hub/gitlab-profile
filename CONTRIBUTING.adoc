@@ -17,6 +17,13 @@ Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich gr
 
 == Workflow
 
+=== Priorisierung von Anforderungen
+
+* `Muss`: ohne diese Funktion ist das Projekt unbrauchbar
+* `Sollte`: wichtig, aber nicht kritisch
+* `Möchte`: „Nice to have“
+* `Wird nicht`: kommt bewusst nicht (jetzt)
+
 === Erstellen und Arbeiten mit einem Merge-Request
 
 Zum Überprüfen und Sicherstellen von Konventionen und Standards ist kein direktes Arbeiten am 'main'-Branch möglich.
