@@ -9,22 +9,23 @@
 
 * “Wikipedia” für Betreuuer
 * Beinhaltet relevante Grundlagen für die Arbeit als Betreuer
-* Erweiterbar durch “Suchmaschine mit Intelligenz”
+* Erweiterbar durch link:7-Suchmaschine-mit-Intelligenz.adoc["Suchmaschine mit Intelligenz"].
+
 * Verweis auf Anträge
 
 === Ansichten
 
 ==== View 1
 
-image::Advisor_Encyclopedia.png"[View 1]
+image::Wissenslexikon_1-view_1_Betreuer_Enzyklopädia.png"[View 1 – Startseite des Betreuer-Wissenslexikons]
 
 ==== View 2
 
-image::Search_Funktion_View.png"[View 2]
+image::Wissenslexikon_2-view_1_Suchfunktion.png"[[View 2 – Intelligente Suchfunktion für Fachbegriffe]
 
 ==== View 3
 
-image::Article_View.png"[View 3]
+image::Wissenslexikon_3-view_1_Artikelübersicht.png"[View 3 – Übersicht und Navigation zu Fachartikeln]
 
 
 === Feedback
