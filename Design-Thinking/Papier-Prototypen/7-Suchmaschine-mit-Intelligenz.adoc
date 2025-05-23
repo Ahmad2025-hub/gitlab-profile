@@ -11,13 +11,13 @@
 
 === Ansichten
 
-==== View 1
+==== View 1 - Suchseite
 
-image::Suchmaschine-Suchseite-version-1.png[View 1]
+image::Suchmaschine-mit-Intelligenz_1-View_1_Suchseite.png[View 1]
 
-==== View 2
+==== View 2 - Ergebnisseite 
 
-image::Suchmaschine-Ergebnisseite-version-1.png[View 2]
+image::Suchmaschine-mit-Intelligenz_1-View_2_Ergebnisseite.png[View 2]
 
 === Feedback
 
@@ -37,13 +37,13 @@ image::Suchmaschine-Ergebnisseite-version-1.png[View 2]
 * Der Antragserstellungs Mechanismus wurde von link:../../../-/issues/99[#99] übernommen.
 * Ausserdem wird der Prototyp link:../../../-/issues/99[#99] mit in den Prototypen überführt.
 
-==== View 1 - Ansicht mit LLM -Text oben
+==== View 1 - Ansicht mit LLM-Vortext oben
 
-image::Suchmaschine-Ergebnisseite-version-2_a.png[View 1]
+image::Suchmaschine-mit-Intelligenz_2-View_2_Ergebnisseite_mit_LLM_Vortext.png[View 1]
 
 ==== View 2 -  
 
-image::Suchmaschine-Ergebnisseite-version-2_b.png[View 2]
+image::Suchmaschine-mit-Intelligenz_2-View_2_Ergebnisseite_mit_Drop_Down_Infos.png[View 2]
 
 === Feedback
 
