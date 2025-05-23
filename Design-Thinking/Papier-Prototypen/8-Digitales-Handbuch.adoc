@@ -13,13 +13,16 @@
 * Vorlagenanpassung
 
 === View 1
+
 image::Digitales-Handbuch_1-View_1_Verwaltung_Antrage.png
 
 === Resultat
+
 Es ist eine bereits gute Konstruktion, v.A. dass die Anträge auf Basis der gespeicherten Kundeninformationen automatisch ausgefüllt werden, aber: der Verweis auf den entsprechenenden Antrag kann direkt durch die Suchmaschine erfolgen. Daher mit Intelligenter Suchmaschine zusammengesetzt und diesen Prototyp abgeschlossen
 
 
 == Version 2
+
 Wurde mit "Intelligente Suchmaschine" (siehe Issue link:../../../issues/98[#98]) vereint
 
 :imagesdir: {imagesdir-old}
