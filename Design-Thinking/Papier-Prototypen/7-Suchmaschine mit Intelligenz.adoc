@@ -47,7 +47,7 @@ image::Suchmaschine-Ergebnisseite-version-2_b.png[View 2]
 
 === Feedback
 
-* Punkt rechts fällt raus, weil linke Historie und Angaben sind Kundenspezifisch
+* Punkt rechts fällt raus, weil linke Historie und Angaben sind kundenspezifisch
 * Filter entfallen durch Nachfrage an den Chatbot
 * Anmerkungen: Zahlenangaben zu Wahrscheinlichkeiten immer noch sehr interessiert. 
 * Gefällt W-Fragen zum aufklappen und Ordnerstruktur in der linken Sidebar 
