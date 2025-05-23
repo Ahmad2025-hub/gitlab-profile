@@ -1,0 +1,34 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 2 - Kontaktvermittlung
+
+== Version 1
+
+=== Beschreibung
+
+* Örtliche Vernetzung
+* Karte mit Ansprechpersonen im Umfeld
+
+=== Ansichten
+
+==== View 1
+
+image::Kontaktvermittlung_1-View_1_Chatansicht_Kontaktuebersicht.png[View 1]
+
+==== View 2
+
+image::Kontaktvermittlung_1-View_2_Login_Accountbereich.png[View 2]
+
+=== Feedback
+
+* Prototyp war schwer verständlich
+** Vision konnte auch auf Rückfrage nicht gut vermittelt werden
+* Verschiedene kommunizierte Ansätze waren alle nicht vielversprechend genug
+** Vermittlung von zu betreuenden Personen und potentiellen Betreuern könnte interessant sein, passt aber nicht zum Projekt
+** Vernetzen von erfahrenen und neuen Betreuern als eine Art Mentorprogramm klingt gut, befähigt aber zu wenig Personen
+* Örtlichen Bezug hätte man besser über eine Karte dargestellt
+
+IMPORTANT: Idee nach Runde 1 verworfen
+
+:imagesdir: {imagesdir-old}

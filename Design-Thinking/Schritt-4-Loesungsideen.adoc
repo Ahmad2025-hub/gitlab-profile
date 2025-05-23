@@ -10,6 +10,8 @@
 
 === Kontaktvermittlung
 
+link:Papier-Prototypen/2-Kontaktvermittlung.adoc[Papier-Prototyp]
+
 * Örtliche Vernetzung
 * Karte mit Ansprechspersonen im Umfeld
 
