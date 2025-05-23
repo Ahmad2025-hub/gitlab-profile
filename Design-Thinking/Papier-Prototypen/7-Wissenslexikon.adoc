@@ -17,7 +17,7 @@
 
 ==== View 1
 
-image::Wissenslexikon_1-View_1_Betreuer_Enzyklopädia.png[View 1 – Startseite des Betreuer-Wissenslexikons]
+image::Wissenslexikon_1-View_1_Betreuer_Enzyklopaedie.png[View 1 – Startseite des Betreuer-Wissenslexikons]
 
 ==== View 2
 
@@ -25,7 +25,7 @@ image::Wissenslexikon_2-View_1_Suchfunktion.png[View 2 – Intelligente Suchfunk
 
 ==== View 3
 
-image::Wissenslexikon_3-View_1_Artikelübersicht.png[View 3 – Übersicht und Navigation zu Fachartikeln]
+image::Wissenslexikon_3-View_1_Artikeluebersicht.png[View 3 – Übersicht und Navigation zu Fachartikeln]
 
 
 === Feedback
