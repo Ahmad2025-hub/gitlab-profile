@@ -75,7 +75,7 @@ In dieser Iteration wurde zwei Entwürfen vorbereitet
 *** Archiv von verschiedenen Chats losgelöst von Klienten
 *** Möglichkeit diese Chats an Klienten anzuheften
 
-==== Variante 2 (View 3)
+==== Variante 2 (View 4)
 
 ** Dashboard in der zweiten Variante hat Tasks, Fristen und den Chatbot
 ** Letzte Gespräche werden in Kacheln unten aufgeführt
