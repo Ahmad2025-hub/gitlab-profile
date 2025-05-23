@@ -3,8 +3,6 @@
 
 = 3 - Forum
 
-== Idee Verworfen nach Runde 1
-
 == Version 1
 
 === Beschreibung
@@ -30,5 +28,7 @@ image::Forum_1-View_2_Forumseintrag.png[View 2]
 * Er kann sich nicht vorstellen, wie die Leute drauf umsteigen würden, weil die alle Gewohnheitstiere sind
 * Findet alle Funktionen sehr gut, würde aber nicht den Fokus drauf legen
 * Hürde um darauf umzusteigen ist eventuell zu groß
+
+IMPORTANT: Idee nach Runde 1 verworfen
 
 :imagesdir: {imagesdir-old}
