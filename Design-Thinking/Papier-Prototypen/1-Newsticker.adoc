@@ -1,0 +1,32 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 1 - Newsticker für aktuelle und relevante Fälle
+
+== Version 1
+
+=== Beschreibung
+
+* Gerichtsurteile
+* Entscheidungen
+* Expertenwissen
+
+=== Ansichten
+
+==== View 1
+
+image::Newsticker_1-View_1_Chatansicht_Tickeruebersicht.png[View 1]
+
+==== View 2
+
+image::Newsticker_1-View_2_Tickeruebersicht_Kategorie_Teilenfunktion.png[View 2]
+
+=== Feedback
+
+* Newsticker ist nicht praktikabel, da News in zu langen Abständen erscheinen
+* System würde Gefahr laufen als irrelevant angesehen zu werden, da es durch die wenigen News als "tot" angesehen würde
+* Sinn des Chats ist nicht ersinnlich
+
+IMPORTANT: Idee nach Runde 1 verworfen
+
+:imagesdir: {imagesdir-old}
