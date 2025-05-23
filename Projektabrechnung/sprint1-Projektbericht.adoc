@@ -367,7 +367,7 @@ Erfasster Zeitaufwand: 25h 0m
 
 == Máté Károly Váradi
 
-Erfasster Zeitaufwand: 23 h
+Erfasster Zeitaufwand: 23h
 
 [cols="1,1,1"]
 |===
