@@ -58,7 +58,7 @@ Erfasster Zeitaufwand: 48h 17m
 |Thema |Issues |Prozentangabe
 
 |Projektabrechnung
-|link:{issues-base}132[#132], 
+|link:{issues-base}132[#132]
 |4,2%
 
 |Organisatorisches
@@ -70,7 +70,7 @@ Erfasster Zeitaufwand: 48h 17m
 |88,2%
 
 |MR-Reviews
-|link:{issues-base}18[#18], link:{issues-base}19[#19], link:{issues-base}20[#20], link:{issues-base}21[#21], link:{issues-base}22[#22], link:{issues-base}23[#23], link:{issues-base}24[#24], link:{issues-base}25[#25], link:{issues-base}26[#26], link:{issues-base}40[#40], link:{issues-base}56[#56], link:{issues-base}60[#60], link:{issues-base}62[#62], link:{issues-base}66[#66], link:{issues-base}67[#67], link:{issues-base}68[#68], link:{issues-base}82[#82], link:{issues-base}84[#84], link:{issues-base}91[#91], link:{issues-base}109[#109],  
+|link:{issues-base}18[#18], link:{issues-base}19[#19], link:{issues-base}20[#20], link:{issues-base}21[#21], link:{issues-base}22[#22], link:{issues-base}23[#23], link:{issues-base}24[#24], link:{issues-base}25[#25], link:{issues-base}26[#26], link:{issues-base}40[#40], link:{issues-base}56[#56], link:{issues-base}60[#60], link:{issues-base}62[#62], link:{issues-base}66[#66], link:{issues-base}67[#67], link:{issues-base}68[#68], link:{issues-base}82[#82], link:{issues-base}84[#84], link:{issues-base}91[#91], link:{issues-base}109[#109]
 |2,9%
 
 |Papier-Prototypen
