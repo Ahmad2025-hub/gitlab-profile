@@ -79,7 +79,7 @@ link:Papier-Prototypen/10-Mentor-Chatbot.adoc[Papier-Prototyp]
 
 === Leitfaden / Tutorial / Cheatsheet / Interaktiver Kurs / Trainer
 
-link:Papier-Prototypen/12-leitfaden-tutorial.adoc[Papier-Prototyp]
+link:Papier-Prototypen/12-Leitfaden-Tutorial.adoc[Papier-Prototyp]
 
 * Vor allem für den Einstieg in die rechtliche Betreuung
 * Clippy / Karl Klammer
