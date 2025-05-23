@@ -1,0 +1,60 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+
+= 12 - Leitfaden / Tutorial / Cheatsheet / Interaktiver Kurs / Trainer
+
+== Version 1
+
+=== Beschreibung
+
+* Vor allem für den Einstieg ins Betreuungsgame
+* Clippy / Karl Klammer
+* Automatisiertes Ausfüllen von Formularen und Anträgen (exemplarische Umsetzung)
+
+=== Ansichten
+
+==== View 1
+
+image::Leitfaden_Tutorial_1-View_1_Anleitung_fuer_Einstieiger.png[View 1 – Anleitung für Einstieiger]
+
+==== View 2
+
+image::Leitfaden_Tutorial_2-View_1_Unbekanntes_Begriff.png[View 2 – Begriffserklaerung im Kontext]
+
+==== View 3
+
+image::Leitfaden_Tutorial_3-View_1_Allgemeine_Hilfestellung.png[View 3 – Allgemeine Hilfestellungen und FAQs]
+
+=== Feedback
+
+* Das Anfangstutorial wurde insgesamt als „toll“ bewertet. Es sollte jedoch künftig eine gewisse Interaktivität bieten. Der Prototyp wird beibehalten und weiterentwickelt.
+* Der Chatbot wurde nicht als dringend notwendig angesehen und war schwer vorstellbar. Daher wurde entschieden, ihn nicht weiterzuverfolgen und aus dem Konzept zu streichen.
+* Die Funktion zum automatischen Ausfüllen von Formularen kam gut an. Sie wäre jedoch besser vorstellbar, wenn sie direkt auf reale Kundendaten zugreift, statt nur mit Beispieldaten zu arbeiten. Dabei soll es nicht um die Erstellung komplexer Anträge gehen, sondern um die Automatisierung regelmäßig benötigter Standardformulare. Diese Funktion wird ebenfalls beibehalten und weiterentwickelt.
+
+== Version 2
+
+=== Beschreibung
+
+* Weiterentwicklung des Einstiegstutorials mit Fokus auf eine verbesserte Benutzererfahrung und ein minimalistisches Design.  
+* Die Formularausfüllung greift auf reale Kundendaten zu und fügt diese automatisch in das gewünschte PDF-Dokument ein. Das erzeugte PDF kann anschließend bei Bedarf nachbearbeitet werden – etwa, wenn Informationen fehlen oder sich geändert haben.
+
+=== Ansichten
+
+==== View 1
+
+image::Leitfaden_Tutorial_1-View_2_Anleitung_fuer_Einstieiger_und_Hilfsbutton.png[View 1 - Tutorial mit erweiterten Funktionen und minimalistischem Design]
+
+==== View 2
+
+image::Leitfaden_Tutorial_2-View_2_Automatisches_Ausfuellen_von_Antraegen.png[View 2 - Formular mit Kundendaten]
+
+==== View 3
+
+image::Leitfaden_Tutorial_3-View_2_Automatisches_Ausfuellen_von_Antraegen.png[View 3 - Formular mit Kundendaten]
+
+=== Feedback
+
+* Das Einstiegstutorial wurde weiterhin sehr positiv aufgenommen. Das Icon sollte professionell, minimalistisch und interaktiv gestaltet sein.  
+* Das automatische Ausfüllen von Formularen wurde ebenfalls weiterhin gut bewertet. Die bisherige Funktion zur „Klientenauswahl“ sollte jedoch durch alternative Methoden ersetzt werden – zum Beispiel durch eine chatbasierte Auswahl oder eine Kombination mit anderen Funktionen.
+
+:imagesdir: {imagesdir-old}
