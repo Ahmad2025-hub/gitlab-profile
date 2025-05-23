@@ -1,7 +1,7 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
 
-= 8 - digitales Handbuch
+= 8 - Digitales Handbuch
 
 == Version 1
 
