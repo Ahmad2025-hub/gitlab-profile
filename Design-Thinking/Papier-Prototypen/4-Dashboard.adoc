@@ -59,10 +59,11 @@ Tasks und Klientenverwaltung aber schön als optionaler Baustein, im Idealfall A
 
 === Beschreibung
 
-In dieser Iteration haben wir mit zwei Entwürfen gestartet: v1 und v2
+In dieser Iteration wurde zwei Entwürfen vorbereitet
 
-==== v1
-* Dashboard_v1 startet mit KI Chat-Eingabefeld, oder Anlegen von neuen Klienten
+==== Variante 1 (View 3)
+
+* Dashboard startet in der ersten Variante mit KI Chat-Eingabefeld, oder Anlegen von neuen Klienten
 * Seitenleiste
 ** Chatbot
 ** Wiki (mit Suchfunktion)
@@ -74,9 +75,9 @@ In dieser Iteration haben wir mit zwei Entwürfen gestartet: v1 und v2
 *** Archiv von verschiedenen Chats losgelöst von Klienten
 *** Möglichkeit diese Chats an Klienten anzuheften
 
-==== v2
-* Dashboard_v2
-** Hat Tasks, Fristen und den Chatbot
+==== Variante 2 (View 3)
+
+** Dashboard in der zweiten Variante hat Tasks, Fristen und den Chatbot
 ** Letzte Gespräche werden in Kacheln unten aufgeführt
 ** Fristen aus hochgeladenen Dokumenten werden automatisch in Tasks aufgenommen
 
@@ -84,37 +85,31 @@ In dieser Iteration haben wir mit zwei Entwürfen gestartet: v1 und v2
 
 ==== View 3
 
-image::Dashboard_1-View_3_Start-Chatbot-1.JPG[View 3]
+image::Dashboard_1-View_3_Start-Chatbot-1.jpg[View 3]
 
 ==== View 4
 
-image::Dashboard_1-View_4_Start-Chatbot-2.JPG[View 4]
+image::Dashboard_1-View_4_Start-Chatbot-2.jpg[View 4]
 
 ==== View 5
 
-image::Dashboard_1-View_5_Wiki.JPG[View 5]
+image::Dashboard_1-View_5_Wiki.jpg[View 5]
 
 ==== View 6
 
-image::Dashboard_1-View_6_Tasks.JPG[View 6]
+image::Dashboard_1-View_6_Tasks.jpg[View 6]
 
 ==== View 7
 
-image::Dashboard_1-View_7_Klientenansicht.JPG[View 7]
+image::Dashboard_1-View_7_Klientenansicht.jpg[View 7]
 
 === Feedback
 
-* Simples Dashboard aus Entwurf v1 findet er gut
+* Simples Dashboard aus Variante 1 findet er gut
 * Aufgabenmanager mag er
 ** Tasks aus Chats rausnehmen top 
 ** Fristen einblenden beim Öffnen des Klienten -> wie Kalendererinnerungen als Popups
-
-
 * Wiki fliegt raus (wird zu groß)
-
 * Alle Chats sollen als riesiges Netzwerk fungieren -> Zugriff auf alle Chats von Überall im System
 * Gute Übersichtlichkeit mit der Auflistung der bisherigen Chats pro Klient
-
-Entwurf v2: 
-Layout sagt ihm nicht zu, er will eigentlich ein typisches Chatbot Layout
-
+* Layout in Variante 2 sagt ihm nicht zu, er will eigentlich ein typisches Chatbot Layout
