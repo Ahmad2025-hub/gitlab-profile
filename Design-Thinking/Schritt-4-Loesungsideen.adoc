@@ -34,7 +34,7 @@ link:Papier-Prototypen/4-Dashboard.adoc[Papier-Prototyp]
 
 === Klientenverwaltung mit guter Suchfunktion
 
-link:Papier-Prototypen/5-Klientenverwaltung-mit-intelligenter-suchfunktion.adoc[Papier-Prototyp]
+link:Papier-Prototypen/5-Klientenverwaltung-mit-intelligenter-Suchfunktion.adoc[Papier-Prototyp]
 
 * Dokumentenverwaltung
 * Abfrage von Standarddaten bei neuen Klienten (Wizard)
