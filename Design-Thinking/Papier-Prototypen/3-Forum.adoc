@@ -2,6 +2,7 @@
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
 
 = 3 - Forum
+
 == Idee Verworfen nach Runde 1
 
 == Version 1
@@ -9,31 +10,25 @@
 === Beschreibung
 
 * Teilen von Anträgen oder Stellen von wichtigen oder allgemeinen Fragen
-* Rückmeldung zu den Posts (Kommentare, Hilfreich, nicht Hilfreich)
+* Rückmeldung zu den Posts (Kommentare, hilfreich, nicht hilfreich)
 * Rückmeldung zu Ergebnissen - ob erfolgreich oder nicht (Anmerkung wie bei StackOverflow)
 * Abonnieren und Speichern von Beiträgen
-
 
 === Ansichten
 
 ==== View 1
 
-image::Forum-1.png"[View 1]
+image::Forum_1-View_1_Uebersicht.png[View 1]
 
 ==== View 2
 
-image::Forum-2.png"[View 2]
-
+image::Forum_1-View_2_Forumseintrag[View 2]
 
 === Feedback
 
 * Idee findet er super, vor allem, weil es sicherer ist als Facebook mit den Daten
-
 * Er kann sich nicht vorstellen, wie die Leute drauf umsteigen würden, weil die alle Gewohnheitstiere sind
-
-* findet alle Funktionen sehr gut, würde aber nicht den Fokus drauf legen
-
+* Findet alle Funktionen sehr gut, würde aber nicht den Fokus drauf legen
 * Hürde um darauf umzusteigen ist eventuell zu groß
 
 :imagesdir: {imagesdir-old}
-
