@@ -1,35 +1,16 @@
 :prototype-dir: Design-Thinking/Papier-Prototypen/
-:imagesdir-old: {imagesdir}
-:imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
-
 //== Schritt 5 - Prototyping
 
-=== Finaler Prototyp
+Liste der entstandenen Prototypen:
 
-Der finale Prototyp ist durch das Zusammenlegen von folgenden Lösungsideen entstanden:
-
+* link:{prototype-dir}1-Newsticker.adoc[Newsticker]
+* link:{prototype-dir}2-Kontaktvermittlung.adoc[Kontaktvermittlung]
+* link:{prototype-dir}3-Forum.adoc[Forum]
 * link:{prototype-dir}4-Dashboard.adoc[Dashboard]
+* link:{prototype-dir}5-Klientenverwaltung-mit-intelligenter-Suchfunktion.adoc[Klientenverwaltung mit intelligenter Suchfunktion]
+* link:{prototype-dir}7-Suchmaschine-mit-Intelligenz.adoc[Suchmaschine mit Intelligenz]
+* link:{prototype-dir}7-Wissenslexikon.adoc[Wissenslexikon]
 * link:{prototype-dir}8-Digitales-Handbuch.adoc[Digitales Handbuch]
 * link:{prototype-dir}10-Mentor-Chatbot.adoc[Chatbot als Mentor]
-
-==== Anforderungen
-Die zugehörigen Anforderungen sind in der link:README.adoc[README.adoc] aufgelistet und nachzulesen.
-
-==== Ansichten
-Für den weiteren Verlauf des Projektes hat der Projektsponsor sich mit dem Team auf folgende Prototypenansichten geeinigt:
-
-===== LLM-Chat
-image::prototyp_1.jpg[]
-
-image::prototyp_2.jpg[]
-
-===== Stammdatenverwaltung
-image::prototyp_3.jpg[]
-
-===== Kontoverwaltung
-image::prototyp_4.jpg[]
-
-===== Antragserstellung
-image::prototyp_5.jpg[]
-
-:imagesdir: {imagesdir-old}
+* link:{prototype-dir}11-Intelligenter-Briefkasten.adoc[Intelligenter Briefkasten]
+* link:{prototype-dir}12-Leitfaden-Tutorial.adoc[Leitfaden Tutorial]
