@@ -14,11 +14,11 @@
 
 ==== View 1
 
-image::Suchmaschine-Suchseite-version-1.png"[View 1]
+image::Suchmaschine-Suchseite-version-1.png[View 1]
 
 ==== View 2
 
-image::Suchmaschine-Ergebnisseite-version-1.png"[View 2]
+image::Suchmaschine-Ergebnisseite-version-1.png[View 2]
 
 === Feedback
 
@@ -37,11 +37,11 @@ image::Suchmaschine-Ergebnisseite-version-1.png"[View 2]
 
 ==== View 1 - Ansicht mit LLM -Text oben
 
-image::Suchmaschine-Ergebnisseite-version-2_a.png"[View 1]
+image::Suchmaschine-Ergebnisseite-version-2_a.png[View 1]
 
 ==== View 2 -  
 
-image::Suchmaschine-Ergebnisseite-version-2_b.png"[View 2]
+image::Suchmaschine-Ergebnisseite-version-2_b.png[View 2]
 
 === Feedback
 
