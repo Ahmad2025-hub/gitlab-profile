@@ -22,7 +22,7 @@ image::Forum_1-View_1_Uebersicht.png[View 1]
 
 ==== View 2
 
-image::Forum_1-View_2_Forumseintrag[View 2]
+image::Forum_1-View_2_Forumseintrag.png[View 2]
 
 === Feedback
 
