@@ -344,13 +344,27 @@ Erfasster Zeitaufwand: 24h
 
 == Mohammed Ahmed Ali Omar
 
+Erfasster Zeitaufwand: 14h 10m
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings
+|link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}15[#15], link:{issues-base}65[#65]
+|57,6%
+
+|Paper-Prototyps: Kontaktvermittlung, Newsticker für aktuelle und relevante Fälle
+|link:{issues-base}92[#92], link:{issues-base}93[#93]
+|17,65%
+
+|Name in README eintragen
+|link:{issues-base}60[#60]
+|14,12%
+
+|Time-Management und Issues in "sprint1-Projektbericht.adoc" dokumentieren
+|link:{issues-base}157[#157]
+|10,59%
 |===
 
 == Ahmad Al Khatib
