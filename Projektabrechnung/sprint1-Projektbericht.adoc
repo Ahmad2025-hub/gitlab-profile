@@ -344,13 +344,23 @@ Erfasster Zeitaufwand: 24h
 
 == Mohammed Ahmed Ali Omar
 
+Erfasster Zeitaufwand: 12h 40m
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings
+|link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}15[#15], link:{issues-base}65[#65]
+|64.5%
+
+|Paper-Prototyps: Kontaktvermittlung, Newsticker für aktuelle und relevante Fälle
+|link:{issues-base}92[#92], link:{issues-base}93[#93]
+|19.7%
+
+|Name in README eintragen
+|link:{issues-base}60[#60]
+|15.8%
 |===
 
 == Ahmad Al Khatib
