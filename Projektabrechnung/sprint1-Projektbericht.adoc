@@ -106,13 +106,31 @@ Erfasster Zeitaufwand: 20,75h
 
 == Julia Liese
 
-[cols="1,1,1"]
-|===
-|Thema |Issues |Prozentangabe
+Erfasster Zeitaufwand: 24,5h
 
-|
-|
-|
+[cols="1,1,1,1"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|Projektabrechnung
+|link:{issues-base}87[#87]
+|20m
+|2%
+
+|Prototyping Forum, Dashboard, Klientenverwaltung (Meeting #15)
+|link:{issues-base}96[#96], link:{issues-base}95[#95], link:{issues-base}94[#94], link:{issues-base}15[#15]
+|5h
+|26%
+
+|Namen in README eintragen
+|link:{issues-base}17[#17]
+|20m
+|2%
+
+|Meetings
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}16[#16], link:{issues-base}65[#65]
+|13h 45m
+|71%
 |===
 
 == Jakob Glück
