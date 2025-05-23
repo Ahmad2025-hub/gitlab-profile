@@ -25,7 +25,7 @@ image::Newsticker_1-View_2_Tickeruebersicht_Kategorie_Teilenfunktion.png[View 2]
 
 * Newsticker ist nicht praktikabel, da News in zu langen Abständen erscheinen
 * System würde Gefahr laufen als irrelevant angesehen zu werden, da es durch die wenigen News als "tot" angesehen würde
-* Sinn des Chats ist nicht ersinnlich
+* Sinn des Chats ist nicht ersichtlich
 
 IMPORTANT: Idee nach Runde 1 verworfen
 
