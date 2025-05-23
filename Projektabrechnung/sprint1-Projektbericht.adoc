@@ -51,7 +51,7 @@ Erfasster Zeitaufwand: 68h 41m
 
 == Florian Wolf
 
-Erfasster Zeitaufwand = 48h 17m
+Erfasster Zeitaufwand: 48h 17m
 
 [cols="3*"]
 |===
