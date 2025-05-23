@@ -1,6 +1,5 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
-:issues-base: ../../../-/issues/
 
 = 7 - Klientenverwaltung mit Intelligenter Suchfunktion
 
@@ -33,7 +32,7 @@ image::Suchmaschine-Ergebnisseite-version-1.png[View 2]
 === Beschreibung
 
 * Das Feedback zum Prototypen wurde überarbeitet. 
-* Ausserdem wird der Prototyp link:{issues-base}99[#99] mit in den Prototypen überführt.
+* Ausserdem wird der Prototyp link:../../../-/issues/99[#99] mit in den Prototypen überführt.
 
 ==== View 1 - Ansicht mit LLM -Text oben
 
