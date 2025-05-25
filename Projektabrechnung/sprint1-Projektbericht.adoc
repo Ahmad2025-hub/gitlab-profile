@@ -307,13 +307,23 @@ Erfasster Zeitaufwand: 25,5h
 
 == Benjamin Klopf
 
+Erfasster Zeitaufwand: 17h 15m
+
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings
+|link:{issues-base}6[#6], link:{issues-base}12[#12],link:{issues-base}14[#14], link:{issues-base}65[#65], link:{issues-base}10[#10], link:{issues-base}15[#15]
+|90,51%
+
+|Paper-Prototyps: Newsticker, Kontaktvermittlung
+|link:{issues-base}93[#93], link:{issues-base}92[#92]
+|14,49%
+
+|Namen Eintragen 
+|link:{issues-base}19[#19] 
+|5%
 |===
 
 == Jonas Schwabe
