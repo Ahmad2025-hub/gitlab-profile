@@ -23,7 +23,7 @@ image::Mentor_Chatbot_1-View_2_Klientenkategorien.jpg[View 2]
 
 - Idee, die von Anfang an im Kopf war
 - Chat pro Person sinnvoll, trotzdem auch neutrale Anfragen ermöglichen
-- automatisch im Chat erkennen, dass es um einen Klienten geht -> visuelles Feedback, mit Frage ob es tatsächlich um Klient geht
+- Automatisch im Chat erkennen, dass es um einen Klienten geht -> visuelles Feedback, mit Frage ob es tatsächlich um Klient geht
 
 == Version 2
 
