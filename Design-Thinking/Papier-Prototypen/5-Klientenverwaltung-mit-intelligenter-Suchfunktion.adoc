@@ -7,7 +7,7 @@
 
 === Beschreibung
 
-* Übersicht für jede_n Klient_in mit wichtigsten Infos, letzten Handlungen, Tasks die diese Person betreffen
+* Übersicht für jede:n Klient:in mit wichtigsten Infos, letzten Handlungen, Tasks die diese Person betreffen
 * Dateien, die diese Klientin betreffen, können einzeln abgerufen und angezeigt werden
 * In den Files können die wichtigsten Infos markiert werden, die dann in der Patientenübersicht verschlagwortet werden
 * Klickt man auf die Akte erhält man eine Anzeige der Akte der Klientin, ebenfalls mit Markierfunktion für Schlagworte
