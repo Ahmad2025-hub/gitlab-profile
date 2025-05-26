@@ -3,20 +3,16 @@
 ## Beschreibung
 
 **Als** [Rolle]  
-**muss/soll/kann ich** [Funktion/Wunsch]  
+**[muss | soll | kann] ich** [Funktion/Wunsch]  
 **damit** [Nutzen/Ziel]
 
 ## Zusätzliche Informationen
 
 [Optional: z. B. Screens, Links, Abhängigkeiten, offene Fragen]
 
----
-
 ## Akzeptanzkriterien
 
 - [ ] [konkrete, fachliche Anforderungen, um zu prüfen, ob Story inhaltlich abgeschlossen ist]
-
----
 
 ## Definition of Ready (DoR) – basierend auf INVEST
 
@@ -27,8 +23,6 @@
 - [ ] **Klein**: Der Umfang ist so begrenzt, dass die Umsetzung in einem Sprint realistisch ist.
 - [ ] **Testbar**: Es gibt klare Kriterien, wann die Story als erfüllt gilt (siehe Akzeptanzkriterien).
 
----
-
 ## Definition of Done (DoD)
 
 - [ ] Alle Akzeptanzkriterien sind erfüllt.
@@ -36,6 +30,5 @@
 - [ ] Die Umsetzung wurde erfolgreich reviewed.
 - [ ] Die relevante Dokumentation ist vorhanden.
 - [ ] Keine offenen Fehler im Zusammenhang mit dieser Story.
-
 
 /label ~"Status::Refinement"
