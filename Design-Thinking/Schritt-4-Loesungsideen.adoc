@@ -1,10 +1,6 @@
 //== Schritt 4 - Lösungsideen
 
-===
-
 === Newsticker für aktuelle und relevante Fälle
-
-link:Papier-Prototypen/1-Newsticker.adoc[Papier-Prototyp]
 
 * Gerichtsurteile
 * Entscheidungen
@@ -12,14 +8,10 @@ link:Papier-Prototypen/1-Newsticker.adoc[Papier-Prototyp]
 
 === Kontaktvermittlung
 
-link:Papier-Prototypen/2-Kontaktvermittlung.adoc[Papier-Prototyp]
-
 * Örtliche Vernetzung
 * Karte mit Ansprechspersonen im Umfeld
 
 === Forum
-
-link:Papier-Prototypen/3-Forum.adoc[Papier-Prototyp]
 
 * Teilen von Anträgen
 * Rückmeldung zu Anträgen
@@ -29,8 +21,6 @@ link:Papier-Prototypen/3-Forum.adoc[Papier-Prototyp]
 
 === Dashboard / Digitales Deckblatt für Klienten
 
-link:Papier-Prototypen/4-Dashboard.adoc[Papier-Prototyp]
-
 * Übersicht über Daten von Personen
 * Anstehende Termine, Personaldaten, etc.
 * Erinnerungen, To-Dos
@@ -38,14 +28,10 @@ link:Papier-Prototypen/4-Dashboard.adoc[Papier-Prototyp]
 
 === Klientenverwaltung mit guter Suchfunktion
 
-link:Papier-Prototypen/5-Klientenverwaltung-mit-intelligenter-Suchfunktion.adoc[Papier-Prototyp]
-
 * Dokumentenverwaltung
 * Abfrage von Standarddaten bei neuen Klienten (Wizard)
 
 === Wissenslexikon
-
-link:Papier-Prototypen/7-Wissenslexikon.adoc[Papier-Prototyp]
 
 * “Wikipedia” für Betreuuer
 * Beinhaltet relevante Grundlagen für die Arbeit als Betreuer
@@ -54,13 +40,9 @@ link:Papier-Prototypen/7-Wissenslexikon.adoc[Papier-Prototyp]
 
 === Suchmaschine mit Intelligenz
 
-link:Papier-Prototypen/7-Suchmaschine-mit-Intelligenz.adoc[Papier-Prototyp]
-
 * Nicht nur Stichwortsuche, sondern auch “Kontext” einbeziehen
 
 === Digitale Version vom Handbuch
-
-link:Papier-Prototypen/8-Digitales-Handbuch.adoc[Papier-Prototyp]
 
 * Anträge direkt aufrufbar
 * Automatisches Ausfüllen durch Bestandsdaten
@@ -69,29 +51,22 @@ link:Papier-Prototypen/8-Digitales-Handbuch.adoc[Papier-Prototyp]
 
 === Mentor durch Chatbot
 
-link:Papier-Prototypen/10-Mentor-Chatbot.adoc[Papier-Prototyp]
-
 * Dauerhafte Verfügbarkeit mit Expertenwissen
 
-=== Kontrolle durch KI
-
-* Kontrolle Eingang
-* Kontrolle Ausgang
-* Kontrolle Zuständigkeit
-
 === Leitfaden / Tutorial / Cheatsheet / Interaktiver Kurs / Trainer
-
-link:Papier-Prototypen/12-Leitfaden-Tutorial.adoc[Papier-Prototyp]
 
 * Vor allem für den Einstieg in die rechtliche Betreuung
 * Clippy / Karl Klammer
 
-=== Intelligenter Posteingang
+=== Intelligenter Briefkasten
 
-link:Papier-Prototypen/11-Intelligenter-Briefkasten.adoc[Papier-Prototyp]
-
-* Wird mit zusätzlichen Informationen aufbereitet
-* Automatische Recherche
-* Links zu Gerichtsurteilen
-* Priorisierung
-* Zuständigkeit
+* Kontrolle durch KI
+** Kontrolle Eingang
+** Kontrolle Ausgang
+** Kontrolle Zuständigkeit
+* Intelligenter Posteingang
+** Wird mit zusätzlichen Informationen aufbereitet
+** Automatische Recherche
+** Links zu Gerichtsurteilen
+** Priorisierung
+** Zuständigkeit
