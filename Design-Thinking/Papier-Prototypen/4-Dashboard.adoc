@@ -113,3 +113,5 @@ image::Dashboard_1-View_7_Klientenansicht.jpg[View 7]
 * Alle Chats sollen als riesiges Netzwerk fungieren -> Zugriff auf alle Chats von Überall im System
 * Gute Übersichtlichkeit mit der Auflistung der bisherigen Chats pro Klient
 * Layout in Variante 2 sagt ihm nicht zu, er will eigentlich ein typisches Chatbot Layout
+
+:imagesdir: {imagesdir-old}
