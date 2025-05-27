@@ -12,10 +12,6 @@ Der finale Prototyp ist durch das Zusammenlegen von folgenden Lösungsideen ents
 * link:{prototype-dir}8-Digitales-Handbuch.adoc[Digitales Handbuch]
 * link:{prototype-dir}10-Mentor-Chatbot.adoc[Chatbot als Mentor]
 
-==== Anforderungen
-
-Die abgeleiteten Anforderungen sind in der link:README.adoc[README.adoc] aufgelistet und nachzulesen.
-
 ==== Ansichten
 
 Für den weiteren Verlauf des Projektes hat der Projektsponsor sich mit dem Team auf folgende Prototypenansichten geeinigt:
