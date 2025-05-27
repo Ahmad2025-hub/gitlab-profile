@@ -10,7 +10,7 @@ Der finale Prototyp ist durch das Zusammenlegen von folgenden Lösungsideen ents
 
 * link:{prototype-dir}4-Dashboard.adoc[Dashboard]
 * link:{prototype-dir}8-Digitales-Handbuch.adoc[Digitales Handbuch]
-* link:{prototype-dir}10-Mentor-Chatbot.adoc[Chatbot als Mentor]
+* link:{prototype-dir}9-Mentor-Chatbot.adoc[Chatbot als Mentor]
 
 ==== Ansichten
 
@@ -20,9 +20,9 @@ Für den weiteren Verlauf des Projektes hat der Projektsponsor sich mit dem Team
 [%collapsible]
 =====
 
-image::prototyp_1.jpg[]
+image::Finaler_Prototyp-View_1.jpg[]
 
-image::prototyp_2.jpg[]
+image::Finaler_Prototyp-View_2.jpg[]
 
 =====
 
@@ -30,7 +30,7 @@ image::prototyp_2.jpg[]
 [%collapsible]
 =====
 
-image::prototyp_3.jpg[]
+image::Finaler_Prototyp-View_3.jpg[]
 
 =====
 
@@ -38,7 +38,7 @@ image::prototyp_3.jpg[]
 [%collapsible]
 =====
 
-image::prototyp_4.jpg[]
+image::Finaler_Prototyp-View_4.jpg[]
 
 =====
 
@@ -46,7 +46,7 @@ image::prototyp_4.jpg[]
 [%collapsible]
 =====
 
-image::prototyp_5.jpg[]
+image::Finaler_Prototyp-View_5.jpg[]
 
 =====
 
