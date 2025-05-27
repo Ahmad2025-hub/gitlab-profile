@@ -85,4 +85,6 @@ image::Intelligenter_Briefkasten_2-View_6_Einstellung_Dokumentenanbieter.jpg[Vie
 - Link zu Chatview für genauere Nachfragen/detailiertes Erstellen von Antworten zu Dokumenten
 - Einheitliche Antwort wichtig - gleiche Dokumentenstruktur wie in Chat
 
+IMPORTANT: Idee in finalen Prototypen integriert.
+
 :imagesdir: {imagesdir-old}

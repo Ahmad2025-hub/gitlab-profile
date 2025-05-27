@@ -53,4 +53,6 @@ entfällt
     - Chat soll Rückfragen stellen können, ob Dokument ausgespuckt werden soll
         - kann aber auch direkt
 
+IMPORTANT: Idee in finalen Prototypen integriert.
+
 :imagesdir: {imagesdir-old}

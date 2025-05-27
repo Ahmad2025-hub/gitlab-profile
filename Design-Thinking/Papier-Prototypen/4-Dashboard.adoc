@@ -114,4 +114,6 @@ image::Dashboard_1-View_7_Klientenansicht.jpg[View 7]
 * Gute Übersichtlichkeit mit der Auflistung der bisherigen Chats pro Klient
 * Layout in Variante 2 sagt ihm nicht zu, er will eigentlich ein typisches Chatbot Layout
 
+IMPORTANT: Idee in finalen Prototypen integriert.
+
 :imagesdir: {imagesdir-old}

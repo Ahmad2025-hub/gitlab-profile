@@ -57,4 +57,6 @@ image::Leitfaden_Tutorial_3-View_2_Automatisches_Ausfuellen_von_Antraegen.png[Vi
 * Das Einstiegstutorial wurde weiterhin sehr positiv aufgenommen. Das Icon sollte professionell, minimalistisch und interaktiv gestaltet sein.  
 * Das automatische Ausfüllen von Formularen wurde ebenfalls weiterhin gut bewertet. Die bisherige Funktion zur „Klientenauswahl“ sollte jedoch durch alternative Methoden ersetzt werden – zum Beispiel durch eine chatbasierte Auswahl oder eine Kombination mit anderen Funktionen.
 
+IMPORTANT: Idee nach Runde 2 verworfen.
+
 :imagesdir: {imagesdir-old}
