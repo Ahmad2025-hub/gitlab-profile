@@ -103,8 +103,6 @@ link:Projektabrechnung[]
 
 == link:Design-Thinking[]
 
-//=== Problemdefinition
-
 include::Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition]
 
 include::Design-Thinking/Schritt-6-Finaler_Prototyp.adoc[Finaler Prototyp]
