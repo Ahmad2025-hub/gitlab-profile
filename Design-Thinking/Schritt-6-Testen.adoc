@@ -13,23 +13,29 @@ Der finale Prototyp ist durch das Zusammenlegen von folgenden Lösungsideen ents
 * link:{prototype-dir}10-Mentor-Chatbot.adoc[Chatbot als Mentor]
 
 ==== Anforderungen
+
 Die zugehörigen Anforderungen sind in der link:README.adoc[README.adoc] aufgelistet und nachzulesen.
 
 ==== Ansichten
+
 Für den weiteren Verlauf des Projektes hat der Projektsponsor sich mit dem Team auf folgende Prototypenansichten geeinigt:
 
 ===== LLM-Chat
+
 image::prototyp_1.jpg[]
 
 image::prototyp_2.jpg[]
 
 ===== Stammdatenverwaltung
+
 image::prototyp_3.jpg[]
 
 ===== Kontoverwaltung
+
 image::prototyp_4.jpg[]
 
 ===== Antragserstellung
+
 image::prototyp_5.jpg[]
 
 :imagesdir: {imagesdir-old}
