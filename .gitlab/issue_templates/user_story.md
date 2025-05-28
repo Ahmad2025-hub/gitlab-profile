@@ -13,6 +13,7 @@
 ## Akzeptanzkriterien
 
 - [ ] [konkrete, fachliche Anforderungen, um zu prüfen, ob Story inhaltlich abgeschlossen ist]
+- [ ] [z. B. Es existiert ein Button, welcher durch eine Klickaktion den im Textfeld geschriebenen Button absendet und den Text als Chat-Nachricht darstellt]
 
 ## Definition of Ready (DoR) – basierend auf INVEST
 
@@ -26,9 +27,9 @@
 ## Definition of Done (DoD)
 
 - [ ] Alle Akzeptanzkriterien sind erfüllt.
-- [ ] Die Funktion wurde getestet (z. B. Unit, Integration, UI).
+- [ ] Es existieren *sinnvolle* Tests für hinzugefügten oder überarbeiteten Code.
+- [ ] Die Testsuite (Unit-, Integration-, UI-Testing, etc.) wird erfolgreich in einer unabhängigen Testumgebung (*nicht* der lokale Entwicklungsrechner) ausgeführt.
 - [ ] Die Umsetzung wurde erfolgreich reviewed.
 - [ ] Die relevante Dokumentation ist vorhanden.
-- [ ] Keine offenen Fehler im Zusammenhang mit dieser Story.
 
 /label ~"Status::Refinement"
