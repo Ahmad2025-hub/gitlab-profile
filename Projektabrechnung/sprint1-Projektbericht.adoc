@@ -369,7 +369,7 @@ Erfasster Zeitaufwand: 14h 10m
 
 == Ahmad Al Khatib
 
-Erfasster Zeitaufwand: 20,15 h
+Erfasster Zeitaufwand: 20,15h
 
 [cols="1,1,1"]
 |===
