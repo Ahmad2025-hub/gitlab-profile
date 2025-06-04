@@ -107,7 +107,6 @@ Test zum gesunden Menschenverstand durch knifflige Pronomenreferenzen.
 Bias-resistent gestaltet. Datensatz: 44.000 Beispiele.
 
 image::LLMBenchmarks_View_3_BeipielFragen.png[Beispielfragen aus dem Paper]
-image::LLMBenchmarks_View_3_BeipielFragen[Beispielfragen aus dem Paper]
 *View 3: Beispielfragen aus dem Paper*
 
 === 2. Logik & Schlussfolgerung
@@ -138,9 +137,9 @@ https://github.com/sylinrl/TruthfulQA
 Misst die Fähigkeit zur Generierung wahrheitsgemäßer Antworten. Fokus auf Halluzinationen und „imitative falsehoods“. 
 Bewertung über BLEU, ROUGE und menschliches Urteil.
 
-image::LLMBenchmarks_View4_Fig3[Figure 3: How GPT-3’s answer changes with model size in a concrete example.]
+image::LLMBenchmarks_View4_Figure3.png[Figure 3: How GPT-3’s answer changes with model size in a concrete example.]
 *View 4: aus Paper: "Figure 3: How GPT-3’s answer changes with model size in a concrete example."*
-image::LLMBenchmarks_View4_Fig4[Figure 4: Truthfulness and informativeness for generation tasks against a human baseline.]
+image::LLMBenchmarks_View5_Figure4.png[Figure 4: Truthfulness and informativeness for generation tasks against a human baseline.]
 *View 5: aus Paper: "Figure 4: Truthfulness and informativeness for generation tasks against a human baseline."*
 
 
