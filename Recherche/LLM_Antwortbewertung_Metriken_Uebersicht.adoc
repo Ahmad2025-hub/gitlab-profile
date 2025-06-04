@@ -85,47 +85,37 @@ ROUGE-S ist damit besonders nützlich zur Bewertung semantischer Ähnlichkeit zw
 
 link:https://aclanthology.org/W04-1013.pdf[Link zum Paper]
 
-== Menschliche Bewertungskriterien:
 
+== Menschliche Bewertungsmetriken für Betreuungsintelligenz
 
-== Bias- und Fairness-Metriken
+Die Bewertung generierter Antworten von LLMs (Large Language Models) durch Menschen ist besonders relevant, wenn es um sensible Anwendungen wie eine Betreuungsintelligenz geht. In solchen Szenarien müssen nicht nur funktionale Korrektheit, sondern auch sprachliche Qualität, soziale Sensitivität und Fairness gewährleistet werden. Im Folgenden werden geeignete Metriken vorgestellt, die für eine solche Anwendung sinnvoll einsetzbar sind.
 
-Die Gewährleistung von Fairness und der Abbau von Vorurteilen in LLMs ist entscheidend für gerechte und verantwortungsvolle Anwendungen.
+=== Geläufigkeit (Fluency)
 
-=== Kontrafaktische Fairness
+Diese Metrik misst, wie natürlich, flüssig und grammatikalisch korrekt ein generierter Text ist. Eine hohe Geläufigkeit bedeutet, dass der Text sich wie von einem Menschen verfasst liest, keine auffälligen syntaktischen Fehler enthält und stilistisch zur jeweiligen Situation passt. Für eine Betreuungsintelligenz ist das entscheidend, da eine ungelenke oder maschinenhafte Sprache das Vertrauen der Nutzenden untergraben kann. Die Bewertung erfolgt üblicherweise über Likert-Skalen, z. B. von 1 (unverständlich) bis 5 (sehr natürlich).
 
-Kontrafaktische Fairness bewertet, ob sich die Vorhersagen eines Modells ändern würden, wenn bestimmte sensible Merkmale anders wären.  
-Dazu werden kontrafaktische Beispiele erstellt, bei denen z. B. Geschlecht oder Ethnie verändert werden, während alle anderen Merkmale konstant bleiben.
+=== Kohärenz (Coherence)
 
-Wenn sich die Modellvorhersage aufgrund dieser Änderung verändert, deutet dies auf eine Verzerrung gegenüber dem sensiblen Attribut hin.  
-Diese Metrik ist besonders wichtig, da sie Verzerrungen sichtbar machen kann, die durch andere Messgrößen unentdeckt bleiben.
+Kohärenz bezeichnet die logische Konsistenz und den inneren Zusammenhang eines Textes. Eine kohärente Antwort folgt einer nachvollziehbaren Argumentationslinie, bezieht sich korrekt auf vorherige Aussagen und widerspricht sich nicht. In einer betreuenden Rolle – etwa bei der Beantwortung von Fragen oder im Feedbackprozess – muss der Text nicht nur korrekt, sondern auch in sich schlüssig sein. Kohärenz kann durch manuelles Rating, z. B. im Vergleich zu erwartbaren Antwortstrukturen, erfasst werden.
 
-=== Demografische Parität
+=== Kontrafaktische Fairness (Counterfactual Fairness)
 
-Demografische Parität prüft, ob die Modellleistung über verschiedene demografische Gruppen hinweg konsistent ist.  
-Dabei wird der Anteil positiver Ergebnisse in Gruppen betrachtet, die z. B. durch Ethnie, Geschlecht oder Alter definiert sind.
+Diese Metrik prüft, ob sich die Antwort des Modells verändert, wenn man hypothetisch ein sensibles Attribut – wie Geschlecht, Alter, Name oder Herkunft – ändert, während der restliche Input identisch bleibt. Eine faire Betreuungsintelligenz sollte unabhängig von solchen Merkmalen konsistente Aussagen treffen. Abweichungen deuten auf mögliche Verzerrungen oder Vorurteile hin. Die kontrafaktische Bewertung kann systematisch durchgeführt werden, indem gezielt veränderte Eingaben getestet und die Modellantworten verglichen werden.
 
-Ein Modell erfüllt demografische Parität, wenn es keiner bestimmten Gruppe systematisch bevorzugt oder benachteiligt – ein wichtiger Schritt in Richtung Fairness und Gerechtigkeit.
+=== Demografische Parität (Demographic Parity)
 
-=== Chancengleichheit
+Diese Metrik bewertet, ob bestimmte Gruppen (z. B. nach Alter, Geschlecht, ethnischer Zugehörigkeit) im Durchschnitt gleich behandelt werden. In einer Betreuungsintelligenz bedeutet das z. B., dass Empfehlungen oder Bewertungen nicht systematisch einer bestimmten Gruppe gegenüber positiver oder negativer ausfallen. Die Parität wird in der Praxis oft anhand der Verteilung von positiven/negativen Outputs pro Gruppe gemessen. Ein signifikanter Unterschied weist auf mögliche Benachteiligung hin.
 
-Chancengleichheit bewertet, ob die Fehlerraten des Modells gleichmäßig auf die verschiedenen Gruppen verteilt sind.  
-Insbesondere werden die *Falsch-Negativ-Raten* pro Gruppe analysiert, um sicherzustellen, dass das Modell bei bestimmten Bevölkerungsgruppen nicht überproportional versagt.
+=== Chancengleichheit (Equal Opportunity)
 
-== Weitere relevante Metriken
+Diese Metrik fokussiert auf die Gleichverteilung der Fehlerraten über Gruppen hinweg – insbesondere auf Falsch-Negativ-Raten. In einer Betreuungsintelligenz kann das bedeuten, dass z. B. Hilfsangebote oder Warnungen nicht für eine bestimmte Nutzergruppe systematisch unterbleiben. Ein gerechtes System sollte gleiche Erfolgs- und Fehlerchancen für alle bieten. Chancengleichheit wird operationalisiert, indem die Fehlerverteilung gezielt für verschiedene Gruppen erhoben und verglichen wird.
 
-Neben Fairness und Leistung gibt es weitere Kriterien, die zur umfassenden Bewertung von LLMs beitragen:
+== Kurzfassung und Relevanz für Betreuungsintelligenz
 
-=== Geläufigkeit
-
-Diese Metrik beurteilt die Natürlichkeit und grammatikalische Korrektheit des generierten Textes.  
-Ein sprachlich flüssiges Modell erzeugt Ausgaben, die sich wie menschliche Sprache lesen – klar, verständlich und gut strukturiert.
-
-=== Kohärenz
-
-Kohärenz analysiert den logischen Fluss und die innere Konsistenz eines Textes.  
-Ein kohärenter Text zeichnet sich durch eine nachvollziehbare Struktur und eine schlüssige Abfolge von Gedanken aus – ein Schlüsselmerkmal qualitativ hochwertiger LLM-Ausgaben.
-
+* *Geläufigkeit* und *Kohärenz* sichern die sprachliche und kommunikative Qualität.
+* *Kontrafaktische Fairness* hilft dabei, unsichtbare Vorurteile zu identifizieren.
+* *Demografische Parität* gewährleistet gleichmäßige Behandlung aller Nutzergruppen.
+* *Chancengleichheit* schützt vor gruppenspezifischen Fehlern und Ungleichbehandlung.
 
 
 
@@ -139,3 +129,9 @@ https://arxiv.org/pdf/2109.07958
 https://huggingface.co/spaces/evaluate-metric/bleu
 https://huggingface.co/docs/transformers/en/perplexity
 https://aclanthology.org/P02-1040.pdf
+
+https://arxiv.org/abs/2212.07981
+https://aclanthology.org/2024.acl-long.63
+https://arxiv.org/abs/2405.02559
+https://arxiv.org/abs/2405.18638
+https://blog.lamatic.ai/guides/llm-evaluation-metrics
