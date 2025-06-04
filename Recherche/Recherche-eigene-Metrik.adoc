@@ -35,6 +35,7 @@ Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird 
 
 = Wie viele und welche Metriken sollten wir erstellen?
 Aufteilung auf drei Ebenen könnte sinnvoll sein:
+
 * 1. Technische Metriken (Automatisiert)
 ** BLEU / ROUGE (Textähnlichkeit mit Referenzantworten)
 ** BERTScore (Semantische Ähnlichkeit)
