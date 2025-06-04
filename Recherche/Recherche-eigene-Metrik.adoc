@@ -1,4 +1,14 @@
-== Eigene Metrik
+== Was ist eine Metrik? Was ist eine Benchmark?
+Eine Metrik ist ein Maßstab, der eine bestimmte Eigenschaft eines Modells misst. Es gibt uns eine Bewertung mit der wir beurteilen können, wie gut ein Modelle eine Aufgabe erfüllt.  
+Eine Metrik kann automatisiert, halbautomatisiert oder manuell erfasst werden. Beispiele für Metriken könnten sein:
+* Accuracy (Anteil korrekter Antworten)
+* BLEU / ROUGE (Textähnlichkeit mit Referenztext)
+* Hallucination Rate (Anteil erfundener Inhalte)#
+* Legal Accuracy (Juristische Korrektheit)
+* Factual Consistency (Faktentreue zur Eingabe)
+* ...
+Eine Benchmark ist ein Test-Set oder eine Aufgabensammlung, mit der man verschiedene Modelle standardisiert bewerten kann, häufig mit mehreren Metriken. Enthält vordefinierte Aufgaben oder Eingaben und erwartete Ausgaben.
+Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird über eine passende Metrik bewertet.
 
 = Warum domain spezifische LLM-Metrik?
 * ist spezialisiert auf eigene Anwendung
@@ -7,7 +17,14 @@
 * spezifizierte Anwendungen benötigen solche Metriken, da generelle benchmarks bei der Messung fehlerhaft sein können oder scheitern
 
 = Wie werden domainspezifische LLM-Metriken erstellt?
-
+* Definition des Anwendungskontextes, genauer Einsatzbereich muss klar sein
+* Datengrundlage und Benchmarks, Sammlung domänenspezifischer Referenzdaten (gerichtliche Entscheidungen, Gesetzestexte..)
+* Auswahl relevanter Metriken:
+** Factual correctness: Stimmen die Fakten (z. B. Zitierte Gesetze oder Urteile)?
+** Legal accuracy: Sind die rechtlichen Schlüsse korrekt?
+** Compliance: Verstößt das Modell gegen geltendes Recht oder ethische Standards?
+** Readability / Verständlichkeit: Wie klar ist die Antwort für Laien?
+** Risk-awareness: Weist das Modell auf Unsicherheiten oder Einschränkungen hin?
 
 = Welche Anforderungen ergeben sich, um unsere eigene LLM-Metrik zu erstellen?
 * faktische Korrektheit bei Ausgaben
