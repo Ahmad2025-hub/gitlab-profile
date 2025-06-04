@@ -1,6 +1,10 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Recherche/Ansichten
+
 = LLM Benchmarking - Eine Überischt
 von Wanda Silberhorn
 :toc:
+:toclevels: 2
 
 == Was sind LLM Benchmarks?
 Ein Benchmark kann man sich vorstellen wie eine Sammlung von Aufgaben, 
@@ -43,7 +47,7 @@ Die Fragen in einem Benchmark lassen sich einteilen in:
 
 *live Prompts:* Aufgaben/Fragen entstehen durch Interaktion mit den Nutzenden (Realitätsnaher)
 
-==== Bewertung eines Benchmark
+=== Bewertung eines Benchmark
 Es gibt verschiedene *Bewertungskriterien* nach denen ein Benchmark vorgeht:
 
 *Ground Truth:* es gibt eine klare, objektiv überprüfbare richtige Antwort
@@ -68,6 +72,7 @@ Sie sind unter anderem am Ende dieses Artikels gelistet:
 Diese Encoder-Modelle bieten alle erforderlichen Funktionalitäten für Anwendungen von generativer künstlicher 
 Intelligenz, wie sie etwa bei ChatGPT zum Einsatz kommt..."
 https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/[Link zu BFH]
+
 
 == Schlussfolgerung: Brauchen wir eine Benchmark für die Betreuungsintelligenz?
 Nach meiner Recherche halte ich es für notwendig, eine eigene Benchmark zu entwickeln, die speziell auf den Kontext 
