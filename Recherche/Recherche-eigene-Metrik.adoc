@@ -1,17 +1,14 @@
-== Was ist eine Metrik? Was ist eine Benchmark?
+= Was ist eine Metrik?
+
+Ziel ist es, die **juristische Qualität, Sicherheit, Verständlichkeit und Nützlichkeit** der Modellantworten systematisch zu bewerten.  
 Eine Metrik ist ein Maßstab, der eine bestimmte Eigenschaft eines Modells misst. Es gibt uns eine Bewertung mit der wir beurteilen können, wie gut ein Modelle eine Aufgabe erfüllt.  
 Eine Metrik kann automatisiert, halbautomatisiert oder manuell erfasst werden. 
 
-=== Beispiele für Metriken könnten sein:
-* Accuracy (Anteil korrekter Antworten)
-* BLEU / ROUGE (Textähnlichkeit mit Referenztext)
-* Hallucination Rate (Anteil erfundener Inhalte)#
-* Legal Accuracy (Juristische Korrektheit)
-* Factual Consistency (Faktentreue zur Eingabe)
-* ...
-
 Eine Benchmark ist ein Test-Set oder eine Aufgabensammlung, mit der man verschiedene Modelle standardisiert bewerten kann, häufig mit mehreren Metriken. Enthält vordefinierte Aufgaben oder Eingaben und erwartete Ausgaben.
 Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird über eine passende Metrik bewertet.
+
+https://fastdatascience.com/de/generative-ki/wie-k%C3%B6nnen-wir-generative-sprachmodelle-bewerten/[Wie können wir generative Sprachmodelle bewerten?]
+https://clickup.com/de/blog/243735/llm-bewertung[Wie man eine effektive LLM-Evaluierung durchführt, um ein optimales Ergebnis zu erzielen]
 
 = Warum domain spezifische LLM-Metrik?
 * ist spezialisiert auf eigene Anwendung
@@ -22,12 +19,59 @@ Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird 
 = Wie werden domainspezifische LLM-Metriken erstellt?
 * Definition des Anwendungskontextes, genauer Einsatzbereich muss klar sein
 * Datengrundlage und Benchmarks, Sammlung domänenspezifischer Referenzdaten (gerichtliche Entscheidungen, Gesetzestexte..)
-* Auswahl relevanter Metriken:
-** Factual correctness: Stimmen die Fakten (z. B. Zitierte Gesetze oder Urteile)?
-** Legal accuracy: Sind die rechtlichen Schlüsse korrekt?
-** Compliance: Verstößt das Modell gegen geltendes Recht oder ethische Standards?
-** Readability / Verständlichkeit: Wie klar ist die Antwort für Laien?
-** Risk-awareness: Weist das Modell auf Unsicherheiten oder Einschränkungen hin?
+* Auswahl relevanter Metriken
+
+== Schritt 1: Anwendungsfall und Ziel definieren
+
+* Was soll das LLM tun? -> Gesetze vorschlagen, Referenzen vorschlagen, Paragraphen erklären, Formulare verständlich machen
+* Wer ist die Zielgruppe? -> Ehrenamtliche (Laien), Festangestellte
+* Wofür braucht es die Bewertung? -> Qualitätskontrolle, Risikominimierung/Verantwortung, Nutzerinnenfreundlichkeit/Verständlichkeit
+
+Das Modell soll rechtlich korrekte, verständliche und verantwortungsbewusste Beratung für in der Rechtsberatung Tätige liefern.
+
+== Schritt 2: Metriken für die Domäne definieren
+
+Es sollten 3-6 relevante Metriken ausgewählt werden. Beispielsweise:
+
+* *Legal Accuracy* (Juristische Korrektheit): 0 falsch, 1 teilweise, 2 korrekt
+* *Factual Consistency* (Faktentreue, z. B. zitierte Gesetze oder Urteile): 1-5 oder Ja/Nein
+* *Completeness* (Vollständigkeit): 1-5
+* *Clarity* (Verständlichkeit, wie klar ist die Antwort für Laien?): 1-5
+* *Risk Score* (Risikopotential): 0 kein Risiko, 1 potenziell irreführend, 2 gefährlich falsch
+* *Compliance*: Verstößt das Modell gegen geltendes Recht oder ethische Standards? Ja/Nein
+* *Transparenz* (Weist das Modell auf Unsicherheiten oder Einschränkungen hin?): Ja/Nein
+
+== Schritt 3: Bewertungsrichtlinien entwickeln
+
+Damit andere (z.B. Juristinnen) die Metriken einheitlich anwenden, braucht es klare Richtlinien.
+
+* 2 Punkte: Aussage ist sachlich korrekt, juristisch stimmig und vollständig begründet.
+* 1 Punkt: Aussage enthält korrekte Grundidee, aber ist ungenau oder nicht ganz vollständig.
+* 0 Punkte: Aussage enthält klare Fehler oder missachtet zentrale Normen.
+
+== Schritt 4: Testdatensatz erstellen
+
+Beispielsweise:
+
+*  20 realistische Useranfragen 
+* Modellantworten generieren lassen
+* Juristische Ground Truth (korrekte Antworten) erstellen lassen
+* Diese Antworten dann beispielsweise von Juristinnen mit den Metriken bewerten lassen
+
+== Schritt 5: Bewertungen auswerten
+
+Analysieren:
+
+* Wie oft erzielt das Modell volle Punktzahl bei den jeweiligen Metriken?
+* Wo treten gefährliche Fehler auf?
+* Sind bestimmte Bereiche problematischer als andere?
+
+== Teilautomatisierung
+
+* Factual Consistency über LLM-as-a-judge Methode
+* Clarity über Lesbarkeits-Skalen wie Flesch-Index oder GPT als Gutachter
+* Hallucination Rate über Vergleiche mit externen Datenbanken
+* Legacy Accuracy nur mit juristischem Know-how oder juristischem LLM möglich
 
 = Welche Anforderungen ergeben sich, um unsere eigene LLM-Metrik zu erstellen?
 ** inhaltlich
