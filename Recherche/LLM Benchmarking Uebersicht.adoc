@@ -1,7 +1,7 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Recherche/Ansichten
 
-= LLM Benchmarking - Eine Überischt
+= LLM Benchmarking - Eine Übersicht
 von Wanda Silberhorn
 :toc:
 :toclevels: 1
