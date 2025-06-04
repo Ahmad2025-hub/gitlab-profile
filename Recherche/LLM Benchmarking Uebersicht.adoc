@@ -13,51 +13,55 @@ Unternehmen bei der Entscheidung, welche Modelle ihren Anforderungen am besten e
 und LLM-Entwicklern, ihre LLM zu testen und zu verbessern.
 Auf sogenannten *Leaderboards* kann man sich dann ansehen, wie bestimmte Modelle in bestimmten Benchmarks abschneiden.
 
-==== grobe Skizze zur Übersicht
-image::LLMBenchmarks_View_1_Skizze.jpg[View 1]
+image::LLMBenchmarks_View_1_Skizze.jpg[Grobe Skizze zur Übersicht]
 
-==== beispiel Leaderboard https://huggingface.co/collections/open-llm-leaderboard/the-big-benchmarks-collection-64faca6335a7fc7d4ffe974a[HuggingFace.com]
-image::LLMBenchmarks_View_2_Leaderboard.png[View 2]
+
+image::LLMBenchmarks_View_2_Leaderboard.png[Beispiel Leaderboard auf HuggingFace.com]
+https://huggingface.co/collections/open-llm-leaderboard/the-big-benchmarks-collection-64faca6335a7fc7d4ffe974a[HuggingFace.com]
 
 === Gängiste Testbereiche
 Die meist-genutzen Benchmarks testen Modelle auf Argumentation, Code generierung, gesunden Menschenverstand, 
 Wahrheitsgehalt der Antworten, Übersetzungsfähigkeit, Verarbeitung natürlicher Sprache, Mathematik und Textzusammenfassung
-
 Am Ende dieses Beitrags findet sich eine Übericht über die meist-genutzen Benchmarks
 
-==== Vorgehen eines Benchmark
+=== Vorgehen eines Benchmark
 Benchmark beinhalten meist umfangreiche Aufgabensets, wobei hier wichtig ist, dass ein vorheriger Bias ausgeschlossen wird.
 Da bedeutet, dass Fragen nicht aus ihrem Zusammenhang bereits Antworten ableitbar machen sollten 
-(zb. wenn von einem Duzend in der Aufgabenstellung die Rede ist und die Antwort dann 12 ergibt).
-
+(z.B. wenn von einem Duzend in der Aufgabenstellung die Rede ist und die Antwort dann 12 ergibt).
 Ein Benchmark kann die Tests mit dem Modell in folgenden Kategorien durchführen:
+
 *few-shot:* Ein Modell erhält einige Beispielantworten zusammen mit dem Fragenpromt, um ihm zu zeigen, wie es vorgehen soll
 
 *zero-shot:* Ein Modell erhält keine zusätzlichen Trainingsdaten/Hilfestellungen
 
 *feintuning:* Ein Modell wir vor dem Test umfassend zu den Fragen trainiert, um bei dem Test selbst gut abzuschneiden
 
+'''
 Die Fragen in einem Benchmark lassen sich einteilen in:
+
 *statische Prompts:* Aufgaben/Fragen sind vorab festgelegt (gut für Vergleichbarkeit)
 
 *live Prompts:* Aufgaben/Fragen entstehen durch Interaktion mit den Nutzenden (Realitätsnaher)
 
 ==== Bewertung eines Benchmark
 Es gibt verschiedene *Bewertungskriterien* nach denen ein Benchmark vorgeht:
+
 *Ground Truth:* es gibt eine klare, objektiv überprüfbare richtige Antwort
 
 *Menschliche Präferenz:* ein Mensch entscheidet, was er*sie besser findet
 
-Ein Benchmark bewertet anhand verschiedener Metriken. Am Ende wird meist das Ergebnis in Prozent angegeben.
+Ein Benchmark bewertet anhand von dafür passenden Metriken. Am Ende wird meist das Ergebnis in Prozent angegeben.
 
-==== Plattformen für Benchmarking
+=== Plattformen für Benchmarking
 Es gibt verschiedene Platformen, die Benchmarks zur Verfügung stellen und leaderboards veröffentlichen
+
 * https://huggingface.co/[Hugging Face]
 
 * https://github.com/EleutherAI/lm-evaluation-harness[Evaluation Harness] -> Open-Source-Framework zur Nutzung von Benchmarks
+
 Zur Nutzung gibt es hier ein Video: https://www.youtube.com/watch?v=1JaL5eVqFq0[Link zu Youtube]
 
-==== Für uns relevante Benchmarks
+=== Für uns relevante Benchmarks
 Es gibt bereits ein paar Benchmarks für Gesetzestexte/Juristischen Einsatz. 
 Sie sind unter anderem am Ende dieses Artikels gelistet: 
 "Die BFH bietet zahlreiche Datensätze und Sprachmodelle für Natural Language Processing (NLP) im Rechtswesen. 
@@ -69,20 +73,15 @@ https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/
 Nach meiner Recherche halte ich es für notwendig, eine eigene Benchmark zu entwickeln, die speziell auf den Kontext 
 der rechtlichen Betreuung in Deutschland zugeschnitten ist. Eine solche Benchmark ermöglicht es, unser Modell 
 systematisch auf inhaltliche Lücken, Fehlinformationen und Verbesserungspotenziale zu prüfen.
-
 Internationale Benchmarks wie MMLU, WinoGrande oder TruthfulQA sind wertvolle Werkzeuge, berücksichtigen 
 jedoch meist weder den deutschen Rechtsrahmen noch die spezifischen Anforderungen und sprachlichen Feinheiten
 des Betreuungswesens. Gerade weil unser Ziel ein vertrauenswürdiges Modell ist, sollten wir auch solche
 Benchmarks ergänzend nutzen, die gezielt auf Faktentreue und logisches Schlussfolgern prüfen.
-
 Für die Entwicklung eines eigenen Benchmarks sollten realitätsnahe Fragen aus der Praxis einbezogen werden – 
 idealerweise von Personen, die selbst in der rechtlichen Betreuung tätig sind. Ein möglicher Ansatz könnte 
 sich an der Methodik von WinoGrande orientieren, bei der durch strukturierte Crowdsourcing-Verfahren vielfältige 
 und herausfordernde Testfragen gesammelt wurden – angepasst auf kleinerem Maßstab und spezifisch für unsere Zielgruppe.
 
-
-
-'''
 
 = Benchmarks für Large Language Models (LLMs)
 
