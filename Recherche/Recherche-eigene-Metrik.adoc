@@ -1,12 +1,15 @@
 == Was ist eine Metrik? Was ist eine Benchmark?
 Eine Metrik ist ein Maßstab, der eine bestimmte Eigenschaft eines Modells misst. Es gibt uns eine Bewertung mit der wir beurteilen können, wie gut ein Modelle eine Aufgabe erfüllt.  
-Eine Metrik kann automatisiert, halbautomatisiert oder manuell erfasst werden. Beispiele für Metriken könnten sein:
+Eine Metrik kann automatisiert, halbautomatisiert oder manuell erfasst werden. 
+
+=== Beispiele für Metriken könnten sein:
 * Accuracy (Anteil korrekter Antworten)
 * BLEU / ROUGE (Textähnlichkeit mit Referenztext)
 * Hallucination Rate (Anteil erfundener Inhalte)#
 * Legal Accuracy (Juristische Korrektheit)
 * Factual Consistency (Faktentreue zur Eingabe)
 * ...
+
 Eine Benchmark ist ein Test-Set oder eine Aufgabensammlung, mit der man verschiedene Modelle standardisiert bewerten kann, häufig mit mehreren Metriken. Enthält vordefinierte Aufgaben oder Eingaben und erwartete Ausgaben.
 Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird über eine passende Metrik bewertet.
 
