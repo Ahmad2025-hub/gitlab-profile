@@ -7,5 +7,31 @@ von Wanda Silberhorn
 :toclevels: 1
 
 == LLMs spezialisiert auf deutsches Recht
+https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/
+
+=== Multilingual Language Models: 
+
+==== Legal XLM Longformer Base
+https://huggingface.co/joelniklaus/legal-xlm-longformer-base: 
+
+*"a multilingual dataset from various legal sources covering 24 languages."
+
+*Language(s) (NLP): bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv
+
+*Basiert auf longformer base Architektur
+
+==== Legal XLM Roberta Large
+https://huggingface.co/joelniklaus/legal-xlm-roberta-large
+
+*"a multilingual dataset from various legal sources covering 24 languages."
+
+*Language(s) (NLP): bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv
+
+*Basiert auf RoBERTa Architektur
+
+==== Legal XLM Roberta Base
+https://huggingface.co/joelniklaus/legal-xlm-roberta-base
+
 
 == Sind sie sinnvoll?
+
