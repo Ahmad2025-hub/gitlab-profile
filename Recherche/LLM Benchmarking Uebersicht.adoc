@@ -106,7 +106,8 @@ aber falschen Endungen. Bewertet die Genauigkeit für Few-Shot und Zero-Shot.
 Test zum gesunden Menschenverstand durch knifflige Pronomenreferenzen. 
 Bias-resistent gestaltet. Datensatz: 44.000 Beispiele.
 
-image::LLMBenchmarks_View_3_Beipiele Fragen.png[Beispielfragen aus dem Paper]
+image::LLMBenchmarks_View_3_BeipielFragen.png[Beispielfragen aus dem Paper]
+image::LLMBenchmarks_View_3_BeipielFragen[Beispielfragen aus dem Paper]
 *View 3: Beispielfragen aus dem Paper*
 
 === 2. Logik & Schlussfolgerung
