@@ -30,8 +30,26 @@ Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird 
 ** Risk-awareness: Weist das Modell auf Unsicherheiten oder Einschränkungen hin?
 
 = Welche Anforderungen ergeben sich, um unsere eigene LLM-Metrik zu erstellen?
+** inhaltlich
 * faktische Korrektheit bei Ausgaben
-* sollte komplexe Dokumente (Gesetzestexte, Urteile, ...) fehlerfrei interpretieren können 
+* sollten komplexe Dokumente (Gesetzestexte, Urteile, ...) fehlerfrei interpretieren können
+* Transparenz und Nachvollziehbarkeit der Quellen
+* eigenständige Bewertung der Vertrauenswürdigkeit von Quellen
+
+** nutzerseitig
+* verständliche Aufarbeitung/ Nutzerfreundlichkeit
+* problemspezifische Antworten, Präzision
+* einfache Erstellung natürlichsprachiger Prompts, die qualitativ hochwertige und nutzbare Antworten liefern
+
+** rechtlich/ ethisch
+* datenschutzrechtliche Sicherheit
+* frei von Voreingenommenheit/ Diskrimierung
+* für personenbezogene Daten: Einhaltung geltender ethischer und rechtlicher Standards
+* Kennzeichnung urheberrechtlicher Inhalte
+
+nützliche Links: 
+https://lrz.legal/de/lrz/kuenstliche-intelligenz-und-large-language-models-in-der-rechtsprechung#h5-2-gefahren-herausforderungen-beim-einsatz-von-sprachmodellen-wie-chatgpt
+https://itmedialaw.com/rechtliche-aspekte-bei-selbst-gehosteten-llms-eigennutzung-vs-dienstleistungsangebot/
 
 = Wie viele und welche Metriken sollten wir erstellen?
 Aufteilung auf drei Ebenen könnte sinnvoll sein:
