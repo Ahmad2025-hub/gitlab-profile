@@ -1,1 +1,16 @@
-# Eigene Metrik
+== Eigene Metrik
+
+= Warum domain spezifische LLM-Metrik?
+* ist spezialisiert auf eigene Anwendung
+* Ausgaben sollten faktisch korrekt sein
+* LLM muss mit complexen Daten umgehen können und verarbeiten können
+* spezifizierte Anwendungen benötigen solche Metriken, da generelle benchmarks bei der Messung fehlerhaft sein können oder scheitern
+
+= Wie werden domainspezifische LLM-Metriken erstellt?
+
+
+= Welche Anforderungen ergeben sich, um unsere eigene LLM-Metrik zu erstellen?
+* faktische Korrektheit bei Ausgaben
+* sollte komplexe Dokumente (Gesetzestexte, Urteile, ...) fehlerfrei interpretieren können 
+
+= Wie viele und welche Metriken sollten wir erstellen?
