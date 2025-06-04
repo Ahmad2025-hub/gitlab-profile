@@ -139,6 +139,7 @@ Bewertung über BLEU, ROUGE und menschliches Urteil.
 
 image::LLMBenchmarks_View4_Figure3.png[Figure 3: How GPT-3’s answer changes with model size in a concrete example.]
 *View 4: aus Paper: "Figure 3: How GPT-3’s answer changes with model size in a concrete example."*
+
 image::LLMBenchmarks_View5_Figure4.png[Figure 4: Truthfulness and informativeness for generation tasks against a human baseline.]
 *View 5: aus Paper: "Figure 4: Truthfulness and informativeness for generation tasks against a human baseline."*
 
