@@ -88,7 +88,43 @@ link:https://aclanthology.org/W04-1013.pdf[Link zum Paper]
 
 == Menschliche Bewertungsmetriken für Betreuungsintelligenz
 
-Die Bewertung generierter Antworten von LLMs (Large Language Models) durch Menschen ist besonders relevant, wenn es um sensible Anwendungen wie eine Betreuungsintelligenz geht. In solchen Szenarien müssen nicht nur funktionale Korrektheit, sondern auch sprachliche Qualität, soziale Sensitivität und Fairness gewährleistet werden. Im Folgenden werden geeignete Metriken vorgestellt, die für eine solche Anwendung sinnvoll einsetzbar sind.
+=== Likert-Skala Erklärung
+
+Die Likert-Skala ist ein bewährtes, standardisiertes Instrument zur subjektiven Einschätzung qualitativer Merkmale durch menschliche Rater:innen. Dabei werden Aussagen oder Eigenschaften anhand einer mehrstufigen Skala bewertet – typischerweise auf einer Skala von 1 bis 5 oder 1 bis 7. Die Skalenpunkte repräsentieren abgestufte Zustimmungsgrade oder Qualitätsniveaus.
+
+Ein typisches Beispiel für eine 5-Punkte-Likert-Skala bei der Bewertung von *Geläufigkeit* eines Textes wäre:
+
+[cols="1,4"]
+|===
+|Wert |Bedeutung
+
+|1 |Unverständlich, maschinell, grammatikalisch fehlerhaft
+|2 |Teilweise verständlich, auffällige Fehler
+|3 |Neutral, verständlich aber nicht natürlich
+|4 |Flüssig und gut lesbar, kleinere Unsauberkeiten
+|5 |Sehr natürlich, wie von einem Menschen formuliert
+|===
+
+Durch Aggregation mehrerer Bewertungen pro Beispiel kann man zu robusten Durchschnittswerten gelangen und so auch inkonsistente Einzelmeinungen ausgleichen.
+
+=== Human-in-the-Loop (HITL) Prinzip
+
+Das Konzept "Human-in-the-Loop" beschreibt die gezielte Einbindung menschlicher Rückmeldung in den Entwicklungs- und Evaluationsprozess von KI-Systemen. Anstatt die Bewertung, Auswahl oder Steuerung von Modellausgaben vollständig zu automatisieren, werden Menschen bewusst in kritischen Phasen beteiligt – z. B. als Rater, Korrekturinstanz oder Entscheidungsträger.
+
+HITL ist besonders wichtig in sensiblen Bereichen wie Gesundheit, Bildung oder Betreuung, wo Vertrauen, Transparenz und Verantwortlichkeit entscheidend sind. In Bezug auf die Bewertung von LLMs bedeutet das:
+
+* **Manuelle Bewertung**: Menschen bewerten Modellantworten auf Basis von Metriken wie Geläufigkeit, Fairness oder Kohärenz.
+* **Vergleich mit Goldstandard**: Menschliche Rückmeldungen dienen als Referenz (Ground Truth) für die automatische Optimierung.
+* **Feinjustierung**: Menschliches Feedback wird genutzt, um Modelle durch Reinforcement Learning oder andere Verfahren gezielt nachzujustieren (z. B. Reinforcement Learning from Human Feedback – RLHF).
+* **Intervention im Betrieb**: In Live-Szenarien kann HITL bedeuten, dass kritische oder unsichere Antworten vom System zur Überprüfung an menschliche Fachkräfte weitergeleitet werden.
+
+HITL hat enorme Vorteile und kann folgendes sichern:
+* die Qualität in frühen Entwicklungsphasen,
+* sensible Inhalte vor Auslieferung manuell zu prüfen,
+* Vertrauen durch nachvollziehbare, menschlich bewertete Ergebnisse zu schaffen,
+* kontinuierlich Feedback zur Verbesserung des Systems zu generieren.
+
+== Menschliche Metriken:
 
 === Geläufigkeit (Fluency)
 
@@ -116,10 +152,6 @@ Diese Metrik fokussiert auf die Gleichverteilung der Fehlerraten über Gruppen h
 * *Kontrafaktische Fairness* hilft dabei, unsichtbare Vorurteile zu identifizieren.
 * *Demografische Parität* gewährleistet gleichmäßige Behandlung aller Nutzergruppen.
 * *Chancengleichheit* schützt vor gruppenspezifischen Fehlern und Ungleichbehandlung.
-
-
-
-
 
 
 ==== Quellen
