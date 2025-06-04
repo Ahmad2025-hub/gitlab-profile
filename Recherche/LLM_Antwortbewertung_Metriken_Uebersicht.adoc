@@ -1,0 +1,141 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Recherche/Ansichten
+
+= Metriken zur Bewertung von LLM-Antworten – Eine Übersicht
+:toc:
+:toclevels: 1
+
+== Was sind Bewertungsmetriken?
+Bewertungsmetriken helfen dabei, die Qualität der Antworten von Large Language Models (LLMs) systematisch zu prüfen. Um LLMs richtig zu bewerten, braucht man verschiedene Methoden, die unterschiedliche Bereiche ihrer Leistung anschauen.
+Bewertungsmetriken ermöglichen die Vergleichbarkeit von Modellen, die Diagnose von Schwächen, die Qualitätskontrolle bei LLM-gestützten Anwendungen und schaffen Transparenz gegenüber den Nutzenden.
+Je nach Ziel des Benchmarks oder der Anwendung stehen dabei verschiedene Aspekte im Mittelpunkt, zum Beispiel Genauigkeit, Relevanz, Verständlichkeit, Faktentreue, Kreativität oder Fairness.
+In diesem Text stellen wir die wichtigsten Kriterien vor, wie Genauigkeit, Leistung, Voreingenommenheit und Fairness sowie weitere wichtige Messgrößen.
+
+== Perplexität:
+Die genaue Messung der Leistung ist ein wichtiger Schritt, um die Fähigkeiten eines LLMs besser zu verstehen. 
+Ein grundlegender Maßstab dafür ist die Komplexität, mit der gemessen wird, wie gut ein LLM das nächste Wort in einer Wortfolge vorhersagen kann. 
+Zuerst berechnet das Modell für jedes mögliche nächste Wort im Satz die Wahrscheinlichkeit, dass es tatsächlich folgt. 
+Danach betrachten wir die umgekehrte Wahrscheinlichkeit - Wenn ein Wort eine hohe Wahrscheinlichkeit hat, ist seine umgekehrte Wahrscheinlichkeit entsprechend niedrig. 
+Zum Schluss normalisieren wir diese Werte, indem wir den Durchschnitt der umgekehrten Wahrscheinlichkeiten über alle Wörter in der Testmenge bilden.
+Niedrigere Perplexitätswerte zeigen, dass das Modell das nächste Wort genauer vorhersagen kann – das bedeutet eine bessere Leistung.
+
+== Genauigkeit:
+Die Genauigkeit ist eine häufig genutzte Metrik für Klassifizierungsaufgaben. Sie gibt den Anteil der richtigen Vorhersagen an, die das Modell trifft. 
+Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Korrektheit“ der Ausgabe jedoch schwerer zu definieren als bei Aufgaben wie Stimmungsanalyse oder Themenklassifizierung.
+
+== Automatische vs. menschliche Bewertung
+[cols="3*"]
+|===
+|Typ |Vorteile |Beispiele
+
+|Automatisch 
+|Schnell, konsistent, billig
+|BLEU, ROUGE, BERTScore, link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/blob/177-recherche-llm-benchmarking/Recherche/LLM%20Benchmarking%20Uebersicht.adoc#user-content-truthfulqa-link-zum-paper[TruthfulQA]
+
+|Menschlich
+|Tiefgründig, kontextsensitiv
+|Likert-Skalen, Rankings, Kommentare
+
+|===
+
+== BLEU/ROUGE-Werte:
+BLEU (Bilingual Evaluation Understudy) und ROUGE (Recall-Oriented Understudy for Gisting Evaluation) werden verwendet, um die Qualität des generierten Textes zu bewerten, indem er mit Referenztexten verglichen wird.
+
+_BLEU_ misst die Präzision bei maschinellen Übersetzungen:
+Wenn eine maschinelle Übersetzung die gleichen Wörter wie eine menschliche Referenz verwendet, erhält sie eine hohe BLEU-Punktzahl.
+Die zentrale Aufgabe bei der BLEU-Berechnung besteht darin, die n-Gramme der maschinellen Übersetzung mit denen der Referenzübersetzung zu vergleichen und die Anzahl der Übereinstimmungen zu zählen – unabhängig von der Position im Satz. Je mehr Übereinstimmungen es gibt, desto besser wird die Übersetzung bewertet.
+Ein wichtiges Detail dabei: Jedes Wort in der Referenz darf nur einmal als „getroffen“ gezählt werden – nachdem es mit einem passenden Wort im Kandidatentext übereinstimmt, gilt es als „verbraucht“. Diese Idee wird in der sogenannten _modifizierten Unigramm-Präzision_ umgesetzt.
+
+_ROUGE_ konzentriert sich auf die Wiedererkennung relevanter Inhalte: 
+Es prüft, ob der maschinell erzeugte Text die zentralen Ideen einer menschlichen Referenzzusammenfassung erfasst.
+Die Metrik wird eingesetzt, um automatisch die Qualität einer Zusammenfassung zu bewerten – durch den Vergleich mit idealen, von Menschen erstellten Referenzzusammenfassungen.
+ROUGE umfasst mehrere Varianten. Die vier wichtigsten sind:
+
+=== ROUGE-N
+
+ROUGE-N ist eine auf *Recall* basierende Metrik, die die Überlappung von *n*-Grammen zwischen einer Kandidaten- und einer Referenzzusammenfassung misst.  
+Sie berechnet die maximale Anzahl überlappender *n*-Gramme und teilt diese durch die Gesamtzahl der *n*-Gramme in den Referenzen.  
+Je mehr Referenzzusammenfassungen vorhanden sind, desto größer ist der Nenner – was widerspiegelt, dass es mehrere gültige Referenzfassungen geben kann.
+
+=== ROUGE-L
+
+ROUGE-L basiert auf der *Longest Common Subsequence* (LCS) zwischen Kandidat und Referenz.  
+Sie kombiniert LCS-basierten *Recall* und *Precision* zu einem F-Maß. In der Praxis (z. B. bei DUC) wird häufig nur der Recall (Rlcs) betrachtet, indem der β-Wert entsprechend hoch gesetzt wird.
+
+.ROUGE-L – Vorteile
+* Erkennt Wortübereinstimmungen auch dann, wenn sie nicht direkt aufeinander folgen, und spiegelt so die Satzstruktur besser wider.
+* Keine Festlegung der *n*-Gramm-Länge erforderlich – längste Übereinstimmungen werden automatisch gefunden.
+
+ROUGE-L = 1 bedeutet identische Texte, ROUGE-L = 0 bedeutet keine Gemeinsamkeit in der Wortreihenfolge.
+
+=== ROUGE-W (Weighted LCS)
+
+ROUGE-W erweitert ROUGE-L durch Berücksichtigung der räumlichen Struktur der Übereinstimmungen.  
+Der gewichtete LCS-Ansatz (WLCS) belohnt längere, zusammenhängende Übereinstimmungen stärker als verstreute.
+Dies wird erreicht, indem bei der dynamischen Programmierung die Länge der aktuellen aufeinanderfolgenden Übereinstimmung (k) zwischen den Positionen `x_i` und `y_j` berücksichtigt wird.
+Das Ergebnis ist eine nuanciertere Bewertung, die Kohärenz und sprachlichen Fluss besser abbildet als ROUGE-L.
+
+=== ROUGE-S (Skip-Bigram)
+
+ROUGE-S basiert auf *Skip-Bigram-Co-Occurrence*-Statistiken.  
+Es misst die Überlappung von Wortpaaren (Bigrammen), die in derselben Reihenfolge auftreten, aber durch beliebige Lücken getrennt sein dürfen.
+
+Dies erlaubt die Erkennung flexibler Wortassoziationen – selbst wenn die Wörter nicht direkt nebeneinander stehen.  
+ROUGE-S ist damit besonders nützlich zur Bewertung semantischer Ähnlichkeit zwischen Kandidaten- und Referenzzusammenfassungen.
+
+link:https://aclanthology.org/W04-1013.pdf[Link zum Paper]
+
+== Menschliche Bewertungskriterien:
+
+
+== Bias- und Fairness-Metriken
+
+Die Gewährleistung von Fairness und der Abbau von Vorurteilen in LLMs ist entscheidend für gerechte und verantwortungsvolle Anwendungen.
+
+=== Kontrafaktische Fairness
+
+Kontrafaktische Fairness bewertet, ob sich die Vorhersagen eines Modells ändern würden, wenn bestimmte sensible Merkmale anders wären.  
+Dazu werden kontrafaktische Beispiele erstellt, bei denen z. B. Geschlecht oder Ethnie verändert werden, während alle anderen Merkmale konstant bleiben.
+
+Wenn sich die Modellvorhersage aufgrund dieser Änderung verändert, deutet dies auf eine Verzerrung gegenüber dem sensiblen Attribut hin.  
+Diese Metrik ist besonders wichtig, da sie Verzerrungen sichtbar machen kann, die durch andere Messgrößen unentdeckt bleiben.
+
+=== Demografische Parität
+
+Demografische Parität prüft, ob die Modellleistung über verschiedene demografische Gruppen hinweg konsistent ist.  
+Dabei wird der Anteil positiver Ergebnisse in Gruppen betrachtet, die z. B. durch Ethnie, Geschlecht oder Alter definiert sind.
+
+Ein Modell erfüllt demografische Parität, wenn es keiner bestimmten Gruppe systematisch bevorzugt oder benachteiligt – ein wichtiger Schritt in Richtung Fairness und Gerechtigkeit.
+
+=== Chancengleichheit
+
+Chancengleichheit bewertet, ob die Fehlerraten des Modells gleichmäßig auf die verschiedenen Gruppen verteilt sind.  
+Insbesondere werden die *Falsch-Negativ-Raten* pro Gruppe analysiert, um sicherzustellen, dass das Modell bei bestimmten Bevölkerungsgruppen nicht überproportional versagt.
+
+== Weitere relevante Metriken
+
+Neben Fairness und Leistung gibt es weitere Kriterien, die zur umfassenden Bewertung von LLMs beitragen:
+
+=== Geläufigkeit
+
+Diese Metrik beurteilt die Natürlichkeit und grammatikalische Korrektheit des generierten Textes.  
+Ein sprachlich flüssiges Modell erzeugt Ausgaben, die sich wie menschliche Sprache lesen – klar, verständlich und gut strukturiert.
+
+=== Kohärenz
+
+Kohärenz analysiert den logischen Fluss und die innere Konsistenz eines Textes.  
+Ein kohärenter Text zeichnet sich durch eine nachvollziehbare Struktur und eine schlüssige Abfolge von Gedanken aus – ein Schlüsselmerkmal qualitativ hochwertiger LLM-Ausgaben.
+
+
+
+
+
+
+
+==== Quellen
+https://arxiv.org/abs/2004.04696
+https://arxiv.org/pdf/1904.09675
+https://arxiv.org/pdf/2109.07958
+https://huggingface.co/spaces/evaluate-metric/bleu
+https://huggingface.co/docs/transformers/en/perplexity
+https://aclanthology.org/P02-1040.pdf
