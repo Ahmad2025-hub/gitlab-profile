@@ -155,6 +155,7 @@ Diese Metrik fokussiert auf die Gleichverteilung der Fehlerraten über Gruppen h
 
 
 ==== Quellen
+== nicht Menschliche Metriken
 https://arxiv.org/abs/2004.04696
 https://arxiv.org/pdf/1904.09675
 https://arxiv.org/pdf/2109.07958
@@ -162,6 +163,7 @@ https://huggingface.co/spaces/evaluate-metric/bleu
 https://huggingface.co/docs/transformers/en/perplexity
 https://aclanthology.org/P02-1040.pdf
 
+== Menschliche Metriken
 https://arxiv.org/abs/2212.07981
 https://aclanthology.org/2024.acl-long.63
 https://arxiv.org/abs/2405.02559
