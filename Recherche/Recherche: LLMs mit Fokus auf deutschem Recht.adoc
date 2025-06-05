@@ -8,7 +8,7 @@ von Wanda Silberhorn
 
 == Erkenntnisse der Uni Bern
 Die Fachhochschule in Bern beschäftigt sich mit dem Thema LLM im Einsatz im Rechtswesen.
-Sie kamen unter anderem zu dem Ergebnis, dass kleinere, spzifisch trainierte Sprachmodelle oft bessere Resultate liefern, also große generische Modelle. "Solche Sprachmodelle können mit den internen Daten einer Organisation auf einen spezifischen Anwendungsfall
+Sie kamen unter anderem zu dem Ergebnis, dass kleinere, spezifisch trainierte Sprachmodelle oft bessere Resultate liefern, also große generische Modelle. "Solche Sprachmodelle können mit den internen Daten einer Organisation auf einen spezifischen Anwendungsfall
 trainiert werden. Mit der Verwendung von Open-Source Basismodellen hat dies den zusätzlichen, grossen Vorteil, dass geschäftskritische Daten oftmals die
 Organisation nicht verlassen müssen, weil sowohl das Training als auch der Betrieb der Sprachmodelle on-premise geschehen kann." https://www.bfh.ch/dam/jcr:a3b4b524-74d8-4fa6-b287-e8f2abaa38c5/2024_Legal%20NLP%20(Public%20Sector%20Perspectives).pdf[Paper: Der Einsatz von grossen und kleinen Sprachmodellen im Rechtswesen]
 
@@ -18,7 +18,6 @@ Auf dieser Website der BFH finden sich viele Paper und Modelle zu diesem Thema v
 Das Bundesgericht in der Schweiz setzt Sprachmodelle ein, um die Arbeit der Richter*innen zu erleichtern, in dem zb Quellen leichter auffindbar werden
 hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
 
-```
 
 === Multilinguale Modelle:
 
