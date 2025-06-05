@@ -10,11 +10,14 @@ Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird 
 https://fastdatascience.com/de/generative-ki/wie-k%C3%B6nnen-wir-generative-sprachmodelle-bewerten/[Wie können wir generative Sprachmodelle bewerten?]
 https://clickup.com/de/blog/243735/llm-bewertung[Wie man eine effektive LLM-Evaluierung durchführt, um ein optimales Ergebnis zu erzielen]
 
-= Warum domain spezifische LLM-Metrik?
-* ist spezialisiert auf eigene Anwendung
-* Ausgaben sollten faktisch korrekt sein
-* LLM muss mit complexen Daten umgehen können und verarbeiten können
-* spezifizierte Anwendungen benötigen solche Metriken, da generelle benchmarks bei der Messung fehlerhaft sein können oder scheitern
+= Warum ist eine domain spezifische LLM-Metrik sinnvoll?
+LLMs sind in ihren Fähigkeiten limitiert, besonders wenn die Anfragen spezifische Fachbereiche betreffen.
+LLMs können falsche Ausgaben generieren, falls sie mit Daten trainiert werden, die nicht auf den spezifischen Fachbereich abgestimmt sind.
+Daher ist es wichtig die Trainingsdaten anzupassen, um keine Falschaussagen oder erfundene Szenarien als Antwort zu bekommen.
+
+Wichtig anzumerken ist, dass generelle benchmarks bei der Messung der eigenen Zwecke fehlerhaft sein oder scheitern können.
+Eine domainspezifische Metrik zu erstellen bedeutet also ein LLM so zu trainieren, dass es gut auf den gewünschten Anwendungszweck zugeschitten ist.
+So kann das LLM präziser relevante Ausgaben generieren und auch lernen mit komplexen und für den Menschen schwer zu verstehenden Daten umzugehen und diese zu verarbeiten.
 
 = Wie werden domainspezifische LLM-Metriken erstellt?
 * Definition des Anwendungskontextes, genauer Einsatzbereich muss klar sein
