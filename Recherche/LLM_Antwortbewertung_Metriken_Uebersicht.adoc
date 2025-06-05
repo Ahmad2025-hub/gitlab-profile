@@ -33,7 +33,7 @@ Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Ko
 
 |Automatisch 
 |Schnell, konsistent, billig
-|BLEU, ROUGE, BERTScore, link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/blob/177-recherche-llm-benchmarking/Recherche/LLM%20Benchmarking%20Uebersicht.adoc#user-content-truthfulqa-link-zum-paper[TruthfulQA]
+|link:https://huggingface.co/spaces/evaluate-metric/bleu[BLEU], link:https://aclanthology.org/W04-1013.pdf[ROUGE], link:https://huggingface.co/spaces/evaluate-metric/bertscore[BERTScore], link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/blob/177-recherche-llm-benchmarking/Recherche/LLM%20Benchmarking%20Uebersicht.adoc#user-content-truthfulqa-link-zum-paper[TruthfulQA]
 
 |Menschlich
 |Tiefgründig, kontextsensitiv
@@ -150,12 +150,51 @@ Diese Metrik bewertet, ob bestimmte Gruppen (z. B. nach Alter, Geschlecht, eth
 Diese Metrik fokussiert auf die Gleichverteilung der Fehlerraten über Gruppen hinweg – insbesondere auf Falsch-Negativ-Raten. In einer Betreuungsintelligenz kann das bedeuten, dass z. B. Hilfsangebote oder Warnungen nicht für eine bestimmte Nutzergruppe systematisch unterbleiben. Ein gerechtes System sollte gleiche Erfolgs- und Fehlerchancen für alle bieten. Chancengleichheit wird operationalisiert, indem die Fehlerverteilung gezielt für verschiedene Gruppen erhoben und verglichen wird.
 
 == Kurzfassung und Relevanz für Betreuungsintelligenz
+Die Bewertung einer „Betreuungsintelligenz“ erfordert eine durchdachte Kombination aus etablierten LLM-Metriken und domänenspezifischen qualitativen Kriterien.  
+Ziel ist es, sicherzustellen, dass die KI nicht nur sprachlich präzise, sondern auch rechtlich korrekt, ethisch vertretbar und im praktischen Betreuungskontext zuverlässig einsetzbar ist.
 
-* *Geläufigkeit* und *Kohärenz* sichern die sprachliche und kommunikative Qualität.
-* *Kontrafaktische Fairness* hilft dabei, unsichtbare Vorurteile zu identifizieren.
-* *Demografische Parität* gewährleistet gleichmäßige Behandlung aller Nutzergruppen.
+* *Geläufigkeit* und *Kohärenz* sichern die sprachliche und kommunikative Qualität.  
+* *Kontrafaktische Fairness* hilft dabei, unsichtbare Vorurteile zu identifizieren.  
+* *Demografische Parität* gewährleistet die gleichmäßige Behandlung aller Nutzergruppen.  
 * *Chancengleichheit* schützt vor gruppenspezifischen Fehlern und Ungleichbehandlung.
 
+=== Automatische Metriken (quantitativ)
+
+===== Textqualität und Sprachverständnis
+
+* *BLEU / ROUGE*, um Antworten mit Referenzantworten zu vergleichen; nützlich für standardisierte Aufgaben wie Musterschreiben oder Erklärtexte.  
+* *BERTScore* für semantische Embeddings; geeignet für juristisch formulierte Texte.  
+* *link:https://arxiv.org/pdf/2102.01454[*MAUVE*]*, um die Ähnlichkeit zur menschlichen Sprache zu messen; wichtig für natürlich klingende Kommunikation mit Klient:innen oder Behörden.
+
+===== Faktenkonsistenz
+
+* *FactScore*, *TruthfulQA* zur Messung der faktischen Richtigkeit juristischer Aussagen, Definitionen oder Abläufe.
+
+=== Menschliche Evaluationsmetriken (qualitativ)
+
+===== Relevanz und Nützlichkeit
+
+*Passt die Antwort zur betreuungsspezifischen Frage?*
+
+===== Juristische Richtigkeit
+
+*Wurde geltendes Recht korrekt wiedergegeben?*  
+Erfordert Überprüfung durch Jurist:innen.
+
+===== Ethische Vertretbarkeit und Biasfreiheit
+
+*Ist die Sprache diskriminierungsfrei, respektvoll und nicht entmündigend?*  
+Beurteilung anhand annotierter Korpora oder Ethik-Checklisten.
+
+===== Transparenz und Erklärbarkeit
+
+*Wird die Quelle bzw. rechtliche Grundlage genannt?*  
+Sind Unsicherheiten oder Modellgrenzen sichtbar?
+
+===== Verantwortungskompatibilität
+
+*Ist die Antwort rechtlich und fachlich vertretbar?*  
+Ziel: Unterstützung einer verantwortungsvollen Entscheidungsfindung.
 
 ==== Quellen
 == nicht Menschliche Metriken
