@@ -1,0 +1,101 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Recherche/Ansichten
+
+= Rechercheprotokoll: Automatisiertes Testen von LLM-Metriken
+:doctype: article
+:icons: font
+
+== Ziel der Recherche
+
+Ziel dieser Recherche ist es, Verfahren und Werkzeuge zu identifizieren, mit denen Metriken zur Bewertung von LLMs automatisiert getestet und validiert werden können. Dabei sollen sowohl bestehende Metriken als auch neue Ansätze zur Evaluation berücksichtigt werden.
+
+== Ausgangsfragen
+
+* Welche Systeme gibt es bereits, um automatisch LLMs zu bewerten bzw. LLM-Metriken auszurechnen?
+* Was sind die Vor- und Nachteile der einzelnen Systeme?
+* Welches System sollten wir nutzen?
+
+== Systeme
+
+=== DeepEval
+
+Open-Source; geeignet für generative Aufgaben; flexibel konfigurierbar.  
+Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort.
+
+image::DeepEval.png[DeepEval]
+
+=== LightEval (Hugging Face)
+
+Sehr schnelle Benchmarks, standardisierte Tasks, ideal für Basisvergleiche.  
+Ein leichtes Tool, um LLMs sehr schnell auf Standard-Aufgaben zu testen (z.B. Allgemeinwissen, Logik-Fragen).
+
+image::LightEval.png[LightEval]
+
+=== lm-eval-harness
+
+Umfangreiches Toolkit zur LLM-Evaluation, unterstützt viele Modelle und Benchmarks.  
+Ein sehr umfangreiches Evaluierungstool mit vielen Aufgaben. Es ist eher für Forschungszwecke gedacht.
+
+image::Im-eval-harness.png[lm-eval-harness]
+
+=== G-Eval
+
+Nutzt LLMs selbst zur qualitativen Bewertung („LLM as a Judge“).  
+Man sagt GPT-4: „Bewerte diese Antwort auf Verständlichkeit und Wahrheit.“ GPT-4 gibt dann eine Note.
+
+image::G-Eval.png[G-Eval]
+
+=== DAG
+
+Regelbasierte, deterministische Metriken, gut für reproduzierbare Auswertungen.  
+Ein Tool, das Regeln verwendet, um Antworten automatisch zu prüfen. Zum Beispiel: „Wenn das Wort *falsch* drin ist → Fehler“.
+
+image::DAG.png[DAG]
+
+=== QAG
+
+Speziell für die Bewertung von Question-Answer- und RAG-Systemen.  
+Ein Tool zur Bewertung von Frage-Antwort-Systemen (z.B. Chatbots oder Suchassistenten).
+
+image::QAG.png[QAG]
+
+=== RAGAs
+
+Fokus auf Metriken für Retrieval-Augmented Generation, inkl. Halluzinationsprüfung.  
+Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z.B. Suchsysteme oder Chatbots mit Datenbankzugriff.
+
+image::RAGA.png[RAGAs]
+
+=== Langfuse
+
+Monitoring, Tracing und Analyse von LLM-Outputs im Produktionsumfeld.  
+Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein LLM Fehler macht – mit Logs und Statistiken.
+
+image::Langfuse.png[Langfuse]
+
+=== MLflow Evaluate
+
+Integration von Evaluationsmetriken in ML-Pipelines und MLOps.  
+Ein Tool aus dem Machine-Learning-Bereich. Es kann LLMs mit Standard-Metriken wie BLEU oder ROUGE bewerten.
+
+image::MLflow-Evaluate.png[MLflow Evaluate]
+
+=== HELM
+
+Forschungstool für systematische, vergleichende Evaluierung von LLMs (z.B. Fairness, Robustheit, Effizienz).  
+Ein sehr großes Forschungstool, das viele LLMs systematisch miteinander vergleicht.
+
+image::HELM.png[HELM]
+
+== Quellen
+
+* https://deepeval.com/docs/getting-started
+* https://huggingface.co/docs/lighteval/index
+* https://www.eleuther.ai/projects/large-language-model-evaluation
+* https://deepeval.com/docs/metrics-dag
+* https://deepeval.com/docs/metrics-llm-evals
+* https://docs.ragas.io/en/stable/
+* https://arxiv.org/abs/2305.17002
+* https://langfuse.com
+* https://mlflow.org/docs/latest/model-evaluation/
+* https://arxiv.org/abs/2211.09110
