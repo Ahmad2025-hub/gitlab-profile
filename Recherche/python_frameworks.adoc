@@ -1,5 +1,5 @@
 :imagesdir-old: {imagesdir}
-:imagesdir: Assets/Bilder
+:imagesdir: Recherche/python_frameworks_resources
 
 = Python-Test-Frameworks
 :toc:
@@ -280,6 +280,9 @@ Herkömmliche Tests mit Mock-Umgebungen sind oft ungenau oder aufwendig. Testcon
 *Welche Probleme lösen Testcontainer?*
 
 Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann - zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
+
+image::testcontainers.png[width=60%]
+*Abbildung 1: Welche Probleme löst Testcontainers?*
 
 === 3. playwright für UI-Tests
 
