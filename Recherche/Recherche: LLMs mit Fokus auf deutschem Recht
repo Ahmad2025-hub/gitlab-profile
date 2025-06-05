@@ -6,10 +6,21 @@ von Wanda Silberhorn
 :toc:
 :toclevels: 1
 
-== LLMs spezialisiert auf deutsches Recht
-https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/
+== Erkenntnisse der Uni Bern
+Die Fachhochschule in Bern beschäftigt sich mit dem Thema LLM im Einsatz im Rechtswesen.
+Sie kamen unter anderem zu dem Ergebnis, dass kleinere, spzifisch trainierte Sprachmodelle oft bessere Resultate liefern, also große generische Modelle. "Solche Sprachmodelle können mit den internen Daten einer Organisation auf einen spezifischen Anwendungsfall
+trainiert werden. Mit der Verwendung von Open-Source Basismodellen hat dies den zusätzlichen, grossen Vorteil, dass geschäftskritische Daten oftmals die
+Organisation nicht verlassen müssen, weil sowohl das Training als auch der Betrieb der Sprachmodelle on-premise geschehen kann." https://www.bfh.ch/dam/jcr:a3b4b524-74d8-4fa6-b287-e8f2abaa38c5/2024_Legal%20NLP%20(Public%20Sector%20Perspectives).pdf[Paper: Der Einsatz von grossen und kleinen Sprachmodellen im Rechtswesen]
 
-=== Multilingual Language Models: 
+Auf dieser Website der BFH finden sich viele Paper und Modelle zu diesem Thema versammelt: https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/
+
+== Bundesgericht in der Schweiz
+Das Bundesgericht in der Schweiz setzt Sprachmodelle ein, um die Arbeit der Richter*innen zu erleichtern, in dem zb Quellen leichter auffindbar werden
+hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
+
+```
+
+=== Multilinguale Modelle:
 
 ==== Legal XLM Longformer Base
 https://huggingface.co/joelniklaus/legal-xlm-longformer-base: 
@@ -20,8 +31,10 @@ https://huggingface.co/joelniklaus/legal-xlm-longformer-base:
 
 *Basiert auf longformer base Architektur
 
-==== Legal XLM Roberta Large
+==== Legal XLM Roberta Large and egal XLM RoBERTa Large
 https://huggingface.co/joelniklaus/legal-xlm-roberta-large
+
+https://huggingface.co/joelniklaus/legal-xlm-roberta-base
 
 *"a multilingual dataset from various legal sources covering 24 languages."
 
@@ -29,9 +42,29 @@ https://huggingface.co/joelniklaus/legal-xlm-roberta-large
 
 *Basiert auf RoBERTa Architektur
 
-==== Legal XLM Roberta Base
-https://huggingface.co/joelniklaus/legal-xlm-roberta-base
+=== Modelle für deutsches Recht
 
+==== Legal German RoBERTa base
+https://huggingface.co/joelniklaus/legal-german-roberta-base
+
+https://huggingface.co/joelniklaus/legal-german-roberta-large (Hier aber keine Detaillierten Infos)
+
+Ich bin mir ehrlichgesagt nicht sicher, wie sinnvoll es ist, darauf zurück zu greifen. Zitat: "This model was trained from scratch on an unknown dataset."
+
+
+== Andere Erkenntnisse:
+
+In dem Papier wird ein mehrsprachiger *Multi-Task-Benchmark* für den juristischen Bereich vorgestellt, der ein breites Spektrum an Fähigkeiten abdeckt und verschiedene juristische Texte in mehreren Sprachen enthält.
+https://arxiv.org/pdf/2301.13126[Lextreme]
+
+Lextreme ist "A Multi-Lingual and Multi-Task Benchmark for the Legal Domain"
+
+In diesem Beitrag wird ein großes mehrsprachiges juristisches Korpus vorgestellt, das die Leistung bei einer Reihe von juristischen NLP-Aufgaben verbessert:
+https://arxiv.org/pdf/2306.02069
+
+In diesem Beitrag wird ein mehrsprachiger Datensatz zur Erkennung von Satzgrenzen in Rechtstexten vorgestellt, der die Leistung bei der Erkennung von Satzgrenzen in Rechtstexten verbessert:
+https://arxiv.org/pdf/2305.01211
+
+https://arxiv.org/pdf/2110.00806
 
 == Sind sie sinnvoll?
-
