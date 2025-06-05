@@ -1,3 +1,7 @@
+= Recherchebericht - Erstellung eigener Metriken
+:toc:
+:toclevels: 2
+
 = Was ist eine Metrik?
 
 Ziel ist es, die **juristische Qualität, Sicherheit, Verständlichkeit und Nützlichkeit** der Modellantworten systematisch zu bewerten.  
