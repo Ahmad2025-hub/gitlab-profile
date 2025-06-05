@@ -19,6 +19,10 @@ Das Bundesgericht in der Schweiz setzt Sprachmodelle ein, um die Arbeit der Rich
 hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
 
 
+
+
+
+
 == Multilinguale Modelle:
 
 ==== Legal XLM Longformer Base
@@ -51,15 +55,17 @@ https://huggingface.co/joelniklaus/legal-german-roberta-large (Hier aber keine D
 Ich bin mir ehrlichgesagt nicht sicher, wie sinnvoll es ist, darauf zurück zu greifen. Zitat: "This model was trained from scratch on an unknown dataset."
 
 
+
+
+
+
 == Andere Erkenntnisse: Benchmark + Trainingsdatensätze
 
 === Benchmark
 ==== Lextreme
-In dem Papier wird ein mehrsprachiger *Multi-Task-Benchmark* für den juristischen Bereich vorgestellt, der ein breites Spektrum an Fähigkeiten abdeckt und verschiedene juristische Texte in mehreren Sprachen enthält.
-https://arxiv.org/pdf/2301.13126[Lextreme]
+In dem Paper wird ein mehrsprachiger *Multi-Task-Benchmark* für den juristischen Bereich vorgestellt, der ein breites Spektrum an Fähigkeiten abdeckt und verschiedene juristische Texte in mehreren Sprachen enthält. -> https://arxiv.org/pdf/2301.13126[Link zu Lextreme]
 
-Es ist ein mehrsprachiger und vielseitiger Benchmark, der speziell für den juristischen Bereich entwickelt wurde.
-Mehrere Datensätze innerhalb von LEXTREME enthalten spezifisch deutsche Rechtsdokumente oder Dokumente, die in Deutschland oder einem deutschsprachigen Rechtsraum (wie der Schweiz) entstanden sind, wie z.B.: *German Argument Mining* siehe unten.
+Es ist ein vielseitiger Benchmark, der speziell für den juristischen Bereich entwickelt wurde. Mehrere Datensätze innerhalb von LEXTREME enthalten spezifisch deutsche Rechtsdokumente oder Dokumente, die in Deutschland oder einem deutschsprachigen Rechtsraum (wie der Schweiz) entstanden sind, wie z.B.: *German Argument Mining* (siehe unten).
 
 === Juristische Datensätze zum trainieren
 ==== Multi Legal Pile
@@ -74,7 +80,7 @@ https://www.scitepress.org/PublishedPapers/2021/101873/101873.pdf[Hier das Paper
 "In dieser Arbeit werden zwei deutsche juristische Textkorpora vorgestellt:
 Das erste Korpus enthält 32.748 Entscheidungen von 131 deutschen Gerichten, ergänzt um Metadaten.
 Das zweite Korpus ist eine Teilmenge davon und besteht aus 200 zufällig ausgewählten Urteilen, die annotiert wurden. Die Annotation umfasst die Komponenten Schlussfolgerung, Definition und Subsumtion im sogenannten Urteilsstil (deutscher juristischer Schreibstil).
-Diese Annotationen ermöglichen es, Machine-Learning-Modelle zu trainieren, die automatisch Teile des deutschen juristischen Schreibstils erkennen können.
+Diese Annotationen ermöglichen es, Machine-Learning-Modelle zu trainieren, die automatisch Teile des deutschen juristischen Schreibstils erkennen können."
 
 ==== Multi Legal SBD
 https://arxiv.org/pdf/2305.01211
