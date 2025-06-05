@@ -11,6 +11,9 @@ Bewertungsmetriken ermöglichen die Vergleichbarkeit von Modellen, die Diagnose 
 Je nach Ziel des Benchmarks oder der Anwendung stehen dabei verschiedene Aspekte im Mittelpunkt, zum Beispiel Genauigkeit, Relevanz, Verständlichkeit, Faktentreue, Kreativität oder Fairness.
 In diesem Text stellen wir die wichtigsten Kriterien vor, wie Genauigkeit, Leistung, Voreingenommenheit und Fairness sowie weitere wichtige Messgrößen.
 
+image::LLM_Bewertungskriterien_View_1.png[Schlüsselmetriken für die LLM-Bewertung]
+*View 1: Schlüsselmetriken für die LLM-Bewertung von https://www.datacamp.com/de/blog/llm-evaluation[datacamp.com]*
+
 == Perplexität:
 Die genaue Messung der Leistung ist ein wichtiger Schritt, um die Fähigkeiten eines LLMs besser zu verstehen. 
 Ein grundlegender Maßstab dafür ist die Komplexität, mit der gemessen wird, wie gut ein LLM das nächste Wort in einer Wortfolge vorhersagen kann. 
