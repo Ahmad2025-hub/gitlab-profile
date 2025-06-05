@@ -19,7 +19,7 @@ Das Bundesgericht in der Schweiz setzt Sprachmodelle ein, um die Arbeit der Rich
 hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
 
 
-=== Multilinguale Modelle:
+== Multilinguale Modelle:
 
 ==== Legal XLM Longformer Base
 https://huggingface.co/joelniklaus/legal-xlm-longformer-base: 
@@ -41,7 +41,7 @@ https://huggingface.co/joelniklaus/legal-xlm-roberta-base
 
 *Basiert auf RoBERTa Architektur
 
-=== Modelle für deutsches Recht
+== Modelle für deutsches Recht
 
 ==== Legal German RoBERTa base
 https://huggingface.co/joelniklaus/legal-german-roberta-base
@@ -51,7 +51,7 @@ https://huggingface.co/joelniklaus/legal-german-roberta-large (Hier aber keine D
 Ich bin mir ehrlichgesagt nicht sicher, wie sinnvoll es ist, darauf zurück zu greifen. Zitat: "This model was trained from scratch on an unknown dataset."
 
 
-== Andere Erkenntnisse:
+== Andere Erkenntnisse: Benchmark + Trainingsdatensätze
 
 === Benchmark
 ==== Lextreme
