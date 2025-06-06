@@ -1,6 +1,8 @@
-- link:Pitch[]
-- link:Themenstruktur[]
-- link:Vorstellung[]
+:folder-base: Fachwissen/Betreuungsrecht/
+
+- link:{folder-base}Pitch[]
+- link:{folder-base}Themenstruktur[]
+- link:{folder-base}Vorstellung[]
 
 == Hilfreiche Links
 
