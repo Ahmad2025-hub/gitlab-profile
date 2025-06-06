@@ -10,9 +10,9 @@ https://mattermost.dit.htwk-leipzig.de/projekt2025-h-betreuungsintelligenz/[Matt
 
 https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/48865050636/BusinessGroup/48865017879[Opal Gruppe]
 
-link:../../wikis/Fachwissen[Fachwissen]
+link:Fachwissen[]
 
-link:../../wikis/Protokolle[Protokolle]
+link:Protokolle[]
 
 == Projektursprung
 
