@@ -3,9 +3,6 @@
 
 == Commit Messages
 
-{imagesdir-old}
-{imagesdir}
-
 Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
 Für die Formulierung halten wir uns an die Richtlinien von [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich groß, also zum Beispiel: `Feat: Add button for user login`.
@@ -109,6 +106,7 @@ Da hierbei prinzipiell auch Änderungen überschrieben werden und somit verloren
 Die Entwickler von `git` haben dieses Problem selber bemerkt und die CLI-Option `--force-with-lease` eingeführt.
 Diese sorgt dafür, dass nur `remote` Branches überschrieben werden, von welchen der Stand lokal bekannt ist (also vorher bei einem `git fetch` schon einmal heruntergeladen wurde).
 Das Kommando zum Pushen sieht dann wie folgt aus:
+
 [source,shell]
 ----
 git push --force-with-lease
@@ -183,6 +181,7 @@ So muss man mit der Option:
 [alias]
 c = commit
 ----
+
 anstelle von `git commit` nur noch `git c` schreiben.
 
 Im Stammverzeichnis des Repositories ist eine `.gitconfig` Datei mit einigen hilfreichen Aliasen und Einstellungen hinterlegt.
@@ -192,10 +191,12 @@ Diese kann bei Bedarf benutzt und auch für die eigenen Zwecke erweitert werden.
 
 Wenn man eine graphische Übersicht aller Branches sich anzeigen lassen möchte, kann dies auch mit dem auf den meisten Systemen installierten Tool `gitk` gelingen.
 Dazu muss man einfach im jeweiligen Repository folgendes Kommando ausführen:
+
 [source,shell]
 ----
 gitk --all&
 ----
+
 Dies startet `gitk` mit einer Übersicht aller Branches im Hintergrund (man kann weiter Kommandos in der Shell ausführen).
 Natürlich kann man auch die Visualisierung in VS Code oder in der GitLab-UI benutzen.
 
