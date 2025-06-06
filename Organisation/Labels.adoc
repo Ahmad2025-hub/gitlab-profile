@@ -1,0 +1,83 @@
+= Labels
+
+Das Projekt verwendet folgende Labels
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|Abgabe
+|Bewertungsrelevante Abgabe.
+
+|Aufgabe
+|Aufgabe des Teams.
+
+|Backend
+|Serverseitige Logik, Datenverarbeitung und Schnittstellen der Anwendung.
+
+|Bug
+|Bestehender Fehler.
+
+|Diskussion
+|Es besteht Klärungsbedarf.
+
+|Dringend
+|Eine zeitliche Dringlichkeit liegt vor. Sollte mit Vorsicht und nicht zu inflationär benutzt werden!
+
+|Feature
+|Neue Funktionalität.
+
+|Frontend
+|Benutzeroberfläche und die direkte Nutzerinteraktion der Anwendung.
+
+|Meeting
+|Für Treffen relevant.
+
+|Organisation
+|Organisatorische Arbeit.
+
+|Priority::Could
+|Könnte-Kriterium nach MoSCoW Priorisierung. Anforderung kann umgesetzt werden, wenn noch Zeit übrig ist.
+
+|Priority::Must
+|Musskriterium nach MoSCoW Priorisierung. Anforderung, ohne die Projekt nicht erfolgreich sein kann.
+
+|Priority::Should
+|Sollte-Kriterium nach MoSCoW Priorisierung. Anforderung sollte umgesetzt werden, kann aber bei Zeit- oder Ressourcenmangel entfallen.
+
+|Protokoll
+|Protokoll zum Festhalten von Ergebnissen (eines Treffens).
+
+|Status::Backlog
+|Issue befindet sich im Backlog. Die DoR ist erfüllt, es wurde ein Aufwand geschätzt und somit ist das Issue bereit, umgesetzt zu werden.
+
+|Status::Blocking
+|Issue kann nicht weiter bearbeitet werden, da es von anderen Arbeiten blockiert wird. Dieser Status soll immer mit einem Warten-Label kombiniert werden, damit der Grund der Behinderung ersichtlich ist.
+
+|Status::Done
+|Issue wurde bearbeitet, gereviewed und DoD ist vollständig.
+
+|Status::Estimation
+|Issue wurde klar ausformuliert, erfüllt die DoR und muss jetzt geschätzt werden.
+
+|Status::In Progress
+|Issue wurde angefangen zu bearbeiten.
+
+|Status::Refinement
+|Issue befindet sich zurzeit in der Refinement Phase. Es muss weiter qualifiziert werden, sodass alle DoR erfüllt sind.
+
+|Status::Review
+|Issue wurde fertig bearbeitet und kann gereviewed werden.
+
+|Warten::Anderes Issue
+|Die Weiterbearbeitung des Issues ist blockiert, da es auf ein anderes Issue warten muss.
+
+|Warten::Dozent
+|Feedback der Dozenten muss abgewartet werden.
+
+|Warten::Extern
+|Rückmeldung von Extern muss abgewartet werden.
+
+|Warten::Sponsor
+|Feedback des Sponsors muss abgewartet werden.
+|===
