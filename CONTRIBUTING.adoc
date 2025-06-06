@@ -3,6 +3,7 @@
 
 == Commit Messages
 
+{imagesdir-old}
 {imagesdir}
 
 Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
