@@ -1,0 +1,100 @@
+---
+title: 2025-05-28 Sprint Planning 1 & 2
+---
+
+
+
+
+
+
+= Protokoll 2025-05-28 Sprint Planning 1 & 2
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführerin
+
+|2025-05-28
+|13:45 bis 17:30 Uhr
+|LI119-S
+|@wanda.silberhorn 
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+. Tobias Höppner (Dozent)
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Moritz Schulz
+. Mose Schmiedel
+. Parnian Hajian
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|@florian.wolf.1 
+|Epics/User-Stories aus Anforderungen erstellen
+|bis 2025-05-28
+|
+
+|@florian.wolf.1
+|Planning-Board in GitLab anlegen
+|bis 2025-05-28
+|
+
+|Alle 
+|Sich den ersten Aufgaben zuteilen und bearbeiten
+|bis 2025-06-04
+|link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/177[Issue #177]
+  - link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/182[Issue #182]
+
+|===
+
+== Ergebnisse
+. Label-Struktur erweitern
+** Prioritäten (Must, Could, Should, (Won't))
+** User-Story Refinement (Refinement, Estimation, Backlog)
+** User-Story Bearbeitung (Backlog, In Progress, Review, Done)
+. Epics/User-Stories aus Anforderungen erstellen
+. Planning-Board in GitLab anlegen
+
+. Zum Thema Recherchearbeit
+*** Issues für Recherche anlegen
+*** Artefakte, wie beispielsweise Projektbericht, ins Wiki
+*** Anleitungen, die häufig gebraucht werden als Readme
+
+. Techstack
+*** Open WebUI als Grundstruktur für UI -> Nutzt Svelte (JS-Framework) und FastAPI (Python)
+*** “Ollama” für lokale Nutzung von LLMs https://ollama.com/
+
+. Besprochene Userstories (genauere Details finden sich im jeweiligen Issue)
+*** link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/165[Zum Issue #165]
+*** link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/169[Zum Issue #169]
+*** link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/170[Zum Issue #170]
+*** link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/171[Zum Issue #171]
+*** link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/175[Zum Issue #175]
+
+
+
+== Agenda
+
+. Neues Label-System vorstellen
+

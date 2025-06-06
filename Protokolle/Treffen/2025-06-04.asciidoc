@@ -1,0 +1,181 @@
+---
+title: 2025-06-04 Projektstatus & Review-Prozess-Check-in
+---
+---
+title: 2025-06-04
+---
+
+= Protokoll 2025-06-04: Projektstatus & Review-Prozess-Check-in
+
+:issuePath: https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-06-04
+|13:45 bis 17:15 Uhr
+|LI119-S
+|@jakob.glueck
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Moritz Schulz
+. Mose Schmiedel
+. Ramón Hinke
+. Parnian Hajian
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Stand-up
+
+Leitung: @daniel.kretschmer
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Daniel
+|GitLab-Hosting und Issue-Verwaltung
+|Sprint-2-Ziele prüfen
+
+|Mohammed
+|Git angesehen
+|Issue übernehmen
+
+|Ahmad
+|bearbeitet link:{issuePath}/182[#182]
+|Protokoll hochladen
+
+|Benjamin
+|bearbeitet link:{issuePath}/181[#181]
+|Protokoll erstellen und hochladen
+
+|Wanda
+|bearbeitet link:{issuePath}/177[#177], Protokoll erstellt
+|Warten auf Review
+
+|Julia
+|Krank, daher keine erledigten Aufgaben
+|LLM-Recherchen nachholen und vergangene Meetings aufarbeiten
+
+|Mose
+|Serverplanung
+|Mit Reviews beschäftigen
+
+|Moritz
+|Keine erledigten Aufgaben
+|Issue übernehmen
+
+|Mate
+|bearbeitet link:{issuePath}/182[#182]
+|Abstimmung zum weiteren Vorgehen bezüglich Issue link:{issuePath}/182[#182]
+
+|Ramón
+|Krank, daher keine erledigten Aufgaben
+|LLM-Recherchen nachholen und vergangene Meetings aufarbeiten
+
+|Judith
+|Krank, Meetingprotokoll gelesen
+|Issue übernehmen
+
+|Flo
+|Kundenkommunikation
+|Erstellung qualifizierter Aufgaben
+
+|Parnian
+|bearbeitet link:{issuePath}/178[#178]
+|Protokoll fertigstellen und hochladen
+
+|Matthes
+|Keine erledigten Aufgaben
+|Issue übernehmen
+
+|Jakob
+|bearbeitet link:{issuePath}/178[#178]
+|Fertigstellung und Dokumentation erstellen
+
+|Jonas
+|bearbeitet link:{issuePath}/179[#179], benötigt mehr Input
+|Hilfe einholen, Issue fortsetzen
+|===
+
+== Stand-up-Ergebnisse
+
+. Meeting link:{issuePath}/119[#119] beginnt erst um 18:15 Uhr
+. Wandas Recherche zeigt, dass eine intensivere Auseinandersetzung mit LLMs im juristischen Kontext erforderlich ist
+. Der Kunde erhält voraussichtlich keinen Zugang zum Repository
+. LLM-Anfragen sollen auf das Sozialrecht beschränkt werden → Kundentermin ist nächste Woche
+. Frage zur Hosting-Umgebung der KI → wird im Server-Meeting morgen geklärt
+. Vision und Sprintziele wurden erneut dargestellt
+. Teaminterne Planung und Kommunikation wurden thematisiert
+
+== Scrum Poker
+
+Leitung: @mose.schmiedel
+
+[cols="1,1,1"]
+|===
+|Issue |Anmerkung |Aufwandsschätzung (Weight für GitLab)
+
+|link:{issuePath}/183[#183]
+|Basierend auf vorangegangener Recherche, fehlende Informationen
+|5
+
+|link:{issuePath}/184[#184]
+|Entstanden durch Anforderungen von Prof. Both (Screencast)
+|2
+
+|link:{issuePath}/185[#185]
+|Zu groß und komplex → aufgeteilt in link:{issuePath}/188[#188] und link:{issuePath}/187[#187]
+|13
+
+|link:{issuePath}/188[#188]
+|Dockerfile und Docker Compose für die Produktionsumgebung
+|8
+
+|link:{issuePath}/187[#187]
+|Erstellung einer Pipeline mit "Hello World"
+|5
+
+|link:{issuePath}/186[#186]
+|Erweiterung der "Hello World"-Pipeline um einfache Tests
+|8
+|===
+
+== Abstimmung zum Review-Prozess
+
+. Reviews werden nach dem Pull-Prinzip durch Bachelorstudierende (BS) übernommen
+. Reviewzeit wird **nicht** im Merge Request, sondern im zugehörigen Issue dokumentiert
+. Änderungen im Merge Request sind mit den Akzeptanzkriterien und der Definition of Done (DoD) abzugleichen
+. Kommentare sollen freundlich formuliert und begründet sein
+
+.Ablauf:
+.. Änderungswünsche direkt als Kommentar an betroffenen Codezeilen hinterlassen
+.. „Start a review“ nutzen, um mehrere Kommentare zu sammeln
+.. Nach Abschluss der Kommentare → „Finish review“
+.. Entscheidung: „Approve“ oder „Request changes“
+.. Bei „Approve“: kurze Begründung, warum die Anforderungen als erfüllt angesehen werden
+.. Diskussionsthreads werden vom ursprünglichen Ersteller geschlossen, sobald sie als „resolved“ gelten
+
+== Agenda
+
+. Morgen: Open Workspace wird fortgesetzt
+. Morgen: Server-Meeting um 17:15 Uhr

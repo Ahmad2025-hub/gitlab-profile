@@ -1,0 +1,220 @@
+---
+title: 2025-05-22 Sprint Review & Retrospective
+---
+
+
+
+
+
+
+= Protokoll Sprint Review & Retrospective
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-22
+|18:00 bis 20:30 Uhr
+|LI119-S
+|Daniel Kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+. Andreas Both (Dozent)
+. Daniel Kretschmer
+. Florian Wolf
+. Jonas Schwabe
+. Judith Schmiedchen
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
+
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|@daniel.kretschmer 
+a|Schreiben an Team:
+
+* Danke für die Retro, Hoffnung die angemerkten Punkte durch Maßnahmen zu verbessern
+* Erinnerung ans Time Tracking bzw. Hinzufügen als Assignee bei Issues zu Treffen
+* Hinweis auf Protokoll
+* Protokollant nächste Woche, Liste wie Snackversorgung
+a|2025-05-~~24~~26, da Wochenenden frei sein sollen
+|
+|===
+
+== Ergebnisse
+
+=== Konsultation mit Prof. Both
+
+==== Problemdef.
+
+- Von Domain aus zu konkreten Problem
+- Wichtig: Abgrenzung zu weiteren Problemen
+
+- "Wissen verändert sich" ist nur Symptom, aber nicht direktes Problem
+- nicht Symptome beschreiben, sondern Probleme, aus denen diese kommen
+- Ziel: keine Symptome sondern Probleme lösen
+- Ursache kann nicht direkt gelöst werden -> deswegen müssen in dem Fall Symptome bekämpfen, jedoch trotzdem von Problem ausgehen
+
+==== Personas
+
+- Decken sich Personas und Problemdefinition?
+- Alle Personas müssen matchen
+- Ausnahme: Personas werden aktiv abgegrenzt
+
+==== Vorstellung Prototypen
+
+- OpenWebUI - freier Klon
+	- testen, ob und wie erweiterbar (spiken)
+	- einfacher Prototyp um Anwendbarkeit zu beweisen
+	- Plugins "Tools and functions"
+- Proxy von Prof. Both wäre auch schon da
+- Fokus auf RAG-Pipeline
+- Ollama Standard wird von vielen Unterstützt
+- eigenen Service zwischen Frontend und externen LLM
+
+- Beziehung auf Quellen ist sehr komplex
+	- benötigt eigene Dokumentendatenbank
+	- LLMs können im Standard nicht so einfach sich auf Quellen beziehen
+
+==== Vorschlag
+
+- Domain/Fallbegrenzung
+	- einzelne Teilaspekte optimieren
+	- auf einzelne Dokumente begrenzen
+- Self Consistency checks, um Dokumente besser zu filtern
+
+- Proxy von Prof. Both könnte er zur Verfügung stellen
+
+- Planning Agent
+	- chain of thought / tree of thought
+	- weniger Freiheitsgrade -> mehr Kontrollpunkte
+
+- fine Tuning von Modell für eingegrenzte Domain
+- oft besser
+
+==== LLM Antworten beeinflussen
+
+- Prompt
+- Kontext (Dokumente, Beispiele) (Prompt Engineering)
+- RAG-Pipelines (effizient, aber nicht höchst verlässlich) (kann schnell verwässern)
+(empirischen Softwareentwicklung)
+- Zusätzlich eigene Anpassung Vektordatenbank oder ähnliches
+- Fine Tuning der Modelle
+	- Eingrenzung der Sprache
+	- OpenAI (ca 10$)
+
+Impuls:
+
+- Konkrete Aufgaben für Qualitätsaspekte definieren
+- Schnittstellen zwischen Modellen anpassen
+- Prompts können gefährlich sein -> Gefahr auf Sperre 
+	- Moderations-API
+	- Es braucht Monitoring Service
+	- Bevor Prompts rausgeschickt werden, müssen diese überprüft werden
+
+- mit Samuel fokussierte Domäne klären
+
+für Abgabe:
+- Konsistenz ist wichtig
+- Abgrenzung muss nicht explizit erfolgen
+- Must Kriterien wichtig für MVP
+
+=== Review
+Identifizierte Issue-Blocker:
+
+* Wann ist etwas abgeschlossen?
+* Genaue Instruktionen nicht klar
+** Unklarheit was, wann, wie gemacht werden muss
+
+=== Retrospektive
+
+22.05.2025 - Dauer: 01:22:44 - 13 Teilnehmende - 41 Antworten - 1 Whiteboard - Maßnahmen (10 Neu, 0 Abgeschlossen)
+
+link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/wikis/Retrospektiven/Sprint-1[Feedback]
+
+=== Maßnahmen
+
+==== Protokollarbeit verteilen
+
+Protokolle werden für Sprint 2 doppelt geführt (Bachelor + Master); Bachelor Hauptverantwortlich und Master ergänzend.
+
+NOTE: neue Rolle: Protokollant
+
+==== Reviewaufgaben aufteilen
+
+Idee: Jeder MR wird zuerst von einem Bachelor gereviewed und Master reviewen erst im zweiten Schritt.
+
+NOTE: @Master bereiten Review-Workshop vor
+
+NOTE: Allg. mehr Leute mit Approverechten
+
+==== Zeit für Fragen einplanen
+
+Idee von Open Workspace als Raum um Fragen zu stellen/Probleme lösen
+
+==== Klarer die Deadlines für Aufgaben kommunizieren
+
+Deadlines an Issues sauber befüllen.
+
+==== Ins Protokoll schauen
+
+Mehr ins Protokoll schauen
+
+==== Mehr Zeit für Rückmeldungen einräumen
+
+Durchaus mal ~2 Minuten Ruhe aushalten.
+
+==== Rückmeldungen in der gesamten Gruppe aktiv erfragen
+
+Die Runde durchgehen und jeder sagt was, bzw. schließt sich dem vorher gesagten an.
+
+==== Kommunikation per Mail wird ab sofort eingestellt
+
+Kommunikation, welche außerhalb GitLabs stattfindet (z. B. Raumwechsel, etc.), wird ab sofort nur noch per Mattermost geführt.
+
+==== Keine Arbeit am Wochenende erwarten
+
+Es sollen keine Deadlines auf Wochenenden gelegt werden, sodass keine Arbeit am Wochenende erfolgen muss und auch Antworten oder Reaktionen sollen in der Zeit nicht erwartet werden.
+
+
+== Agenda
+
+. Konsultation mit Professor Both
++
+Derweil Arbeit an Issues / Merge Request oder Abgabedokumenten, Vorbereitung Review & Retrospektive
+. Rückfragen Projektbericht
+. Nachfrage PVL-Test
+. Sprint Review
+.. offene Tickets
++
+Deadline morgen 10 Uhr
+. Sprint Retrospektive (Seestern Retrospektive)
+.. Protokolle
+.. Umstellung Review-Prozess
+.. Forcierung Commit-Inhalte
+.. Ankündigung Rollenverteilung
++
+Tech Lead: Mose
+Product Owner: Flo
+Scrum Master: Daniel
+.. Ende von Emailkommunikation
+… Exkurs Mattermost (Mentions und Benachrichtigungseinstellung)
+. Ausblick (Ablauf Sprint 2 bzw. nächste Woche)
+. Planung Snackversorgung

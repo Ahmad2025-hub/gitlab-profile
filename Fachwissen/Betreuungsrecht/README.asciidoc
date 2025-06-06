@@ -1,0 +1,23 @@
+- link:Pitch[]
+- link:Themenstruktur[]
+- link:Vorstellung[]
+
+== Hilfreiche Links
+
+* Seite für Gerichtsurteile
++
+https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BSG&Datum=19.09.2024&Aktenzeichen=B%209%20SB%202%2F23%20R
++
+Diese Urteile werden in der Regel auch direkt vom jeweiligen Gericht zur Verfügung gestellt.
++
+https://www.bsg.bund.de/SharedDocs/Downloads/DE/Entscheidungen/2024/2024_09_19_B_09_SB_02_23_R.pdf?__blob=publicationFile&v=2
+
+* Online-Lexikon, das von sehr renommierten Betreuern und Betreuerinnen geführt wird und viele fachlich relevante Informationen enthält
++
+https://www.lexikon-betreuungsrecht.de/Hauptseite
+
+* Archiv mit Fachliteratur und Beiträgen zum Betreuungsrecht
++
+https://login.reguvis.de/btprax/
++
+Es ist leider sehr kostspielig. Sollten wir im Projektverlauf auf die Idee kommen, Informationen daraus zu nutzen oder sogar eine Schnittstelle zu schaffen, lässt sich aber sicher Kontakt mit dem Anbieter aufnehmen.

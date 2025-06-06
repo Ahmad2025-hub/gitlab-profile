@@ -1,0 +1,42 @@
+---
+title: 2025-05-07 Vorbesprechung
+---
+
+= Protokoll Vorbesprechung
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-07
+|12:45 bis 13:45 Uhr
+|LI119-S
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+. Daniel Kretschmer
+. Florian Wolf
+. Mose Schmiedel
+
+====
+
+== Ergebnisse
+
+* GitLab Gruppe angepasst, dass nur noch Owner weitere Projekte anlegen können.
+* Wiki auf Gruppenebene deaktiviert, damit alles im Organisations-Repo gebündelt wird.
+* Mögliche Ursache für Mattermost gefunden, Teilnehmer müssen zunächst versuchen über den Link beizutreten, auch wenn dies direkt zu einer Fehlermeldung führt.
+* GitLab Einstellung ‘Merge request approvals’ soll (zunächst) auf ‘Remove all approvals’ bleiben, um sicherzustellen, dass keine ungeprüften Änderungen in den Main-Branch eingepflegt werden können.
+* Anonymes Feedbackformular wird mit Team geteilt
+
+== Agenda
+
+. Ablauf Folgetermine
+.. Konsultation
+.. Problemraum
+.. 2025-05-08

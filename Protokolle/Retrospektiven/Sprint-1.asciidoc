@@ -1,0 +1,107 @@
+= Retrospektive Sprint 1 Ergebnis
+
+https://my.echometerapp.com/r/hBRdvnBNiKN
+
+== Feedback
+
+=== Was sollten wir beibehalten?
+
+==== Positive Atmosphäre
+3 Stimmen
+
+* Motivation etwas zu bewegen
+* Gute Laune und positive Atmosphäre im Team
+* Der wertschätzende Umgang miteinander>
+* Unterstützung sein
+
+==== Orga / Meetings
+3 Stimmen
+
+* Live-Meetings vor Ort
+* die gute Struktur / Organisation und Lust an den Meetings
+* Die Organisation der Meetings
+
+==== Snacks
+1 Stimme
+
+* Snacks organisieren
+* Snackbeauftragter
+
+==== Schnelle Rückmeldung von den Mastern auf Gitlab
+
+==== Kommunikation über Mattermost**
+
+==== Protokollierung
+
+==== Pausen zwischen Themenblöcken
+
+==== Lockere Atmosphäre und interpretation von Konventionen um überforderungen zu vermeiden
+
+=== Womit sollten wir aufhören?
+
+==== Kommunikation per Email / Opal
+4 Stimmen
+
+==== Arbeitsaufträge, die am Wochenende entstehen. Generell bin ich gegen Wochenendkommunikation
+4 Stimmen
+
+==== Verwirrung 
+1 Stimme
+
+
+==== Jedes mal einen Raum oder Schlüssel suchen müssen**  
+1 Stimme
+
+=== Womit sollten wir anfangen?
+
+==== Aufgabenverantwortung
+16 Stimmen
+
+* Klar definierte Aufgaben, am liebsten im Meeting indem sie entstehen kurz ansprechen
+* Übermäßige Arbeit der Masters
+* Aufgaben, die in Meetings anfallen klären und ggf. aufteilen, dass nicht alle arbeit bei den Mastern ist
+* Aufteilung der Protokollarbeit
+* Arbeit bzw. Verantwortung gleichmäßiger verteilen
+* Klarere Aufgabenverantwortung
+* Rollenverteilung kommunizieren
+
+==== Aufgabenzeiten
+7 Stimmen
+* Zeiten so großzügig wählen, dass sie nicht zu 90% nicht eingehalten werden
+* Klare Deadlines kommunizieren, die aber auch eingehalten werden
+* sowas wie Google Calendar mit Deadlines
+* In der Retrospektive erst Positive, dann Negative Punkte getrennt voten
+
+=== Wovon sollten wir mehr machen?
+
+==== Fragen stellen
+9 Stimmen
+
+* Kommunikation. Fragen zeitnah stellen
+* Rückmeldung/Fragen stellen bei Blockaden
+
+==== Bearbeiten von Aufgaben
+4 Stimmen
+* selbständiges Lösen von Aufgaben
+* Aufgaben gewissenhafter bearbeiten
+* Zeiten einhalten
+
+==== Initiative 
+4 Stimmen
+
+* Sich alle zu Wort melden und sich mit reindenken
+* Initiative zeigen
+
+==== Konventionen
+
+* Konventionen einhalten
+* Erzwingung der Einhaltung der Konvention von Commit Messages
+
+=== Wovon sollten wir weniger machen?
+
+==== Unverbindlich sein
+3 Stimmen
+
+* Unpünktlich sein
+* Unkommentiertes Fernbleiben von Treffen
+* kurzfristige Absagen für Meetings

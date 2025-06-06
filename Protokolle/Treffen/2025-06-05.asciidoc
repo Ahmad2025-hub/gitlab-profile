@@ -1,0 +1,125 @@
+---
+title: 2025-06-05 Projektstatus & Standup
+---
+---
+title: 2025-06-05
+---
+
+= Protokoll 2025-06-05: Projektstatus & Standup
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführerin
+
+|2025-06-05
+|18.20 bis 19:20 Uhr
+|LI119-S
+|@julia.liese
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Moritz Schulz
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Standup
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Daniel
+|Umstellung Merge Request Review auf zwei BA
+|Abgaben von Both in Issues überführen
+
+|Mose
+|Deployment und Coolify, brauchen vlt Coolify garnicht mehr, stellt Infos auf Wiki bereit, können nächste Woche schon mit Pipeline beginnen
+|Lokal ausführen und mergen, Reviews zu den Metriken
+
+|Jakob
+|Protokoll vom Meeting fertig gestellt, lokale Docker Anwendung zum laufen bekommen
+|Code Cleanup und Doku 
+
+|Julia
+|Research zu Metriken fertig gestellt
+|Reviews und neues Issue suchen
+
+|Florian
+|Terminfinalisierung mit Samu für nächste Woche
+|Vorbereitung Sprint
+
+|Jonas
+|Research und Review
+|Recherchen der andern durchlesen und neues Issue schnappen
+
+|Matthes
+|Research zu Metriken, testen von einer Metrik um Antwortsatz zu bekommen
+|Reviews
+
+|Parni
+|Research Metriken fertig gestellt, Hello World Gitlab CI 
+|Reviews und Pipeline
+
+|Judith
+|Research
+|Reviews und Research ergänzen
+
+|Yannick
+|Research finalisiert
+|Neues Issue
+
+|Kevin
+|Docker angeguckt
+|Bis zum nächsten mal: Research durchlesen
+
+|Benjamin
+|Research
+|Neues Issue suchen
+
+|Ahmed
+|Research
+|Neues Issue suchen
+
+|Ramón
+|Research, Pipelines angeguckt
+|Pipeline Issue
+
+|Mohammed
+|Research
+|Pipeline Issue
+
+|Moritz
+|Research
+|Docker compose Issue
+
+|Wanda
+|Sprachmodelle die sich mit deutschem Rechtswesen beschäftigt, gibt eins in der Schweiz (Talk dazu verlinkt im Protokoll), Benchmark und Trainingsdatensätze fürs deutsche Recht gefunden
+|Bis zum nächsten mal: Reviews und neues Issue
+|===
+
+== Standup Ergebnisse
+
+. Bitte zu Issues immer direkt eintragen damit andere sehen wer sich bereits damit beschäftigt
+. Gute Aufteilung der Reviews und allgemein der Arbeit im ganzen Team gewünscht
+. Bitte einteilen für die Protokoll Zuständigkeit

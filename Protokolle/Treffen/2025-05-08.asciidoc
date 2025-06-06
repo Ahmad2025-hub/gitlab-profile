@@ -1,0 +1,102 @@
+---
+title: 2025-05-08 GitLab Konventionen
+---
+
+
+
+
+
+
+
+
+= Protokoll GitLab Konventionen
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-08
+|19:00 bis 20:30 Uhr
+|ZU417 (Doppelbelegung) [.line-through]#LI119-S#
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+. Daniel Kretschmer
+. Florian Wolf
+. Mose Schmiedel
+. Parnian Hajian
+. Matthes Böttcher
+. Kevin Viehweger
+. Julia Liese
+. Jakob Glück
+. Ramón Hinke
+. Wanda Silberhorn
+. Benjamin Klopf
+. Jonas Schwabe
+. Mohammed Ahmed Ali Omar
+. Ahmad Al Khatib
+. Judith Schmiedchen
+. Moritz Schulz
+. Yannick Poitzsch
+. Máté Károly Váradi 
+
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|Projektmanager
+|Feedback Dokumente von Sponsor bereistellen
+|2025-05-08
+|link:#56[]
+
+.2+|Alle
+|Merge Requests abschließen
+|2025-05-14
+|link:#27[]
+
+
+a|Problemraum nacharbeiten
+
+. Gespräch mit Samuel lesen
+. Feedback Dokumente durcharbeiten
+|2025-05-14
+|
+|===
+
+== Ergebnisse
+
+* Konventionen
+** Sprache im Projekt ist Deutsch, außer im Programmcode und in Commit Messages hier ist es Englisch.
+** Basierend auf Anforderungen werden Epics und Issues erstellt.
+*** Bearbeitende Person sollte Issue in kleinerer Tasks aufteilen.
+*** Bei Übernahme eines Issues soll sichergestellt werden, dass alle benötigten Informationen vorhanden sind.
+*** Diskussionen zu Issues werden direkt in den Kommentaren geführt.
+** Merge Requests werden inklusive zugehörigem Branch direkt aus Issues heraus erstellt.
+*** Metadaten zum Merge Request werden bei Erstellung ergänzt.
+*** Merge Requests bleiben im 'Draft' Status bis bereit zur Überprüfung.
+** Commit Messages richten sich nach dem hier beschriebenen Standard: https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
+* GitLab Einstellungen
+** 'Settings/Merge requests/Merge Method' wird auf 'Merge commit with semi-linear history' gesetzt, damit eine schönere und übersichtliche Historie entsteht.
+** 'Settings/Merge requests/Squash commits when merging' wird auf 'Allow' gesetzt, da die Historie normalerweise erhalten bleibt, aber die Funktion bei Bedarf genutzt werden kann.
+** 'Settings/Merge requests/Merge Checks/All threads must be resolved' aktiviert, damit sichergestellt ist, dass alle Anmerkungen vor dem Merge beachtet wurden.
+** 'Settings/Repository Settings/Pre-defined push rules' 'Reject unverified users', 'Reject inconsistent user name' & Check whether the commit author is a GitLab user' aktiviert. 'Commit author's email' auf '^.+\..+@stud\.htwk-leipzig\.de$' gesetzt, sodass die Anforderung, dass nur mit gültigen GitLab Accounts gearbeitet wird forciert wird.
+
+== Agenda
+
+. GitLab Workflow & Konventionen
+** Basierend auf Issues Merge Requests erstellen
+** Benennung und Aufbau von Issues & Merge Requests
+*** Issue in Tasks aufteilen
+** Inhalt von Commit Messages
+** Gittree erklären
+. Einführung Timetracking

@@ -1,0 +1,72 @@
+= Pitch
+
+[cols="1h,1"]
+|===
+|Projekt
+|BI - Betreuungsintelligenz – Die KI für rechtliche Betreuer
+
+|Unternehmen
+|Rechtliche Betreuung Hauk
+
+|Ansprechpartner
+|Samuel Hauk
+|===
+
+== Vorstellung
+
+Wir sind ein Betreuungsbüro, in welchem Vater (vom Amtsgericht bestellter Betreuer) und Sohn (Sozialpädagoge i.A.) gemeinsam arbeiten.
+Wir betreuen aktuell ca. 85 Menschen.
+Wir sind in verschiedensten regionalen und überregionalen Netzwerken unterwegs.
+Die Arbeit hat sich in den letzten Jahren extrem verkompliziert durch steigende Anforderungen auf behördlicher, sozialer aber auch juristischer Ebene.
+
+== Problemstellung & Motivation
+
+Rechtliche Betreuer übernehmen die gesetzliche Vertretung und Unterstützung von Menschen, die ihre Angelegenheiten aufgrund von Krankheit, Behinderung oder Alter nicht selbst regeln können.
+Dabei meistern sie täglich viele Herausforderungen, müssen komplexe gesetzliche Vorgaben einhalten, mit Institutionen kommunizieren und zahlreiche Entscheidungen treffen – Hürden, die besonders für Berufsanfänger hoch sind, während erfahrene Betreuer stetig nach effizienteren Lösungen suchen.
+Betreuer stehen täglich vor der Frage: „Ist das meine Aufgabe?“.
+Die derzeitigen Recherchemöglichkeiten – etwa die Archivsuche nach Gerichtsurteilen oder der Austausch im Netzwerk – sind oft zeitaufwendig und mit Wartezeiten verbunden.
+Viele Betreuer geben entnervt auf, übernehmen Aufgaben, die nicht in ihren Zuständigkeitsbereich fallen, oder verlassen den Beruf ganz.
+Dies verschärft die Situation in einer Branche, in der der Bedarf stetig wächst.
+Die rechtliche Betreuung ist wenig digitalisiert und bietet kaum aktuelle Fachliteratur.
+Es braucht einen intuitiven, einfachen *digitalen Assistenten*, der sowohl junge Berufsanfänger als auch erfahrene Betreuer schnell und zuverlässig unterstützt. Hier setzt **Betreuungsintelligenz** an – die Idee einer für rechtliche Betreuung entwickelten künstlichen Intelligenz, die Betreuer entlastet.
+Sie soll nicht nur rechtssichere Vorlagen und automatische Textgenerierung beherrschen, sondern auch aktuelle rechtliche Informationen und praxisnahe Entscheidungshilfen bieten.
+Ziel ist es, den Arbeitsalltag von Betreuer zu optimieren, Handlungssicherheit zu schaffen, die Qualität der Betreuung nachhaltig zu verbessern und einen „Qualitätsstandard“ für Betreuung zu garantieren.
+
+== Zielsetzung
+
+Es soll eine Website mit integriertem Login-System entwickelt werden, deren zentrales Element ein KI-gestützter Chat ist, welcher Betreuern schnelle und fundierte Antworten auf ihre Fragen liefert und Schreiben an Institutionen anfertigt.
+Eine „Chat-Tab“-Funktion soll es ermöglichen, separate Chats für einzelne Klienten zu führen und diese über mehrere Tage hinweg fortzusetzen.
+Der Erfolg der Plattform soll anhand der Nutzerzahl, der Zufriedenheit der Betreuer sowie der gesteigerten Effizienz und Qualität ihrer Arbeit gemessen. Zur Evaluierung werden Umfragen und Studien durchgeführt.
+Insbesondere im Raum Leipzig besteht bereits ein großes Interesse an der Plattform.
+Am Ende soll eine Webanwendung entwickelt werden, deren Hauptfeature ein digitaler Assistent ist, welcher chatbasiert die Betreuer unterstützt.
+
+== Technologien & Rahmenbedingungen
+
+* KI-gestützte Automatisierung: Die Plattform soll auf einem lernfähigen KI-System basieren, das aus hochrelevanten Quellen wie Leitfäden, Gerichtsurteilen und Praxisbeispielen trainiert wird. Es soll die Möglichkeit für den ADMIN der KI geben, die neuesten Gesetze und Gerichtsurteile einzuspeisen, damit diese sie ab diesem Zeitpunkt umsetzt.
+* Webbasierte Lösung: Eine vollständig responsive Webapp/Plattform, optimiert für Desktop-Nutzung, ohne die Notwendigkeit einer separaten App.
+Die Auswahl des geeigneten Tech Stack obliegt dem Projektteam.
+* Die Auswahl eine Trainingsfähigen KI – Modells obliegt ebenfalls dem Projektteam.
+* Die Datenhaltung einzelner Klienten soll datenbankbasiert erfolgen und die Stammdaten der Klienten beinhalten, welche dann jederzeit von der KI abgerufen werden können.
+
+== Weitere Informationen
+
+* Eine enge Zusammenarbeit mit Betreuungsvereinen, Berufsverbänden und Fachjuristen soll für eine praxisnahe Weiterentwicklung der KI sorgen.
+* Auch die Betreuungsbehörden könnten von der Nutzung der KI profitieren.
+* Eine vergleichbare KI existiert aktuell nicht auf dem Markt.
+* Die Domain Betreuungsintelligenz.de wurde bereits gesichert.
+* Eigene Ressourcen / Server etc. stehen nicht zur Verfügung. Nach Rücksprache wäre es möglich für z.B. Serverstruktur zu sorgen bzw. diese anzumieten.
+
+Die KI hat ein breites Nutzerfeld. Potenzielle Nutzer wären:
+Primär: Selbstständige Betreuer und ehrenamtliche Betreuer, Betreuungsvereine.
+Sekundär: Rechtspfleger der Betreuungsgerichte. Mitarbeiter der Betreuungsbehörden.
+Zusätzlich: Vormünder, die ähnliche rechtliche Unterstützung benötigen.
+
+== Konkrete, ausführlichere Zielsetzungen der künstlichen Intelligenz:
+
+* Handlungssicherheit schaffen: Die KI bietet klare Empfehlungen zu rechtlichen Pflichten und Optionen in schwierigen Situationen. Gerade das Thema der Verteilung von Pflichten zwischen z.B. Heimen, Betreuer und Behörden ist sehr brisant und sorgt bei vielen Betreuern trotz rechtlicher Klarheit für Verwirrung mit dem Ergebnis Aufgaben zu erledigen, welche explizit nicht Aufgabe des Betreuers sind.
+* Automatisierung und Effizienzsteigerung: Nutzer erhalten maßgeschneiderte Vorlagen für Anschreiben, Widersprüche und andere Formalitäten (z.B. Vorstellungen bei Neubetreuung oder Anfertigungen von Jahresberichten).
+* Zugang zu aktuellem Fachwissen: Regelmäßige Updates zu Gesetzesänderungen und relevante Gerichtsurteile helfen, stets informiert zu bleiben. Gerade die Gerichtsurteile sind ausschlaggebend für rechtliche Betreuung und werden oft von vielen Betreuer zu spät wahrgenommen. Auch das Auslegen von Gesetzen soll die KI beherrschen und eine Einschätzung zu konkreten Situationen geben können.
+* Niedrigschwellige Unterstützung für Einsteiger: Schritt-für-Schritt-Anleitungen erleichtern den Einstieg in die Betreuungstätigkeit.
+* Optimierung des Betreuungsprozesses: Die Plattform unterstützt Betreuungsbüros bei der Prozessgestaltung und hilft, rechtliche Fallstricke zu vermeiden.
+
+**Die Betreuungsintelligenz soll den Arbeitsalltag von rechtlichen Betreuer– durch digitale Innovation, rechtliche Sicherheit und effiziente Prozessgestaltung revolutionieren.**

@@ -1,0 +1,76 @@
+---
+title: 2025-05-14 Synthese
+---
+
+
+
+
+
+
+= Protokoll Synthese
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-14
+|13:45 bis 17:00 Uhr
+|LI119-S
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Máté Károly Váradi
+. Matthes Böttcher
+. Moritz Schulz
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
+
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|Alle
+|Übung GitLab Workflow link:../../../../../issues/50[#50]
+|2025-05-18
+|link:../../../../issues/87[#87]
+|===
+
+== Ergebnisse
+
+. Wanda übernimmt übergangsweise die Erinnerung an die Snackversorgung
+. Ergebnisse der Synthese des Design Thinkings und des Brainstormings sind als eigene Dokumente in link:../../../tree/main/Design-Thinking/Schritt-3-Problemdefinition.adoc[Problemdefinition], link:../../../tree/main/Design-Thinking/Schritt-3-Personas.adoc[Personas] und link:../../../tree/main/Design-Thinking/Schritt-4-Loesungsideen.adoc[Lösungsideen]
+
+== Agenda
+
+. Snackbeauftragung Verwaltung als Rolle
+. Hinweis, dass ab Sprint 2 nur noch Mattermost und nicht mehr Opal bzw. Mails für Mitteilungen genutzt wird
+. GitLab Profilbild einstellen
+. Hausaufgabe
+. Zusammenfassung der Ergebnisse der Erörterung des Problemraums
+.. Personas ableiten
+. Brainstorming für Lösungsansätze
+. Prototyping
+. Erinnerung Timetracking
+** Hinweis, dass Timetracking nicht in Merge Requests sondern nur in Issues
+

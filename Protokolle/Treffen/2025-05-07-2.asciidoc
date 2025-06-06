@@ -1,0 +1,53 @@
+---
+title: 2025-05-07 Konsultation
+---
+
+
+= Protokoll Konsultation
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-07
+|13:50 bis 14:05 Uhr [.line-through]#13:15 bis 13:45 Uhr#
+|LI119-S
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+. Andreas Both (Dozent)
+
+. Daniel Kretschmer
+. Florian Wolf
+. Mose Schmiedel
+
+====
+
+== Ergebnisse
+
+* Durch die eingeschränkte Verfügbarkeit ist eine erfolgreiche Teilnahme leider nicht möglich, da zwar die Arbeitszeit nachgeholt werden könnte, aber nicht die Zeit als aktives Teammitglied. Außerdem werden perspektivisch auch prüfungsrelevante Termine in der Zeit liegen, welche dann auch verpasst werden würden.
+** Einzige Chance ist noch, dass der Mittwochstermin aufgrund von weiteren Terminkonflikten verschoben wird. Dies scheint allerdings sehr unwahrscheinlich.
+
+== Agenda
+
+. Teammitglied kann an einem Termin pro Woche immer nur die erste Stunde teilnehmen
+** Eine Stunde reicht für die meisten Meetings vermutlich aus um die
+wesentlichen Punkte zu besprechen.
+** Falls die Person teilnimmt, wird sie immer "Extrarechte" haben. Dies
+hat möglicherweise negative Auswirkungen auf den Rest des Teams.
+** Um am Projekt teilzunehmen, müsste die Person sich im Vorfeld
+gegenüber der Teamleitung verpflichten die nicht im Meeting aufgebrachte
+Zeit andersweitig zu kompensieren. Insbesondere muss sie eine
+konsequente Vor- und Nachbereitung der Meetings durchführen, damit sie
+in gleicher Weise wie andere Teammitglieder im Projekt mitwirken kann.
+** Möglicherweise wäre eine Testphase von einigen Wochen hilfreich um die
+Auswirkungen auf die Gruppe und das Commitment der Person zu beobachten.
+** Da das Team als ganzes mit den Konsequenzen leben muss, sollte die
+entgültige Entscheidung per anonymer Abstimmung vom Team getroffen
+werden (ohne die infragekommende Person bloßzustellen).

@@ -1,0 +1,39 @@
+---
+title: 2025-05-08 Vorbesprechung
+---
+
+
+
+= Protokoll Vorbesprechung
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-08
+|17:15 bis 19:00 Uhr
+|ZU417 (Doppelbelegung) [.line-through]#LI119-S#
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+. Daniel Kretschmer
+. Florian Wolf
+. Mose Schmiedel
+
+====
+
+== Ergebnisse
+
+* Konventionen für GitLab Workflow
+* Ablauf des nächsten Treffens
+
+== Agenda
+
+. Treffen planen
+. GitLab Workflow & Konventionen festlegen
