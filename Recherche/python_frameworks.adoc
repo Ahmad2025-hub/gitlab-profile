@@ -231,6 +231,9 @@ FAILED test_sample.py::test_answer - assert 4 == 5
 
 testcontainers wird genutzt, um echte Dienste wie Datenbanken in einer Testumgebung (Docker) zu starten. Es hilft z.B. bei Tests wie:
 
+* Liest der Chatbot Daten korrekt?
+* Werden PDF-Vorlagen mit Nutzerdaten befüllt?
+
 Das ist wichtig, wenn wir mit echten Systemen wie Nutzerdatenbank arbeiten ohne testcontainers wären solche Tests sehr schwer und unzuverlässig.
 
 *Warum testcontainers?*
