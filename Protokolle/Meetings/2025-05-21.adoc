@@ -1,11 +1,4 @@
----
-title: 2025-05-21 Lösungsideen
----
-
-
-
-
-= Protokoll Prototypen testen
+= Protokoll 2025-05-21 Prototypen Feedback
 
 == Formalia
 

@@ -1,13 +1,4 @@
----
-title: 2025-05-14 Synthese
----
-
-
-
-
-
-
-= Protokoll Synthese
+= Protokoll 2025-05-14 Synthese
 
 == Formalia
 

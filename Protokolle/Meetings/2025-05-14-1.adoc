@@ -1,9 +1,4 @@
----
-title: 2025-05-14 Vorbesprechung
----
-
-
-= Protokoll Vorbesprechung
+= Protokoll 2025-05-14 Vorbesprechung
 
 == Formalia
 

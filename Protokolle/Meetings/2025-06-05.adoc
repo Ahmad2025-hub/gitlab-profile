@@ -1,11 +1,4 @@
----
-title: 2025-06-05 Projektstatus & Standup
----
----
-title: 2025-06-05
----
-
-= Protokoll 2025-06-05: Projektstatus & Standup
+= Protokoll 2025-06-05 Projektstatus & Standup
 
 == Formalia
 
@@ -41,6 +34,7 @@ title: 2025-06-05
 . Ramón Hinke
 . Wanda Silberhorn
 . Yannick Poitzsch
+
 ====
 
 == Standup

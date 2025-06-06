@@ -1,9 +1,4 @@
----
-title: 2025-05-07 Konsultation
----
-
-
-= Protokoll Konsultation
+= Protokoll 2025-05-07 Konsultation
 
 == Formalia
 

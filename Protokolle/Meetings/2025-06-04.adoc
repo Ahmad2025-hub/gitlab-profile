@@ -1,13 +1,6 @@
----
-title: 2025-06-04 Projektstatus & Review-Prozess-Check-in
----
----
-title: 2025-06-04
----
+= Protokoll 2025-06-04 Projektstatus & Review-Prozess-Check-in
 
-= Protokoll 2025-06-04: Projektstatus & Review-Prozess-Check-in
-
-:issuePath: https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues
+:issuePath: ../../../../issues
 
 == Formalia
 
@@ -24,6 +17,7 @@ title: 2025-06-04
 .Teilnehmer
 [%collapsible]
 ====
+
 . Ahmad Al Khatib
 . Benjamin Klopf
 . Daniel Kretschmer
@@ -42,6 +36,7 @@ title: 2025-06-04
 . Parnian Hajian
 . Wanda Silberhorn
 . Yannick Poitzsch
+
 ====
 
 == Stand-up

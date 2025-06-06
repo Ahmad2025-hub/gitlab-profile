@@ -1,11 +1,4 @@
----
-title: 2025-05-15 Prototyping
----
-
-
-
-
-= Protokoll Prototyping
+= Protokoll 2025-05-15 Prototyping
 
 == Formalia
 

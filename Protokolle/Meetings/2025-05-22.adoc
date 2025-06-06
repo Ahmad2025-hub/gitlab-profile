@@ -1,13 +1,4 @@
----
-title: 2025-05-22 Sprint Review & Retrospective
----
-
-
-
-
-
-
-= Protokoll Sprint Review & Retrospective
+= Protokoll 2025-05-22 Sprint Review & Retrospective
 
 == Formalia
 
@@ -137,6 +128,7 @@ für Abgabe:
 - Must Kriterien wichtig für MVP
 
 === Review
+
 Identifizierte Issue-Blocker:
 
 * Wann ist etwas abgeschlossen?
@@ -147,7 +139,7 @@ Identifizierte Issue-Blocker:
 
 22.05.2025 - Dauer: 01:22:44 - 13 Teilnehmende - 41 Antworten - 1 Whiteboard - Maßnahmen (10 Neu, 0 Abgeschlossen)
 
-link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/wikis/Retrospektiven/Sprint-1[Feedback]
+link:../Retrospektiven/Sprint-1.adoc[Feedback]
 
 === Maßnahmen
 
