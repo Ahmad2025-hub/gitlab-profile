@@ -1,42 +1,39 @@
+:meeting-protocol-base: Protokolle/Meetings/
+
 == Workflow
 
 Der Ablauf zur Erstellung von Protokollen.
 
-- Task dient für die Zeiterfassung und Verwaltung der Zuständigkeit.
-- Google Doc ist besser geeignet für die gemeinsame Arbeit in Echtzeit am Dokument.
-- Wiki zum archivieren des Protokolls.
-
-. Falls zugehöriges Treffen noch nicht existiert, dieses erstellen. Ansonsten Task erstellen und unter Linked Items als 'relates to' einstellen.
+. Falls zugehöriges Treffen noch nicht existiert, dieses erstellen. Ansonsten Issue erstellen und unter Linked Items als 'relates to' einstellen.
 .. Titel auf `Protokoll '2025-mm-dd {Thema}' schreiben` ändern.
 .. Metadaten setzen (insbesondere Label 'Protokoll')
 .. Template für den passenden Tag auswählen
 .. Thema, Datum, Uhrzeit, Ort und Protokollführer anpassen
-. Google Dokument anlegen
-.. Inhalt aus Issue ausschneiden und in einem neuen Google Doc im geteilten Ordner einfügen
-.. Dateinamen anpassen
-.. Link zum Google Doc im Task als Inhalt einfügen
-. Wiki-Artikel anlegen (Plus neben _Protokolle_ in der Seitenleiste)
-.. '{new_page_title}' durch Datum ersetzen
-.. Haken bei _Generate page path from title_ entfernen
-.. _Protokolle/_ aus Title entfernen
-.. Thema des Meetings an Title anhängen
-.. Format auf AsciiDoc umstellen
-.. Inhalt einfügen
-.. Seite erstellen
+. Merge Request basierend auf dem Protokoll-Issue erstellen
+. Protokoll auf Basis des Templates `00_template.adoc` anlegen
+.. Teilnehmerliste kann aus dem Google Sheets kopiert werden
 . Protokoll im Archiv-Abschnitt verlinken
+
+Der Inhalt des Protokolls sollte die wichtigsten Punkte des Treffens zusammenfassen, wenn Informationen an anderer Stelle bereits ausführlich dokumentiert sind, soll auf diese verwiesen werden.
+
+Protokolle sollten zeitnah nach dem Treffen erstellt werden, um die Informationen schnell zugänglich zu machen.
+Erwartung ist, dass mindestens die Mitschrift des Meeting noch am selben Tag im Merge Request eingepflegt wird.
+Weitere Nacharbeit kann auch später noch erfolgen.
 
 == Archiv
 
-- link:Protokolle/2025-05-28[2025-05-28 Sprint Planning 1 & 2]
-- link:Protokolle/2025-05-22[2025-05-22 Sprint Review & Retrospektive]
-- link:Protokolle/2025-05-21[2025-05-21 Lösungsideen]
-- link:Protokolle/2025-05-15[2025-05-15 Prototyping]
-- link:Protokolle/2025-05-14[2025-05-14 Synthese]
-- link:Protokolle/2025-05-14-1[2025-05-14 Vorbesprechung]
-- link:Protokolle/2025-05-08[2025-05-08 GitLab Konvention]
-- link:Protokolle/2025-05-08-1[2025-05-08 Vorbesprechung]
-- link:Protokolle/2025-05-07[2025-05-07 Problemraum]
-- link:Protokolle/2025-05-07-2[2025-05-07 Konsultation]
-- link:Protokolle/2025-05-07-1[2025-05-07 Vorbesprechung]
-- link:Protokolle/2025-04-30[2025-04-30 Kennenlernen]
-- link:Protokolle/2025-04-29[2025-04-29 Sponsorvorstellung]
+- link:{meeting-protocol-base}2025-06-05[2025-06-05 Projektstatus & Standup]
+- link:{meeting-protocol-base}2025-06-04[2025-06-04 Projektstatus & Review-Prozess-Check-in]
+- link:{meeting-protocol-base}2025-05-28[2025-05-28 Sprint Planning 1 & 2]
+- link:{meeting-protocol-base}2025-05-22[2025-05-22 Sprint Review & Retrospektive]
+- link:{meeting-protocol-base}2025-05-21[2025-05-21 Lösungsideen]
+- link:{meeting-protocol-base}2025-05-15[2025-05-15 Prototyping]
+- link:{meeting-protocol-base}2025-05-14[2025-05-14 Synthese]
+- link:{meeting-protocol-base}2025-05-14-1[2025-05-14 Vorbesprechung]
+- link:{meeting-protocol-base}2025-05-08[2025-05-08 GitLab Konvention]
+- link:{meeting-protocol-base}2025-05-08-1[2025-05-08 Vorbesprechung]
+- link:{meeting-protocol-base}2025-05-07[2025-05-07 Problemraum]
+- link:{meeting-protocol-base}2025-05-07-2[2025-05-07 Konsultation]
+- link:{meeting-protocol-base}2025-05-07-1[2025-05-07 Vorbesprechung]
+- link:{meeting-protocol-base}2025-04-30[2025-04-30 Kennenlernen]
+- link:{meeting-protocol-base}2025-04-29[2025-04-29 Sponsorvorstellung]
