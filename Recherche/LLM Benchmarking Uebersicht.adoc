@@ -11,7 +11,7 @@ Ein Benchmark kann man sich vorstellen wie eine Sammlung von Aufgaben,
 die LLMs auf ihre Fähigkeiten testen und am Ende diese bewerten. Darum sind einem Benchmark immer auch Metriken 
 zur Bewertung angegliedert.
 Je nach Testart werden auch Beispieldaten mitgeliefert.
-Benchmarks sind dazu da, die Stärken und schwächen einer LLM zu zeigen und bieten 
+Benchmarks sind dazu da, die Stärken und Schwächen einer LLM zu zeigen und bieten 
 somit einen objektiven Vergleich verschiedener Modelle. Das hilft Softwareentwicklern und 
 Unternehmen bei der Entscheidung, welche Modelle ihren Anforderungen am besten entsprechen
 und LLM-Entwicklern, ihre LLM zu testen und zu verbessern.
@@ -23,7 +23,7 @@ image::LLMBenchmarks_View_1_Skizze.jpg[Grobe Skizze zur Übersicht]
 image::LLMBenchmarks_View_2_Leaderboard.png[Beispiel Leaderboard auf HuggingFace.com]
 *View 2: Beispiel Leaderboard von https://huggingface.co/collections/open-llm-leaderboard/the-big-benchmarks-collection-64faca6335a7fc7d4ffe974a[HuggingFace.com]*
 
-== Gängiste Testbereiche
+== Gängigste Testbereiche
 Die meistgenutzen Benchmarks testen Modelle auf Argumentation, Code Generierung, gesunden Menschenverstand, 
 Wahrheitsgehalt der Antworten, Übersetzungsfähigkeit, Verarbeitung natürlicher Sprache, Mathematik und Textzusammenfassung.
 Am Ende dieses Beitrags findet sich eine Übersicht über die meistgenutzen Benchmarks.
@@ -34,11 +34,11 @@ Da bedeutet, dass Fragen nicht aus ihrem Zusammenhang bereits Antworten ableitba
 (z.B. wenn von einem Dutzend in der Aufgabenstellung die Rede ist und die Antwort dann 12 ergibt).
 Ein Benchmark kann die Tests mit dem Modell in folgenden Kategorien durchführen:
 
-*Few-shot:* Ein Modell erhält einige Beispielantworten zusammen mit dem Fragenpromt, um ihm zu zeigen, wie es vorgehen soll
+*Few-shot:* Ein Modell erhält einige Beispielantworten zusammen mit dem Fragenprompt, um ihm zu zeigen, wie es vorgehen soll
 
 *Zero-shot:* Ein Modell erhält keine zusätzlichen Trainingsdaten/Hilfestellungen
 
-*Finetuning:* Ein Modell wir vor dem Test umfassend zu den Fragen trainiert, um bei dem Test selbst gut abzuschneiden
+*Finetuning:* Ein Modell wird vor dem Test umfassend zu den Fragen trainiert, um bei dem Test selbst gut abzuschneiden
 
 '''
 Die Fragen in einem Benchmark lassen sich einteilen in:
@@ -48,7 +48,7 @@ Die Fragen in einem Benchmark lassen sich einteilen in:
 *Live Prompts:* Aufgaben/Fragen entstehen durch Interaktion mit den Nutzenden (Realitätsnaher)
 
 == Bewertung eines Benchmarks
-Es gibt verschiedene *Bewertungskriterien* nach denen ein Benchmark vorgeht:
+Es gibt verschiedene *Bewertungskriterien*, nach denen ein Benchmark vorgeht:
 
 *Ground Truth:* es gibt eine klare, objektiv überprüfbare richtige Antwort
 
@@ -86,7 +86,7 @@ Für die Entwicklung eines eigenen Benchmarks sollten realitätsnahe Fragen aus 
 idealerweise von Personen, die selbst in der rechtlichen Betreuung tätig sind. Ein möglicher Ansatz könnte 
 sich an der Methodik von WinoGrande orientieren, bei der durch strukturierte Crowdsourcing-Verfahren vielfältige 
 und herausfordernde Testfragen gesammelt wurden – angepasst auf kleinerem Maßstab und spezifisch für unsere Zielgruppe.
-Ev. könnte man sich auch Überlegen, ob man eine bestehende Benchmark auf unsere Zwecke anpasst.
+Evtl. könnte man sich auch überlegen, ob man eine bestehende Benchmark auf unsere Zwecke anpasst.
 
 
 == Benchmarks für Large Language Models (LLMs)
@@ -112,7 +112,7 @@ image::LLMBenchmarks_View_3_BeipielFragen.png[Beispielfragen aus dem Paper]
 === 2. Logik & Schlussfolgerung
 
 ==== AI2 Reasoning Challenge (ARC) https://arxiv.org/pdf/1803.05457[Link zum Paper]
-Beantwortung naturwissenschaftlicher Fragen auf Grundschulniveau, Fokus auf logisches Denken.
+Beantwortung naturwissenschaftlicher Fragen auf Grundschulniveau, Fokus auf logischem Denken.
 Einteilung in einfache und schwierige Fragen.
 
 ==== Chatbot Arena https://arxiv.org/pdf/2403.04132[Link zum Paper]
