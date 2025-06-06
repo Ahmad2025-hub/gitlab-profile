@@ -4,7 +4,7 @@
 == Commit Messages
 
 Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
-Für die Formulierung halten wir uns an die Richtlinien von [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Für die Formulierung halten wir uns an die Richtlinien von https://www.conventionalcommits.org/en/v1.0.0/[Conventional Commits].
 Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich groß, also zum Beispiel: `Feat: Add button for user login`.
 
 === Commit-Typen
