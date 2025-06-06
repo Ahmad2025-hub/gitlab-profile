@@ -1,8 +1,5 @@
 = Protokoll 2025-06-04 Projektstatus & Review-Prozess-Check-in
 
-https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/182
-https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/issues/182
-
 :issuePath: ../../../issues
 
 == Formalia
