@@ -39,7 +39,9 @@
 
 ====
 
-== Stand-up
+== Ergebnisse
+
+=== Stand-up
 
 Leitung: @daniel.kretschmer
 
@@ -112,7 +114,7 @@ Leitung: @daniel.kretschmer
 |Hilfe einholen, Issue fortsetzen
 |===
 
-== Stand-up-Ergebnisse
+==== Ergebnisse
 
 . Meeting link:{issues-base}/119[#119] beginnt erst um 18:15 Uhr
 . Wandas Recherche zeigt, dass eine intensivere Auseinandersetzung mit LLMs im juristischen Kontext erforderlich ist
@@ -122,7 +124,7 @@ Leitung: @daniel.kretschmer
 . Vision und Sprintziele wurden erneut dargestellt
 . Teaminterne Planung und Kommunikation wurden thematisiert
 
-== Scrum Poker
+=== Scrum Poker
 
 Leitung: @mose.schmiedel
 
@@ -155,22 +157,24 @@ Leitung: @mose.schmiedel
 |8
 |===
 
-== Abstimmung zum Review-Prozess
+=== Vorstellung Review-Prozess
 
-. Reviews werden nach dem Pull-Prinzip durch Bachelorstudierende (BS) übernommen
-. Reviewzeit wird **nicht** im Merge Request, sondern im zugehörigen Issue dokumentiert
-. Änderungen im Merge Request sind mit den Akzeptanzkriterien und der Definition of Done (DoD) abzugleichen
-. Kommentare sollen freundlich formuliert und begründet sein
+* Reviews werden nach dem Pull-Prinzip durch Bachelorstudierende (BS) übernommen
+* Reviewzeit wird **nicht** im Merge Request, sondern im zugehörigen Issue dokumentiert
+* Änderungen im Merge Request sind mit den Akzeptanzkriterien und der Definition of Done (DoD) abzugleichen
+* Kommentare sollen freundlich formuliert und begründet sein
+* Diskussionsthreads werden vom ursprünglichen Ersteller geschlossen, sobald sie als „resolved“ gelten
 
-.Ablauf:
-.. Änderungswünsche direkt als Kommentar an betroffenen Codezeilen hinterlassen
-.. „Start a review“ nutzen, um mehrere Kommentare zu sammeln
-.. Nach Abschluss der Kommentare → „Finish review“
-.. Entscheidung: „Approve“ oder „Request changes“
-.. Bei „Approve“: kurze Begründung, warum die Anforderungen als erfüllt angesehen werden
-.. Diskussionsthreads werden vom ursprünglichen Ersteller geschlossen, sobald sie als „resolved“ gelten
+Ablauf
+
+. Änderungswünsche direkt als Kommentar an betroffenen Codezeilen hinterlassen +
+„Start a review“ nutzen, um mehrere Kommentare zu sammeln
+. Nach Abschluss der Kommentare → „Finish review“
+. Entscheidung: „Approve“ oder „Request changes“
+. Bei „Approve“: kurze Begründung, warum die Anforderungen als erfüllt angesehen werden
 
 == Agenda
 
-. Morgen: Open Workspace wird fortgesetzt
-. Morgen: Server-Meeting um 17:15 Uhr
+. Stand-Up
+. Scrum Poker
+. Vorstellung Review-Prozess
