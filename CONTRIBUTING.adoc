@@ -2,6 +2,9 @@
 :imagesdir: Assets/Bilder
 
 == Commit Messages
+
+{imagesdir}
+
 Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
 Für die Formulierung halten wir uns an die Richtlinien von [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich groß, also zum Beispiel: `Feat: Add button for user login`.
@@ -38,15 +41,23 @@ Der Ablauf sieht wie folgt aus:
 .. Dem Issue eine Beschreibung geben.
 .. Dem Issue notwendige Eigenschaften (Meta-Daten) geben.
 .. Gegebenenfalls dem Issue direkt eine zuständige Person zuweisen.
+
+image::Contributing-Create_Merge_Request.png[Merge-Request aus Issue heraus erstellen]
+
 . Erstellen eines Merge-Requests.
 .. Sich selbst als zuständige Person zuweisen.
 +
 Der Merge-Request soll direkt basierend auf dem Issue erstellt werden.
+
+image::Contributing-Create_Merge_Request_Branch.png[Branch zusammen mit Merge-Request anlegen]
+
 Dies bringt einige Vorteile mit sich:
 
 * Merge-Request und Issue werden direkt einander zugeordnet.
 * Der Merge-Request übernimmt die Meta-Daten des Issues.
 * Es wird ein sinnvoll benannter Branch erstellt.
+
+image::Contributing-New_Merge_Request.png[Merge-Request Formular]
 
 . Änderungen im Branch vornehmen.
 .. Änderungen im Branch committen.
@@ -177,6 +188,7 @@ Im Stammverzeichnis des Repositories ist eine `.gitconfig` Datei mit einigen hil
 Diese kann bei Bedarf benutzt und auch für die eigenen Zwecke erweitert werden.
 
 === GUI
+
 Wenn man eine graphische Übersicht aller Branches sich anzeigen lassen möchte, kann dies auch mit dem auf den meisten Systemen installierten Tool `gitk` gelingen.
 Dazu muss man einfach im jeweiligen Repository folgendes Kommando ausführen:
 [source,shell]
