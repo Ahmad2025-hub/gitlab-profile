@@ -138,7 +138,7 @@ Erfasster Zeitaufwand: 22h
 
 == Matthes Böttcher
 
-Erfasster Zeitaufwand: 20,92 h
+Erfasster Zeitaufwand: 20,92h
 
 [cols="1,1,1"]
 |===
