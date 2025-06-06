@@ -31,4 +31,6 @@ Wenn du eine ältere Version von GitLab verwendest, kann so auch festgestellt we
 
 [Falls möglich, verlinke die Codezeile, die für das Problem verantwortlich sein könnte]
 
-/label ~bug
+[Informationen über bereits verfolgte, nicht erfolgreiche Lösungsansätze]
+
+/label ~Bug
