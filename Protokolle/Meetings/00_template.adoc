@@ -1,3 +1,5 @@
+:issues-base: ../../../issues
+
 = Protokoll [Thema des Treffens]
 
 == Formalia
