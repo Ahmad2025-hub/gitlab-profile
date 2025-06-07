@@ -193,7 +193,7 @@ pytest ist die Basis für automatisierte Tests. Es wird genutzt, um:
  Es ist leicht und verständlich und erfordert wenig Code kann mit anderen Tools kombiniert werden (z.B. hypohesis, testcontainers).
 
 .Beispiel:
-[source,perl]
+[source,python]
 ----
 def inc(x):
     return x + 1
@@ -203,7 +203,7 @@ def test_answer():
 ----
 
 .Output:
-[source,perl]
+[source,python]
 ----
 $ pytest
 =========================== test session starts ============================
@@ -257,7 +257,7 @@ playwright testet die Weboberfläche automatisch. Es prüft z.B.:
 In unsere Projekt gibt es einen Weboberfläche über die rechtliche Betreuer mit dem System interagieren (Login, Eingaben, etc.) diese oberfläche muss zuverlässig funktionieren, besonders wenn Änderungen am Code gemacht werden mit playwright können wir diese Abläufe automatisch testen- es „klickt“ und „tippt“ wie einen echten Nutzer. Ohne diese Tests es steht den Gefahr dass wir den Fehler nicht erkennen.
 
 .Website-Screenshot mit Playwright:
-[source,perl]
+[source,python]
 ----
 import { test } from '@playwright/test';
 
