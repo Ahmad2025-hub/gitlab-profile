@@ -122,10 +122,11 @@ HITL ist besonders wichtig in sensiblen Bereichen wie Gesundheit, Bildung oder B
 * **Intervention im Betrieb**: In Live-Szenarien kann HITL bedeuten, dass kritische oder unsichere Antworten vom System zur Überprüfung an menschliche Fachkräfte weitergeleitet werden.
 
 HITL hat enorme Vorteile und kann folgendes sichern:
-* die Qualität in frühen Entwicklungsphasen,
-* sensible Inhalte vor Auslieferung manuell zu prüfen,
-* Vertrauen durch nachvollziehbare, menschlich bewertete Ergebnisse zu schaffen,
-* kontinuierlich Feedback zur Verbesserung des Systems zu generieren.
+
+* Es sichert die Qualität in frühen Entwicklungsphasen.
+* Es ermöglicht die manuelle Prüfung sensibler Inhalte vor Auslieferung.
+* Es schafft Vertrauen durch nachvollziehbare, menschlich bewertete Ergebnisse.
+* Es generiert kontinuierlich Feedback zur Verbesserung des Systems.
 
 == Menschliche Metriken
 
