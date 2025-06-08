@@ -14,15 +14,15 @@ In diesem Text stellen wir die wichtigsten Kriterien vor, wie Genauigkeit, Leist
 image::LLM_Bewertungskriterien_View_1.png[Schlüsselmetriken für die LLM-Bewertung]
 *View 1: Schlüsselmetriken für die LLM-Bewertung von https://www.datacamp.com/de/blog/llm-evaluation[datacamp.com]*
 
-== Perplexität:
+== Perplexität
 Die genaue Messung der Leistung ist ein wichtiger Schritt, um die Fähigkeiten eines LLMs besser zu verstehen. 
 Ein grundlegender Maßstab dafür ist die Komplexität, mit der gemessen wird, wie gut ein LLM das nächste Wort in einer Wortfolge vorhersagen kann. 
 Zuerst berechnet das Modell für jedes mögliche nächste Wort im Satz die Wahrscheinlichkeit, dass es tatsächlich folgt. 
-Danach betrachten wir die umgekehrte Wahrscheinlichkeit - Wenn ein Wort eine hohe Wahrscheinlichkeit hat, ist seine umgekehrte Wahrscheinlichkeit entsprechend niedrig. 
+Danach betrachten wir die umgekehrte Wahrscheinlichkeit, wenn ein Wort eine hohe Wahrscheinlichkeit hat, ist seine umgekehrte Wahrscheinlichkeit entsprechend niedrig. 
 Zum Schluss normalisieren wir diese Werte, indem wir den Durchschnitt der umgekehrten Wahrscheinlichkeiten über alle Wörter in der Testmenge bilden.
 Niedrigere Perplexitätswerte zeigen, dass das Modell das nächste Wort genauer vorhersagen kann – das bedeutet eine bessere Leistung.
 
-== Genauigkeit:
+== Genauigkeit
 Die Genauigkeit ist eine häufig genutzte Metrik für Klassifizierungsaufgaben. Sie gibt den Anteil der richtigen Vorhersagen an, die das Modell trifft. 
 Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Korrektheit“ der Ausgabe jedoch schwerer zu definieren als bei Aufgaben wie Stimmungsanalyse oder Themenklassifizierung.
 
@@ -31,17 +31,17 @@ Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Ko
 |===
 |Typ |Vorteile |Beispiele
 
-|Automatisch 
-|Schnell, konsistent, billig
+|automatisch 
+|schnell, konsistent, billig
 |link:https://huggingface.co/spaces/evaluate-metric/bleu[BLEU], link:https://aclanthology.org/W04-1013.pdf[ROUGE], link:https://huggingface.co/spaces/evaluate-metric/bertscore[BERTScore], link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/blob/177-recherche-llm-benchmarking/Recherche/LLM%20Benchmarking%20Uebersicht.adoc#user-content-truthfulqa-link-zum-paper[TruthfulQA]
 
-|Menschlich
-|Tiefgründig, kontextsensitiv
+|menschlich
+|tiefgründig, kontextsensitiv
 |Likert-Skalen, Rankings, Kommentare
 
 |===
 
-== BLEU/ROUGE-Werte:
+== BLEU/ROUGE-Werte
 BLEU (Bilingual Evaluation Understudy) und ROUGE (Recall-Oriented Understudy for Gisting Evaluation) werden verwendet, um die Qualität des generierten Textes zu bewerten, indem er mit Referenztexten verglichen wird.
 
 _BLEU_ misst die Präzision bei maschinellen Übersetzungen:
@@ -91,7 +91,7 @@ link:https://aclanthology.org/W04-1013.pdf[Link zum Paper]
 
 == Menschliche Bewertungsmetriken für Betreuungsintelligenz
 
-=== Likert-Skala Erklärung
+=== Likert-Skala
 
 Die Likert-Skala ist ein bewährtes, standardisiertes Instrument zur subjektiven Einschätzung qualitativer Merkmale durch menschliche Rater:innen. Dabei werden Aussagen oder Eigenschaften anhand einer mehrstufigen Skala bewertet – typischerweise auf einer Skala von 1 bis 5 oder 1 bis 7. Die Skalenpunkte repräsentieren abgestufte Zustimmungsgrade oder Qualitätsniveaus.
 
@@ -127,7 +127,7 @@ HITL hat enorme Vorteile und kann folgendes sichern:
 * Vertrauen durch nachvollziehbare, menschlich bewertete Ergebnisse zu schaffen,
 * kontinuierlich Feedback zur Verbesserung des Systems zu generieren.
 
-== Menschliche Metriken:
+== Menschliche Metriken
 
 === Geläufigkeit (Fluency)
 
