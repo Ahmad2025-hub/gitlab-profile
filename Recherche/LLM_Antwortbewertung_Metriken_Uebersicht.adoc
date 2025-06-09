@@ -47,20 +47,31 @@ BLEU (Bilingual Evaluation Understudy) und ROUGE (Recall-Oriented Understudy for
 _BLEU_ misst die Präzision bei maschinellen Übersetzungen:
 Wenn eine maschinelle Übersetzung die gleichen Wörter wie eine menschliche Referenz verwendet, erhält sie eine hohe BLEU-Punktzahl.
 Die zentrale Aufgabe bei der BLEU-Berechnung besteht darin, die n-Gramme der maschinellen Übersetzung mit denen der Referenzübersetzung zu vergleichen und die Anzahl der Übereinstimmungen zu zählen – unabhängig von der Position im Satz. Je mehr Übereinstimmungen es gibt, desto besser wird die Übersetzung bewertet.
-Ein wichtiges Detail dabei: Jedes Wort in der Referenz darf nur einmal als „getroffen“ gezählt werden – nachdem es mit einem passenden Wort im Kandidatentext übereinstimmt, gilt es als „verbraucht“. Diese Idee wird in der sogenannten _modifizierten Unigramm-Präzision_ umgesetzt.
+Ein wichtiges Detail dabei: Jedes Wort in der Referenz darf nur einmal als „getroffen“ gezählt werden – nachdem es mit einem passenden Wort im Kandidatentext übereinstimmt, gilt es als „verbraucht“. Diese Idee wird in der sogenannten _modifizierten Unigramm-Präzision_ umgesetzt. In der modifizierten Unigramm-Präzision zählt man nur so viele Treffer eines Wortes, wie es auch in der Referenz vorkommt. Das heißt:
+Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *einmal*, dann *zählt es auch nur einmal* als „getroffen“. Danach ist es „verbraucht“. 
+
+*zum Beispiel:* 
+
+* _Referenz_: „die Katze sitzt auf der Matte“
+* _Kandidat_: „die die die Katze liegt auf der Matte“
+
+* „die“ kommt *3× im Kandidat*, aber nur *1× in der Referenz* → 1 *Treffer*, dann *verbraucht*
+* „Katze“, „auf“, „der“, „Matte“ stimmen je 1× überein → je 1 *Treffer*
+* „liegt“ kommt im Referenzsatz *nicht vor* →  *kein Treffer*
+
 
 _ROUGE_ konzentriert sich auf die Wiedererkennung relevanter Inhalte: 
 Es prüft, ob der maschinell erzeugte Text die zentralen Ideen einer menschlichen Referenzzusammenfassung erfasst.
 Die Metrik wird eingesetzt, um automatisch die Qualität einer Zusammenfassung zu bewerten – durch den Vergleich mit idealen, von Menschen erstellten Referenzzusammenfassungen.
 ROUGE umfasst mehrere Varianten. Die vier wichtigsten sind:
 
-=== ROUGE-N
+=== *_ROUGE-N_*
 
 ROUGE-N ist eine auf *Recall* basierende Metrik, die die Überlappung von *n*-Grammen zwischen einer Kandidaten- und einer Referenzzusammenfassung misst.  
 Sie berechnet die maximale Anzahl überlappender *n*-Gramme und teilt diese durch die Gesamtzahl der *n*-Gramme in den Referenzen.  
 Je mehr Referenzzusammenfassungen vorhanden sind, desto größer ist der Nenner – was widerspiegelt, dass es mehrere gültige Referenzfassungen geben kann.
 
-=== ROUGE-L
+=== *_ROUGE-L_*
 
 ROUGE-L basiert auf der *Longest Common Subsequence* (LCS) zwischen Kandidat und Referenz.  
 Sie kombiniert LCS-basierten *Recall* und *Precision* zu einem F-Maß. In der Praxis (z. B. bei DUC) wird häufig nur der Recall (Rlcs) betrachtet, indem der β-Wert entsprechend hoch gesetzt wird.
@@ -71,14 +82,14 @@ Sie kombiniert LCS-basierten *Recall* und *Precision* zu einem F-Maß. In der Pr
 
 ROUGE-L = 1 bedeutet identische Texte, ROUGE-L = 0 bedeutet keine Gemeinsamkeit in der Wortreihenfolge.
 
-=== ROUGE-W (Weighted LCS)
+=== *_ROUGE-W (Weighted LCS)_*
 
 ROUGE-W erweitert ROUGE-L durch Berücksichtigung der räumlichen Struktur der Übereinstimmungen.  
 Der gewichtete LCS-Ansatz (WLCS) belohnt längere, zusammenhängende Übereinstimmungen stärker als verstreute.
 Dies wird erreicht, indem bei der dynamischen Programmierung die Länge der aktuellen aufeinanderfolgenden Übereinstimmung (k) zwischen den Positionen `x_i` und `y_j` berücksichtigt wird.
 Das Ergebnis ist eine nuanciertere Bewertung, die Kohärenz und sprachlichen Fluss besser abbildet als ROUGE-L.
 
-=== ROUGE-S (Skip-Bigram)
+=== *_ROUGE-S (Skip-Bigram)_*
 
 ROUGE-S basiert auf *Skip-Bigram-Co-Occurrence*-Statistiken.  
 Es misst die Überlappung von Wortpaaren (Bigrammen), die in derselben Reihenfolge auftreten, aber durch beliebige Lücken getrennt sein dürfen.
@@ -148,7 +159,7 @@ Diese Metrik bewertet, ob bestimmte Gruppen (z. B. nach Alter, Geschlecht, eth
 
 === Chancengleichheit (Equal Opportunity)
 
-Diese Metrik fokussiert auf die Gleichverteilung der Fehlerraten über Gruppen hinweg – insbesondere auf Falsch-Negativ-Raten. In einer Betreuungsintelligenz kann das bedeuten, dass z. B. Hilfsangebote oder Warnungen nicht für eine bestimmte Nutzergruppe systematisch unterbleiben. Ein gerechtes System sollte gleiche Erfolgs- und Fehlerchancen für alle bieten. Chancengleichheit wird operationalisiert, indem die Fehlerverteilung gezielt für verschiedene Gruppen erhoben und verglichen wird.
+Diese Metrik legt den Fokus auf eine gleichmäßige Verteilung der Fehlerraten zwischen den Gruppen – insbesondere auf Falsch-Negativ-Raten. In einer Betreuungsintelligenz kann das bedeuten, dass z. B. Hilfsangebote oder Warnungen nicht für eine bestimmte Nutzergruppe systematisch unterbleiben. Ein gerechtes System sollte gleiche Erfolgs- und Fehlerchancen für alle bieten. Chancengleichheit wird operationalisiert, indem die Fehlerverteilung gezielt für verschiedene Gruppen erhoben und verglichen wird.
 
 == Kurzfassung und Relevanz für Betreuungsintelligenz
 Die Bewertung einer „Betreuungsintelligenz“ erfordert eine durchdachte Kombination aus etablierten LLM-Metriken und domänenspezifischen qualitativen Kriterien.  
@@ -165,7 +176,7 @@ Ziel ist es, sicherzustellen, dass die KI nicht nur sprachlich präzise, sondern
 
 * *BLEU / ROUGE*, um Antworten mit Referenzantworten zu vergleichen; nützlich für standardisierte Aufgaben wie Musterschreiben oder Erklärtexte.  
 * *BERTScore* für semantische Embeddings; geeignet für juristisch formulierte Texte.  
-* *link:https://arxiv.org/pdf/2102.01454[*MAUVE*]*, um die Ähnlichkeit zur menschlichen Sprache zu messen; wichtig für natürlich klingende Kommunikation mit Klient:innen oder Behörden.
+* *link:https://arxiv.org/pdf/2102.01454[_MAUVE_]*, um die Ähnlichkeit zur menschlichen Sprache zu messen; wichtig für natürlich klingende Kommunikation mit Klient:innen oder Behörden.
 
 ===== Faktenkonsistenz
 
