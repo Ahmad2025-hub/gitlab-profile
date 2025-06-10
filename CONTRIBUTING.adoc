@@ -150,6 +150,10 @@ Wenn der Inhalt der Asciidoc-Datei bereits in einem Branch gepusht wurde, kann d
 
 image::Contributing-Asciidoc-Branch.png[Wechsel des Branches in GitLab]
 
+GitLab bietet an einigen Stellen die Möglichkeit direkt die Datei mit einem bestimmten Stand (Commit) zu betrachten, beispielsweise in der Änderungsübersicht eines Merge-Requests.
+
+image::Contributing-Asciidoc-at-Commit.png[Datei in GitLab zu einem bestimmten Commit]
+
 == Arbeiten mit Git
 
 === Konfiguration
