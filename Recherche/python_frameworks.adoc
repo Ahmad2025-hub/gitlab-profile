@@ -5,11 +5,11 @@
 :toc:
 :toclevels: 1
 
-== Was ist Frameworks?
-Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen das dir dabei hilft, bestimmte Aufgaben schneller und Strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen.
+== Was sind Frameworks?
+Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dir dabei hilft, bestimmte Aufgaben schneller und strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen.
 
-== Spezielle Test-Framework
-Ein Test-Framework ist automatisierte Code durch den kannst du überprüfen, ob dein Code richtig funktioniert und man spart viel zeit dadurch. 
+== Spezielle Test-Frameworks
+Ein Test-Framework ist automatisierter Code. Durch den kannst du überprüfen, ob dein Code richtig funktioniert und man spart viel Zeit dadurch. 
 
 == Warum brauchen wir ein Framework?
 * Es spart Zeit
@@ -18,10 +18,10 @@ Ein Test-Framework ist automatisierte Code durch den kannst du überprüfen, ob 
 * Es lässt sich in CI/CD-Pipelines einbinden
 
 == Was ist ein Unit-Test?
-Ein Unit-Test prüft einzelne, kleine Funktion oder Methode in dem Code. Dabei wird getestet, ob diese Funktion ganz unabhängig von Rest des Programms, das tut, was sie soll. 
+Ein Unit-Test prüft einzelne, kleine Funktionen oder Methoden in dem Code. Dabei wird getestet, ob diese Funktion ganz unabhängig vom Rest des Programms, das tut, was sie soll. 
 
 == Was ist ein Integrationstest?
-Ein Integrationstest prüft gemeinsames arbeiten von Programms ob die richtig zusammen funktionieren. Zum Beispiel, ob dein Code Daten richtig in die Datenbank schreibt oder eine API Anfrage richtig verarbeitet  wird.
+Ein Integrationstest prüft gemeinsames Arbeiten von Programmen, ob die richtig zusammen funktionieren. Zum Beispiel, ob dein Code Daten richtig in die Datenbank schreibt oder eine API Anfrage richtig verarbeitet  wird.
 
 == Was ist ein Web-UI Test-Framework?
 Ein Web-UI-Testframework wird verwendet um automatisch die Benutzeroberfläche einer Webanwendung zu testen. Dabei wird z.B. geprüft ob Buttons funktionieren, Eingabefelder korrekt reagieren, Seitenwechsel oder Formularübermittlung wie erwartet ablaufen.
@@ -180,6 +180,29 @@ a|
 * Fokus auf JavaScript
 |===
 
+== Technische Abhängigkeiten & häufig verwendete Kombinationen
+
+=== pytest
+pytest ist leichtgewichtig und benötigt keine besonderen Abhängigkeiten – es lässt sich einfach mit `pip install pytest` installieren. Besonders praktisch ist die gute Kombinierbarkeit mit Tools wie hypothesis oder testcontainers. Auch UI-Testtools wie selenium oder playwright lassen sich gut mit pytest kombinieren.
+
+=== testcontainers
+Für testcontainers ist eine funktionierende Docker-Umgebung erforderlich, da es Container wie z.B. Datenbanken, Redis oder Kafka automatisch startet. Die Tests laufen lokal oder in CI/CD-Pipelines realitätsnah. Besonders gut funktioniert es in Kombination mit pytest, wo man mit wenig Code vollständige Testszenarien aufbauen kann.
+
+=== playwright
+playwright ist ein modernes UI-Testframework, das in der Regel über `npm` installiert wird. Es benötigt `Node.js` und lädt beim ersten Start die Browser automatisch herunter. Besonders gut passt es in Webprojekte mit Frontend-Komponenten, und lässt sich leicht in CI/CD integrieren (z. B. GitHub Actions). Auch Screenshots und Videoaufnahmen lassen sich automatisiert erzeugen.
+
+=== hypothesis
+hypothesis wird als Ergänzung zu pytest verwendet. Es generiert automatisch viele verschiedene Eingabewerte, um Funktionen auf unerwartete Verhalten zu prüfen. Es eignet sich besonders für sicherheitskritische oder mathematisch komplexe Logik, bei der viele Kombinationen durchdacht sein müssen. Installation erfolgt über `pip install hypothesis`.
+
+=== robot framework
+Das Robot Framework lässt sich ebenfalls mit `pip` installieren und nutzt sogenannte Libraries (z.B. SeleniumLibrary oder BrowserLibrary), um z.B. Web-Oberflächen zu testen. Es ist besonders nützlich, wenn man Tests mit wenig Programmieraufwand, aber guter Lesbarkeit schreiben will.
+
+=== behave
+behave erlaubt das Schreiben von Tests in Alltagssprache. Für den Einsatz wird `pip install behave` benötigt. Die Verbindung zwischen den .feature-Dateien und dem Python-Code muss manuell erfolgen, was etwas mehr Setup benötigt. Es eignet sich vor allem, wenn man mit Auftraggebern oder Stakeholdern gemeinsame Testszenarien definieren will.
+
+=== doctest
+doctest ist bereits in der Standardbibliothek von Python enthalten und benötigt keine zusätzlichen Abhängigkeiten. Es eignet sich für einfache Funktionen, deren Verhalten direkt in der Funktionsdokumentation getestet werden kann. Für komplexere Tests sollte man jedoch auf pytest oder unittest zurückgreifen.
+
 == Empfehlung für das Projektteam
 
 === 1. pytest als zentrales Testframework
@@ -190,7 +213,8 @@ pytest ist die Basis für automatisierte Tests. Es wird genutzt, um:
 * verschiede Programmteile miteinander zu testen z.B. ob das Login korrekt mit der Datenbank funktioniert
 
 *Warum pytest?*
- Es ist leicht und verständlich und erfordert wenig Code kann mit anderen Tools kombiniert werden (z.B. hypohesis, testcontainers).
+
+Es ist leicht und verständlich und erfordert wenig Code kann mit anderen Tools kombiniert werden (z.B. hypohesis testcontainers).
 
 .Beispiel:
 [source,python]
@@ -234,16 +258,14 @@ testcontainers wird genutzt, um echte Dienste wie Datenbanken in einer Testumgeb
 * Liest der Chatbot Daten korrekt?
 * Werden PDF-Vorlagen mit Nutzerdaten befüllt?
 
-Das ist wichtig, wenn wir mit echten Systemen wie Nutzerdatenbank arbeiten ohne testcontainers wären solche Tests sehr schwer und unzuverlässig.
-
 *Warum testcontainers?*
 
-* Wichtig für echte Systeme wie Datenbanken
-* Ohne testcontainers wären solche Tests sehr schwer und unzuverlässig
+Tests mit Testcontainers sind essenziell für reale Systeme wie Datenbanken, da solche Tests ohne sie sehr schwer umsetzbar und unzuverlässig wären
 
 image::testcontainers.png[width=60%]
-*Abbildung 1: Welche Probleme löst Testcontainers?*
-*Testcontainers hilft dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann – zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
+*Abbildung 1: Welche Probleme lösen Testcontainer?*
+
+Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann – zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
 
 === 3. playwright für UI-Tests
 
@@ -254,7 +276,8 @@ playwright testet die Weboberfläche automatisch. Es prüft z.B.:
 * Ob nach Updates das Frontend fehlerfrei bleibt
 
 *Warum playwright?*
-In unsere Projekt gibt es einen Weboberfläche über die rechtliche Betreuer mit dem System interagieren (Login, Eingaben, etc.) diese oberfläche muss zuverlässig funktionieren, besonders wenn Änderungen am Code gemacht werden mit playwright können wir diese Abläufe automatisch testen- es „klickt“ und „tippt“ wie einen echten Nutzer. Ohne diese Tests es steht den Gefahr dass wir den Fehler nicht erkennen.
+
+In unserem Projekt gibt es einen Weboberfläche über die rechtliche Betreuer mit dem System interagieren (Login, Eingaben, etc.) diese Oberfläche muss zuverlässig funktionieren, besonders wenn Änderungen am Code gemacht werden. Mit playwright können wir diese Abläufe automatisch testen- es „klickt“ und „tippt“ wie einen echten Nutzer. Ohne diese Tests es steht den Gefahr dass wir den Fehler nicht erkennen.
 
 .Website-Screenshot mit Playwright:
 [source,python]
