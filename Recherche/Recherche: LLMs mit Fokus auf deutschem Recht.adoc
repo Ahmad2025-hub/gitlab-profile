@@ -8,15 +8,16 @@ von Wanda Silberhorn
 
 == Erkenntnisse der Uni Bern
 Die Fachhochschule in Bern beschäftigt sich mit dem Thema LLM im Einsatz im Rechtswesen.
-Sie kamen unter anderem zu dem Ergebnis, dass kleinere, spezifisch trainierte Sprachmodelle oft bessere Resultate liefern, also große generische Modelle. "Solche Sprachmodelle können mit den internen Daten einer Organisation auf einen spezifischen Anwendungsfall
+Sie kamen unter anderem zu dem Ergebnis, dass kleinere, spezifisch trainierte Sprachmodelle oft bessere Resultate liefern, als große generische Modelle. 
+"Solche Sprachmodelle können mit den internen Daten einer Organisation auf einen spezifischen Anwendungsfall
 trainiert werden. Mit der Verwendung von Open-Source Basismodellen hat dies den zusätzlichen, grossen Vorteil, dass geschäftskritische Daten oftmals die
 Organisation nicht verlassen müssen, weil sowohl das Training als auch der Betrieb der Sprachmodelle on-premise geschehen kann." https://www.bfh.ch/dam/jcr:a3b4b524-74d8-4fa6-b287-e8f2abaa38c5/2024_Legal%20NLP%20(Public%20Sector%20Perspectives).pdf[Paper: Der Einsatz von grossen und kleinen Sprachmodellen im Rechtswesen]
 
 Auf dieser Website der BFH finden sich viele Paper und Modelle zu diesem Thema versammelt: https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/
 
 == Bundesgericht in der Schweiz
-Das Bundesgericht in der Schweiz setzt Sprachmodelle ein, um die Arbeit der Richter*innen zu erleichtern, in dem zb Quellen leichter auffindbar werden
-hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
+Das Bundesgericht in der Schweiz setzt Sprachmodelle ein, um die Arbeit der Richter*innen zu erleichtern, indem z.B. Quellen leichter auffindbar werden.
+Hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
 
 
 
@@ -28,31 +29,31 @@ hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
 ==== Legal XLM Longformer Base
 https://huggingface.co/joelniklaus/legal-xlm-longformer-base: 
 
-*"a multilingual dataset from various legal sources covering 24 languages."
+* "a multilingual dataset from various legal sources covering 24 languages."
 
-*Language(s) (NLP): bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv
+* Language(s) (NLP): bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv
 
-*Basiert auf longformer base Architektur
+* Basiert auf longformer base Architektur
 
 ==== Legal XLM Roberta Large and egal XLM RoBERTa Large
 https://huggingface.co/joelniklaus/legal-xlm-roberta-large
 
 https://huggingface.co/joelniklaus/legal-xlm-roberta-base
 
-*"a multilingual dataset from various legal sources covering 24 languages."
+* "a multilingual dataset from various legal sources covering 24 languages."
 
-*Language(s) (NLP): bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv
+* Language(s) (NLP): bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv
 
-*Basiert auf RoBERTa Architektur
+* Basiert auf RoBERTa Architektur
 
 == Modelle für deutsches Recht
 
 ==== Legal German RoBERTa base
 https://huggingface.co/joelniklaus/legal-german-roberta-base
 
-https://huggingface.co/joelniklaus/legal-german-roberta-large (Hier aber keine Detaillierten Infos)
+https://huggingface.co/joelniklaus/legal-german-roberta-large (Hier aber keine detaillierten Infos)
 
-Ich bin mir ehrlichgesagt nicht sicher, wie sinnvoll es ist, darauf zurück zu greifen. Zitat: "This model was trained from scratch on an unknown dataset."
+Ich bin mir ehrlich gesagt nicht sicher, wie sinnvoll es ist, darauf zurück zu greifen. Zitat: "This model was trained from scratch on an unknown dataset."
 
 
 
@@ -73,7 +74,7 @@ In diesem Beitrag wird ein großes mehrsprachiges juristisches Korpus vorgestell
 https://arxiv.org/pdf/2306.02069
 
 ==== German Argument Mining
-Außerdem wird für Lextreme ein deutsche Datensatz verwendent: GAM (German Argument Mining). 
+Außerdem wird für Lextreme ein deutscher Datensatz verwendent: GAM (German Argument Mining). 
 Dieser wurde 2021 an der TU München erstellt und enthält über 32.000 Gerichtsurteile aus Deutschland.
 https://www.scitepress.org/PublishedPapers/2021/101873/101873.pdf[Hier das Paper dazu]
 
@@ -85,13 +86,17 @@ Diese Annotationen ermöglichen es, Machine-Learning-Modelle zu trainieren, die 
 ==== Multi Legal SBD
 https://arxiv.org/pdf/2305.01211
 
-MultiLegalSBD ist ein umfassender Datensatz zur Erkennung von Satzgrenzen (Sentence Boundary Detection, SBD) in mehrsprachigen juristischen Texten. Die Autoren betonen die Herausforderungen der SBD im Rechtsbereich aufgrund komplexer Satzstrukturen und die suboptimale Leistung bestehender Modelle in diesem speziellen Kontext. Sie präsentieren und bewerten neue monolinguale und mehrsprachige Modelle (CRF, BiLSTM-CRF und Transformer), die signifikante Leistungsverbesserungen bei der SBD in mehreren Sprachen aufweisen und sogar eine gute Leistung bei ungesehenen Sprachen in einem Zero-Shot-Experiment demonstrieren. 
+MultiLegalSBD ist ein umfassender Datensatz zur Erkennung von Satzgrenzen (Sentence Boundary Detection, SBD) in mehrsprachigen juristischen Texten. 
+Die Autoren betonen die Herausforderungen der SBD im Rechtsbereich aufgrund komplexer Satzstrukturen und die suboptimale Leistung bestehender 
+Modelle in diesem speziellen Kontext. Sie präsentieren und bewerten neue monolinguale und mehrsprachige Modelle (CRF, BiLSTM-CRF und Transformer), 
+die signifikante Leistungsverbesserungen bei der SBD in mehreren Sprachen aufweisen und sogar eine gute Leistung bei ungesehenen Sprachen in einem 
+Zero-Shot-Experiment demonstrieren. 
 
 
 == Herausforderungen, die sich aus den Forschungsergebnissen ableiten lassen
 Das Problem bei Gesetzestexten scheint die juristische Fachsprache zu sein, auf die eine LLM erst trainiert werden muss.
 Dabei scheint es vorallen nicht leicht zu sein, die Satzgrenzen zu erkennen. Außerdem werden oft seitenlange Dokumente referenziert, deren Inhalt und Hauptargumente abzuleiten ein sehr komplexes Verständnis und eine hohe Aufmerksamkeitsspanne erfordern.
-Zwar gibt es Datensätze zum trainieren der Modelle, nur braucht es vermutlich eine eigens für Betreuungsrecht zugeschnittene Varainte, um auf lange Sicht
+Zwar gibt es Datensätze zum trainieren der Modelle, nur braucht es vermutlich eine eigens für Betreuungsrecht zugeschnittene Variante, um auf lange Sicht
 verlässliche Ergebnisse zu liefern.
 Ein Beispiel könnte man sich eventuell an dem Bundesgericht in der Schweiz nehmen, für das die Hochschule Bern die Datensätze lokal trainiert und eine
 90%ige Trefferquote liefert (Wobei 90% gemessen mit welcher Metrik konnte ich aus dem Vortrag nicht ableiten).
