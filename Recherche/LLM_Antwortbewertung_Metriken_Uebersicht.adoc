@@ -235,17 +235,20 @@ So bekommen wir sowohl Skalierbarkeit als auch inhaltliche Tiefe.
 *6.Prototypen iterativ testen*,idealerweise mit Musterdialogen aus echten Betreuungssituationen. Das bringt Praxisnähe und zeigt frühzeitig, wo es noch hakt.
 
 == Quellen
+
 === nicht Menschliche Metriken
-https://arxiv.org/abs/2004.04696
-https://arxiv.org/pdf/1904.09675
-https://arxiv.org/pdf/2109.07958
-https://huggingface.co/spaces/evaluate-metric/bleu
-https://huggingface.co/docs/transformers/en/perplexity
-https://aclanthology.org/P02-1040.pdf
+
+* https://arxiv.org/abs/2004.04696
+* https://arxiv.org/pdf/1904.09675
+* https://arxiv.org/pdf/2109.07958
+* https://huggingface.co/spaces/evaluate-metric/bleu
+* https://huggingface.co/docs/transformers/en/perplexity
+* https://aclanthology.org/P02-1040.pdf
 
 === Menschliche Metriken
-https://arxiv.org/abs/2212.07981
-https://aclanthology.org/2024.acl-long.63
-https://arxiv.org/abs/2405.02559
-https://arxiv.org/abs/2405.18638
-https://blog.lamatic.ai/guides/llm-evaluation-metrics
+
+* https://arxiv.org/abs/2212.07981
+* https://aclanthology.org/2024.acl-long.63
+* https://arxiv.org/abs/2405.02559
+* https://arxiv.org/abs/2405.18638
+* https://blog.lamatic.ai/guides/llm-evaluation-metrics
