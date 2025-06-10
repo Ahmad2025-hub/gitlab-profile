@@ -66,11 +66,13 @@ Es gibt verschiedene Platformen, die Benchmarks zur Verfügung stellen und leade
 Zur Nutzung gibt es hier ein Video: https://www.youtube.com/watch?v=1JaL5eVqFq0[Link zu Youtube]
 
 == Für uns relevante Benchmarks
-Es gibt bereits ein paar Benchmarks für Gesetzestexte/Juristischen Einsatz. 
-Sie sind unter anderem am Ende dieses Artikels gelistet: 
-"Die BFH bietet zahlreiche Datensätze und Sprachmodelle für Natural Language Processing (NLP) im Rechtswesen. 
-Diese Encoder-Modelle bieten alle erforderlichen Funktionalitäten für Anwendungen von generativer künstlicher 
-Intelligenz, wie sie etwa bei ChatGPT zum Einsatz kommt..."
+Für uns sind vermutlich mehr Benchmarks interessant, die auf Kommunikation und Wahrheitsgehalt prüfen, als auf Mathematik und Code-generierung.
+MMLU (Massive Multitask Language Understanding), Hellaswag und Winogrande. Dann zum Thema Beratung wäre MT-Bench interessant, 
+welches Dialogkompetenz und Anweisungsbefolgung prüft. TruthfulQA ist schließlich noch hilfreich zur Faktenprüfung.
+Da wir es aber mit Rechtstexten zu tun haben, sollten wir das besonders berücksichtigen in der Prüfung der LLM. Hier handelt es sich um andere Formulierungen,
+weshalb diese Benchmarks weniger Aussagekräftig sein könnten. Hier könnte Lextreme helfen, ein Benchmark für den juristischen Bereich, 
+der ein breites Spektrum an Fähigkeiten abdeckt und verschiedene juristische Texte in mehreren Sprachen enthält. 
+
 https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/[Link zu BFH]
 
 
