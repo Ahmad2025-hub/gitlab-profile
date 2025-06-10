@@ -47,6 +47,22 @@ BLEU (Bilingual Evaluation Understudy) und ROUGE (Recall-Oriented Understudy for
 _BLEU_ misst die Präzision bei maschinellen Übersetzungen:
 Wenn eine maschinelle Übersetzung die gleichen Wörter wie eine menschliche Referenz verwendet, erhält sie eine hohe BLEU-Punktzahl.
 Die zentrale Aufgabe bei der BLEU-Berechnung besteht darin, die n-Gramme der maschinellen Übersetzung mit denen der Referenzübersetzung zu vergleichen und die Anzahl der Übereinstimmungen zu zählen – unabhängig von der Position im Satz. Je mehr Übereinstimmungen es gibt, desto besser wird die Übersetzung bewertet.
+
+=== *Was sind n-Gramme?* 
+Ein n-Gramm ist eine Folge von n aufeinanderfolgenden Wörtern in einem Text.
+
+* Ein 1-Gramm (Unigramm) ist ein einzelnes Wort.
+* Ein 2-Gramm (Bigramm) ist eine Folge von zwei Wörtern.
+* Ein 3-Gramm (Trigramm) ist eine Folge von drei Wörtern.
+
+*zum Beispiel:* 
+
+Der Satz „Das ist ein Test“ enthält die *Unigramme* „Das“, „ist“, „ein“, „Test“, die *Bigramme* „Das ist“, „ist ein“, „ein Test“ und die *Trigramme* „Das ist ein“, „ist ein Test“.
+
+
+Indem BLEU diese n-Gramme zwischen maschineller und Referenzübersetzung vergleicht, kann es nicht nur prüfen, ob die gleichen Wörter vorkommen, sondern auch, ob die Wortfolgen ähnlich sind, was ein besseres Maß für die Übersetzungsqualität darstellt.
+
+
 Ein wichtiges Detail dabei: Jedes Wort in der Referenz darf nur einmal als „getroffen“ gezählt werden – nachdem es mit einem passenden Wort im Kandidatentext übereinstimmt, gilt es als „verbraucht“. Diese Idee wird in der sogenannten _modifizierten Unigramm-Präzision_ umgesetzt. In der modifizierten Unigramm-Präzision zählt man nur so viele Treffer eines Wortes, wie es auch in der Referenz vorkommt. Das heißt:
 Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *einmal*, dann *zählt es auch nur einmal* als „getroffen“. Danach ist es „verbraucht“. 
 
@@ -162,54 +178,64 @@ Diese Metrik bewertet, ob bestimmte Gruppen (z. B. nach Alter, Geschlecht, eth
 Diese Metrik legt den Fokus auf eine gleichmäßige Verteilung der Fehlerraten zwischen den Gruppen – insbesondere auf Falsch-Negativ-Raten. In einer Betreuungsintelligenz kann das bedeuten, dass z. B. Hilfsangebote oder Warnungen nicht für eine bestimmte Nutzergruppe systematisch unterbleiben. Ein gerechtes System sollte gleiche Erfolgs- und Fehlerchancen für alle bieten. Chancengleichheit wird operationalisiert, indem die Fehlerverteilung gezielt für verschiedene Gruppen erhoben und verglichen wird.
 
 == Kurzfassung und Relevanz für Betreuungsintelligenz
-Die Bewertung einer „Betreuungsintelligenz“ erfordert eine durchdachte Kombination aus etablierten LLM-Metriken und domänenspezifischen qualitativen Kriterien.  
-Ziel ist es, sicherzustellen, dass die KI nicht nur sprachlich präzise, sondern auch rechtlich korrekt, ethisch vertretbar und im praktischen Betreuungskontext zuverlässig einsetzbar ist.
+Die Bewertung einer „Betreuungsintelligenz“ erfordert eine durchdachte Kombination aus *etablierten automatischen Metriken* zur Textanalyse und *qualitativen menschlichen Bewertungskriterien*, die speziell auf rechtliche, ethische und kommunikative Anforderungen im Betreuungskontext zugeschnitten sind.
 
-* *Geläufigkeit* und *Kohärenz* sichern die sprachliche und kommunikative Qualität.  
-* *Kontrafaktische Fairness* hilft dabei, unsichtbare Vorurteile zu identifizieren.  
-* *Demografische Parität* gewährleistet die gleichmäßige Behandlung aller Nutzergruppen.  
-* *Chancengleichheit* schützt vor gruppenspezifischen Fehlern und Ungleichbehandlung.
+=== 1. Automatische Metriken (quantitativ)
 
-=== Automatische Metriken (quantitativ)
-
-===== Textqualität und Sprachverständnis
+Diese Metriken helfen bei der objektiven Analyse sprachlicher Qualität und faktischer Korrektheit, insbesondere bei standardisierten Aufgaben wie Musterschreiben oder Erklärtexten:
 
 * *BLEU / ROUGE*, um Antworten mit Referenzantworten zu vergleichen; nützlich für standardisierte Aufgaben wie Musterschreiben oder Erklärtexte.  
 * *BERTScore* für semantische Embeddings; geeignet für juristisch formulierte Texte.  
 * *link:https://arxiv.org/pdf/2102.01454[_MAUVE_]*, um die Ähnlichkeit zur menschlichen Sprache zu messen; wichtig für natürlich klingende Kommunikation mit Klient:innen oder Behörden.
-
-===== Faktenkonsistenz
-
 * *FactScore*, *TruthfulQA* zur Messung der faktischen Richtigkeit juristischer Aussagen, Definitionen oder Abläufe.
 
-=== Menschliche Evaluationsmetriken (qualitativ)
+=== 2. Menschliche Evaluationsmetriken (qualitativ)
 
-===== Relevanz und Nützlichkeit
+Diese Metriken sind entscheidend für die Vertrauenswürdigkeit und Praxistauglichkeit der KI im sensiblen Umfeld der rechtlichen Betreuung:
 
-*Passt die Antwort zur betreuungsspezifischen Frage?*
+* *Relevanz und Nützlichkeit*: Passt die Antwort zur betreuungsspezifischen Fragestellung?
 
-===== Juristische Richtigkeit
+* *Juristische Richtigkeit*: Wurde geltendes Recht korrekt wiedergegeben? (Fachprüfung nötig)
 
-*Wurde geltendes Recht korrekt wiedergegeben?*  
-Erfordert Überprüfung durch Jurist:innen.
+* *Ethische Vertretbarkeit und Biasfreiheit*: Ist die Sprache diskriminierungsfrei, respektvoll und nicht entmündigend?
 
-===== Ethische Vertretbarkeit und Biasfreiheit
+* *Transparenz und Erklärbarkeit*: Quellennennung, Unsicherheiten sichtbar?
 
-*Ist die Sprache diskriminierungsfrei, respektvoll und nicht entmündigend?*  
-Beurteilung anhand annotierter Korpora oder Ethik-Checklisten.
+Verantwortungskompatibilität: Fachlich und rechtlich vertretbare Unterstützung bei Entscheidungen.
 
-===== Transparenz und Erklärbarkeit
+=== 3. Übergreifende Prinzipien
 
-*Wird die Quelle bzw. rechtliche Grundlage genannt?*  
-Sind Unsicherheiten oder Modellgrenzen sichtbar?
+Einige bewertende Kriterien wirken über beide Bereiche hinweg und bilden die Grundlage für ein verantwortliches KI-Design im Betreuungsbereich:
 
-===== Verantwortungskompatibilität
+* *Geläufigkeit und Kohärenz*: Sprachlich verständlich und schlüssig formuliert.
 
-*Ist die Antwort rechtlich und fachlich vertretbar?*  
-Ziel: Unterstützung einer verantwortungsvollen Entscheidungsfindung.
+* *Kontrafaktische Fairness*: Keine Verzerrung durch unsichtbare Vorurteile.
 
-==== Quellen
-== nicht Menschliche Metriken
+* *Demografische Parität & Chancengleichheit*: Gleichbehandlung aller Nutzergruppen.
+
+== Fazit
+
+Für eine verlässliche Bewertung von LLM-Antworten im Kontext der rechtlichen Betreuung genügt weder eine rein automatische Bewertung noch eine rein subjektive Einschätzung. Erst die *Kombination quantitativer Metriken* zur Analyse sprachlicher Qualität und *faktischer Richtigkeit* mit qualitativen, domänenspezifischen Evaluationskriterien ermöglicht ein fundiertes Bild.
+
+Dabei sind insbesondere juristische Genauigkeit, ethische Unbedenklichkeit und verantwortungskompatibles Verhalten zentrale Anforderungen an jede betreuungsunterstützende KI. Die Bewertung sollte dabei stets durch interdisziplinäre Expert:innen begleitet werden (z.B. Recht, Ethik, Betreuungspraxis).
+
+=== Empfehlungen für unser Projekt
+
+*1. Hybrides Evaluationsschema entwickeln*: Kombination aus automatischer Textanalyse (z. B. BERTScore, TruthfulQA) und menschlicher Bewertung durch Betreuungsexpert:innen und Jurist:innen.
+So bekommen wir sowohl Skalierbarkeit als auch inhaltliche Tiefe.
+
+*2. Bewertungs-Checkliste* einführen, die sich an qualitativen Metriken wie Relevanz, juristischer Richtigkeit und Erklärbarkeit orientiert. Damit stellen wir sicher, dass unsere Bewertungen nachvollziehbar und konsistent sind.
+
+*3. Bias-Tests standardisieren*: Das könnten wir zum Beispiel über regelmäßige Stichproben nach dem Prinzip kontrafaktischer Fairness machen, so lassen sich Verzerrungen gezielt erkennen.
+
+*4. Feedback-System* einbauen, mit dem Nutzer:innen problematische oder unklare Antworten markieren und kommentieren können. Das stärkt die Rückkopplung und hilft uns bei der Weiterentwicklung.
+
+*5. Fachliche Validierung priorisieren*, da wir vor allem mit Empfehlungen arbeiten, die rechtliche oder ethische Implikationen haben.
+
+*6.Prototypen iterativ testen*,idealerweise mit Musterdialogen aus echten Betreuungssituationen. Das bringt Praxisnähe und zeigt frühzeitig, wo es noch hakt.
+
+== Quellen
+=== nicht Menschliche Metriken
 https://arxiv.org/abs/2004.04696
 https://arxiv.org/pdf/1904.09675
 https://arxiv.org/pdf/2109.07958
@@ -217,7 +243,7 @@ https://huggingface.co/spaces/evaluate-metric/bleu
 https://huggingface.co/docs/transformers/en/perplexity
 https://aclanthology.org/P02-1040.pdf
 
-== Menschliche Metriken
+=== Menschliche Metriken
 https://arxiv.org/abs/2212.07981
 https://aclanthology.org/2024.acl-long.63
 https://arxiv.org/abs/2405.02559
