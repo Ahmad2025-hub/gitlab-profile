@@ -30,7 +30,7 @@ Am Ende dieses Beitrags findet sich eine Übersicht über die meistgenutzen Benc
 
 == Vorgehen eines Benchmarks
 Benchmarks beinhalten meist umfangreiche Aufgabensets, wobei hier wichtig ist, dass ein vorheriger Bias ausgeschlossen wird.
-Da bedeutet, dass Fragen nicht aus ihrem Zusammenhang bereits Antworten ableitbar machen sollten 
+Das bedeutet, dass Fragen nicht aus ihrem Zusammenhang bereits Antworten ableitbar machen sollten 
 (z.B. wenn von einem Dutzend in der Aufgabenstellung die Rede ist und die Antwort dann 12 ergibt).
 Ein Benchmark kann die Tests mit dem Modell in folgenden Kategorien durchführen:
 
