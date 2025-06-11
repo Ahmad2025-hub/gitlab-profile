@@ -8,4 +8,5 @@ hello_world_job:
         - echo "Hello, World!"
 
     only:
+        refs:
         -main
