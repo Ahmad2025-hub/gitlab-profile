@@ -1,3 +1,6 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Assets/Bilder
+
 == Commit Messages
 Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
 Für die Formulierung halten wir uns an die Richtlinien von [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
@@ -99,6 +102,58 @@ Das Kommando zum Pushen sieht dann wie folgt aus:
 git push --force-with-lease
 ----
 
+=== Reviewen von Merge-Requests
+
+Merge Requests müssen immer von mindestens zwei weiteren Personen überprüft werden, bevor sie in den `main` Branch gemerged werden können.
+Dabei werden Reviews nach dem Pull-Prinzip durch Teammitglieder übernommen.
+Reviewzeit wird **nicht** im Merge Request, sondern im zugehörigen Issue festgehalten.
+Anmerkungen sollen freundlich formuliert und begründet sein.
+
+. Ablauf:
+.. Änderungswünsche direkt als Kommentar an betroffenen Codezeilen hinterlassen
+.. „Start a review“ nutzen, um mehrere Kommentare zu sammeln
+.. Nach Abschluss der Kommentare → „Finish review“
+.. Entscheidung: „Approve“ oder „Request changes“
+.. Bei „Approve“: kurze Begründung, warum die Anforderungen als erfüllt angesehen werden
+.. Diskussionsthreads werden vom ursprünglichen Ersteller geschlossen, sobald sie als „resolved“ gelten
+
+==== Worauf ist zu achten?
+
+* Sind die Anforderungen des Issues in Form der Definition of Done erfüllt?
+* Sind die Konventionen eingehalten worden?
+** Commit Messages
+** Branch-Namen
+** Benenung von Merge Requests
+** Kein unpassender Whitespace (doppelte Leerzeilen, doppelte Leerzeichen oder angehängte Leerzeichen ohne syntaktischen Grund)
+** Datei endet mit einer Leerzeile bzw. bei Templates sollte das Ergebnis nach dem ersten Speichern so aussehen
+* Wenn das Ergebnis eine Asciidoc-Datei ist, sollte diese in der gerenderten Form kontrolliert werden, sodass Fehler schneller auffallen.
+
+== Arbeiten mit Asciidoc
+
+=== Vorschau der Asciidoc-Dateien
+
+Es gibt verschiedene Wege das gerenderte Ergebnis von Asciidoc-Dateien zu betrachten.
+
+==== VSCode Extension
+
+Mit installierter Asciidoc-Extension in Visual Studio Code kann mittels der Tastenkombination `Strg+Shift+V` bzw. `Command+Shift+V` die Vorschau der aktuellen Asciidoc-Datei geöffnet werden.
+
+==== Vorschau in GitLab
+
+In GitLab kann die Vorschaufunktion der Editoren genutzt werden, um das gerenderte Ergebnis zu betrachten.
+
+image::Contributing-Asciidoc-Preview.png[Vorschau in GitLab]
+
+==== GitLab Repo mit anderem Branch betrachten
+
+Wenn der Inhalt der Asciidoc-Datei bereits in einem Branch gepusht wurde, kann das Ergebnis online betrachet werden, in dem der entsprechende Branch ausgewählt wird.
+
+image::Contributing-Asciidoc-Branch.png[Wechsel des Branches in GitLab]
+
+GitLab bietet an einigen Stellen die Möglichkeit direkt die Datei mit einem bestimmten Stand (Commit) zu betrachten, beispielsweise in der Änderungsübersicht eines Merge-Requests.
+
+image::Contributing-Asciidoc-at-Commit.png[Datei in GitLab zu einem bestimmten Commit]
+
 == Arbeiten mit Git
 
 === Konfiguration
@@ -126,3 +181,5 @@ gitk --all&
 ----
 Dies startet `gitk` mit einer Übersicht aller Branches im Hintergrund (man kann weiter Kommandos in der Shell ausführen).
 Natürlich kann man auch die Visualisierung in VS Code oder in der GitLab-UI benutzen.
+
+:imagesdir: {imagesdir-old}
