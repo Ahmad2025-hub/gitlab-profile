@@ -120,6 +120,7 @@ Anmerkungen sollen freundlich formuliert und begründet sein.
 ==== Worauf ist zu achten?
 
 * Sind die Anforderungen des Issues in Form der Definition of Done erfüllt?
+** Um dies sicherzustellen muss die Einhaltung jedes einzelnen DoD-Kriteriums überprüft werden. Dies geschieht nicht durch einfaches Betrachten, sondern durch das Testen, beispielsweise durch das Ausführen der Anwendung bzw. Inspektion der Pipeline.
 * Ist ein angemessener Qualitätsstandard bezüglich Rechtschreibung, Grammatik und Stil erfüllt?
 * Sind die Konventionen eingehalten worden?
 ** Commit Messages
@@ -158,11 +159,13 @@ image::Contributing-Asciidoc-at-Commit.png[Datei in GitLab zu einem bestimmten C
 == Arbeiten mit Git
 
 === Konfiguration
+
 Man kann für Git in seinem Home-Verzeichnis eine globale Konfigurationsdatei anlegen.
 Diese muss sich entweder unter `$HOME/.gitconfig` oder `$HOME/.config/git/config` befinden.
 In dieser Datei kann man viele nützliche Einstellungen vornehmen.
 Besonders hilfreich sind dabei die sogenannten Aliase, welche es einem ermöglichen, Abkürzungen für oft benutzte Kommandos zu definieren.
 So muss man mit der Option:
+
 [source,gitconfig]
 ----
 [alias]
