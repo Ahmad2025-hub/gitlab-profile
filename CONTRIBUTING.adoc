@@ -136,7 +136,7 @@ Es gibt verschiedene Wege das gerenderte Ergebnis von Asciidoc-Dateien zu betrac
 
 ==== VSCode Extension
 
-Mit instsallierter Asciidoc-Extension in Visual Studio Code kann mittels der Tastenkombination `Strg+Shift+V` bzw. `Command+Shift+V` die Vorschau der aktuellen Asciidoc-Datei geöffnet werden.
+Mit installierter Asciidoc-Extension in Visual Studio Code kann mittels der Tastenkombination `Strg+Shift+V` bzw. `Command+Shift+V` die Vorschau der aktuellen Asciidoc-Datei geöffnet werden.
 
 ==== Vorschau in GitLab
 
