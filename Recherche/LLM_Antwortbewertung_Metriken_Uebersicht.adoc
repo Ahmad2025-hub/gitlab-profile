@@ -63,7 +63,7 @@ Der Satz „Das ist ein Test“ enthält die *Unigramme* „Das“, „ist“, �
 Indem BLEU diese n-Gramme zwischen maschineller und Referenzübersetzung vergleicht, kann es nicht nur prüfen, ob die gleichen Wörter vorkommen, sondern auch, ob die Wortfolgen ähnlich sind, was ein besseres Maß für die Übersetzungsqualität darstellt.
 
 
-Ein wichtiges Detail dabei: Jedes Wort in der Referenz darf nur einmal als „getroffen“ gezählt werden – nachdem es mit einem passenden Wort im Kandidatentext übereinstimmt, gilt es als „verbraucht“. Diese Idee wird in der sogenannten _modifizierten Unigramm-Präzision_ umgesetzt. In der modifizierten Unigramm-Präzision zählt man nur so viele Treffer eines Wortes, wie es auch in der Referenz vorkommt. Das heißt:
+Ein wichtiges Detail dabei: Jedes Wort in der Referenz darf nur einmal als „getroffen“ gezählt werden – nachdem es mit einem passenden Wort im Kandidatentext übereinstimmt, gilt es als „verbraucht“. Diese Idee wird in der sogenannten _modifizierten Unigramm-Präzision_ umgesetzt. In der modifizierten Unigramm-Präzision zählt man nur so viele Treffer eines Wortes, wie es auch in der Referenz gibt. Das heißt:
 Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *einmal*, dann *zählt es auch nur einmal* als „getroffen“. Danach ist es „verbraucht“. 
 
 *zum Beispiel:* 
@@ -92,7 +92,7 @@ Je mehr Referenzzusammenfassungen vorhanden sind, desto größer ist der Nenner 
 ROUGE-L basiert auf der *Longest Common Subsequence* (LCS) zwischen Kandidat und Referenz.  
 Sie kombiniert LCS-basierten *Recall* und *Precision* zu einem F-Maß. In der Praxis (z. B. bei DUC) wird häufig nur der Recall (Rlcs) betrachtet, indem der β-Wert entsprechend hoch gesetzt wird.
 
-.ROUGE-L – Vorteile
+==== .ROUGE-L – Vorteile
 * Erkennt Wortübereinstimmungen auch dann, wenn sie nicht direkt aufeinander folgen, und spiegelt so die Satzstruktur besser wider.
 * Keine Festlegung der *n*-Gramm-Länge erforderlich – längste Übereinstimmungen werden automatisch gefunden.
 
@@ -232,7 +232,7 @@ So bekommen wir sowohl Skalierbarkeit als auch inhaltliche Tiefe.
 
 *5. Fachliche Validierung priorisieren*, da wir vor allem mit Empfehlungen arbeiten, die rechtliche oder ethische Implikationen haben.
 
-*6.Prototypen iterativ testen*,idealerweise mit Musterdialogen aus echten Betreuungssituationen. Das bringt Praxisnähe und zeigt frühzeitig, wo es noch hakt.
+*6. Prototypen iterativ testen*,idealerweise mit Musterdialogen aus echten Betreuungssituationen. Das bringt Praxisnähe und zeigt frühzeitig, wo es noch hakt.
 
 == Quellen
 
