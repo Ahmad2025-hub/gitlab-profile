@@ -9,4 +9,4 @@ hello_world_job:
 
     only:
         refs:
-        -main
+        - main
