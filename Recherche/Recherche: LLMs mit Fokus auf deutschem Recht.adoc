@@ -24,7 +24,24 @@ Hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
 
 
 
-== Multilinguale Modelle:
+== Multilinguale Modelle (NLPs):
+In den nachfolgenden Modellen handelt es sich um *NLPs und nicht um LLMs*, darum jetzt ein kurze Erklärung:
+LLMs (Large Language Models) lassen sich grundsätzlich in zwei Kategorien einteilen: Modelle zur Analyse (Encoder-only) und 
+Modelle zur Generierung (Decoder-only). Die hier vorgestellten Sprachmodelle gehören zu den Encoder-only-Modellen und 
+werden im Bereich Natural Language Processing (NLP) eingesetzt. 
+Sie dienen der Analyse und strukturierten Verarbeitung von Sprache, nicht der freien Texterzeugung und sind darum für Beratungsfunktionen ungeeignet.
+
+Solche NLP-Modelle sind eher geeignet für Aufgaben wie Dokumentklassifikation (z. B. Rechtsgebiete),
+Named Entity Recognition (z. B. Kläger, Gesetze, Gerichte), Sentiment-Analyse oder das Erkennen von Vertragselementen 
+(z. B. Kündigungsklauseln, Zahlungsfristen). Sie gelten als schnell, effizient und gut erklärbar und bieten eine leichtgewichtige, 
+robuste Alternative zu generativen LLMs – insbesondere bei spezialisierten, eng umrissenen Aufgaben.
+
+In vielen Anwendungen werden analytische (Encoder) und generative (Decoder) Modelle kombiniert eingesetzt – 
+zum Beispiel für strukturierte Datenerkennung und gleichzeitige textbasierte Nutzerinteraktion. 
+Auch für unser Projekt bietet sich dieser Ansatz an, z. B. für das automatische Ausfüllen von Formularfeldern
+oder das Klassifizieren juristischer Texte vor einer dialogbasierten Weiterverarbeitung.
+
+
 
 ==== Legal XLM Longformer Base
 https://huggingface.co/joelniklaus/legal-xlm-longformer-base: 
@@ -53,11 +70,14 @@ https://huggingface.co/joelniklaus/legal-german-roberta-base
 
 https://huggingface.co/joelniklaus/legal-german-roberta-large (Hier aber keine detaillierten Infos)
 
-Ich bin mir ehrlich gesagt nicht sicher, wie sinnvoll es ist, darauf zurück zu greifen. Zitat: "This model was trained from scratch on an unknown dataset."
 
 
-
-
+=== Fazit zu den NLPs
+Diese NLPs könnten eine gute Möglichkeit für analytische Aufgaben in unserem Projekt sein, wie etwa Dokumentklassifikation, etc. – also für die Aufgaben,
+die nicht direkt die Betreuenden beraten sollen. Dafür benötigen wir eine generative LLM (Decoder).
+Generative LLMs, die auf deutsches Recht trainiert sind, konnte ich noch keine finden. Hier ist es aber eher sinnvoll, sich ein generatives Sprachmodell wie z.B.
+LLaMA zu nehmen und es für unsere Anwendung auf deutsches Rechtswesen zu trainieren, als ein analytisches NLP zu einem generativem LLM umformen zu wollen.
+Dazu sind im folgenden noch Benchmarks und mögliche Trainingsdatensätze gelistet.
 
 
 == Andere Erkenntnisse: Benchmark + Trainingsdatensätze
@@ -99,4 +119,7 @@ Dabei scheint es vorallen nicht leicht zu sein, die Satzgrenzen zu erkennen. Au�
 Zwar gibt es Datensätze zum trainieren der Modelle, nur braucht es vermutlich eine eigens für Betreuungsrecht zugeschnittene Variante, um auf lange Sicht
 verlässliche Ergebnisse zu liefern.
 Ein Beispiel könnte man sich eventuell an dem Bundesgericht in der Schweiz nehmen, für das die Hochschule Bern die Datensätze lokal trainiert und eine
-90%ige Trefferquote liefert (Wobei 90% gemessen mit welcher Metrik konnte ich aus dem Vortrag nicht ableiten).
+90%ige Trefferquote liefert (Wobei 90% gemessen mit welcher Metrik konnte ich aus dem Vortrag nicht ableiten). Wobei hier vermutlich auch eher ein NLP als eine generatives LLM 
+verwendet wurde. Final würde ich sagen, es ist vermutlich besser, ein eigenes generatives Sprachmodell auf deutsche Gesetzte zu trainieren und somit auf unseren
+Anwendungsfall zuzuschneiden. Dafür können die oben gelisteten Tools und Datensätze hilfreich sein. Außerdem würde ich für kleinere Aufgaben ein NLP vorschlagen(strukturierter, regelbasierter, datengetriebener). Dafür könnte 
+man ev. eines der oben genannten NLPs genauer testen.
