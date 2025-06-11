@@ -80,9 +80,11 @@ image::Intelligenter_Briefkasten_2-View_6_Einstellung_Dokumentenanbieter.jpg[Vie
 
 === Feedback
 
-- sehr cool, dass verschiede Quellen als einheitliche Dokumnte dargestellt werden
+- Sehr cool, dass verschiede Quellen als einheitliche Dokumnte dargestellt werden
 - Overview ist erste einfache Übersicht
 - Link zu Chatview für genauere Nachfragen/detailiertes Erstellen von Antworten zu Dokumenten
-- einheitliche Antwort wichtig - gleiche Dokumentenstruktur wie in Chat
+- Einheitliche Antwort wichtig - gleiche Dokumentenstruktur wie in Chat
+
+IMPORTANT: Idee in finalen Prototypen integriert.
 
 :imagesdir: {imagesdir-old}

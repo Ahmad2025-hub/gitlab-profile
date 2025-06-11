@@ -7,7 +7,7 @@
 
 === Beschreibung
 
-* Übersicht für jede_n Klient_in mit wichtigsten Infos, letzten Handlungen, Tasks die diese Person betreffen
+* Übersicht für jede:n Klient:in mit wichtigsten Infos, letzten Handlungen, Tasks die diese Person betreffen
 * Dateien, die diese Klientin betreffen, können einzeln abgerufen und angezeigt werden
 * In den Files können die wichtigsten Infos markiert werden, die dann in der Patientenübersicht verschlagwortet werden
 * Klickt man auf die Akte erhält man eine Anzeige der Akte der Klientin, ebenfalls mit Markierfunktion für Schlagworte
@@ -32,6 +32,6 @@ image::Klientenverwaltung-mit-Suchfunktion_1-View_3_Aktenansicht.jpg[View 3]
 Spiegelt Funktionalität der Betreuungssoftware der Client Datenverwaltung. Fokus sollte nicht auf Client Daten sein, sollten zwar auf Abruf zur Verfügung stehen, aber es geht nicht um die Verwaltung und Darstellung.
 Eher Anbindung an die schon vorhandene Software. Wäre zwar eigentlich ein absoluter Traum die Daten noch mal schön aufbereitet zu haben, aber für diese Runde sollte der Fokus woanders liegen.
 
-Verworfen nach Runde 1
+IMPORTANT: Idee nach Runde 1 verworfen.
 
 :imagesdir: {imagesdir-old}

@@ -30,6 +30,11 @@ image::Wissenslexikon_3-View_1_Artikeluebersicht.png[View 3 – Übersicht und N
 
 === Feedback
 
-* Das Wissenslexikon wurde nicht besonders gut aufgenommen, da es bereits ähnliche Betreuungslexika auf dem Markt gibt. Zudem wurde es als zu niederschwellig empfunden, während die Informationsdichte gleichzeitig überfordernd wirken kann. Spezifische Informationen zu finden, ist aufwendig und anstrengend. Daher stellt dieser Prototyp keine optimale Lösung dar, wurde verworfen und wird nicht weiterentwickelt.
+* Das Wissenslexikon wurde nicht besonders gut aufgenommen, da es bereits ähnliche Betreuungslexika auf dem Markt gibt.
+Zudem wurde es als zu niederschwellig empfunden, während die Informationsdichte gleichzeitig überfordernd wirken kann.
+Spezifische Informationen zu finden, ist aufwendig und anstrengend.
+Daher stellt dieser Prototyp keine optimale Lösung dar.
+
+IMPORTANT: Idee nach Runde 1 verworfen.
 
 :imagesdir: {imagesdir-old}

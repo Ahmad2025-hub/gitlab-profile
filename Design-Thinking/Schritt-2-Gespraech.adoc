@@ -3,9 +3,9 @@
 ==== Person
 
 * Beruflicher Betreuer
-* Ca. 3 Jahre Berufserfahrung
+* Ca. 3 Jahre Berufserfahrung
 * Studiert soziale Arbeit & soziales Management
-* 24 Jahre alt
+* 24 Jahre alt
 * Technisch bewandert und interessiert
 * Arbeitsalltag stark digitalisiert
 * Aktiv in Netzwerken
@@ -16,18 +16,19 @@
 
 * Post empfangen
 * Anrufe landen auf dem Anrufbeantworter, zur Vorsortierung
-* Akute Aufgaben (ca. alle 2 Tage)
+* Akute Aufgaben (ca. alle 2 Tage)
 ** Alles andere bleibt liegen
-* A Aufgaben (6-7 Stunden pro Tag)
-** Fristen einhalten (5-8 Anträge pro Tag)
-** Verwaltete Konten prüfen
-** Eingehende Post auf Zuständigkeit prüfen (https://www.yumpu.com/xx/document/read/62412939/betreuer-ausweis-quang[Betreuerausweis], sehr unterschiedlicher Umfang)
-* B Aufgaben (füllt restlichen Tag meist aus)
-** Telefonate führen
-** Gute Führung über wer was wann erhalten hat bzw. was kommuniziert wurde
-* C Aufgaben (selten Zeit für)
-** Patientenverfügungen erstellen
-** Geburtsurkunden anfordern
+* Aufgaben nach ABC-Priorisierung
+** A-Aufgaben (6-7 Stunden pro Tag)
+*** Fristen einhalten (5-8 Anträge pro Tag)
+*** Verwaltete Konten prüfen
+*** Eingehende Post auf Zuständigkeit prüfen (https://www.yumpu.com/xx/document/read/62412939/betreuer-ausweis-quang[Betreuerausweis], sehr unterschiedlicher Umfang)
+** B-Aufgaben (füllt restlichen Tag meist aus)
+*** Telefonate führen
+*** Gute Führung über wer was wann erhalten hat bzw. was kommuniziert wurde
+** C-Aufgaben (selten Zeit für)
+*** Patientenverfügungen erstellen
+*** Geburtsurkunden anfordern
 * Auswertung der Aufgaben
 ** Status
 ** Dringlichkeit
@@ -40,10 +41,10 @@
 ** Selbstsicherheit fehlt
 ** Verallgemeinerung nicht möglich (fallabhängig, kontextualisiert)
 * Elektronisches Bürgerpostfach konnte viele Briefe ersetzen
-** Immer noch 60-80 Schreiben täglich, die mit vielen “Bausteinen” gefüllt werden müssen (individuelle Informationen)
+** Immer noch 60-80 Schreiben täglich, die mit vielen “Bausteinen” gefüllt werden müssen (individuelle Informationen)
 * Mehr Zeit, um betreute Personen zu sehen wäre schön*
 
-====== Wo treten die meisten Probleme auf (z.B Antrag stellen)?
+====== Wo treten die meisten Probleme auf (z. B. Antrag stellen)?
 
 * Pflichten bzw. Zuständigkeiten bei Berufsbetreuern
 ** Berufsanfänger müssen von Beginn an voll arbeiten, keine Aufwärmzeit
@@ -57,7 +58,7 @@
 * Kopier-Funktion nicht verfügbar
 * Marktanalyse
 ** Butler
-** BdB at Work (im Einsatz)
+** BdB at Work (im Einsatz)
 * Daten müssen selbst eingepflegt werden
 * Daten nicht sinnvoll aufgeteilt
 * Nutzungsgründe
@@ -94,7 +95,7 @@
 
 ===== Wer soll die Software benutzen? Was ist die primäre Zielgruppe?
 
-* 45-55 Jahre alt
+* 45-55 Jahre alt
 * Nicht besonders technik-versiert
 * Alle betreuenden Personen*
 
@@ -117,8 +118,8 @@
 * Für fachliche Anfragen, die selten aufkommen und daher kein Wissen präsent ist (Fristen)
 * Für “einfache” Anschreiben
 
-* Generelle Gruppe \~15% verwenden eine, aber nur für einfachste Anfragen. Eher noch privat als beruflich
-** Nutzung nimmt zu (\>800 Leute in 90 Minuten Meeting für 145€)*
+* Generelle Gruppe \~15 % verwenden eine, aber nur für einfachste Anfragen. Eher noch privat als beruflich
+** Nutzung nimmt zu (\>800 Leute in 90 Minuten Workshop-Meeting für 145€)*
 
 ===== Wie werden Informationen verifiziert? Wie werden Quellen verifiziert? Wer kontrolliert die Arbeit der Betreuer?
 
