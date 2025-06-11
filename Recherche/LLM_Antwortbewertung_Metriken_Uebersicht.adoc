@@ -92,7 +92,7 @@ Je mehr Referenzzusammenfassungen vorhanden sind, desto größer ist der Nenner 
 ROUGE-L basiert auf der *Longest Common Subsequence* (LCS) zwischen Kandidat und Referenz.  
 Sie kombiniert LCS-basierten *Recall* und *Precision* zu einem F-Maß. In der Praxis (z. B. bei DUC) wird häufig nur der Recall (Rlcs) betrachtet, indem der β-Wert entsprechend hoch gesetzt wird.
 
-==== . ROUGE-L – Vorteile
+==== ROUGE-L – Vorteile
 * Erkennt Wortübereinstimmungen auch dann, wenn sie nicht direkt aufeinander folgen, und spiegelt so die Satzstruktur besser wider.
 * Keine Festlegung der *n*-Gramm-Länge erforderlich – längste Übereinstimmungen werden automatisch gefunden.
 
