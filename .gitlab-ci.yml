@@ -1,0 +1,9 @@
+stages:
+  - dummy
+
+hello_world:
+  image: alpine
+  stage: dummy
+  script: 
+    - echo "hello world"
+
