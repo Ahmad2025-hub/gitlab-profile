@@ -1,6 +1,6 @@
 :issues-base: ../../../issues
 
-= Protokoll [Thema des Treffens]
+= Protokoll 2025-06-[dd] [Thema des Treffens]
 
 == Formalia
 
@@ -40,6 +40,19 @@
 
 == Ergebnisse
 
+=== Standup
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|
+|
+|
+|===
+
+==== Ergebnisse
+
 == Agenda
 
-. TOP1
+. Standup
