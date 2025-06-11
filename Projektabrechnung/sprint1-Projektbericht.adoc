@@ -378,30 +378,29 @@ Erfasster Zeitaufwand: 14h 10m
 
 == Ahmad Al Khatib
 
-Erfasster Zeitaufwand: 20,15h
+Erfasster Zeitaufwand: 20h 9m
 
-[cols="1,1,1"]
+[cols="3*"]
 |===
 |Thema |Issues |Prozentangabe
 
 |Meetings
-|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}12[#12], link:{issues-base}65[#65]
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
 |85,78%
 
-|Paper-Prototypes entwickeln: Kontaktvermittlung , Newsticker 
-|link:{issues-base}93[#93] , link:{issues-base}92[#92]
+|Papier-Prototypen erstellen: Kontaktvermittlung, Newsticker
+|link:{issues-base}92[#92], link:{issues-base}93[#93]
 |6,45%
 
-
-|Time-Management und Issues 
-|link:{issues-base}87[#87] , link:{issues-base}88[#88]
+|Time-Management und Issue-Dokumentation
+|link:{issues-base}87[#87], link:{issues-base}88[#88]
 |3,77%
 
-
 |Name in README eintragen (Hausaufgabe)
-|link:{issues-base}21[#21] , link:{issues-base}27[#27]
+|link:{issues-base}21[#21], link:{issues-base}27[#27]
 |4%
 |===
+
 
 == Judith Schmiedchen
 
