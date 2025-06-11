@@ -160,7 +160,7 @@ Leitung: @mose.schmiedel
 === Vorstellung Review-Prozess
 
 * Reviews werden nach dem Pull-Prinzip durch Bachelorstudierende (BS) übernommen
-* Reviewzeit wird **nicht** im Merge Request, sondern im zugehörigen Issue dokumentiert
+* Reviewzeit wird *nicht* im Merge Request, sondern im zugehörigen Issue dokumentiert
 * Änderungen im Merge Request sind mit den Akzeptanzkriterien und der Definition of Done (DoD) abzugleichen
 * Kommentare sollen freundlich formuliert und begründet sein
 * Diskussionsthreads werden vom ursprünglichen Ersteller geschlossen, sobald sie als „resolved“ gelten
