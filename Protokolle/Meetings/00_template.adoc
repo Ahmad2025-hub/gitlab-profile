@@ -56,3 +56,4 @@
 == Agenda
 
 . Standup
+. Daily Scrum Diskussion
