@@ -1,0 +1,64 @@
+= HTWK Server
+
+== Zugang
+
+Jede Gruppe hat einen Server nach dem Schema sp[21-29].inm.htwk-leipzig.de zugewiesen bekommen.
+Der Server ist per IP nur innerhalb des HTWK Netzes (also eduroam oder VPN) erreichbar.
+
+Die IP lautet: `141.57.8.223`
+
+Über diese IP kann man sich per https://de.wikipedia.org/wiki/Secure_Shell[SSH] (https://www.cloudflare.com/de-de/learning/access-management/what-is-ssh/[Was ist SSH?]) mit dem Server verbinden und dort dann auch Befehle ausführen. Im Prinzip könnte man mit dieser IP auch den Port 80 des Servers erreichen und somit auch per HTTP verfügbare Services, wie z. B. eine Webseite aufrufen. Dies ist allerdings im alltäglichen Gebrauch nicht praktikabel, da man einerseits nur mit einem Client innerhalb des HTWK Netzes den Server per IP erreicht und sich zudem auch noch die IP-Adresse merken muss.
+
+Um letzteres Problem zu lösen, haben sich vor vielen Jahren schon schlaue Menschen das https://de.wikipedia.org/wiki/Domain_Name_System[DNS-Protokoll] ausgedacht. Mittels dieses Systems kann ein sogenannter Domain-Name (z. B. `htwk-leipzig.de`) in eine zugehörige IP-Adresse aufgelöst werden. Somit muss ein Anwender, welcher mit einem Service unter einer bestimmten IP-Adresse kommunizieren möchte, nicht mehr die IP-Adresse wissen, sondern sich lediglich den meist leicht zu merkenden Domain-Name.
+
+Für den uns zur Verfügung gestellten Server ist auch schon ein Domain-Name eingerichtet, dieser lautet `sp23.imn.htwk-leipzig.de`. Über diesen können Services, welche auf den Ports `80`, `8081` oder `8082` https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Protocol_operation["LISTEN"], angesprochen werden.
+
+== Überblick technische Daten
+
+[cols="1,1,1"]
+|===
+|Bezeichner |Wert |Kommentar
+
+|IP
+|`141.57.8.223`
+a|
+* nur über eduroam oder VPN erreichbar
+* Verbindung per SSH möglich (Port 22 ist offen)
+* Login-Informationen auf Nachfrage bei @mose.schmiedel 
+
+|Domain-Name
+|`sp23.imn.htwk-leipzig.de`
+a|
+* nur 3 offene Ports (`80`, `8081`, `8082`)
+* Falls mehr notwendig, Absprache mit @mose.schmiedel 
+
+*Port-Mappings*
+
+[cols="1,1"]
+!===
+!Pfad !Port
+
+!`/*`
+!`80`
+
+!`/api/*` 
+!`8081`
+
+!`/validation/*`
+!`8082`
+!===
+|===
+
+== Weitere Angaben
+
+* Ubuntu 24.04 LTS
+* Rootless Podman + Docker compose
+	** Standardwerte unterscheiden sich zwischen Podman und Docker
+* 4 GB RAM, 32 GB Speicher
+	** Mehr Ressourcen auf Anfrage
+	** Speicher (HDD) ist direkt angebunden
+* Backup nur auf Nachfrage
+* NGINX sitzt zwischen VM und Anfrage
+	** Unterstützt SSL, wird bei NGINX terminiert
+	** TLS danach auf Nachfrage auch möglich
+* In der VM ist der `root` User nutzbar
