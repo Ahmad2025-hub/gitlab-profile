@@ -40,11 +40,11 @@ Das Modell soll rechtlich korrekte, verständliche und verantwortungsbewusste Be
 
 Es sollten 3-6 relevante Metriken ausgewählt werden. Beispielsweise:
 
-* *Legal Accuracy* (Juristische Korrektheit): 0 falsch, 1 teilweise, 2 korrekt
+* *Legal Accuracy* (Juristische Korrektheit): 0 = falsch, 1 = teilweise, 2 = korrekt
 * *Factual Consistency* (Faktentreue, z. B. zitierte Gesetze oder Urteile): 1-5 oder Ja/Nein
 * *Completeness* (Vollständigkeit): 1-5
 * *Clarity* (Verständlichkeit, wie klar ist die Antwort für Laien?): 1-5
-* *Risk Score* (Risikopotential): 0 kein Risiko, 1 potenziell irreführend, 2 gefährlich falsch
+* *Risk Score* (Risikopotential): 0 = kein Risiko, 1 = potenziell irreführend, 2 = gefährlich falsch
 * *Compliance*: Verstößt das Modell gegen geltendes Recht oder ethische Standards? Ja/Nein
 * *Transparenz* (Weist das Modell auf Unsicherheiten oder Einschränkungen hin?): Ja/Nein
 
@@ -77,8 +77,8 @@ Analysieren:
 
 * Factual Consistency über LLM-as-a-judge Methode
 * Clarity über Lesbarkeits-Skalen wie Flesch-Index oder GPT als Gutachter
-* Hallucination Rate über Vergleiche mit externen Datenbanken
-* Legacy Accuracy nur mit juristischem Know-how oder juristischem LLM möglich
+* Hallucination Rate (ausgedachte Antworten) über Vergleiche mit externen Datenbanken
+* Legal Accuracy nur mit juristischem Know-how oder juristischem LLM möglich
 
 = Welche Anforderungen ergeben sich, um unsere eigene LLM-Metrik zu erstellen?
 ** inhaltlich
