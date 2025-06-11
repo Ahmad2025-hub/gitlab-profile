@@ -1,11 +1,3 @@
-
-[NOTE]
-====
-Ich lade neben der .adoc Datei die .html Datei mit hoch, damit bei Problemen auch lokal darauf mit einigermaßen guter Formatierung zugegriffen werden kann.
-====
-
-
-
 Es gibt viele Systeme zum automatisierten Testen von LLM-Antworten. Auf diese wurden von Benjamin im Detail eingegangen - siehe Branch 181-recherche-llm-metriken-automatisch-testen bzw. die jeweilig hinterlegten Dateien. 
 Im folgenden werde ich mich auf 3 finale Kandidaten festlegen, welche von DeepEval, RAGAs und Langfuse angeführt sind. Ich habe versucht meine Gedankengänge ein bisschen festzuhalten. TL:DR unten steht das Fazit.
 
