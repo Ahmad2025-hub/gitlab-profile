@@ -46,7 +46,7 @@
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Daniel
-|Umstellung Merge Request Review auf zwei BA
+|Umstellung Merge Request Review auf erst ein Teammitglied, dann ein Reviewer
 |Abgaben von Both in Issues überführen
 
 |Mose
@@ -110,8 +110,8 @@
 |Docker compose Issue
 
 |Wanda
-|Sprachmodelle die sich mit deutschem Rechtswesen beschäftigt, gibt eins in der Schweiz (Talk dazu verlinkt im Protokoll), Benchmark und Trainingsdatensätze fürs deutsche Recht gefunden
-|Bis zum nächsten mal: Reviews und neues Issue
+|Sprachmodel die sich mit deutschem Rechtswesen beschäftigen, gibt eins in der Schweiz (Talk dazu verlinkt im Protokoll), Benchmark und Trainingsdatensätze für deutsches Recht gefunden
+|Reviews und neues Issue
 |===
 
 == Standup Ergebnisse
@@ -119,3 +119,7 @@
 . Bitte zu Issues immer direkt eintragen damit andere sehen wer sich bereits damit beschäftigt
 . Gute Aufteilung der Reviews und allgemein der Arbeit im ganzen Team gewünscht
 . Bitte einteilen für die Protokoll Zuständigkeit
+
+== Agenda
+
+. Standup
