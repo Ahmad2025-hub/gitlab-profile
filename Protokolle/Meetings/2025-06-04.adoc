@@ -41,7 +41,7 @@
 
 == Ergebnisse
 
-=== Stand-up
+=== Standup
 
 Leitung: @daniel.kretschmer
 
