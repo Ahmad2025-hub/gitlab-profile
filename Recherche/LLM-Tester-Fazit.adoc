@@ -1,5 +1,6 @@
-Es gibt viele Systeme zum automatisierten Testen von LLM-Antworten. Auf diese wurden von Benjamin im Detail eingegangen - siehe Branch 181-recherche-llm-metriken-automatisch-testen bzw. die jeweilig hinterlegten Dateien. 
+Es gibt viele Systeme zum automatisierten Testen von LLM-Antworten. Auf diese wurden von Benjamin im Detail eingegangen - siehe Branch https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/tree/181-recherche-llm-metriken-automatisch-testen?ref_type=heads[181-recherche-llm-metriken-automatisch-testen,role=external,window=_blank] bzw. die jeweilig hinterlegten Dateien. 
 Im folgenden werde ich mich auf 3 finale Kandidaten festlegen, welche von DeepEval, RAGAs und Langfuse angeführt sind. Ich habe versucht meine Gedankengänge ein bisschen festzuhalten. TL:DR unten steht das Fazit.
+
 
 Demnach lautet die zentrale Frage auf die ich eingehen werde:
 
