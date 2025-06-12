@@ -25,7 +25,7 @@ Hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
 
 
 == Multilinguale Modelle (NLPs):
-In den nachfolgenden Modellen handelt es sich um *NLPs und nicht um LLMs*, darum jetzt ein kurze Erklärung:
+In den nachfolgenden Modellen handelt es sich um *NLPs und nicht um LLMs*, darum jetzt eine kurze Erklärung:
 LLMs (Large Language Models) lassen sich grundsätzlich in zwei Kategorien einteilen: Modelle zur Analyse (Encoder-only) und 
 Modelle zur Generierung (Decoder-only). Die hier vorgestellten Sprachmodelle gehören zu den Encoder-only-Modellen und 
 werden im Bereich Natural Language Processing (NLP) eingesetzt. 
@@ -52,7 +52,7 @@ https://huggingface.co/joelniklaus/legal-xlm-longformer-base:
 
 * Basiert auf longformer base Architektur
 
-==== Legal XLM Roberta Large and egal XLM RoBERTa Large
+==== Legal XLM Roberta Large and Legal XLM RoBERTa Large
 https://huggingface.co/joelniklaus/legal-xlm-roberta-large
 
 https://huggingface.co/joelniklaus/legal-xlm-roberta-base
@@ -76,7 +76,7 @@ https://huggingface.co/joelniklaus/legal-german-roberta-large (Hier aber keine d
 Diese NLPs könnten eine gute Möglichkeit für analytische Aufgaben in unserem Projekt sein, wie etwa Dokumentklassifikation, etc. – also für die Aufgaben,
 die nicht direkt die Betreuenden beraten sollen. Dafür benötigen wir eine generative LLM (Decoder).
 Generative LLMs, die auf deutsches Recht trainiert sind, konnte ich noch keine finden. Hier ist es aber eher sinnvoll, sich ein generatives Sprachmodell wie z.B.
-LLaMA zu nehmen und es für unsere Anwendung auf deutsches Rechtswesen zu trainieren, als ein analytisches NLP zu einem generativem LLM umformen zu wollen.
+LLaMA zu nehmen und es für unsere Anwendung auf deutsches Rechtswesen zu trainieren, als ein analytisches NLP zu einem generativen LLM umformen zu wollen.
 Dazu sind im folgenden noch Benchmarks und mögliche Trainingsdatensätze gelistet.
 
 
@@ -120,6 +120,6 @@ Zwar gibt es Datensätze zum trainieren der Modelle, nur braucht es vermutlich e
 verlässliche Ergebnisse zu liefern.
 Ein Beispiel könnte man sich eventuell an dem Bundesgericht in der Schweiz nehmen, für das die Hochschule Bern die Datensätze lokal trainiert und eine
 90%ige Trefferquote liefert (Wobei 90% gemessen mit welcher Metrik konnte ich aus dem Vortrag nicht ableiten). Wobei hier vermutlich auch eher ein NLP als eine generatives LLM 
-verwendet wurde. Final würde ich sagen, es ist vermutlich besser, ein eigenes generatives Sprachmodell auf deutsche Gesetzte zu trainieren und somit auf unseren
+verwendet wurde. Final würde ich sagen, es ist vermutlich besser, ein eigenes generatives Sprachmodell auf deutsche Gesetze zu trainieren und somit auf unseren
 Anwendungsfall zuzuschneiden. Dafür können die oben gelisteten Tools und Datensätze hilfreich sein. Außerdem würde ich für kleinere Aufgaben ein NLP vorschlagen(strukturierter, regelbasierter, datengetriebener). Dafür könnte 
 man ev. eines der oben genannten NLPs genauer testen.
