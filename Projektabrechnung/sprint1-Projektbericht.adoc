@@ -382,7 +382,7 @@ Erfasster Zeitaufwand: 20h 9m
 
 [cols="3*"]
 |===
-|Thema |Issues |Zeitaufwand |Prozentangabe
+|Thema |Issues |Prozentangabe
 
 |Meetings
 |link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
