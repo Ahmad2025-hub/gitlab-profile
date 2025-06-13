@@ -215,6 +215,7 @@ pytest ist die Basis für automatisierte Tests. Es wird genutzt, um:
 *Warum pytest?*
 
 Es ist leicht und verständlich und erfordert wenig Code kann mit anderen Tools kombiniert werden (z.B. hypohesis testcontainers).
+Weitere ähnliche Testframeworks sind z. B. unittest, nose2 oder tox o. ä.
 
 .Beispiel:
 [source,python]
