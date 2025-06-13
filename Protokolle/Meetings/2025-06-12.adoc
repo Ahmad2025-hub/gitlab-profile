@@ -27,7 +27,7 @@
 
 == Stand-Up
 
-[cols="1,1,1,1"]
+[cols="1,1,1"]
 |===
 |Person |Erledigt(Done) |Geplant(To-Do)
 
@@ -148,7 +148,7 @@ Außerdem wurde die entgültige Entscheidung für die Python-Testframeworks Pyte
 * Berufsbetreuer
 * Ehrenamtliche Betreuer
 
-=== Wofür braucht es die Bewertung?
+==== Wofür braucht es die Bewertung?
 * Qualitätskontrolle
 * Korrektheit
 * Verständlichkeit
