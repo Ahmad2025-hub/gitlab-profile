@@ -45,19 +45,19 @@ Die Fragen in einem Benchmark lassen sich einteilen in:
 
 *Statische Prompts:* Aufgaben/Fragen sind vorab festgelegt (gut für Vergleichbarkeit)
 
-*Live Prompts:* Aufgaben/Fragen entstehen durch Interaktion mit den Nutzenden (Realitätsnaher)
+*Live Prompts:* Aufgaben/Fragen entstehen durch Interaktion mit den Nutzenden (realitätsnaher)
 
 == Bewertung eines Benchmarks
 Es gibt verschiedene *Bewertungskriterien*, nach denen ein Benchmark vorgeht:
 
-*Ground Truth:* es gibt eine klare, objektiv überprüfbare richtige Antwort
+*Ground Truth:* es gibt eine klare, objektiv überprüfbare, richtige Antwort
 
 *Menschliche Präferenz:* ein Mensch entscheidet, was er*sie besser findet
 
-Ein Benchmark bewertet anhand von dafür passenden Metriken. Am Ende wird meist das Ergebnis in Prozent angegeben.
+Ein Benchmark bewertet anhand von dazu passenden Metriken. Am Ende wird meist das Ergebnis in Prozent angegeben.
 
 == Plattformen für Benchmarking
-Es gibt verschiedene Platformen, die Benchmarks zur Verfügung stellen und leaderboards veröffentlichen
+Es gibt verschiedene Platformen, die Benchmarks zur Verfügung stellen und Leaderboards veröffentlichen
 
 * https://huggingface.co/[Hugging Face]
 
@@ -66,11 +66,11 @@ Es gibt verschiedene Platformen, die Benchmarks zur Verfügung stellen und leade
 Zur Nutzung gibt es hier ein Video: https://www.youtube.com/watch?v=1JaL5eVqFq0[Link zu Youtube]
 
 == Für uns relevante Benchmarks
-Für uns sind vermutlich mehr Benchmarks interessant, die auf Kommunikation und Wahrheitsgehalt prüfen, als auf Mathematik und Code-generierung.
+Für uns sind vermutlich mehr Benchmarks interessant, die auf Kommunikation und Wahrheitsgehalt prüfen, als auf Mathematik und Codegenerierung.
 MMLU (Massive Multitask Language Understanding), Hellaswag und Winogrande. Dann zum Thema Beratung wäre MT-Bench interessant, 
 welches Dialogkompetenz und Anweisungsbefolgung prüft. TruthfulQA ist schließlich noch hilfreich zur Faktenprüfung.
 Da wir es aber mit Rechtstexten zu tun haben, sollten wir das besonders berücksichtigen in der Prüfung der LLM. Hier handelt es sich um andere Formulierungen,
-weshalb diese Benchmarks weniger Aussagekräftig sein könnten. Hier könnte Lextreme helfen, ein Benchmark für den juristischen Bereich, 
+weshalb diese Benchmarks weniger aussagekräftig sein könnten. Hier könnte Lextreme helfen, ein Benchmark für den juristischen Bereich, 
 der ein breites Spektrum an Fähigkeiten abdeckt und verschiedene juristische Texte in mehreren Sprachen enthält. 
 
 https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/[Link zu BFH]
@@ -174,5 +174,7 @@ Löst echte Softwareprobleme in bestehenden Codebasen. Bewertet wird der Prozent
 https://www.ibm.com/de-de/think/topics/llm-benchmarks
 https://huggingface.co/collections/open-llm-leaderboard/the-big-benchmarks-collection-64faca6335a7fc7d4ffe974a
 https://www.youtube.com/watch?v=1JaL5eVqFq0
-Die Paper, die bei den jeweiligen Benchmarks verlinkt sind
+
+Die Paper, die bei den jeweiligen Benchmarks verlinkt sind 
+
 https://fbeta.de/neues-benchmark-tool-wie-valide-sind-large-language-model-llm-fuer-die-gkv-erste-ergebnisse/
