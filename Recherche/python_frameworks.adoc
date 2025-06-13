@@ -209,7 +209,7 @@ doctest ist bereits in der Standardbibliothek von Python enthalten und benötigt
 
 pytest ist die Basis für automatisierte Tests. Es wird genutzt, um:
 
-* einzelne Funktionen zu überprüfen z.B. ob der Chatbot die richtige Antwort generiert
+* einzelne Funktionen zu überprüfen z.B. ob der Chatbot inhaltlich passende Antwort liefert
 * verschiede Programmteile miteinander zu testen z.B. ob das Login korrekt mit der Datenbank funktioniert
 
 *Warum pytest?*
