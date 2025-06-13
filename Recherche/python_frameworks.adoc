@@ -252,7 +252,7 @@ FAILED test_sample.py::test_answer - assert 4 == 5
 ============================ 1 failed in 0.12s =============================
 ----
 
-=== 2. testcontainers für echte Dienste
+=== 2. Testcontainers ist ein Python-Testframework 
 
 testcontainers wird genutzt, um echte Dienste wie Datenbanken in einer Testumgebung (Docker) zu starten. Es hilft z.B. bei Tests wie:
 
