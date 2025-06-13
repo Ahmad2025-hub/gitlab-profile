@@ -278,7 +278,7 @@ playwright testet die Weboberfläche automatisch. Es prüft z.B.:
 
 *Warum playwright?*
 
-In unserem Projekt gibt es einen Weboberfläche über die rechtliche Betreuer mit dem System interagieren (Login, Eingaben, etc.) diese Oberfläche muss zuverlässig funktionieren, besonders wenn Änderungen am Code gemacht werden. Mit playwright können wir diese Abläufe automatisch testen- es „klickt“ und „tippt“ wie einen echten Nutzer. Ohne diese Tests es steht den Gefahr dass wir den Fehler nicht erkennen.
+In unserem Projekt gibt es einen Weboberfläche über die rechtliche Betreuer mit dem System interagieren (Login, Eingaben, etc.) diese Oberfläche muss zuverlässig funktionieren, besonders wenn Änderungen am Code gemacht werden. Mit playwright können wir diese Abläufe automatisch testen- es „klickt“ und „tippt“ wie ein echter Nutzer. Ohne diese Tests es steht den Gefahr dass wir den Fehler nicht erkennen.
 
 .Website-Screenshot mit Playwright:
 [source,python]
