@@ -29,7 +29,7 @@
 
 [cols="1,1,1,1"]
 |===
-|Person |Erledigt(Done) |Geplant(To-Do) |#
+|Person |Erledigt(Done) |Geplant(To-Do)
 
 |Flo
 |Issues aufgeräumt und verfeinert, um Übersichtlichkeit zu bewahren
@@ -125,31 +125,34 @@ Außerdem wurde die entgültige Entscheidung für die Python-Testframeworks Pyte
 * In Zukunft kann dem Bewertungssystem vertraut werden und menschlicher Input ist nicht mehr notwendig
 * Benchmark-Referenz ca. 8000 Fragen
 
-1. Was brauchen wir?
-    * Wir brauchen Fragen
-    ** Samuel?
-    ** Facebook?
-    ** Eigene?
-    *** Urteile
-    * Fragen werden in verschiedene LLMs gegeben und Antworten erzeugen
-    * Frage und Antwort in Excel
-    * Excel bewerten lassen durch Samu und weitere Betreuer
-    * Metriken berechnen und Korrelationen bewerten
+==== Was brauchen wir?
+* Wir brauchen Fragen
+** Samuel?
+** Facebook?
+** Eigene?
+*** Urteile
+* Fragen werden in verschiedene LLMs gegeben und Antworten erzeugen
+* Frage und Antwort in Excel
+* Excel bewerten lassen durch Samu und weitere Betreuer
+* Metriken berechnen und Korrelationen bewerten
 
-1. Was soll das LLM tun?
-    * Gesetze oder Urteile vorschlagen
-    * Konkrete Handlungsempfehlung
-    * Beispiel für Widerspruch (Generieren)
-    * Zuständigkeit
-    * (Disclaimer als KI)
-2. Wer ist die Zielgruppe?
-    * (Verweis auf Personas)
-    * Berufsbetreuer
-    * Ehrenamtliche Betreuer
-3. Wofür braucht es die Bewertung?
-    * Qualitätskontrolle
-    * Korrektheit
-    * Verständlichkeit
+==== Was soll das LLM tun?
+* Gesetze oder Urteile vorschlagen
+* Konkrete Handlungsempfehlung
+* Beispiel für Widerspruch (Generieren)
+* Zuständigkeit
+* (Disclaimer als KI)
+
+==== Wer ist die Zielgruppe?
+* (Verweis auf Personas)
+* Berufsbetreuer
+* Ehrenamtliche Betreuer
+
+=== Wofür braucht es die Bewertung?
+* Qualitätskontrolle
+* Korrektheit
+* Verständlichkeit
+
 
 == Agenda
 
