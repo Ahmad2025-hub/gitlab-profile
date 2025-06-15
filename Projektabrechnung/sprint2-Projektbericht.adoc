@@ -1,5 +1,3 @@
-:issues-base: ../../issues/
-
 = Projektbericht: 2. Sprint
 :toc:
 :toc-title:
@@ -65,14 +63,28 @@ Erfasster Zeitaufwand:
 
 |===
 
-== Parnian Hajian
+== Parnian Hajian (Developer)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand: 26h 15m?
 
-[cols="1,1,1"]
+[cols="4*"]
 |===
-|Thema |Issues |Prozentangabe
+|Thema |Issues |Zeitaufwand |Prozentangabe
 
+|Meetings
+|link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
+|17h
+|65%
+
+|Recherche: Metriken zur LLM-Antwort-Bewertung
+|link:{issues-base}178[#178]
+|4h 30m
+|17%
+
+|Testen und Reviews
+|link:{issues-base}177[#177], link:{issues-base}179[#179], link:{issues-base}180[#180], link:{issues-base}183[#183]
+|4h 45m 
+|18%
 |===
 
 == Matthes Böttcher
@@ -163,49 +175,14 @@ Erfasster Zeitaufwand: 31h
 |1%
 |===
 
-== Jakob Glück (Developer)
+== Jakob Glück
 
-Erfasster Zeitaufwand: 32h 30m
+Erfasster Zeitaufwand: 
 
-[cols="3*"]
+[cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|Meetings
-|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|52,3 %
-
-|Servereinweisung
-|link:{issues-base}191[#191]
-|3,1 %
-
-|Protokoll schreiben
-|link:{issues-base}134[#134]
-|3,1 %
-
-|Reviews
-|link:{issues-base}179[#179], link:{issues-base}185[#185], link:{issues-base}204[#204]
-|8,8 %
-
-|Anleitung zur lokalen Ausführung von Open WebUI erstellen
-|link:{issues-base}180[#180]
-|23,3 %
-
-|Dockerfile und docker compose für den Produktivbetrieb erstellen
-|link:{issues-base}187[#187]
-|4,6 %
-
-|Entwicklungsumgebung lokal testen
-|link:{issues-base}203[#203]
-|1,5 %
-
-|Projektbericht bereitstellen
-|link:{issues-base}221[#221]
-|2,3 %
-
-|Diskussion
-|link:{issues-base}150[#150]
-|1,0 %
 |===
 
 == Ramón Hinke (Developer)
@@ -339,31 +316,12 @@ Erfasster Zeitaufwand: 33h 30m
 
 == Mohammed Ahmed Ali Omar
 
-Erfasster Zeitaufwand: 22h 25m
+Erfasster Zeitaufwand: 
 
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|Meetings
-|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|67,9%
-
-|Reviews
-|link:{issues-base}179[#179], link:{issues-base}182[#182]
-|4,1%
-
-|GitLab CI Pipeline erstellen
-|link:{issues-base}188[#188]
-|10,6%
-
-|Entwicklungsumgebung lokal testen
-|link:{issues-base}203[#203]
-|14,3%
-
-|Projektbericht bereitstellen
-|link:{issues-base}226[#226]
-|3,1%
 |===
 
 == Ahmad Alkhatib (Developer)
@@ -419,33 +377,13 @@ Erfasster Zeitaufwand:
 
 |===
 
-== Yannick Poitzsch (Developer)
+== Yannick Poitzsch
 
-Erfasster Zeitaufwand: 32h 15m
+Erfasster Zeitaufwand: 
 
-[cols="3*"]
+[cols="4*"]
 |===
-|Thema |Issues |Prozentangabe
-
-|Meetings
-|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|64,3%
-
-|Recherche und Verständnis
-|link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}179[#179], link:{issues-base}183[#183]
-|16,3%
-
-|Open WebUI und Projektbericht
-|link:{issues-base}203[#203], link:{issues-base}228[#228]
-|16,3%
-
-|Reviews
-|link:{issues-base}196[#196], link:{issues-base}221[#221]
-|2,3%
-
-|Verschlossene Tür
-|link:{issues-base}229[#229]
-|0,8%
+|Thema |Issues |Zeitaufwand |Prozentangabe
 
 |===
 
