@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 :issues-base: ../../issues/
 
+=======
+>>>>>>> 63db23b... Chore: Add times to project report
 = Projektbericht: 2. Sprint
 :toc:
 :toc-title:
@@ -105,6 +108,7 @@ Erfasster Zeitaufwand:
 
 |===
 
+<<<<<<< HEAD
 == Jakob Glück (Developer)
 
 Erfasster Zeitaufwand: 32h 30m
@@ -148,6 +152,16 @@ Erfasster Zeitaufwand: 32h 30m
 |Diskussion
 |link:{issues-base}150[#150]
 |1,0 %
+=======
+== Jakob Glück
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+>>>>>>> 63db23b... Chore: Add times to project report
 |===
 
 == Ramón Hinke
@@ -160,7 +174,11 @@ Erfasster Zeitaufwand:
 
 |===
 
+<<<<<<< HEAD
 == Wanda Silberhorn
+=======
+== Wanda Silberhorn (Developer)
+>>>>>>> 63db23b... Chore: Add times to project report
 
 Erfasster Zeitaufwand: 
 
@@ -168,6 +186,34 @@ Erfasster Zeitaufwand:
 |===
 |Thema |Issues |Zeitaufwand |Prozentangabe
 
+<<<<<<< HEAD
+=======
+Meetings #119, #118, #120, #121, #122, #123
+1h 30m, 1h, 2h 30m, 3h 15m
+
+zwei meetings stehen noch aus
+
+Protokoll #133, 30m
+
+Recherchen #177, #183
+2h 15m, 1h 30m, 3h 30m, 10m, 20m, 3h 20m, 1h, 10m
+
+Deployment Server #185
+1h 30m, 20m, 3h, 1h
+hier noch zeit hinzufügen von den näcshten Tagen
+
+Entwicklung Lokal testen
+fehlt noch komplett
+
+Projektabrechnung #206
+25m
+auch noch fertig machen
+
+Reviews #178 
+30m, 15m
+
+
+>>>>>>> 63db23b... Chore: Add times to project report
 |===
 
 == Benjamin Klopf
@@ -193,12 +239,17 @@ Erfasster Zeitaufwand:
 
 == Mohammed Ahmed Ali Omar
 
+<<<<<<< HEAD
 Erfasster Zeitaufwand: 22h 25m
+=======
+Erfasster Zeitaufwand: 
+>>>>>>> 63db23b... Chore: Add times to project report
 
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
+<<<<<<< HEAD
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
 |67,9%
@@ -218,6 +269,8 @@ Erfasster Zeitaufwand: 22h 25m
 |Projektbericht bereitstellen
 |link:{issues-base}226[#226]
 |3,1%
+=======
+>>>>>>> 63db23b... Chore: Add times to project report
 |===
 
 == Ahmad Al Khatib
@@ -250,6 +303,7 @@ Erfasster Zeitaufwand:
 
 |===
 
+<<<<<<< HEAD
 == Yannick Poitzsch (Developer)
 
 Erfasster Zeitaufwand: 32h 15m
@@ -277,6 +331,15 @@ Erfasster Zeitaufwand: 32h 15m
 |Verschlossene Tür
 |link:{issues-base}229[#229]
 |0,8%
+=======
+== Yannick Poitzsch
+
+Erfasster Zeitaufwand: 
+
+[cols="4*"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+>>>>>>> 63db23b... Chore: Add times to project report
 
 |===
 
