@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 :issues-base: ../../issues/
 
+=======
+>>>>>>> 63db23b... Chore: Add times to project report
 = Projektbericht: 2. Sprint
 :toc:
 :toc-title:
@@ -97,7 +100,7 @@ Erfasster Zeitaufwand:
 
 == Julia Liese (Developer)
 
-Erfasster Zeitaufwand: 29h
+Erfasster Zeitaufwand: 31h
 
 [cols="1,1,1"]
 |===
@@ -110,15 +113,15 @@ link:{issues-base}119[#119],
 link:{issues-base}120[#120], 
 link:{issues-base}121[#121],  
 link:{issues-base}122[#122] 
-|38%
+|35,5%
 
 |Recherche "eigene Metrik erstellen"
 |link:{issues-base}179[#179]
-|12%
+|11,5%
 
 |Protokoll
 |link:{issues-base}135[#135]
-|3,5%
+|3%
 
 |Reviews
 |link:{issues-base}177[#177], 
@@ -130,19 +133,19 @@ link:{issues-base}202[#202],
 link:{issues-base}206[#206], 
 link:{issues-base}209[#209], 
 link:{issues-base}212[#212]
-|15,5%
+|14,5%
 
 |Projektbericht
 |link:{issues-base}208[#208]
-|1,5%
+|8%
 
 |Entwicklungsumgebung lokal testen
 |link:{issues-base}203[#203]
-|9,5%
+|9%
 
 |Pipeline e2e Test
 |link:{issues-base}204[#204]
-|19%
+|17,5%
 
 |Verschlossene Tür
 |link:{issues-base}229[#229]
@@ -363,7 +366,6 @@ Erfasster Zeitaufwand: 32h 15m
 |Verschlossene Tür
 |link:{issues-base}229[#229]
 |0,8%
-
 |===
 
 == Máté Károly Váradi (Developer)
