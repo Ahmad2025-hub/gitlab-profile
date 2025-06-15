@@ -227,6 +227,7 @@ Erfasster Zeitaufwand: 43h 20m
 |===
 |Thema |Issues |Prozentangabe
 
+<<<<<<< HEAD
 |Meetings 
 |link:{issues-base}117[#117], link:{issues-base}118[#119], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
 |39,2%
@@ -285,6 +286,7 @@ Erfasster Zeitaufwand: 22h 25m
 |===
 |Thema |Issues |Prozentangabe
 
+<<<<<<< HEAD
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
 |67,9%
@@ -304,6 +306,8 @@ Erfasster Zeitaufwand: 22h 25m
 |Projektbericht bereitstellen
 |link:{issues-base}226[#226]
 |3,1%
+=======
+>>>>>>> 63db23b... Chore: Add times to project report
 |===
 
 == Ahmad Al Khatib
