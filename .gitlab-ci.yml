@@ -1,9 +1,64 @@
 stages:
-  - dummy
+  - metrics
+  - testing
 
-hello_world:
+initialize_metrics:
   image: alpine
-  stage: dummy
-  script: 
-    - echo "hello world"
+  stage: metrics
+  script:
+    - touch metrics.txt
+  artifacts:
+    paths:
+      - metrics.txt
 
+metric_1:
+  image: alpine
+  stage: metrics
+  needs:
+    - initialize_metrics
+  script:
+    - echo "metric1 extra_new_value" >> metrics.txt
+  artifacts:
+    paths:
+      - metrics.txt
+
+metric_2:
+  image: alpine
+  stage: metrics
+  needs:
+    - metric_1
+  script:
+    - echo "metric2 extra_new_value" >> metrics.txt
+  artifacts:
+    paths:
+      - metrics.txt
+
+metric_3:
+  image: alpine
+  stage: metrics
+  needs:
+    - metric_2
+  script:
+    - echo "metric3 extra_new_value" >> metrics.txt
+  artifacts:
+    paths:
+      - metrics.txt
+
+results:
+  image: alpine
+  stage: metrics
+  needs:
+    - metric_3
+  script:
+    - cat metrics.txt
+  artifacts:
+    paths:
+      - metrics.txt
+
+show_metrics:
+  image: alpine
+  stage: testing
+  needs:
+    - results
+  script:
+    - cat metrics.txt
