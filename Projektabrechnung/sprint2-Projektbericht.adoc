@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 :issues-base: ../../issues/
 
+=======
+>>>>>>> 63db23b... Chore: Add times to project report
 = Projektbericht: 2. Sprint
 :toc:
 :toc-title:
@@ -363,6 +366,15 @@ Erfasster Zeitaufwand: 32h 15m
 |Verschlossene Tür
 |link:{issues-base}229[#229]
 |0,8%
+=======
+== Yannick Poitzsch
+
+Erfasster Zeitaufwand: 
+
+[cols="4*"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+>>>>>>> 63db23b... Chore: Add times to project report
 
 |===
 
