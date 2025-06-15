@@ -73,6 +73,33 @@ Analysieren:
 * Wo treten gefährliche Fehler auf?
 * Sind bestimmte Bereiche problematischer als andere?
 
+=== Was tun mit gut bewerteten Antworten?
+
+* Feinjustierung/Nachtraining: Gut bewertete Antworten (insb. bei Legal Accuracy & Clarity) können als Beispiele für Supervised Fine-Tuning (SFT) oder Reinforcement Learning from Human Feedback (RLHF) genutzt werden.
+** SFT: bestehendes Sprachmodell wird auf einem kuratieren Datensatz von Eingabe-Antwort Paaren weitertrainiert.
+** RLHF: Modell lernt was Menschen bevorzugen durch Feedback welche Antwort besser ist.
+* Prompt Tuning: Antworten können als Beispielantworten in Prompts eingebaut werden, damit das Modell daraus lernt.
+* Knowledge Base: Hochwertige Antworten können in ein Retrieval System eingespeist werden (z.B. als gute Antwort auf ähnliche Fragen).
+* Gold-Standard zur Testautomatisierung: Referenzantworten zur automatisierten Bewertung neuer Outputs.
+
+=== Was tun mit schlecht bewerteten Antworten?
+
+* Fehlende Infos: Ergänzung von Prompt-Design oder Retrieval (z.B. Fehlter ein relevanter Paragraph?)
+* Hallucination: Beispiele als Negativbeispiele in RLHF nutzen.
+* Verständlichkeit/Verwirrende Sprache: Kennzeichnung dieser Antworten für die Optimierung der Verständlichkeit.
+* Risikoreiche Empfehlungen: Markieren für Sicherheitsschranke/Filter.  
+-> **Contrastive Learning**: Modell lernt zu unterscheiden was richtig und was falsch ist.
+
+=== Und dann?
+
+* Re-Evaluation mit dem gleichen Datensatz und Bewertung mit denselben Metriken (Konsistenz!)
+* Vergleichen von alter vs. neuer Punktzahl pro Metrik
+* Neue Fehler?
+* Erfolgreiche Antworten analysieren um bessere Promptstruktur abzuleiten
+* Versionen und Metriken dokumentieren, Fortschritt messen um Qualität sichtbar zu machen
+* Eventuell typische Fehlerklassen definieren ("unzureichende Argumentation", "Falsche Gesetzesreferenz", "zu pauschal formuliert"...)
+** Dann sagen: x% der Fehler sind halluziniert, y% der Fehler sind nicht laienverständlich...
+
 == Teilautomatisierung
 
 * Factual Consistency über LLM-as-a-judge Methode
