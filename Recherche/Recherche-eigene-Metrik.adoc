@@ -84,7 +84,7 @@ Analysieren:
 
 === Was tun mit schlecht bewerteten Antworten?
 
-* Fehlende Infos: Ergänzung von Prompt-Design oder Retrieval (z.B. Fehlter ein relevanter Paragraph?)
+* Fehlende Infos: Ergänzung von Prompt-Design oder Retrieval (z.B. Fehlt ein relevanter Paragraph?)
 * Hallucination: Beispiele als Negativbeispiele in RLHF nutzen.
 * Verständlichkeit/Verwirrende Sprache: Kennzeichnung dieser Antworten für die Optimierung der Verständlichkeit.
 * Risikoreiche Empfehlungen: Markieren für Sicherheitsschranke/Filter.  
