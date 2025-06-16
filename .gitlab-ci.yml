@@ -2,25 +2,16 @@ stages:
   - metrics
   - testing
 
-initialize_metrics:
-  image: alpine
-  stage: metrics
-  script:
-    - touch metrics.txt
-  artifacts:
-    paths:
-      - metrics.txt
-
 metric_bleu:
   image: alpine
   stage: metrics
-  needs:
-    - initialize_metrics
   script:
-    - echo "bleu extra_new_value" >> metrics.txt
+    - echo "bleu bleu_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_rouge:
   image: alpine
@@ -28,10 +19,12 @@ metric_rouge:
   needs:
     - metric_bleu
   script:
-    - echo "rouge extra_new_value" >> metrics.txt
+    - echo "rouge rouge_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_bertscore:
   image: alpine
@@ -39,10 +32,12 @@ metric_bertscore:
   needs:
     - metric_rouge
   script:
-    - echo "bertscore extra_new_value" >> metrics.txt
+    - echo "bertscore bertscore_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_hallucinationrate:
   image: alpine
@@ -50,10 +45,12 @@ metric_hallucinationrate:
   needs:
     - metric_bertscore
   script:
-    - echo "hallucinationrate extra_new_value" >> metrics.txt
+    - echo "hallucinationrate hallucinationrate_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_mauve:
   image: alpine
@@ -61,10 +58,12 @@ metric_mauve:
   needs:
     - metric_hallucinationrate
   script:
-    - echo "mauve extra_new_value" >> metrics.txt
+    - echo "mauve mauve_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_truthfulqa:
   image: alpine
@@ -72,10 +71,12 @@ metric_truthfulqa:
   needs:
     - metric_mauve
   script:
-    - echo "truthfulqa extra_new_value" >> metrics.txt
+    - echo "truthfulqa truthfulqa_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_deepeval:
   image: alpine
@@ -83,10 +84,12 @@ metric_deepeval:
   needs:
     - metric_truthfulqa
   script:
-    - echo "deepeval extra_new_value" >> metrics.txt
+    - echo "deepeval deepeval_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_ragas:
   image: alpine
@@ -94,10 +97,12 @@ metric_ragas:
   needs:
     - metric_deepeval
   script:
-    - echo "ragas extra_new_value" >> metrics.txt
+    - echo "ragas ragas_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_langfuse:
   image: alpine
@@ -105,10 +110,12 @@ metric_langfuse:
   needs:
     - metric_ragas
   script:
-    - echo "langfuse extra_new_value" >> metrics.txt
+    - echo "langfuse langfuse_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 metric_lextreme:
   image: alpine
@@ -116,26 +123,17 @@ metric_lextreme:
   needs:
     - metric_langfuse
   script:
-    - echo "lextreme extra_new_value" >> metrics.txt
+    - echo "lextreme lextreme_value" >> metrics.txt
   artifacts:
     paths:
       - metrics.txt
-
-results:
-  image: alpine
-  stage: metrics
-  needs:
-    - metric_lextreme
-  script:
-    - cat metrics.txt
-  artifacts:
-    paths:
-      - metrics.txt
+    reports:
+      metrics: metrics.txt
 
 show_metrics:
   image: alpine
   stage: testing
   needs:
-    - results
+    - metric_lextreme
   script:
     - cat metrics.txt
