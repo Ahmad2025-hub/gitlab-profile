@@ -1,6 +1,7 @@
 :issues-base: ../../../issues
 
 = Protokoll [Stand-Up und Auswertund der Recherchen]
+
 Datum: 12.06.2025
 
 In diesem Meeting wurde ein Stand-Up-Meeting durchgeführt, um den aktuellen Stand des Projektes und aller Teammitglieder zu bestimmen.
