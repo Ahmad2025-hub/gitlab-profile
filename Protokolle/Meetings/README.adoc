@@ -22,7 +22,7 @@ Weitere Nacharbeit kann auch später noch erfolgen.
 
 == Archiv
 
-- link:{meeting-protocol-base}2025-06-10.adoc[2025-06-05 Abstimmung Sponsor MVP]
+- link:{meeting-protocol-base}2025-06-10.adoc[2025-06-10 Abstimmung Sponsor MVP]
 - link:{meeting-protocol-base}2025-06-05.adoc[2025-06-05 Projektstatus & Standup]
 - link:{meeting-protocol-base}2025-06-04.adoc[2025-06-04 Projektstatus & Review-Prozess-Check-in]
 - link:{meeting-protocol-base}2025-05-28.adoc[2025-05-28 Sprint Planning 1 & 2]
