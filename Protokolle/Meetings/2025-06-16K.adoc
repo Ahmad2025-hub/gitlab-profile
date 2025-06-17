@@ -1,3 +1,5 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Assets/Bilder
 :issues-base: ../../issues
 
 = Protokoll 2025-06-16K LLM-Metriken
@@ -34,6 +36,10 @@
 
 == Ergebnisse
 
+* ZU417 kann via Groupware Kalender Raumbuchung reserviert werden
+
+image::Protokoll-LLM-Antwort-Pipelne.png[Diagramm für die Verarbeitung von LLM-Antworten]
+
 * alle Experimente müssen gespeichert werden
 ** link:https://pocketbase.io[PocketBase]
 ** link:https://supabase.com[Supabase]
@@ -59,8 +65,6 @@
 ** 1-9 → reserved for future use
 ** 0 → falsche/nicht nützliche Antwort
 
-ZU417 via Groupware Kalender Raumbuchung möglich
-
 Effizienz ist entscheidend, Fragen erstellen dauert, Fragen absegnen geht schneller. Genauso wie gute Antworten auswählen
 Kontext > Prompt Engineering
 Preis quasi egal, einfach so viel Kontext geben, dass das Ziel erreicht wird
@@ -84,3 +88,5 @@ Zahlen (Score) möglichst früh generieren
 == Agenda
 
 * LLM-Metriken
+
+:imagesdir: {imagesdir-old}
