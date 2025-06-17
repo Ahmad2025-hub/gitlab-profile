@@ -44,9 +44,9 @@
 |Wer |Was |Wann |#
 
 |Alle
-|Übung GitLab Workflow link:../../../../../issues/50[#50]
+|Übung GitLab Workflow link:{issues-base}50[#50]
 |2025-05-18
-|link:../../../../issues/87[#87]
+|link:{issues-base}87[#87]
 |===
 
 == Ergebnisse

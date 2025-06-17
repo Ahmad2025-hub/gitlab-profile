@@ -48,12 +48,12 @@
 |Projektmanager
 |Feedback Dokumente von Sponsor bereistellen
 |2025-05-08
-|link:#56[]
+|link:{issues-base}56[#56]
 
 .2+|Alle
 |Merge Requests abschließen
 |2025-05-14
-|link:#27[]
+|link:{issues-base}27[#27]
 
 
 a|Problemraum nacharbeiten

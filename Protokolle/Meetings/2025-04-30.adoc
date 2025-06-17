@@ -51,12 +51,12 @@
 |Entwickler
 |GitLab Workflow kennenlernen
 |
-|link:#27[]
+|link:{issues-base}27[#27]
 
 |Projektmanager
 |Merge Requests der Entwickler bearbeiten
 |
-|link:#27[]
+|link:{issues-base}27[#27]
 
 |@daniel.kretschmer
 |Weitere Termine im OPAL-Kalender eintragen
@@ -66,11 +66,11 @@
 .2+|@florian.wolf.1
 |Herrn Höppner über geforderten GitLab-Zugang des Sponsors informieren
 |
-|link:#1[]
+|link:{issues-base}1[#1]
 
 |Mit Herrn Höppner Zugang des Teams auf Mattermost klären
 |
-|link:#52[]
+|link:{issues-base}52[#52]
 
 
 .2+|@mose.schmiedel
