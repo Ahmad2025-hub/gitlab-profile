@@ -1,0 +1,180 @@
+= Protokoll 2025-06-11: StandUp & organisatorische Diskussionen
+
+:issuePath: https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-06-11
+|13:45 bis 16:20 Uhr
+|LI119-S
+|@matthes.boettcher
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Moritz Schulz
+. Mose Schmiedel
+. Ramón Hinke
+. Parnian Hajian
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Stand-up
+
+Leitung: @mose.schmiedel
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Mose
+|Server beschäftigen, neue Issues erstellen
+|Aufgaben vorformulieren für nächsten Sprint
+
+|Flo
+|Vorbereitung auf Meeting mit Samuel (11.06.25); Recherchen kontrolliert und Anmerkungen hinterlassen
+|Meeting und Protokoll fertigstellen und schauen dass immer genügend Arbeit vorhanden ist
+
+|Benjamin
+|Fragen von Review bearbeiten
+|für neues Issue eintragen und dieses bearbeiten 
+
+|Matti
+|Recherche fertigstellen
+|Reviews anfangen
+
+|Wanda
+|Recherchen weiterführen und überarbeiten
+|Auf neues Issue warten und Bearbeitung starten
+
+|Julia
+|Reviews weiterführen
+|Recherche vollendigen, neues Issue übernehmen
+
+|Moritz
+|Review von @jakob.glueck Issue anfangen
+|Review bis 12.06.25 beenden
+
+|Ramon
+|Recherche Abgaben durchlesen und Verständnis bauen
+|Pipeline-Test bei Merge Requests anschauen
+
+|Judit
+|Reviews ansehen und Recherche weiterführen
+|auf neue Aufgaben (Issues) warten
+
+|Kevin
+|Recherche ansehen, reviews kommentieren & fixen
+|Auf neue Issues warten
+
+|Jannik
+|Recherche ansehen und nachvollziehen bzw. bearbeiten
+|Auf neues Issue warten
+
+|Daniel
+|Treffen mit Projektsponsor (Samuel) nacharbeiten; Aufgaben ins Git übertragen; Wiki als Repo übertragen; reviews durchgelesen & Anmerkungen für Arbeit im Git ergänzen
+|Genaueren Plan für den Rest des Sprints ausarbeiten
+
+|Pani
+|Recherche weiterführen, Antworten zu diesen bearbeiten
+|Neues Issue abwarten
+
+|Jakob
+|Docker-System fertigstellen, Doku fertiggestellt
+|weiter an Docker-System arbeiten (nach festgestellten Fehlern bei anderen Teammitgliedern)
+
+|Matthes
+|DeepEval-Recherche zu Ende bringen und Anmerkungen im Git übernehmen
+|DeepEval zur lokalen Ausführung bereitstellen; Docker-System von @jakob.glueck lokal ausführen 
+
+|Jonas
+|Reviews anschauen; recherche ist abgeschlossen
+|Auf neues Issue zum bearbeiten warten
+|===
+
+== Stand-up-Ergebnisse
+
+. Teamstand up-to-date bringen
+. Organisatorische Fragen klären
+. Weiteren Ablauf für den Sprint bzw. Semester klären
+
+== Scrum Poker
+
+Leitung: @mose.schmiedel
+
+[cols="1,1,1"]
+|===
+|Issue |Anmerkung |Aufwandsschätzung (Weight für GitLab)
+
+|link:{issuePath}/202[#202]
+|Pipeline für LLM-Metrik/Benchmarks einrichten
+|5
+
+|link:{issuePath}/199[#199]
+|Anforderungen aus Opal in Issues bzw. Epics überführen
+|8
+
+|link:{issuePath}/198[#198]
+|Projektbericht bereitstellen
+|3
+
+|link:{issuePath}/197[#197]
+|Issues bereitstellen
+|3
+
+|link:{issuePath}/196[#196]
+|README.adoc erweitern
+|5
+
+|link:{issuePath}/195[#195]
+|Sprint 2 Tags für Abgabe setzen
+|0
+
+|link:{issuePath}/194[#194]
+|Hauptrepository in Opal einreichen
+|0
+
+|link:{issuePath}/185[#185]
+|Open WebUI automatisch auf Server deployen
+|5
+|===
+
+== kurze Erläuterung der Issue-Boards
+
+Refinement:
+Hier kommen alle Issues rein, die als Idee irgendwie im Raum stehen. Sie werden grob zusammengefasst, ohne Struktur oder Abschätzung der Schwierigkeit. Sie dienen nur dazu, dass man sehen kann welche Ideen es gäbe und werden ggf. in Zukunft bearbeitet.
+
+Estimation:
+Die Issues, die von der Refinement-Phase kommen, werden vom Team von der Schwierigkeit abgeschätzt. Hier entsteht ein konkreter Plan, was mit dem Issue passieren soll.
+
+Backlog:
+Issues, welche von der Estimation fertiggestellt wurden, kommen hierher. Sie werden nach der SCRUM-Methode für den nächsten Sprint vorbehalten um einsehen zu können, welche Ideen während eines laufenden Sprints kamen. Zu Erinnerung: in einem laufenden Sprint werden keine neuen Aufgaben hinzugefügt, sondern getrackt um sie ggf. in einem weiteren Sprint abzuarbeiten. Der jeweilige Sprint dient nur dazu, die bereits bekannten Aufgaben zu bearbeiten.
+
+
+== weitere Anmerkungen
+
+Im Meeting ging es allgemein viel über die Planung des restlichen Sprints. Zusätzlich hat uns @mose.schmiedel gezeigt, wie man sich auf die HTWK-Rechner per SSH anmelden kann. Hierfür sollen wir uns für das Passwort an Mose selbst melden, da es vorerst nicht öffentlich (online) zur Verfügung gestellt wird.
+Zusätzlich wurden Regeln zur gemeinsamen Arbeit geklärt und darauf Wert gelegt, den Style der Reviews bzw. Recherchen mehr zu beachten.
+
+
+== Agenda
+
+. Morgen (12.06.): Meeting findet vsl. von 17:15-20:30 Uhr statt
+. Morgen (12.06.): Metriken für LLMs beschließen
