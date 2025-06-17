@@ -453,6 +453,16 @@ Erfasster Zeitaufwand: 30h 5m
 |8,8%
 |===
 
+== Moritz Schulz
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
 == Yannick Poitzsch (Developer)
 
 Erfasster Zeitaufwand: 32h 15m
