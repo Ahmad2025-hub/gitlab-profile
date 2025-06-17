@@ -1,0 +1,86 @@
+:issues-base: ../../issues
+
+= Protokoll 2025-06-16K LLM-Metriken
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-06-16
+|15:30 bis 16:45 Uhr
+|ZU423-L
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|
+|
+|
+|
+|===
+
+== Ergebnisse
+
+* alle Experimente müssen gespeichert werden
+** link:https://pocketbase.io[PocketBase]
+** link:https://supabase.com[Supabase]
+** link:https://https://supabase.com/docs/reference/python/rpc[Supabase Python SDK]
+** Tracken, welche Antwort, wie erzeugt wurde
+*** IDs vergeben → UUID bietet sich an, da unabhängig (größtenteils) ohne Konflikte erzeugbar
+*** Frage verknüpfen
+*** Kontext verknüpfen
+*** Typ der Optimierung
+**** strukturierte Ausgabe verlangen
+**** Dokumente einfügen
+**** Fine Tuning
+**** etc.
+* Scripts um Anfrage zu erzeugen
+** LLM-agnostisch entwickeln, z. B. auf OpenAI-API fokussieren und per OpenRouter auch mit anderen Modulen durchführbar
+** Kontext
+** Prompt Erweiterung, z. B. Anleitung, Beispiele (erst im späteren Projektverlauf möglich), Forderung von bestimmten Antwortstrukturen (JSON, etc.), o.ä.
+* link:https://streamlit.io[Streamlit] zur schnellen Anwendungsentwicklung
+** ausschließlich mit Python programmierbar
+* Issues mit Frage, für welche mit bestimmten Ansatz Antworten erzeugt werden
+* Frage, mit allen zugehörigen Antworten im Frontend zur Bewertung vom Kunden anzeigen
+** 10 → richtige/nützliche Antwort
+** 1-9 → reserved for future use
+** 0 → falsche/nicht nützliche Antwort
+
+ZU417 via Groupware Kalender Raumbuchung möglich
+
+Effizienz ist entscheidend, Fragen erstellen dauert, Fragen absegnen geht schneller. Genauso wie gute Antworten auswählen
+Kontext > Prompt Engineering
+Preis quasi egal, einfach so viel Kontext geben, dass das Ziel erreicht wird
+Prompt anreichern (mit vergleichbaren Fragen ergänzen)
+Passendes LLM welches Kriterien erfüllt rausfinden
+Use-Case muss auch mit Umformulierungen noch funktionieren
+Accuracy nicht ganz passend, 3 wertige Logik(?) notwendig
+Score egal, was der User wahrnimmt ist entscheidend
+
+Sponsor fragen ob Protokollnachvollziehbarkeit notwendig ist
+applicant tracking system (ATS) -> W: +1, ?: 0, F: -1
+Summe(Antworten)/Anzahl(Antworten)
+https://docs.streamlit.io/develop/api-reference/widgets/st.multiselect
+Tizian Werstat Client für HTWK KI, HAWKI https://hawki.hawk.de/
+
+Prozess der viele aktiviert
+Möglichst parallel
+Feedback einholen und direkt wieder verwenden
+Zahlen (Score) möglichst früh generieren
+
+== Agenda
+
+* LLM-Metriken
