@@ -23,12 +23,23 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 .Teilnehmer
 [%collapsible]
 ====
-
-// Anwesenheit wird durch Master in Google Drive Tabelle erfasst.
-// https://docs.google.com/spreadsheets/d/1lcBcB3isijItNuERE8NinKddG27THV5h4TrNUzhOd0Q/
-// Link soll nach Erfassung der Anwesenheit gelöscht und durch erfasste Liste ersetzt werden.
-. 
-
+. Andreas Both
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Moritz Schulz
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
 ====
 
 == Stand-Up
