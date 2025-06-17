@@ -33,4 +33,4 @@ Wenn du eine ältere Version von GitLab verwendest, kann so auch festgestellt we
 
 [Informationen über bereits verfolgte, nicht erfolgreiche Lösungsansätze]
 
-/label ~Bug
+/label ~Bug ~Status::Estimation
