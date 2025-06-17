@@ -1,0 +1,188 @@
+:issues-base: ../../../issues/
+
+= Projektbericht: 2. Sprint
+:toc:
+:toc-title:
+
+== Daniel Kretschmer (Scrum Master)
+
+Erfasster Zeitaufwand: 
+
+[cols="4*"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|===
+
+== Florian Wolf (Product Owner)
+
+Erfasster Zeitaufwand: 
+
+[cols="3*"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Mose Schmiedel (Technical Lead)
+
+Erfasster Zeitaufwand: 
+
+[cols="4*"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|===
+
+== Parnian Hajian
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Matthes Böttcher
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Kevin Viehweger
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1,1"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|===
+
+== Julia Liese
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1,1"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|===
+
+== Jakob Glück
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Ramón Hinke
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1,1"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|===
+
+== Wanda Silberhorn
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1,1"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|===
+
+== Benjamin Klopf
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|
+|
+|
+|===
+
+== Jonas Schwabe
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Mohammed Ahmed Ali Omar
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Ahmad Al Khatib
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Judith Schmiedchen
+
+Erfasster Zeitaufwand: 
+
+[cols="4*"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|===
+
+== Moritz Schulz
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Yannick Poitzsch
+
+Erfasster Zeitaufwand: 
+
+[cols="4*"]
+|===
+|Thema |Issues |Zeitaufwand |Prozentangabe
+
+|===
+
+== Máté Károly Váradi
+
+Erfasster Zeitaufwand: 
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|===
+
+== Beschreibung der gelieferten Funktionalität
