@@ -199,18 +199,18 @@ Recherchen #177, #183
 2h 15m, 1h 30m, 3h 30m, 10m, 20m, 3h 20m, 1h, 10m
 
 Deployment Server #185
-1h 30m, 20m, 3h, 1h
+1h 30m, 20m, 3h, 1h, 15m
 hier noch zeit hinzufügen von den näcshten Tagen
 
 Entwicklung Lokal testen
-fehlt noch komplett
+#203 3h
 
 Projektabrechnung #206
 25m
 auch noch fertig machen
 
-Reviews #178 
-30m, 15m
+Reviews #178 #180 #188 #204
+30m, 15m, 1h, 5m
 
 
 >>>>>>> 63db23b... Chore: Add times to project report
