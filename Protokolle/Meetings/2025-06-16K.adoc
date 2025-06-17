@@ -69,7 +69,7 @@ Sponsor fragen ob Protokollnachvollziehbarkeit notwendig ist
 applicant tracking system (ATS) -> W: +1, ?: 0, F: -1
 Summe(Antworten)/Anzahl(Antworten)
 https://docs.streamlit.io/develop/api-reference/widgets/st.multiselect
-Tizian Werstat Client für HTWK KI, HAWKI https://hawki.hawk.de/
+Tizian Werstat Client für HTWK KI, HAWKI https://hawki.hawk.de/, https://hawki2.htwk-leipzig.de/register
 
 Prozess der viele aktiviert
 Möglichst parallel
