@@ -1,4 +1,4 @@
-:issues-base: ../../../issues
+:issues-base: ../../issues/
 
 = Protokoll 2025-06-[dd] [Thema des Treffens]
 
