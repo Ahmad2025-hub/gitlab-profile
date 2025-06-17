@@ -6,6 +6,7 @@
 :toclevels: 1
 
 == Was sind Bewertungsmetriken?
+
 Bewertungsmetriken helfen dabei, die Qualität der Antworten von Large Language Models (LLMs) systematisch zu prüfen. Um LLMs richtig zu bewerten, braucht man verschiedene Methoden, die unterschiedliche Bereiche ihrer Leistung anschauen.
 Bewertungsmetriken ermöglichen die Vergleichbarkeit von Modellen, die Diagnose von Schwächen, die Qualitätskontrolle bei LLM-gestützten Anwendungen und schaffen Transparenz gegenüber den Nutzenden.
 Je nach Ziel des Benchmarks oder der Anwendung stehen dabei verschiedene Aspekte im Mittelpunkt, zum Beispiel Genauigkeit, Relevanz, Verständlichkeit, Faktentreue, Kreativität oder Fairness.
@@ -30,15 +31,12 @@ Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Ko
 [cols="3*"]
 |===
 |Typ |Vorteile |Beispiele
-
 |automatisch 
 |schnell, konsistent, billig
 |link:https://huggingface.co/spaces/evaluate-metric/bleu[BLEU], link:https://aclanthology.org/W04-1013.pdf[ROUGE], link:https://huggingface.co/spaces/evaluate-metric/bertscore[BERTScore], link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/blob/177-recherche-llm-benchmarking/Recherche/LLM%20Benchmarking%20Uebersicht.adoc#user-content-truthfulqa-link-zum-paper[TruthfulQA]
-
 |menschlich
 |tiefgründig, kontextsensitiv
 |Likert-Skalen, Rankings, Kommentare
-
 |===
 
 == BLEU/ROUGE-Werte
@@ -59,9 +57,7 @@ Ein n-Gramm ist eine Folge von n aufeinanderfolgenden Wörtern in einem Text.
 
 Der Satz „Das ist ein Test“ enthält die *Unigramme* „Das“, „ist“, „ein“, „Test“, die *Bigramme* „Das ist“, „ist ein“, „ein Test“ und die *Trigramme* „Das ist ein“, „ist ein Test“.
 
-
 Indem BLEU diese n-Gramme zwischen maschineller und Referenzübersetzung vergleicht, kann es nicht nur prüfen, ob die gleichen Wörter vorkommen, sondern auch, ob die Wortfolgen ähnlich sind, was ein besseres Maß für die Übersetzungsqualität darstellt.
-
 
 Ein wichtiges Detail dabei: Jedes Wort in der Referenz darf nur einmal als „getroffen“ gezählt werden – nachdem es mit einem passenden Wort im Kandidatentext übereinstimmt, gilt es als „verbraucht“. Diese Idee wird in der sogenannten _modifizierten Unigramm-Präzision_ umgesetzt. In der modifizierten Unigramm-Präzision zählt man nur so viele Treffer eines Wortes, wie es auch in der Referenz gibt. Das heißt:
 Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *einmal*, dann *zählt es auch nur einmal* als „getroffen“. Danach ist es „verbraucht“. 
@@ -75,6 +71,7 @@ Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *ein
 * „Katze“, „auf“, „der“, „Matte“ stimmen je 1× überein → je 1 *Treffer*
 * „liegt“ kommt im Referenzsatz *nicht vor* →  *kein Treffer*
 
+'''
 
 _ROUGE_ konzentriert sich auf die Wiedererkennung relevanter Inhalte: 
 Es prüft, ob der maschinell erzeugte Text die zentralen Ideen einer menschlichen Referenzzusammenfassung erfasst.
@@ -115,7 +112,6 @@ ROUGE-S ist damit besonders nützlich zur Bewertung semantischer Ähnlichkeit zw
 
 link:https://aclanthology.org/W04-1013.pdf[Link zum Paper]
 
-
 == Menschliche Bewertungsmetriken für Betreuungsintelligenz
 
 === Likert-Skala
@@ -143,10 +139,10 @@ Das Konzept "Human-in-the-Loop" beschreibt die gezielte Einbindung menschlicher 
 
 HITL ist besonders wichtig in sensiblen Bereichen wie Gesundheit, Bildung oder Betreuung, wo Vertrauen, Transparenz und Verantwortlichkeit entscheidend sind. In Bezug auf die Bewertung von LLMs bedeutet das:
 
-* **Manuelle Bewertung**: Menschen bewerten Modellantworten auf Basis von Metriken wie Geläufigkeit, Fairness oder Kohärenz.
-* **Vergleich mit Goldstandard**: Menschliche Rückmeldungen dienen als Referenz (Ground Truth) für die automatische Optimierung.
-* **Feinjustierung**: Menschliches Feedback wird genutzt, um Modelle durch Reinforcement Learning oder andere Verfahren gezielt nachzujustieren (z. B. Reinforcement Learning from Human Feedback – RLHF).
-* **Intervention im Betrieb**: In Live-Szenarien kann HITL bedeuten, dass kritische oder unsichere Antworten vom System zur Überprüfung an menschliche Fachkräfte weitergeleitet werden.
+* *Manuelle Bewertung*: Menschen bewerten Modellantworten auf Basis von Metriken wie Geläufigkeit, Fairness oder Kohärenz.
+* *Vergleich mit Goldstandard*: Menschliche Rückmeldungen dienen als Referenz (Ground Truth) für die automatische Optimierung.
+* *Feinjustierung*: Menschliches Feedback wird genutzt, um Modelle durch Reinforcement Learning oder andere Verfahren gezielt nachzujustieren (z. B. Reinforcement Learning from Human Feedback – RLHF).
+* *Intervention im Betrieb*: In Live-Szenarien kann HITL bedeuten, dass kritische oder unsichere Antworten vom System zur Überprüfung an menschliche Fachkräfte weitergeleitet werden.
 
 HITL hat enorme Vorteile und kann folgendes sichern:
 
@@ -201,7 +197,7 @@ Diese Metriken sind entscheidend für die Vertrauenswürdigkeit und Praxistaugli
 
 * *Transparenz und Erklärbarkeit*: Quellennennung, Unsicherheiten sichtbar?
 
-Verantwortungskompatibilität: Fachlich und rechtlich vertretbare Unterstützung bei Entscheidungen.
+* *Verantwortungskompatibilität*: Fachlich und rechtlich vertretbare Unterstützung bei Entscheidungen.
 
 === 3. Übergreifende Prinzipien
 
