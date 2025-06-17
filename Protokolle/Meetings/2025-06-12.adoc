@@ -1,12 +1,9 @@
-:issues-base: ../../../issues
+:issues-base: ../../issues/
 
-= Protokoll [Stand-Up und Auswertund der Recherchen]
-
-Datum: 12.06.2025
+= Protokoll 2025-06-12: Stand-Up und Auswertund der Recherchen
 
 In diesem Meeting wurde ein Stand-Up-Meeting durchgeführt, um den aktuellen Stand des Projektes und aller Teammitglieder zu bestimmen.
 Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die Recherchearbeit einiger Teammitglieder ausgewerttet und nachfolgdende Schritte überlegt, wie das Projekt fortgesetzt wird.
-
 
 == Formalia
 
@@ -23,7 +20,7 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 .Teilnehmer
 [%collapsible]
 ====
-. Andreas Both
+. Andreas Both (Dozent)
 . Benjamin Klopf
 . Daniel Kretschmer
 . Florian Wolf
@@ -112,17 +109,12 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 
 === Deadlines:
 
-Absolutes Ende Donnerstag 17:30 (Termin mit Samuel)
-
-Recherche Issues morgen 15 Uhr abgeschlossen (nur noch Reviewer Approval ausstehend)
-
-Feature Issues am Montag 18 Uhr in Status:Review im Team
-
-Feature Issues am Dienstag 18 Uhr in Status:Review für Reviewer
-
-Feature Issues am Mittwoch 13:45 Uhr Status:Done
-
-Projektbericht Donnerstag 17:15 Status:Review, aber fertig bis auf Reviewer Approval, wir geben vorher auch schon Feedback
+* Absolutes Ende Donnerstag 17:30 (Termin mit Samuel)
+* Recherche Issues morgen 15 Uhr abgeschlossen (nur noch Reviewer Approval ausstehend)
+* Feature Issues am Montag 18 Uhr in Status:Review im Team
+* Feature Issues am Dienstag 18 Uhr in Status:Review für Reviewer
+* Feature Issues am Mittwoch 13:45 Uhr Status:Done
+* Projektbericht Donnerstag 17:15 Status:Review, aber fertig bis auf Reviewer Approval, wir geben vorher auch schon Feedback
 
 == Schätzen neuer Issues
 
@@ -130,15 +122,15 @@ Projektbericht Donnerstag 17:15 Status:Review, aber fertig bis auf Reviewer Appr
 |===
 |Issue |Anmerkung |Aufwandsschätzung (Weight für GitLab)
 
-|link:{issuePath}/203[#203]
+|link:{issuePath}203[#203]
 |Entwicklungsumgebung lokal testen
 |3
 
-|link:{issuePath}/204[#204]
+|link:{issuePath}204[#204]
 |Pipeline für end-to-end Test
 |8
 
-|link:{issuePath}/207[#207]
+|link:{issuePath}207[#207]
 |end-to-end Test für Basischatfunktion
 |5
 |===
