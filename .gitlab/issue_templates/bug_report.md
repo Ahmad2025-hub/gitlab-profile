@@ -8,8 +8,8 @@
 
 ## Beispielprojekt
 
-[Falls möglich, erstelle ein Beispielprojekt hier auf GitLab.com, das das problematische Verhalten zeigt, und verlinke es hier im Bug-Report.  
-Wenn du eine ältere Version von GitLab verwendest, kann so auch festgestellt werden, ob der Fehler in einer neueren Version bereits behoben wurde.]
+[Falls möglich, erstelle ein Beispielprojekt, das das problematische Verhalten zeigt, und verlinke es hier im Bug-Report.  
+Wenn du eine ältere Version verwendest, kann so auch festgestellt werden, ob der Fehler in einer neueren Version bereits behoben wurde.]
 
 ## Wie äußert sich das aktuelle Fehlverhalten?
 
