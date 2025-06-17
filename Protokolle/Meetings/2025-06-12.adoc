@@ -94,7 +94,7 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 |neuem Issue zuwenden
 |===
 
-== Stand-Up-Ergebnisse
+== Ergebnisse
 
 - genug Issues zum Bearbeiten wurden bereitgestellt
 - User Stories im Organisations-Repository, die in anderem Repo bearbeitet werden, müssen auf das Organisations-Repository verlinken
