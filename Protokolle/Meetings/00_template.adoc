@@ -52,6 +52,6 @@
 ==== Ergebnisse
 
 == Agenda
-
+// Planung für das Meeting, wird normalerweise von den Mastern erstellt
 . Stand-up
 . Daily Scrum Diskussion
