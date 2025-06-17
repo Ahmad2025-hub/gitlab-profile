@@ -38,7 +38,7 @@
 
 * ZU417 kann via Groupware Kalender Raumbuchung reserviert werden
 
-image::Protokoll-LLM-Antwort-Pipelne.png[Diagramm für die Verarbeitung von LLM-Antworten]
+image::Protokoll-LLM-Antwort-Pipeline.png[Diagramm für die Verarbeitung von LLM-Antworten]
 
 * alle Experimente müssen gespeichert werden
 ** link:https://pocketbase.io[PocketBase]
