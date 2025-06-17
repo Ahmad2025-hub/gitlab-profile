@@ -71,4 +71,3 @@
 . Besprechung Ergebnisse der Konsultation mit Professor Both und Ableitungen daraus
 . Eingrenzung MVP 
 . Termin für Review
-

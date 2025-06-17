@@ -64,4 +64,3 @@
 . Prototyping
 . Erinnerung Timetracking
 ** Hinweis, dass Timetracking nicht in Merge Requests sondern nur in Issues
-
