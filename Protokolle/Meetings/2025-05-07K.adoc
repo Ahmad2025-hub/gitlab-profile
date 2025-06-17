@@ -17,13 +17,10 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Andreas Both (Dozent)
-
 . Daniel Kretschmer
 . Florian Wolf
 . Mose Schmiedel
-
 ====
 
 == Ergebnisse

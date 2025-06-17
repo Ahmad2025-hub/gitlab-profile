@@ -17,11 +17,8 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Samuel Hauk (Sponsor)
-
 . Andreas Both (Dozent)
-
 . Daniel Kretschmer
 . Florian Wolf
 . Mose Schmiedel
@@ -40,7 +37,6 @@
 . Moritz Schulz
 . Yannick Poitzsch
 . Máté Károly Váradi
-
 ====
 
 == Aufgaben

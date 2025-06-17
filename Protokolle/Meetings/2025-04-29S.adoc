@@ -17,13 +17,10 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Samuel Hauk (Betreuer)
-
 . Daniel Kretschmer
 . Mose Schmiedel
 . Florian Wolf
-
 ====
 
 == Aufgaben

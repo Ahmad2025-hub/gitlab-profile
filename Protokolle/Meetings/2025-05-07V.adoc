@@ -17,11 +17,9 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Daniel Kretschmer
 . Florian Wolf
 . Mose Schmiedel
-
 ====
 
 == Ergebnisse

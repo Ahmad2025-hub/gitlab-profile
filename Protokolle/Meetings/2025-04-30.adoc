@@ -17,7 +17,6 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Daniel Kretschmer
 . Florian Wolf
 . Mose Schmiedel
@@ -34,7 +33,6 @@
 . Judith Schmiedchen
 . Yannick Poitzsch
 . Máté Károly Váradi
-
 ====
 
 == Aufgaben

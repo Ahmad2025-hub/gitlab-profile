@@ -17,7 +17,6 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Tobias Höppner (Dozent)
 . Ahmad Al Khatib
 . Benjamin Klopf
@@ -35,7 +34,6 @@
 . Parnian Hajian
 . Wanda Silberhorn
 . Yannick Poitzsch
-
 ====
 
 == Aufgaben

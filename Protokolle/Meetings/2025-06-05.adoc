@@ -17,7 +17,6 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Ahmad Al Khatib
 . Benjamin Klopf
 . Daniel Kretschmer
@@ -36,7 +35,6 @@
 . Ramón Hinke
 . Wanda Silberhorn
 . Yannick Poitzsch
-
 ====
 
 == Standup

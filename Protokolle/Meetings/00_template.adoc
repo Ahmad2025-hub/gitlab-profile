@@ -18,12 +18,10 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 // Anwesenheit wird durch Master in Google Drive Tabelle erfasst.
 // https://docs.google.com/spreadsheets/d/1lcBcB3isijItNuERE8NinKddG27THV5h4TrNUzhOd0Q/
 // Link soll nach Erfassung der Anwesenheit gelöscht und durch erfasste Liste ersetzt werden.
 . 
-
 ====
 
 == Aufgaben

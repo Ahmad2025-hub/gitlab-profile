@@ -17,7 +17,6 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Samuel Hauk (Sponsor)
 . Tobias Höppner (Dozent)
 . Ahmad Al Khatib
@@ -38,7 +37,6 @@
 . Ramón Hinke
 . Wanda Silberhorn
 . Yannick Poitzsch
-
 ====
 
 == Ergebnisse

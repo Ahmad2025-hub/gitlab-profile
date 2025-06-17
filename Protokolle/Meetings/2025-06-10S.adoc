@@ -17,12 +17,10 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Samuel Hauk (Sponsor)
 . Daniel Kretschmer (Scrum Master)
 . Florian Wolf (Product Owner)
 . Mose Schmiedel (Technical Lead)
-
 ====
 
 == Aufgaben

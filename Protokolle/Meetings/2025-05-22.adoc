@@ -17,7 +17,6 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Andreas Both (Dozent)
 . Daniel Kretschmer
 . Florian Wolf
@@ -31,7 +30,6 @@
 . Ramón Hinke
 . Wanda Silberhorn
 . Yannick Poitzsch
-
 ====
 
 == Aufgaben

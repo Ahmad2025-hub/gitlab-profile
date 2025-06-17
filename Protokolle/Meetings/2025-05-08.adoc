@@ -17,7 +17,6 @@
 .Teilnehmer
 [%collapsible]
 ====
-
 . Daniel Kretschmer
 . Florian Wolf
 . Mose Schmiedel
@@ -36,7 +35,6 @@
 . Moritz Schulz
 . Yannick Poitzsch
 . Máté Károly Váradi 
-
 ====
 
 == Aufgaben
