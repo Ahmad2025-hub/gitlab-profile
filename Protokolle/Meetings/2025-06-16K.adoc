@@ -19,20 +19,11 @@
 .Teilnehmer
 [%collapsible]
 ====
-
+. Andreas Both (Dozent)
+. Daniel Kretschmer (Scrum Master)
+. Florian Wolf (Product Owner)
+. Mose Schmiedel (Technical Lead)
 ====
-
-== Aufgaben
-
-[cols="1,1,1,1"]
-|===
-|Wer |Was |Wann |#
-
-|
-|
-|
-|
-|===
 
 == Ergebnisse
 
