@@ -16,6 +16,7 @@ image::LLM_Bewertungskriterien_View_1.png[Schlüsselmetriken für die LLM-Bewert
 *View 1: Schlüsselmetriken für die LLM-Bewertung von https://www.datacamp.com/de/blog/llm-evaluation[datacamp.com]*
 
 == Perplexität
+
 Die genaue Messung der Leistung ist ein wichtiger Schritt, um die Fähigkeiten eines LLMs besser zu verstehen. 
 Ein grundlegender Maßstab dafür ist die Komplexität, mit der gemessen wird, wie gut ein LLM das nächste Wort in einer Wortfolge vorhersagen kann. 
 Zuerst berechnet das Modell für jedes mögliche nächste Wort im Satz die Wahrscheinlichkeit, dass es tatsächlich folgt. 
@@ -24,10 +25,12 @@ Zum Schluss normalisieren wir diese Werte, indem wir den Durchschnitt der umgeke
 Niedrigere Perplexitätswerte zeigen, dass das Modell das nächste Wort genauer vorhersagen kann – das bedeutet eine bessere Leistung.
 
 == Genauigkeit
+
 Die Genauigkeit ist eine häufig genutzte Metrik für Klassifizierungsaufgaben. Sie gibt den Anteil der richtigen Vorhersagen an, die das Modell trifft. 
 Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Korrektheit“ der Ausgabe jedoch schwerer zu definieren als bei Aufgaben wie Stimmungsanalyse oder Themenklassifizierung.
 
 == Automatische vs. menschliche Bewertung
+
 [cols="3*"]
 |===
 |Typ |Vorteile |Beispiele
@@ -40,6 +43,7 @@ Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Ko
 |===
 
 == BLEU/ROUGE-Werte
+
 BLEU (Bilingual Evaluation Understudy) und ROUGE (Recall-Oriented Understudy for Gisting Evaluation) werden verwendet, um die Qualität des generierten Textes zu bewerten, indem er mit Referenztexten verglichen wird.
 
 _BLEU_ misst die Präzision bei maschinellen Übersetzungen:
@@ -47,6 +51,7 @@ Wenn eine maschinelle Übersetzung die gleichen Wörter wie eine menschliche Ref
 Die zentrale Aufgabe bei der BLEU-Berechnung besteht darin, die n-Gramme der maschinellen Übersetzung mit denen der Referenzübersetzung zu vergleichen und die Anzahl der Übereinstimmungen zu zählen – unabhängig von der Position im Satz. Je mehr Übereinstimmungen es gibt, desto besser wird die Übersetzung bewertet.
 
 === *Was sind n-Gramme?* 
+
 Ein n-Gramm ist eine Folge von n aufeinanderfolgenden Wörtern in einem Text.
 
 * Ein 1-Gramm (Unigramm) ist ein einzelnes Wort.
@@ -90,6 +95,7 @@ ROUGE-L basiert auf der *Longest Common Subsequence* (LCS) zwischen Kandidat und
 Sie kombiniert LCS-basierten *Recall* und *Precision* zu einem F-Maß. In der Praxis (z. B. bei DUC) wird häufig nur der Recall (Rlcs) betrachtet, indem der β-Wert entsprechend hoch gesetzt wird.
 
 ==== ROUGE-L – Vorteile
+
 * Erkennt Wortübereinstimmungen auch dann, wenn sie nicht direkt aufeinander folgen, und spiegelt so die Satzstruktur besser wider.
 * Keine Festlegung der *n*-Gramm-Länge erforderlich – längste Übereinstimmungen werden automatisch gefunden.
 
@@ -123,7 +129,6 @@ Ein typisches Beispiel für eine 5-Punkte-Likert-Skala bei der Bewertung von *Ge
 [cols="1,4"]
 |===
 |Wert |Bedeutung
-
 |1 |Unverständlich, maschinell, grammatikalisch fehlerhaft
 |2 |Teilweise verständlich, auffällige Fehler
 |3 |Neutral, verständlich aber nicht natürlich
@@ -174,6 +179,7 @@ Diese Metrik bewertet, ob bestimmte Gruppen (z. B. nach Alter, Geschlecht, eth
 Diese Metrik legt den Fokus auf eine gleichmäßige Verteilung der Fehlerraten zwischen den Gruppen – insbesondere auf Falsch-Negativ-Raten. In einer Betreuungsintelligenz kann das bedeuten, dass z. B. Hilfsangebote oder Warnungen nicht für eine bestimmte Nutzergruppe systematisch unterbleiben. Ein gerechtes System sollte gleiche Erfolgs- und Fehlerchancen für alle bieten. Chancengleichheit wird operationalisiert, indem die Fehlerverteilung gezielt für verschiedene Gruppen erhoben und verglichen wird.
 
 == Kurzfassung und Relevanz für Betreuungsintelligenz
+
 Die Bewertung einer „Betreuungsintelligenz“ erfordert eine durchdachte Kombination aus *etablierten automatischen Metriken* zur Textanalyse und *qualitativen menschlichen Bewertungskriterien*, die speziell auf rechtliche, ethische und kommunikative Anforderungen im Betreuungskontext zugeschnitten sind.
 
 === 1. Automatische Metriken (quantitativ)
