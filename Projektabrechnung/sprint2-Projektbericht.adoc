@@ -310,8 +310,37 @@ Erfasster Zeitaufwand:
 
 [cols="1,1,1"]
 |===
-|Thema |Issues |Prozentangabe
+|Thema |Issues |Zeitaufwand |Prozentangabe
 
+|Meetings
+|#117
+|
+|
+
+|Recherche
+|link:{issues-base}179[#179],
+|3h
+|
+
+|Reviews
+|link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}180[#180], link:{issues-base}181[#181], link:{issues-base}182[#182], link:{issues-base}183[#183]
+|5h
+|
+
+|Protokoll schreiben
+|#137
+|
+|
+
+|Entwicklungsumgebung lokal testen
+|#203
+|
+|
+
+|Projektabrechnung
+|#216
+|
+|
 |===
 
 == Mohammed Ahmed Ali Omar
