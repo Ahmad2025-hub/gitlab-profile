@@ -443,7 +443,7 @@ Erfasster Zeitaufwand: 30h 5m
 |10%
 
 |Projektbericht bereitstellen
-|link:{issues-base}203[#203]
+|link:{issues-base}220[#220]
 |50m
 |2,8%
 
