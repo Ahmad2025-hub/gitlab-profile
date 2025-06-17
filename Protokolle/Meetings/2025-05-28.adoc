@@ -87,8 +87,6 @@
 ** link:{issues-base}171[#171]
 ** link:{issues-base}175[#175]
 
-
-
 == Agenda
 
 . Neues Label-System vorstellen
