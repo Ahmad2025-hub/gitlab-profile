@@ -124,3 +124,7 @@ Um eine hohe Antwortqualität zu erreichen, soll gezielt auf verschiedene Optimi
 Die Einhaltung dieser Qualitätsstandards muss durch ein begleitendes Testverfahren sichergestellt werden, das die Antworten systematisch überprüft.
 
 Das langfristige Ziel ist es, eine möglichst breite Nutzergruppe zu erreichen und sowohl berufliche als auch ehrenamtliche Betreuer effektiv zu entlasten.
+
+== Architektur
+
+include::Dokumentation/Architektur.adoc[Architektur]

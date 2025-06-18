@@ -1,0 +1,3 @@
+//== Architektur
+
+plantuml::grobarchitektur.puml[format=png]
