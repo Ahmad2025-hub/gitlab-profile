@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-05-07 Vorbesprechung
+= Protokoll 2025-05-07: Vorbesprechung
 
 == Formalia
 

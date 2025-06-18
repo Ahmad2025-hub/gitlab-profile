@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-05-15 Prototyping
+= Protokoll 2025-05-15: Prototyping
 
 == Formalia
 

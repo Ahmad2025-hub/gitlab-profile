@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-04-29 Sponsorvorstellung
+= Protokoll 2025-04-29: Sponsorvorstellung
 
 == Formalia
 

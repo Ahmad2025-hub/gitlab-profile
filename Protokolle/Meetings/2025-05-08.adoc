@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-05-08 GitLab Konventionen
+= Protokoll 2025-05-08: GitLab Konventionen
 
 == Formalia
 

@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-05-14 Synthese
+= Protokoll 2025-05-14: Synthese
 
 == Formalia
 

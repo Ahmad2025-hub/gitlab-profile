@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-05-07 Problemraum
+= Protokoll 2025-05-07: Problemraum
 
 == Formalia
 

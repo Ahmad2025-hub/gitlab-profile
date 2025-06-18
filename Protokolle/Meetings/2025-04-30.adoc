@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-04-30 Kennenlernen
+= Protokoll 2025-04-30: Kennenlernen
 
 == Formalia
 

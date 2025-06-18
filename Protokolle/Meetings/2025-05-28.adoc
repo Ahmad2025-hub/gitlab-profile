@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-05-28 Sprint Planning 1 & 2
+= Protokoll 2025-05-28: Sprint Planning 1 & 2
 
 == Formalia
 
