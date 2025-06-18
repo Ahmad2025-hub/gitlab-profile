@@ -1,5 +1,29 @@
 = Rechercheprotokoll: Automatisiertes Testen von LLM-Metriken
+:toc:
+:sectnums:
 
+== Ziel der Recherche
+
+== Ausgangsfragen
+
+== Systeme
+
+=== DeepEval
+=== LightEval
+=== lm-eval-harness
+=== G-Eval
+=== DAG
+=== QAG
+=== RAGAs
+=== Langfuse
+=== MLflow Evaluate
+=== HELM
+
+== Welches System sollten wir nutzen?
+
+=== DeepEval
+=== RAGAs
+=== Langfuse
 == Fazit
 
 == Quellen
