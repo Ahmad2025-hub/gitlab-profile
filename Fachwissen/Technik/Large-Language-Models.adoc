@@ -2,7 +2,7 @@
 
 == Grundlagen
 
-link:https://www.youtube.com/watch?v=LPZh9BOjkQs[Einsteiger Video von 3blue1brown [Englisch]]
+link:https://www.youtube.com/watch?v=LPZh9BOjkQs[Einsteiger Video von 3blue1brown [Englisch\]]
 
 == Output-Evaluation
 
