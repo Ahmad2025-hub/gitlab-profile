@@ -1,8 +1,8 @@
 :folder-base: Fachwissen/Betreuungsrecht/
 
-- link:{folder-base}Pitch[]
-- link:{folder-base}Themenstruktur[]
-- link:{folder-base}Vorstellung[]
+- link:{folder-base}Pitch.adoc[Pitch]
+- link:{folder-base}Themenstruktur.adoc[Themenstruktur]
+- link:{folder-base}Vorstellung.adoc[Vorstellung]
 
 == Hilfreiche Links
 
