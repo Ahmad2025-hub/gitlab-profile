@@ -172,9 +172,7 @@ Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort. Es ka
 
 * Meiner Meinung nach auf den ersten Blick eine sehr gute Wahl. Einfach aber vollständig bzw. weitreichend. Man müsste in Tests sehen wie es sich schlägt; vor Allem in Bezug auf die Richtigkeit (Answer Relevancy, Contextual Relevancy) der rechtlichen Beratung. 
 
-* Ich habe bereits einige Zeit damit verbracht eine lokale Version von DeepEval zum laufen zu bringen (siehe Quick-Start-Guide). Bisher klappt das aber nicht. Es sieht so aus als wäre der API-Key aktuell das Problem, da man einen gänzlich kostenlosen braucht, da ansonsten die Meldung ``You exceeded your current quota, please check your plan and billing details`` auftaucht.
-
-* Quick-Start: https://deepeval.com/docs/getting-started#create-your-first-test-run
+* Ich habe bereits einige Zeit damit verbracht eine lokale Version von DeepEval zum laufen zu bringen (https://deepeval.com/docs/getting-started#create-your-first-test-run[Quick-Start-Guide]). Bisher klappt das aber nicht. Es sieht so aus als wäre der API-Key aktuell das Problem, da man einen gänzlich kostenlosen braucht, da ansonsten die Meldung ``You exceeded your current quota, please check your plan and billing details`` auftaucht.
 
 '''
 
