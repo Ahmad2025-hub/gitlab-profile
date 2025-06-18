@@ -15,10 +15,10 @@ In diesem Text stellen wir die wichtigsten Kriterien vor, wie Genauigkeit, Leist
 |===
 a|*Accuracy and Performance*
 
-- <<Perplexity>>: Predicts next word accuracy  
-- <<Accuracy>>: Proportion of correct predictions  
-- <<BLEU>>: Precision-based text comparison  
-- <<ROUGE>>: Recall-oriented text evaluation
+- <<Perplexity,Perplexity>>: Predicts next word accuracy  
+- <<Accuracy,Accuracy>>: Proportion of correct predictions  
+- <<BLEU,BLEU>>: Precision-based text comparison  
+- <<ROUGE,ROUGE>>: Recall-oriented text evaluation
 
 a|*Bias and Fairness*
 
@@ -28,8 +28,8 @@ a|*Bias and Fairness*
 
 a|*Language Quality*
 
-- <<Fluency>>: Naturalness and grammar  
-- <<Coherence>>: Logical flow and consistency
+- <<Fluency,Fluency>>: Naturalness and grammar  
+- <<Coherence,Coherence>>: Logical flow and consistency
 
 a|*Content Quality*
 
