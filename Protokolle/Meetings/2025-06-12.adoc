@@ -47,7 +47,7 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 
 |Flo
 |Issues aufgeräumt und verfeinert, um Übersichtlichkeit zu bewahren
-|offen für neue Aufgaben
+|offen für neue AufgabenissuePath
 
 |Ramon
 |Probleme mit der Pipeline fixed
@@ -122,15 +122,15 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 |===
 |Issue |Anmerkung |Aufwandsschätzung (Weight für GitLab)
 
-|link:{issuePath}203[#203]
+|link:{issues-base}203[#203]
 |Entwicklungsumgebung lokal testen
 |3
 
-|link:{issuePath}204[#204]
+|link:{issues-base}204[#204]
 |Pipeline für end-to-end Test
 |8
 
-|link:{issuePath}207[#207]
+|link:{issues-base}207[#207]
 |end-to-end Test für Basischatfunktion
 |5
 |===
@@ -140,7 +140,7 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 Die Entscheidung für die Testframeworks Pytest und Playwright wurde festgehalten.
 Außerdem wurden die Ergebnisse der Recherchen zu den LLMs und den LLM-Metriken ausgewertet und diskutiert. Der Fokus wurde dabei auf die nächsten Schritte für das Team gelegt und es wurde evaluiert welche Daten und Methoden wir als Team erstellen bzw. generieren müssen und was das Team bereits von existierenden Systemen verwenden kann.
 
-=== Antwort-Qualitätskontrolle
+=== Antwort-Qualitätskontrolle link:{issues-base}179[#179]
 
 * 1000 Fragen, daraus 50 als repräsentative Stichprobe beim Sponsor bewerten lassen
 * Mind. ein Drittel zugestimmt
