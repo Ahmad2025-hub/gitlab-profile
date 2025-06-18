@@ -3,6 +3,16 @@ von Wanda Silberhorn
 :toc:
 :toclevels: 1
 
+== Ziel der Recherche
+
+Ziel ist es, einen Überblick über verfügbare LLMs mit Spezialisierung auf deutsches Recht zu erhalten, um später bei der Auswahl eines LLMs auf diese Möglichkeiten zu berücksichtigen.
+
+== Ausgangsfragen
+
+* Welche LLMs gibt es bereits, die auf deutsches Recht ausgelegt sind?
+* Wie einsetzbar sind diese?
+* Ist es sinnvoll, diese zu nutzen?
+
 == Erkenntnisse der Uni Bern
 
 Die Fachhochschule in Bern (BFH) beschäftigt sich mit dem Einsatz von LLMs im Rechtswesen.
