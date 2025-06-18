@@ -243,7 +243,7 @@ Erfasster Zeitaufwand: 24h 15m
 |0%
 
 |Reviews
-|link:{issues-base}196[#196]
+|link:{issues-base}196[#196], link:{issues-base}221[#221]
 |0m
 |0%
 
