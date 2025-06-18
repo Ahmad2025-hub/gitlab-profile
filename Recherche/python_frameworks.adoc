@@ -1,5 +1,5 @@
 :imagesdir-old: {imagesdir}
-:imagesdir: Recherche/python_frameworks_resources
+:imagesdir: Assets/Bilder
 
 = Python-Test-Frameworks
 :toc:
@@ -284,7 +284,7 @@ Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch
 image::testcontainers.png[width=60%]
 *Abbildung 1: Welche Probleme lösen Testcontainer?*
 
-Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann – zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
+Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann - zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
 
 === 3. playwright für UI-Tests
 
