@@ -1,3 +1,6 @@
 //== Architektur
 
-plantuml::Dokumentation/grobarchitektur.puml[]
+[plantuml]
+----
+include::./grobarchitektur.puml[]
+----
