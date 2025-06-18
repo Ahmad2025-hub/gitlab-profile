@@ -1,6 +1,3 @@
-:imagesdir-old: {imagesdir}
-:imagesdir: Recherche/Ansichten
-
 = Metriken zur Bewertung von LLM-Antworten – Eine Übersicht
 :toc:
 :toclevels: 1
@@ -12,10 +9,37 @@ Bewertungsmetriken ermöglichen die Vergleichbarkeit von Modellen, die Diagnose 
 Je nach Ziel des Benchmarks oder der Anwendung stehen dabei verschiedene Aspekte im Mittelpunkt, zum Beispiel Genauigkeit, Relevanz, Verständlichkeit, Faktentreue, Kreativität oder Fairness.
 In diesem Text stellen wir die wichtigsten Kriterien vor, wie Genauigkeit, Leistung, Voreingenommenheit und Fairness sowie weitere wichtige Messgrößen.
 
-image::LLM_Bewertungskriterien_View_1.png[Schlüsselmetriken für die LLM-Bewertung]
-*View 1: Schlüsselmetriken für die LLM-Bewertung von https://www.datacamp.com/de/blog/llm-evaluation[datacamp.com]*
 
-== Perplexität
+.Key Metrics for LLM Evaluation
+[cols="1,1", frame=all, grid=all]
+|===
+a|*Accuracy and Performance*
+
+- <<Perplexity>>: Predicts next word accuracy  
+- <<Accuracy>>: Proportion of correct predictions  
+- <<BLEU>>: Precision-based text comparison  
+- <<ROUGE>>: Recall-oriented text evaluation
+
+a|*Bias and Fairness*
+
+- <<Demographic_Parity,Demographic parity>>: Consistent across groups  
+- <<Equal_Opportunity,Equal opportunity>>: Even error distribution  
+- <<Counterfactual_fairness,Counterfactual fairness>>: Sensitivity to attributes
+
+a|*Language Quality*
+
+- <<Fluency>>: Naturalness and grammar  
+- <<Coherence>>: Logical flow and consistency
+
+a|*Content Quality*
+
+- Factuality: Accuracy of information  
+- Relevance: Appropriateness to context  
+- Diversity: Variety in generated content
+|===
+
+
+== [[Perplexity]]Perplexität
 
 Die genaue Messung der Leistung ist ein wichtiger Schritt, um die Fähigkeiten eines LLMs besser zu verstehen. 
 Ein grundlegender Maßstab dafür ist die Komplexität, mit der gemessen wird, wie gut ein LLM das nächste Wort in einer Wortfolge vorhersagen kann. 
@@ -24,7 +48,7 @@ Danach betrachten wir die umgekehrte Wahrscheinlichkeit, wenn ein Wort eine hohe
 Zum Schluss normalisieren wir diese Werte, indem wir den Durchschnitt der umgekehrten Wahrscheinlichkeiten über alle Wörter in der Testmenge bilden.
 Niedrigere Perplexitätswerte zeigen, dass das Modell das nächste Wort genauer vorhersagen kann – das bedeutet eine bessere Leistung.
 
-== Genauigkeit
+== [[Accuracy]]Genauigkeit
 
 Die Genauigkeit ist eine häufig genutzte Metrik für Klassifizierungsaufgaben. Sie gibt den Anteil der richtigen Vorhersagen an, die das Modell trifft. 
 Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Korrektheit“ der Ausgabe jedoch schwerer zu definieren als bei Aufgaben wie Stimmungsanalyse oder Themenklassifizierung.
@@ -42,11 +66,11 @@ Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Ko
 |Likert-Skalen, Rankings, Kommentare
 |===
 
-== BLEU/ROUGE-Werte
+== BLEU/ROUGE-Werte 
 
 BLEU (Bilingual Evaluation Understudy) und ROUGE (Recall-Oriented Understudy for Gisting Evaluation) werden verwendet, um die Qualität des generierten Textes zu bewerten, indem er mit Referenztexten verglichen wird.
 
-_BLEU_ misst die Präzision bei maschinellen Übersetzungen:
+[[BLEU]]_BLEU_ misst die Präzision bei maschinellen Übersetzungen:
 Wenn eine maschinelle Übersetzung die gleichen Wörter wie eine menschliche Referenz verwendet, erhält sie eine hohe BLEU-Punktzahl.
 Die zentrale Aufgabe bei der BLEU-Berechnung besteht darin, die n-Gramme der maschinellen Übersetzung mit denen der Referenzübersetzung zu vergleichen und die Anzahl der Übereinstimmungen zu zählen – unabhängig von der Position im Satz. Je mehr Übereinstimmungen es gibt, desto besser wird die Übersetzung bewertet.
 
@@ -78,21 +102,21 @@ Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *ein
 
 '''
 
-_ROUGE_ konzentriert sich auf die Wiedererkennung relevanter Inhalte: 
+[[ROUGE]]_ROUGE_ konzentriert sich auf die Wiedererkennung relevanter Inhalte: 
 Es prüft, ob der maschinell erzeugte Text die zentralen Ideen einer menschlichen Referenzzusammenfassung erfasst.
 Die Metrik wird eingesetzt, um automatisch die Qualität einer Zusammenfassung zu bewerten – durch den Vergleich mit idealen, von Menschen erstellten Referenzzusammenfassungen.
 ROUGE umfasst mehrere Varianten. Die vier wichtigsten sind:
 
-=== *_ROUGE-N_*
+=== ROUGE-N
 
-ROUGE-N ist eine auf *Recall* basierende Metrik, die die Überlappung von *n*-Grammen zwischen einer Kandidaten- und einer Referenzzusammenfassung misst.  
+ROUGE-N ist eine auf link:https://www.python-kurs.eu/metriken.php#Pr%C3%A4zision[*Recall*] basierende Metrik, die die Überlappung von *n*-Grammen zwischen einer Kandidaten- und einer Referenzzusammenfassung misst.  
 Sie berechnet die maximale Anzahl überlappender *n*-Gramme und teilt diese durch die Gesamtzahl der *n*-Gramme in den Referenzen.  
 Je mehr Referenzzusammenfassungen vorhanden sind, desto größer ist der Nenner – was widerspiegelt, dass es mehrere gültige Referenzfassungen geben kann.
 
-=== *_ROUGE-L_*
+=== ROUGE-L
 
 ROUGE-L basiert auf der *Longest Common Subsequence* (LCS) zwischen Kandidat und Referenz.  
-Sie kombiniert LCS-basierten *Recall* und *Precision* zu einem F-Maß. In der Praxis (z. B. bei DUC) wird häufig nur der Recall (Rlcs) betrachtet, indem der β-Wert entsprechend hoch gesetzt wird.
+Sie kombiniert LCS-basierten *Recall* und link:https://www.python-kurs.eu/metriken.php#Recall[*Precision*] zu einem link:https://www.python-kurs.eu/metriken.php#F1-score[F-Maß]. In der Praxis (z. B. bei DUC) wird häufig nur der Recall (Rlcs) betrachtet, indem der β-Wert entsprechend hoch gesetzt wird.
 
 ==== ROUGE-L – Vorteile
 
@@ -101,14 +125,14 @@ Sie kombiniert LCS-basierten *Recall* und *Precision* zu einem F-Maß. In der Pr
 
 ROUGE-L = 1 bedeutet identische Texte, ROUGE-L = 0 bedeutet keine Gemeinsamkeit in der Wortreihenfolge.
 
-=== *_ROUGE-W (Weighted LCS)_*
+=== ROUGE-W (Weighted LCS)
 
 ROUGE-W erweitert ROUGE-L durch Berücksichtigung der räumlichen Struktur der Übereinstimmungen.  
 Der gewichtete LCS-Ansatz (WLCS) belohnt längere, zusammenhängende Übereinstimmungen stärker als verstreute.
 Dies wird erreicht, indem bei der dynamischen Programmierung die Länge der aktuellen aufeinanderfolgenden Übereinstimmung (k) zwischen den Positionen `x_i` und `y_j` berücksichtigt wird.
 Das Ergebnis ist eine nuanciertere Bewertung, die Kohärenz und sprachlichen Fluss besser abbildet als ROUGE-L.
 
-=== *_ROUGE-S (Skip-Bigram)_*
+=== ROUGE-S (Skip-Bigram)
 
 ROUGE-S basiert auf *Skip-Bigram-Co-Occurrence*-Statistiken.  
 Es misst die Überlappung von Wortpaaren (Bigrammen), die in derselben Reihenfolge auftreten, aber durch beliebige Lücken getrennt sein dürfen.
@@ -158,23 +182,23 @@ HITL hat enorme Vorteile und kann folgendes sichern:
 
 == Menschliche Metriken
 
-=== Geläufigkeit (Fluency)
+=== [[Fluency]]Geläufigkeit (Fluency)
 
 Diese Metrik misst, wie natürlich, flüssig und grammatikalisch korrekt ein generierter Text ist. Eine hohe Geläufigkeit bedeutet, dass der Text sich wie von einem Menschen verfasst liest, keine auffälligen syntaktischen Fehler enthält und stilistisch zur jeweiligen Situation passt. Für eine Betreuungsintelligenz ist das entscheidend, da eine ungelenke oder maschinenhafte Sprache das Vertrauen der Nutzenden untergraben kann. Die Bewertung erfolgt üblicherweise über Likert-Skalen, z. B. von 1 (unverständlich) bis 5 (sehr natürlich).
 
-=== Kohärenz (Coherence)
+=== [[Coherence]]Kohärenz (Coherence)
 
 Kohärenz bezeichnet die logische Konsistenz und den inneren Zusammenhang eines Textes. Eine kohärente Antwort folgt einer nachvollziehbaren Argumentationslinie, bezieht sich korrekt auf vorherige Aussagen und widerspricht sich nicht. In einer betreuenden Rolle – etwa bei der Beantwortung von Fragen oder im Feedbackprozess – muss der Text nicht nur korrekt, sondern auch in sich schlüssig sein. Kohärenz kann durch manuelles Rating, z. B. im Vergleich zu erwartbaren Antwortstrukturen, erfasst werden.
 
-=== Kontrafaktische Fairness (Counterfactual Fairness)
+=== [[Counterfactual_fairness]]Kontrafaktische Fairness (Counterfactual Fairness)
 
 Diese Metrik prüft, ob sich die Antwort des Modells verändert, wenn man hypothetisch ein sensibles Attribut – wie Geschlecht, Alter, Name oder Herkunft – ändert, während der restliche Input identisch bleibt. Eine faire Betreuungsintelligenz sollte unabhängig von solchen Merkmalen konsistente Aussagen treffen. Abweichungen deuten auf mögliche Verzerrungen oder Vorurteile hin. Die kontrafaktische Bewertung kann systematisch durchgeführt werden, indem gezielt veränderte Eingaben getestet und die Modellantworten verglichen werden.
 
-=== Demografische Parität (Demographic Parity)
+=== [[Demographic_Parity]]Demografische Parität (Demographic Parity)
 
 Diese Metrik bewertet, ob bestimmte Gruppen (z. B. nach Alter, Geschlecht, ethnischer Zugehörigkeit) im Durchschnitt gleich behandelt werden. In einer Betreuungsintelligenz bedeutet das z. B., dass Empfehlungen oder Bewertungen nicht systematisch einer bestimmten Gruppe gegenüber positiver oder negativer ausfallen. Die Parität wird in der Praxis oft anhand der Verteilung von positiven/negativen Outputs pro Gruppe gemessen. Ein signifikanter Unterschied weist auf mögliche Benachteiligung hin.
 
-=== Chancengleichheit (Equal Opportunity)
+=== [[Equal_Opportunity]]Chancengleichheit (Equal Opportunity)
 
 Diese Metrik legt den Fokus auf eine gleichmäßige Verteilung der Fehlerraten zwischen den Gruppen – insbesondere auf Falsch-Negativ-Raten. In einer Betreuungsintelligenz kann das bedeuten, dass z. B. Hilfsangebote oder Warnungen nicht für eine bestimmte Nutzergruppe systematisch unterbleiben. Ein gerechtes System sollte gleiche Erfolgs- und Fehlerchancen für alle bieten. Chancengleichheit wird operationalisiert, indem die Fehlerverteilung gezielt für verschiedene Gruppen erhoben und verglichen wird.
 
@@ -187,9 +211,9 @@ Die Bewertung einer „Betreuungsintelligenz“ erfordert eine durchdachte Kombi
 Diese Metriken helfen bei der objektiven Analyse sprachlicher Qualität und faktischer Korrektheit, insbesondere bei standardisierten Aufgaben wie Musterschreiben oder Erklärtexten:
 
 * *BLEU / ROUGE*, um Antworten mit Referenzantworten zu vergleichen; nützlich für standardisierte Aufgaben wie Musterschreiben oder Erklärtexte.  
-* *BERTScore* für semantische Embeddings; geeignet für juristisch formulierte Texte.  
+* *link:https://huggingface.co/spaces/evaluate-metric/bertscore[_BERTScore_]* für semantische Embeddings; geeignet für juristisch formulierte Texte.  
 * *link:https://arxiv.org/pdf/2102.01454[_MAUVE_]*, um die Ähnlichkeit zur menschlichen Sprache zu messen; wichtig für natürlich klingende Kommunikation mit Klient:innen oder Behörden.
-* *FactScore*, *TruthfulQA* zur Messung der faktischen Richtigkeit juristischer Aussagen, Definitionen oder Abläufe.
+* *link:https://arxiv.org/abs/2305.14251[_FactScore_]*, *link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/blob/177-recherche-llm-benchmarking/Recherche/LLM%20Benchmarking%20Uebersicht.adoc#user-content-truthfulqa-link-zum-paper[_TruthfulQA_]* zur Messung der faktischen Richtigkeit juristischer Aussagen, Definitionen oder Abläufe.
 
 === 2. Menschliche Evaluationsmetriken (qualitativ)
 
@@ -223,18 +247,18 @@ Dabei sind insbesondere juristische Genauigkeit, ethische Unbedenklichkeit und v
 
 === Empfehlungen für unser Projekt
 
-*1. Hybrides Evaluationsschema entwickeln*: Kombination aus automatischer Textanalyse (z. B. BERTScore, TruthfulQA) und menschlicher Bewertung durch Betreuungsexpert:innen und Jurist:innen.
+. *Hybrides Evaluationsschema entwickeln*: Kombination aus automatischer Textanalyse (z. B. BERTScore, TruthfulQA) und menschlicher Bewertung durch Betreuungsexpert:innen und Jurist:innen.
 So bekommen wir sowohl Skalierbarkeit als auch inhaltliche Tiefe.
 
-*2. Bewertungs-Checkliste* einführen, die sich an qualitativen Metriken wie Relevanz, juristischer Richtigkeit und Erklärbarkeit orientiert. Damit stellen wir sicher, dass unsere Bewertungen nachvollziehbar und konsistent sind.
+. *Bewertungs-Checkliste* einführen, die sich an qualitativen Metriken wie Relevanz, juristischer Richtigkeit und Erklärbarkeit orientiert. Damit stellen wir sicher, dass unsere Bewertungen nachvollziehbar und konsistent sind.
 
-*3. Bias-Tests standardisieren*: Das könnten wir zum Beispiel über regelmäßige Stichproben nach dem Prinzip kontrafaktischer Fairness machen, so lassen sich Verzerrungen gezielt erkennen.
+. *Bias-Tests standardisieren*: Das könnten wir zum Beispiel über regelmäßige Stichproben nach dem Prinzip kontrafaktischer Fairness machen, so lassen sich Verzerrungen gezielt erkennen.
 
-*4. Feedback-System* einbauen, mit dem Nutzer:innen problematische oder unklare Antworten markieren und kommentieren können. Das stärkt die Rückkopplung und hilft uns bei der Weiterentwicklung.
+. *Feedback-System* einbauen, mit dem Nutzer:innen problematische oder unklare Antworten markieren und kommentieren können. Das stärkt die Rückkopplung und hilft uns bei der Weiterentwicklung.
 
-*5. Fachliche Validierung priorisieren*, da wir vor allem mit Empfehlungen arbeiten, die rechtliche oder ethische Implikationen haben.
+. *Fachliche Validierung priorisieren*, da wir vor allem mit Empfehlungen arbeiten, die rechtliche oder ethische Implikationen haben.
 
-*6. Prototypen iterativ testen*,idealerweise mit Musterdialogen aus echten Betreuungssituationen. Das bringt Praxisnähe und zeigt frühzeitig, wo es noch hakt.
+. *Prototypen iterativ testen*, idealerweise mit Musterdialogen aus echten Betreuungssituationen. Das bringt Praxisnähe und zeigt frühzeitig, wo es noch hakt.
 
 == Quellen
 
