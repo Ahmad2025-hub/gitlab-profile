@@ -1,5 +1,4 @@
 = Rechercheprotokoll: LLMs mit Fokus auf deutsches Recht
-von Wanda Silberhorn
 :toc:
 :toclevels: 1
 
