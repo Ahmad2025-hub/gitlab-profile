@@ -2,8 +2,9 @@
 :imagesdir: Assets/Bilder
 
 == Commit Messages
+
 Commit Messages sind genauso wie Quellcode und Kommentare in Englisch zu verfassen.
-Für die Formulierung halten wir uns an die Richtlinien von [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Für die Formulierung halten wir uns an die Richtlinien von https://www.conventionalcommits.org/en/v1.0.0/[Conventional Commits].
 Dabei schreiben wir aber den Commit-Typ und den Commit-Betreff grundsätzlich groß, also zum Beispiel: `Feat: Add button for user login`.
 
 === Commit-Typen
@@ -38,15 +39,23 @@ Der Ablauf sieht wie folgt aus:
 .. Dem Issue eine Beschreibung geben.
 .. Dem Issue notwendige Eigenschaften (Meta-Daten) geben.
 .. Gegebenenfalls dem Issue direkt eine zuständige Person zuweisen.
+
+image::Contributing-Create_Merge_Request.png[Merge-Request aus Issue heraus erstellen]
+
 . Erstellen eines Merge-Requests.
 .. Sich selbst als zuständige Person zuweisen.
 +
 Der Merge-Request soll direkt basierend auf dem Issue erstellt werden.
+
+image::Contributing-Create_Merge_Request_Branch.png[Branch zusammen mit Merge-Request anlegen]
+
 Dies bringt einige Vorteile mit sich:
 
 * Merge-Request und Issue werden direkt einander zugeordnet.
 * Der Merge-Request übernimmt die Meta-Daten des Issues.
 * Es wird ein sinnvoll benannter Branch erstellt.
+
+image::Contributing-New_Merge_Request.png[Merge-Request Formular]
 
 . Änderungen im Branch vornehmen.
 .. Änderungen im Branch committen.
@@ -97,6 +106,7 @@ Da hierbei prinzipiell auch Änderungen überschrieben werden und somit verloren
 Die Entwickler von `git` haben dieses Problem selber bemerkt und die CLI-Option `--force-with-lease` eingeführt.
 Diese sorgt dafür, dass nur `remote` Branches überschrieben werden, von welchen der Stand lokal bekannt ist (also vorher bei einem `git fetch` schon einmal heruntergeladen wurde).
 Das Kommando zum Pushen sieht dann wie folgt aus:
+
 [source,shell]
 ----
 git push --force-with-lease
@@ -171,18 +181,22 @@ So muss man mit der Option:
 [alias]
 c = commit
 ----
+
 anstelle von `git commit` nur noch `git c` schreiben.
 
 Im Stammverzeichnis des Repositories ist eine `.gitconfig` Datei mit einigen hilfreichen Aliasen und Einstellungen hinterlegt.
 Diese kann bei Bedarf benutzt und auch für die eigenen Zwecke erweitert werden.
 
 === GUI
+
 Wenn man eine graphische Übersicht aller Branches sich anzeigen lassen möchte, kann dies auch mit dem auf den meisten Systemen installierten Tool `gitk` gelingen.
 Dazu muss man einfach im jeweiligen Repository folgendes Kommando ausführen:
+
 [source,shell]
 ----
 gitk --all&
 ----
+
 Dies startet `gitk` mit einer Übersicht aller Branches im Hintergrund (man kann weiter Kommandos in der Shell ausführen).
 Natürlich kann man auch die Visualisierung in VS Code oder in der GitLab-UI benutzen.
 

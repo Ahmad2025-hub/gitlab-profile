@@ -1,0 +1,66 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-05-15: Prototyping
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-15
+|17:15 bis 19:00 Uhr
+|LI119-S (war zunächst abgeschlossen)
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+.3+|Alle
+|Synthese Dokument lesen und potentiell Feedback geben
+|2025-05-20
+|
+
+|Prototypen der eigenen Ideen fertigstellen & im zugehörigen Issue Bild als Kommentar hochladen
+|2025-05-17
+|
+
+|Prototypen der anderen Gruppen anschauen und Feedback geben
+|2025-05-19
+|
+|===
+
+== Ergebnisse
+
+* Papier-Prototypen für alle Ideen wurden erstellt
+
+== Agenda
+
+. Ergebnis Synthese
+. Prototyping

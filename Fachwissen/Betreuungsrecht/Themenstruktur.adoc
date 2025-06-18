@@ -1,0 +1,187 @@
+= Themenstruktur für die KI von Betreuungsintelligenz.de
+:toc:
+:toc-title:
+
+== Neubetreuung
+
+. Vorstellung bei Institutionen
++
+ausreichend guter Wissensstand von Haus aus, Vorlagen ausarbeiten
+
+.. Banken (Kontoeröffnung, Vollmachten, Zugang zu bestehenden Konten)
+.. Sparkassen (Unterschiede zu Banken, spezifische Anforderungen)
+.. Krankenkassen (Einreichen von Betreuungsvollmachten)
+.. Rentenversicherung (Anmeldung und Kommunikation)
+.. Pflegekassen (Pflegeanträge stellen)
+
+. Erstgespräch mit Betreuten
+
+.. Grundlagen des Erstkontakts
+.. Aufklärung über Rechte und Pflichten des Betreuers
+.. Klärung der Bedürfnisse des Betreuten
+
+. Einholen von Unterlagen
+
+.. Geburtsurkunde
+.. Rentenbescheide
+.. Krankenversicherungskarten
+.. Bankunterlagen
+
+. Einleitung rechtlicher Maßnahmen
+
+.. Beantragung von Betreuungsvollmachten
+.. Einholung von Einwilligungsvorbehalten bei Gericht
+.. Erstes Berichtswesen ans Betreuungsgericht
+
+== Behörden
+
+. Wohngeldstelle
+
+.. Antragsstellung
+.. Widerspruchsfristen
+.. Untätigkeitsklagen bei Nichtbearbeitung
+
+. Sozialamt
+
+.. Grundsicherung beantragen
+.. Pflegehilfen und Zuschüsse
+.. Rückforderungsansprüche des Amts prüfen
+
+. Jobcenter
+
+.. Leistungen beantragen
+.. Sanktionen anfechten
+.. Fristen und Widersprüche
+
+. Jugendamt
+
+.. Anträge für minderjährige Betreute
+.. Klärung von Vormundschaften
+.. Unterstützung bei Familienkonflikten
+
+== Finanzen
+
+. Schuldnerberatung
+
+.. Erstellung von Schuldenübersichten
+.. Vorbereitung auf Insolvenzverfahren
+
+== Budgetverwaltung
+
+.. Haushaltspläne erstellen
+.. Kontrolle der monatlichen Ausgaben
+
+. Steuern
+
+.. Steuerklärungen für Betreute
+.. Steuerbefreiungen und Fristen
+
+. Pfändungsschutz
+
+.. Einrichtung von P-Konten
+.. Pfändungsschutzmaßnahmen ergreifen
+
+== Gerichtliches
+
+. Berichtswesen
+
+.. Erstellung von Berichten für das Betreuungsgericht
+.. Dokumentation von Entscheidungen und Maßnahmen
+
+. Gerichtliche Anträge
+
+.. Genehmigung von Ausgaben
+.. Erhöhung des Vergütungssatzes
+.. Aufhebung der Betreuung
+
+. Untätigkeitsklagen
+
+.. Voraussetzungen und Vorgehen
+.. Formulierungen und Fristen
+
+. Rechtsmittel
+
+.. Einsprüche und Beschwerden
+.. Umgang mit gerichtlichen Entscheidungen
+
+== Medizin und Gesundheit
+
+. Pflegeversicherung
+
+.. Pflegegrad beantragen
+.. Widersprüche bei Ablehnung
+
+. Medizinische Vollmachten
+
+.. Vertretung bei Ärzten
+.. Zustimmung zu Behandlungen
+
+. Unterbringungsmaßnahmen
+
+.. Einleitung bei psychiatrischer Unterbringung
+.. Gerichtliche Genehmigungen einholen
+
+== Bildung und Arbeit
+
+. Ausbildungsförderung
+
+.. BAföG-Anträge
+.. Fristen und Widersprüche
+
+== Arbeitsvermittlung
+
+.. Zusammenarbeit mit der Agentur für Arbeit
+.. Unterstützung bei Umschulungen
+
+. Weiterbildungen
+
+.. Anträge auf Fördermittel
+.. Auswahl passender Programme
+
+== Vorlagen und Dokumente
+
+. Gerichtsschreiben
+
+.. Untätigkeitsklage
+.. Antrag auf Kostenübernahme
+
+. Behördliche Schreiben
+
+.. Anträge auf Sozialleistungen
+.. Widersprüche gegen Bescheide
+
+. Formulare
+
+.. Erstellung und Ausfüllhilfe
+.. Übersicht notwendiger Unterlagen
+
+== Aktuelle Gerichtsurteile
+
+. Relevanz im Betreuungsalltag
+
+.. Interpretation neuer Urteile
+.. Anwendung auf laufende Fälle
+
+. Regelmäßige Updates
+
+.. Monitoring von Gesetzesänderungen
+.. Zusammenfassungen für Nutzer:innen
+
+== Kommunikation und Soft Skills
+
+ausreichend guter Wissensstand von Haus aus
+
+. Gespräche mit Betreuten
+
+.. Konfliktlösung
+.. Verständnisvolle Kommunikation
+
+. Zusammenarbeit mit Angehörigen
+
+.. Aufklärung über Rechte und Pflichten
+.. Vermittlung in schwierigen Situationen
+
+. Netzwerken
+
+.. Austausch mit anderen Betreuern
+.. Zusammenarbeit mit Vereinen und Institutionen

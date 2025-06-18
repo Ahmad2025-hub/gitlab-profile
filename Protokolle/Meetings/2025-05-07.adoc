@@ -1,0 +1,83 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-05-07: Problemraum
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-07
+|13:45 bis 18:20 Uhr
+|LI119-S
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Samuel Hauk (Sponsor)
+. Andreas Both (Dozent)
+. Daniel Kretschmer
+. Florian Wolf
+. Mose Schmiedel
+. Parnian Hajian
+. Matthes Böttcher
+. Kevin Viehweger
+. Julia Liese
+. Jakob Glück
+. Ramón Hinke
+. Wanda Silberhorn
+. Benjamin Klopf
+. Jonas Schwabe
+. Mohammed Ahmed Ali Omar
+. Ahmad Al Khatib
+. Judith Schmiedchen
+. Moritz Schulz
+. Yannick Poitzsch
+. Máté Károly Váradi
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|@daniel.kretschmer
+|Erarbeitetes Dokument an Sponsor schicken
+|
+|
+
+|Sponsor
+|Fragenkatalog für weiteres Feedback an andere Betreuer weiterleiten
+|
+|
+|===
+
+== Ergebnisse
+
+* Einführung Rolle Snackbeauftragte, jeweils Wechsel pro Meeting, Preisbereich ~5€.
+** https://docs.google.com/spreadsheets/d/1eN-qX2aon6xSajRoUeq_K9PzZ9u2NjWxzEtHk8T8Cnw/edit?usp=sharing[Tabelle] zur Abstimmung wer wann dran ist.
+* Link zum Formular für anonymes Feedback wird in Mattermost geteilt
+* Fragenkatalog zur Erörterung des Problemraums erarbeitet, Ergebnisse sind in einem link:https://docs.google.com/document/d/14YsRfDzt3pXHXuOwhI_bbYj8C0nUqbvtVEqxNvqs5as/edit?usp=sharing[separatem Dokument] festgehalten.
+* Fragenkatalog mit Projektsponsor durchgegangen, Ergebnisse sind in einem link:https://docs.google.com/document/d/1hiyK6bucoVy9jLT8xqpyiwfPqPFRmxwyOTlneIyQNRs/edit?usp=sharing[separatem Dokument] festgehalten.
+
+== Agenda
+
+. Erinnerung Eintragung Opal Gruppe
+. Hinweis Mattermost
+** Jede(r) soll den Link zu Mattermost in GitLab anklicken
+. Zusammentragen der Ergebnisse für die Findung des Problemraums
+** Besprechung der vorbereiteten Fragen in 3er-Gruppen
+** Aufteilung der 3er Gruppen in 3 Gruppen (1 Projektmanager pro Gruppe)
+*** Projektmanager leiten Gruppen etwas an
+** Besprechung der Gruppenergebnisse im Plenum
+. Erinnerung Hausaufgabe (GitLab Workflow)
+. Ankündigung eines Formulars für anonymes Feedback
+. Treffen mit Sponsor ab 15:50 bis Open End
+** Anwendung der Fragen durch Projektmanager, um den Problemraum zu finden
+** Entwickler können freiwillig dabei sein
+** Vielleicht weitere Betreuer neben dem Sponsor
+. Hinweis & groben Ablauf für nächsten Termin am 08.05.

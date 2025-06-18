@@ -1,0 +1,149 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-04-30: Kennenlernen
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-04-30
+|13:45 bis 17:00 Uhr
+|Parkplatz (Abgeschlossen) [.line-through]#LI119-S#
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Daniel Kretschmer
+. Florian Wolf
+. Mose Schmiedel
+. Parnian Hajian
+. Matthes Böttcher
+. Kevin Viehweger
+. Julia Liese
+. Jakob Glück
+. Ramón Hinke
+. Wanda Silberhorn
+. Benjamin Klopf
+. Jonas Schwabe
+. Ahmad Al Khatib
+. Judith Schmiedchen
+. Yannick Poitzsch
+. Máté Károly Váradi
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|Alle
+|Fragen für die Findung des Problemraums überlegen
+|
+|
+
+|Entwickler
+|GitLab Workflow kennenlernen
+|
+|link:{issues-base}27[#27]
+
+|Projektmanager
+|Merge Requests der Entwickler bearbeiten
+|
+|link:{issues-base}27[#27]
+
+|@daniel.kretschmer
+|Weitere Termine im OPAL-Kalender eintragen
+|
+|
+
+.2+|@florian.wolf.1
+|Herrn Höppner über geforderten GitLab-Zugang des Sponsors informieren
+|
+|link:{issues-base}1[#1]
+
+|Mit Herrn Höppner Zugang des Teams auf Mattermost klären
+|
+|link:{issues-base}52[#52]
+
+
+.2+|@mose.schmiedel
+|Mit Herrn Both und Herrn Höppner Lösung bezüglich des nicht aufgeschlossenen Raums finden
+|
+|
+
+|Mit Herrn Both Konsultation vereinbaren
+|
+|
+|===
+
+== Agenda
+
+. Vorstellungsrunde Master
+. Kennenlern Fragen (Rangeverteilung)
+
+* Tabs oder Spaces
+* Fronted oder Backend
+* Mac, Linux oder Windows
+* VI bis IDE
+* Programmiererfahrung
+
+. Vorstellungsrunde Bachelor
+
+* Themenvorschläge:
+
+** Name
+** Herkunft
+** Semester
+** Motivation
+** Flo: Lieblingsdino
+** Daniel: Lieblingsserie/-Film
+** Mose: Lieblingskünstler
+
+. Quiz (3x 5 Fragen)
+
+* Aufteilung in 3 Teams
+* Ein Master stellt seine Fragen, andere Master können mitraten
+
+. Projektthemen
+
+.. Organisatorisches
+
+* Alle in Opal in die Gruppe eingetragen?
+* Alle Zugriff auf das GitLab?
+* Alle Teil der Gruppe in Mattermost?
+* Treffen nach vorgegebenen Terminen und zunächst immer Vorort
+    ** Wird auch im OPAL in den Kalender eingetragen, bei Änderungen schreiben wir eine Mail
+* Kommunikation (intern)
+    ** Mattermost: kurze Fragen
+    ** GitLab: thematische Diskussionen
+* Kommunikation mit Sponsor
+    ** Durch die Master
+
+.. Bericht vom ersten Sponsortreffen
+
+.. Hausaufgaben
+
+... GitLab
+    .... Namen und GitLab-ID in README.adoc eingetragen
+    .... Issue erstellen
+    .... Zugehörigen Branch erstellen
+    .... Merge-Request erstellen (Master als Reviewer)
+... Design-Thinking
+    .... Fragen für die Findung des Problemraums überlegen
+
+. Planung
+
+* Nächster Termin ist der 07.05.
+
+** Zusammentragen der Ergebnisse für die Findung des Problemraums
+** Danach Anwendung der Fragen durch Master, um den Problemraum zu finden
+    ** Entwickler können freiwillig dabei sein
+    ** Vielleicht weitere Betreuer neben dem Sponsor
+
+. Fragen der Bachelor
+. Ausklang

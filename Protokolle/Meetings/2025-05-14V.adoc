@@ -1,0 +1,44 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-05-14: Vorbesprechung
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-14
+|12:45 bis 13:45 Uhr
+|LI119-S
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Daniel Kretschmer
+. Florian Wolf
+. Mose Schmiedel
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|@florian.wolf.1
+|Papier für Prototypen mitbringen
+|2025-05-15
+|
+|===
+
+== Ergebnisse
+
+* Zukünftige Vorbesprechungen werden nicht mehr als eigenständige Treffen geführt, wenn am gleichen Tag ein Meeting mit dem gesamten Team stattfindet, da das Hauptthema meist ohnehin nur die Agenda des anschließenden Meetings behandelt wird.
+** Gleiches gilt für Nachbesprechungen, diese werden ebenfalls in die Meetings am gleichen Tag eingegliedert.
+
+== Agenda
+
+. Agenda 2025-05-14

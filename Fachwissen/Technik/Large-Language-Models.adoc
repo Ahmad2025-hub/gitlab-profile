@@ -1,0 +1,13 @@
+= Large Language Models
+
+== Grundlagen
+
+link:https://www.youtube.com/watch?v=LPZh9BOjkQs[Einsteiger Video von 3blue1brown [Englisch\]]
+
+== Output-Evaluation
+
+link:https://www.confident-ai.com/blog/llm-evaluation-metrics-everything-you-need-for-llm-evaluation[Evaluating Responses]
+
+link:https://www.confident-ai.com/blog/llm-chatbot-evaluation-explained-top-chatbot-evaluation-metrics-and-testing-techniques[Evaluation Conversations]
+
+link:https://finetunedb.com/blog/how-to-evaluate-large-language-model-outputs/[Building evaluation framework]

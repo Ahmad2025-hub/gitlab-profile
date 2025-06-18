@@ -1,0 +1,67 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-05-21: Prototypen Feedback
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-05-21
+|13:45 bis 17:00 Uhr
+|LI119-S & LI113-S
+|Daniel Kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Samuel Hauk (Sponsor)
+. Tobias Höppner (Dozent)
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Moritz Schulz
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Ergebnisse
+
+* Minimum Viable Product (MVP) nutzt wenn möglichst simple KI, kein RAG etc.
+* Ab Sprint 2 werden Merge Requests zunächst von einem anderen Entwickler gereviewed und erst danach von einem Projektmanager bzw. dedizierten Reviewer
+* Pipeline soll so viele Konventionen wie möglich abdecken (Linting, Formatting, Typechecking), müssen für Merge Request erfolgreich abgeschlossen sein
+* link:../../../tree/main/Design-Thinking/Papier-Prototypen[Feedback Papier-Prototypen] => link:../../../tree/main/README.adoc#user-content-prototypen[Papier-Prototypen] für Minimum Viable Product (MVP) und Vision für spätere Erweiterungen
+* link:../../../tree/main/README.adoc#user-content-anforderungen[Nicht-funktionale Anforderungen] festgehalten
+
+== Agenda
+
+Treffen mit Sponsor ab 13:45 bis Open End
+
+. Vorstellung der Papier-Prototypen, um Lösungsansatz zu finden (bis 16:30 Uhr)
++
+love it, change it, leave it - akzeptieren, verbessern, verwerfen
++
+Zunächst 5 Minuten pro Ansatz
+
+.. Erklärung Ablauf
+… Feedback mitschreiben
+.. Feedback umsetzen
+.. Sobald eigene Prototypen abgeschlossen sind, andere Gruppen unterstützen (Aufteilen), maximal 5 Personen pro Gruppe
+.. Mögliche Nicht-funktionale Anforderungen überlegen
+.. Tasks für Projektbericht fortsetzen (gegenseitig helfen)
+. Projektbeschreibung formulieren
+. Nicht-funktionale Anforderungen festlegen

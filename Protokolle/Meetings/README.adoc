@@ -1,0 +1,49 @@
+:meeting-protocol-base: Protokolle/Meetings/
+
+== Workflow
+
+Der Ablauf zur Erstellung von Protokollen.
+
+. Falls zugehöriges Treffen noch nicht existiert, dieses erstellen. Ansonsten Issue erstellen und unter Linked Items als 'relates to' einstellen.
+.. Titel auf `Protokoll '2025-mm-dd {Thema}' schreiben` ändern.
+.. Metadaten setzen (insbesondere Label 'Protokoll')
+.. Template für den passenden Tag auswählen
+.. Thema, Datum, Uhrzeit, Ort und Protokollführer anpassen
+. Merge Request basierend auf dem Protokoll-Issue erstellen
+. Protokoll auf Basis des Templates `00_template.adoc` anlegen
+.. Teilnehmerliste kann aus dem Google Sheets kopiert werden
+. Protokoll im Archiv-Abschnitt verlinken
+
+Der Inhalt des Protokolls sollte die wichtigsten Punkte des Treffens zusammenfassen, wenn Informationen an anderer Stelle bereits ausführlich dokumentiert sind, soll auf diese verwiesen werden.
+
+Protokolle sollten zeitnah nach dem Treffen erstellt werden, um die Informationen schnell zugänglich zu machen.
+Erwartung ist, dass mindestens die Mitschrift des Meeting noch am selben Tag im Merge Request eingepflegt wird.
+Weitere Nacharbeit kann auch später noch erfolgen.
+
+== Kürzel
+
+Die Kürzel für die Protokolle sind wie folgt aufgebaut
+
+. Keins für allgemeine Team-Meetings
+. K für Konsultationen
+. S für Sponsor-Meetings
+. V für Vorbesprechungen
+
+== Archiv
+
+- link:{meeting-protocol-base}2025-06-10.adoc[2025-06-10S Abstimmung Sponsor MVP]
+- link:{meeting-protocol-base}2025-06-05.adoc[2025-06-05 Projektstatus & Stand-up]
+- link:{meeting-protocol-base}2025-06-04.adoc[2025-06-04 Projektstatus & Review-Prozess-Check-in]
+- link:{meeting-protocol-base}2025-05-28.adoc[2025-05-28 Sprint Planning 1 & 2]
+- link:{meeting-protocol-base}2025-05-22.adoc[2025-05-22 Sprint Review & Retrospektive]
+- link:{meeting-protocol-base}2025-05-21.adoc[2025-05-21 Lösungsideen]
+- link:{meeting-protocol-base}2025-05-15.adoc[2025-05-15 Prototyping]
+- link:{meeting-protocol-base}2025-05-14.adoc[2025-05-14 Synthese]
+- link:{meeting-protocol-base}2025-05-14V.adoc[2025-05-14V Vorbesprechung]
+- link:{meeting-protocol-base}2025-05-08.adoc[2025-05-08 GitLab Konvention]
+- link:{meeting-protocol-base}2025-05-08V.adoc[2025-05-08V Vorbesprechung]
+- link:{meeting-protocol-base}2025-05-07.adoc[2025-05-07 Problemraum]
+- link:{meeting-protocol-base}2025-05-07K.adoc[2025-05-07K Konsultation]
+- link:{meeting-protocol-base}2025-05-07V.adoc[2025-05-07V Vorbesprechung]
+- link:{meeting-protocol-base}2025-04-30.adoc[2025-04-30 Kennenlernen]
+- link:{meeting-protocol-base}2025-04-29S.adoc[2025-04-29S Sponsorvorstellung]

@@ -1,5 +1,6 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Design-Thinking/Papier-Prototypen/Ansichten
+:issues-base: ../../issues/
 
 = 7 - Klientenverwaltung mit Intelligenter Suchfunktion
 
@@ -34,8 +35,8 @@ image::Suchmaschine-mit-Intelligenz_1-View_2_Ergebnisseite.png[View 2]
 * Die Seitenleiste wurde überarbeitet und eine Ordnerstruktur eingefügt.
 * Erklärungen sowie W-Fragen werden für jedes Ergebnis mittels einer Drop-Down Anzeige dargestellt.
 * Dieser Text hilft dem Nutzer, zu verstehen, dass die KI seine Anfrage interpretiert hat und nun in einer verständlichen Weise die Ergebnisse präsentiert.
-* Der Antragserstellungs Mechanismus wurde von link:../../../-/issues/99[#99] übernommen.
-* Ausserdem wird der Prototyp link:../../../-/issues/99[#99] mit in den Prototypen überführt.
+* Der Antragserstellungs Mechanismus wurde von link:{issues-base}99[#99] übernommen.
+* Ausserdem wird der Prototyp link:{issues-base}99[#99] mit in den Prototypen überführt.
 
 ==== View 1 - Ansicht mit LLM-Vortext oben
 

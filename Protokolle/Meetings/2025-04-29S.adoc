@@ -1,0 +1,131 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-04-29: Sponsorvorstellung
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-04-29
+|15:30 bis 19:00 Uhr
+|LI113-S
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Samuel Hauk (Betreuer)
+. Daniel Kretschmer
+. Mose Schmiedel
+. Florian Wolf
+====
+
+== Aufgaben
+
+[cols="1,1,1,1"]
+|===
+|Wer |Was |Wann |#
+
+|Projektmanager
+|Jeweils 5 Fragen für Quiz vorbereiten
+|
+|
+
+.2+|@florian.wolf.1 
+|Projektsponsor in GitLab Gruppe einladen
+|
+|link:{issues-base}1[#1]
+
+|GitLab Branchrichtlinien konfigurieren
+|
+|
+
+|@daniel.kretschmer
+|Google Drive geteilten Ordner anlegen
+|
+|link:{issues-base}2[#2]
+
+.3+|@mose.schmiedel
+|Vorstellungsfrage überlegen
+|
+|
+
+|Klebeband und Stift mitbringen
+|
+|
+
+|Einladung zum Treffen ans Team verschicken
+|
+|
+
+.2+|Sponsor
+|Themenübersicht zuschicken
+|
+|
+
+|Priorisierung der erzählten Anforderungen vornehmen
+|
+|
+|===
+
+== Ergebnisse
+
+=== Beschlüsse
+
+* Kommunikationskanal
+    ** Mattermost: kurze Fragen
+    ** GitLab: thematische Diskussionen
+* Kommunikation mit Sponsor
+    ** Durch die Projektmanager
+    ** Zunächst per Mail
+    ** Telefonnummern werden noch ausgetauscht
+* Treffen
+    ** Vorort
+    ** Zu eingeplanten Zeiten
+
+=== Termine
+
+* 12.05. bis 18.05. Sponsor im Urlaub
+* 07.05. Problemraum erörtern
+** Treffen mit Sponsor ab 15:50 bis Open End
+** Vielleicht mit weiteren Betreuern
+* 21.05. Lösungsideen testen
+** Treffen mit Sponsor ab 13:45 bis Open End
+** Vielleicht mit weiteren Personen
+
+=== Erstgespräch mit Sponsor
+
+Eine Zusammenfassung des Gesprächs ist hier zu finden: link:../Fachwissen/Vorstellung[Vorstellung]
+
+== Agenda
+
+. Statusbericht
+    * GitLab angelegt
+        ** Leute eingeladen
+        ** Design Thinking Einträge
+    * GitLab Link im Opal Kurs eingereicht
+
+. Organisatorisches
+
+    * Kommunikationskanal festlegen
+        ** Discord, WhatsApp, Mattermost, Mail oder GitLab
+    * Art, Zeit und Ort der kommenden Treffen planen
+
+. Treffen mit Sponsor vorbereiten
+
+    * Weitere Treffen planen
+        ** Für Problemraum Erörterung
+        ** Für Tests der Lösungsideen
+    * Fragen an ihn überlegen
+        ** Gewünschter Kommunikationskanal
+        ** Zugang zu GitLab
+        ** Verfügbarkeit von weiteren Personen für Feedback
+
+. Treffen mit Bachelorn planen
+
+    * Ablauf
+    * Kennenlernspiele
+    * Hausaufgaben
