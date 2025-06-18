@@ -1,7 +1,6 @@
 = Rechercheprotokoll: Automatisiertes Testen von LLM-Metriken
 :toc:
 :toclevels: 2
-:sectnums:
 
 == Ziel der Recherche
 
