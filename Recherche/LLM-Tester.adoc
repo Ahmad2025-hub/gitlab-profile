@@ -1,5 +1,9 @@
 = Rechercheprotokoll: Automatisiertes Testen von LLM-Metriken
-:icons: font
+
+== Fazit
+
+== Quellen
+
 
 == Ziel der Recherche
 
@@ -34,7 +38,7 @@ Leichtgewichtiges Evaluations-Framework für Standardbenchmarks.
 
 .Positive Aspekte
 * *Schnelles Setup*: Innerhalb von Minuten einsatzbereit und lauffähig auf Standardbenchmarks.
-* *Multi-Backend*: Unterstützt lokale HF-Modelle ebenso wie Remote-Inference über API – ermöglicht flexible Nutzung in On-Premise- und Cloud-Umgebungen.
+* *Multi-Backend*: Unterstützt lokale Hugging-Face-Modelle ebenso wie Remote-Inference über API – ermöglicht flexible Nutzung in On-Premise- und Cloud-Umgebungen.
 * *Modularität*: Eigene Tasks können definiert werden, z.B. ein Minimal-RAG-Flow als Custom Task.
 
 .Negative Aspekte
@@ -143,7 +147,6 @@ Ein sehr großes Forschungstool, das viele LLMs systematisch miteinander verglei
 * *Riesiger Ressourcenbedarf*: Installation erfordert mehrere Dutzend GB an Benchmarks sowie zahlreiche Abhängigkeiten (HuggingFace, TensorFlow, PyTorch, diverse Sprachmodelle).
 * *Primär Forschungsfokus*: Schwerpunkt liegt auf internationalen Vergleichsstudien; nicht optimiert für schnelle Anpassung an deutschsprachige RAG-Anwendungen.
 
-
 == Welches System sollten wir nutzen?
 
 === DeepEval:
@@ -171,9 +174,9 @@ Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort. Es ka
 
 * Meiner Meinung nach auf den ersten Blick eine sehr gute Wahl. Einfach aber vollständig bzw. weitreichend. Man müsste in Tests sehen wie es sich schlägt; vor Allem in Bezug auf die Richtigkeit (Answer Relevancy, Contextual Relevancy) der rechtlichen Beratung. 
 
-* Ich habe bereits einige Zeit damit verbracht eine lokale Version von DeepEval zum laufen zu bringen (siehe Quick-Start-Guide). Bisher klappt das aber nicht. Es sieht so aus als wäre der API-Key aktuell das Problem, da man einen gänzlich kostenlosen braucht, da ansonsten die Meldung ``You exceeded your current quota, please check your plan and billing details`` auftaucht.
+* Ich habe bereits einige Zeit damit verbracht eine lokale Version von DeepEval zum laufen zu bringen (https://deepeval.com/docs/getting-started#create-your-first-test-run[Quick-Start-Guide]). Bisher klappt das aber nicht. Es sieht so aus als wäre der API-Key aktuell das Problem, da man einen gänzlich kostenlosen braucht, da ansonsten die Meldung ``You exceeded your current quota, please check your plan and billing details`` auftaucht.
 
-* Quick-Start: https://deepeval.com/docs/getting-started#create-your-first-test-run
+'''
 
 === RAGAs:
 
@@ -181,9 +184,11 @@ Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z. B. Suchsy
 
 * Auf den ersten Blick nicht so übersichtlich wie DeepEval. Auf GitHub ist in der README eine kleine Einführung beschrieben, wie man RAGA für die eigene App nutzt. Ich habe es nicht bei mir lokal ausprobiert, sondern mir nur einen Überblick über die Funktionalitäten verschafft. Es ist Open-Source.
 
-* Metriken: es gibt anscheinend weniger als mit DeepEval. Auf https://docs.r«agas.io/en/stable/concepts/metrics/available_metrics/[dieser Seite,role=external,window=_blank] sieht man die Verfügbaren; jedoch sind diese eher auf die Performance bezogen
+*  Metriken: es gibt anscheinend weniger als mit DeepEval. Auf https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/[dieser Seite,role=external,window=_blank] sieht man die Verfügbaren; jedoch sind diese eher auf die Performance bezogen.
 
 * In Bezug auf den primären Nutzen unserer Software scheint es die bessere Wahl als DeepEval zu sein, da RAGA auf: „Suchsysteme oder Chatbots mit Datenbankzugriff“ abgeschnitten ist. Jedoch: ein vertrauenswürdiger Post auf https://www.reddit.com/r/LangChain/comments/1bijg75/why_is_everyone_using_ragas_for_rag_evaluation/?show=original[Reddit,role=external,window=_blank] beschreibt Probleme beim Nutzen, da RAGA auf keiner wissenschaftlichen Basis fundierte Thesen liefert, sprich die genutzte Metrik nur mit Skepsis genutzt werden sollte. Das könnte ein Problem mit den Ergebnissen der Auswertung zur Folge haben – die Maßstäbe für die geplante Bewertung der Ergebnisse also zunichtemachen. 
+
+'''
 
 === Langfuse:
 
@@ -191,9 +196,11 @@ Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein
 
 * Die Dokumentation scheint umfangreicher als bei den anderen Tools zu sein, jedoch nicht das Maß an Komplexität zu sprengen. Das Tool ist eher für die Analyse und Visualisierungen der Antworten gedacht und nicht für die Beurteilung
 
+'''
+
 == Fazit:
 
-Ich habe mich im detailliertesten mit DeepEval beschäftigt. Hierbei spielte das Problem des nicht-zum-laufen-bekommen die größte Rolle, da wie erwähnt der API-Key Probleme bereitet. Ansonsten scheint es aber wirklich kein Hexenwerk zu sein. Es ist übersichtlich und mit 10 minuten Recherche hat man bereits einen ganz guten Überblick darüber, wie es funktioniert. Die Komplexität hält sich in Grenzen, während die Funktionalitäten (vor Allem mit Metriken) ein sehr breites Feld abdecken. Man müsste sehen wie gut es einsetzbar für Datenbank bezogene Antworten ist; hierbei könnten Goldens eine mögliche Lösung darstellen.
+Ich habe mich im detailliertesten mit DeepEval beschäftigt. Hierbei spielte das Problem des nicht-zum-laufen-bekommen die größte Rolle, da wie erwähnt der API-Key Probleme bereitet. Ansonsten scheint es aber wirklich kein Hexenwerk zu sein. Es ist übersichtlich und mit 10 minuten Recherche hat man bereits einen ganz guten Überblick darüber, wie es funktioniert. Die Komplexität hält sich in Grenzen, während die Funktionalitäten (vor Allem mit Metriken) ein sehr breites Feld abdecken. Man müsste sehen wie gut es einsetzbar für Datenbank bezogene Antworten ist; hierbei könnten Goldens (vordefinierte Referenzantworten) eine mögliche Lösung darstellen.
 
 RAGA hört sich von der Kurzbeschreibung passender an, jedoch ist hierbei die Dokumentation unübersichtlicher. Meine Vermutung wäre dass wir hier mehr damit beschäftigt wären herauszufinden wie man etwas ausführt, als zu verstehen, was die Ausführung überhaupt macht.
 
