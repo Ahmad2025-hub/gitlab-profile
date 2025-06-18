@@ -146,7 +146,6 @@ Ein sehr großes Forschungstool, das viele LLMs systematisch miteinander verglei
 * *Riesiger Ressourcenbedarf*: Installation erfordert mehrere Dutzend GB an Benchmarks sowie zahlreiche Abhängigkeiten (HuggingFace, TensorFlow, PyTorch, diverse Sprachmodelle).
 * *Primär Forschungsfokus*: Schwerpunkt liegt auf internationalen Vergleichsstudien; nicht optimiert für schnelle Anpassung an deutschsprachige RAG-Anwendungen.
 
-
 == Welches System sollten wir nutzen?
 
 === DeepEval:
