@@ -26,6 +26,4 @@ ollama - llm
 owui --> openai
 openai - or
 
-' Zeit 30m
-
 @enduml
