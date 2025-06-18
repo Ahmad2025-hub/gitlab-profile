@@ -1,7 +1,6 @@
 stages:
     - test
 
-
 hello_world_job:
     stage: test
     script:
@@ -11,3 +10,4 @@ hello_world_job:
         refs:
         - main
         - 188-hello-world-gitlab-ci-pipeline-erstellen
+    
