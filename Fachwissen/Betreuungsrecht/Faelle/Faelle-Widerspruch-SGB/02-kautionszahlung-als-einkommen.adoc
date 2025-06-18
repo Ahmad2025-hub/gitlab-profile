@@ -32,10 +32,10 @@ Guthaben wird nicht als Einkommen angerechnet.
 
 == Kontextinformationen zum Klienten
 
-- Klient lebt im Pflegeheim  
-- Bezieht Sozialhilfe  
-- Hat eine Schwerbehinderung  
-- Pflegegrad 3
+* Klient lebt im Pflegeheim  
+* Bezieht Sozialhilfe  
+* Hat eine Schwerbehinderung  
+* Pflegegrad 3
 
 == Anfrage an Betreuungsintelligenz
 

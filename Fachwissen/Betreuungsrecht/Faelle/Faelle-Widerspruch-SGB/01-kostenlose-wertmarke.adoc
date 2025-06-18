@@ -31,10 +31,10 @@ Kostenlose Wertmarke wurde erteilt.
 
 == Kontextinformationen zur Klientin
 
-- Schwerbehinderung liegt vor  
-- Klientin lebt im Pflegeheim  
-- Einkommen: Hilfe zur Pflege + Rente  
-- Pflegegrad 3
+* Schwerbehinderung liegt vor  
+* Klientin lebt im Pflegeheim  
+* Einkommen: Hilfe zur Pflege + Rente  
+* Pflegegrad 3
 
 == Anfrage an Betreuungsintelligenz
 
