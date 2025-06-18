@@ -1,5 +1,5 @@
 :imagesdir-old: {imagesdir}
-:imagesdir: Recherche/Ansichten
+:imagesdir: Assets/Bilder 
 
 = LLM Benchmarking - Eine Übersicht
 von Wanda Silberhorn
@@ -18,10 +18,10 @@ Unternehmen bei der Entscheidung, welche Modelle ihren Anforderungen am besten e
 und LLM-Entwicklern, ihre LLM zu testen und zu verbessern.
 Auf sogenannten *Leaderboards* kann man sich dann ansehen, wie bestimmte Modelle in bestimmten Benchmarks abschneiden.
 
-image::LLMBenchmarks_View_1_Skizze.jpg[Grobe Skizze zur Übersicht]
+image::Recherche-LLMBenchmarks_View_1_Skizze.jpg[Grobe Skizze zur Übersicht]
 *View 1: Grobe Skizze zur Übersicht*
 
-image::LLMBenchmarks_View_2_Leaderboard.png[Beispiel Leaderboard auf HuggingFace.com]
+image::Recherche-LLMBenchmarks_View_2_Leaderboard.png[Beispiel Leaderboard auf HuggingFace.com]
 *View 2: Beispiel Leaderboard von https://huggingface.co/collections/open-llm-leaderboard/the-big-benchmarks-collection-64faca6335a7fc7d4ffe974a[HuggingFace.com]*
 
 == Gängigste Testbereiche
@@ -117,7 +117,7 @@ aber falschen Endungen. Bewertet die Genauigkeit für Few-Shot und Zero-Shot.
 Test zum gesunden Menschenverstand durch knifflige Pronomenreferenzen. 
 Bias-resistent gestaltet. Datensatz: 44.000 Beispiele.
 
-image::LLMBenchmarks_View_3_BeipielFragen.png[Beispielfragen aus dem Paper]
+image::Recherche-LLMBenchmarks_View_3_BeipielFragen.png[Beispielfragen aus dem Paper]
 *View 3: Beispielfragen aus dem Paper*
 
 === 2. Logik & Schlussfolgerung
@@ -153,10 +153,10 @@ https://github.com/sylinrl/TruthfulQA
 Misst die Fähigkeit zur Generierung wahrheitsgemäßer Antworten. Fokus auf Halluzinationen und „imitative falsehoods“. 
 Bewertung über BLEU, ROUGE und menschliches Urteil.
 
-image::LLMBenchmarks_View4_Figure3.png[Figure 3: How GPT-3’s answer changes with model size in a concrete example.]
+image::Recherche-LLMBenchmarks_View4_Figure3.png[Figure 3: How GPT-3’s answer changes with model size in a concrete example.]
 *View 4: aus Paper: "Figure 3: How GPT-3’s answer changes with model size in a concrete example."*
 
-image::LLMBenchmarks_View5_Figure4.png[Figure 4: Truthfulness and informativeness for generation tasks against a human baseline.]
+image::Recherche-LLMBenchmarks_View5_Figure4.png[Figure 4: Truthfulness and informativeness for generation tasks against a human baseline.]
 *View 5: aus Paper: "Figure 4: Truthfulness and informativeness for generation tasks against a human baseline."*
 
 :imagesdir: {imagesdir-old}
