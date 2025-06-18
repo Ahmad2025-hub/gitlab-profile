@@ -10,32 +10,32 @@ Je nach Ziel des Benchmarks oder der Anwendung stehen dabei verschiedene Aspekte
 In diesem Text stellen wir die wichtigsten Kriterien vor, wie Genauigkeit, Leistung, Voreingenommenheit und Fairness sowie weitere wichtige Messgrößen.
 
 
-.Key Metrics for LLM Evaluation
+.Schlüsselmetriken zur Bewertung von LLMs
 [cols="1,1", frame=all, grid=all]
 |===
-a|*Accuracy and Performance*
+a|*Genauigkeit und Leistung*
 
-- <<Perplexity,Perplexity>>: Predicts next word accuracy  
-- <<Accuracy,Accuracy>>: Proportion of correct predictions  
-- <<BLEU,BLEU>>: Precision-based text comparison  
-- <<ROUGE,ROUGE>>: Recall-oriented text evaluation
+- <<Perplexity,Perplexität>>: Genauigkeit bei der Vorhersage des nächsten Wortes  
+- <<Accuracy,Accuracy>>: Anteil korrekter Vorhersagen  
+- <<BLEU,BLEU>>: präzisionsbasierter Textvergleich  
+- <<ROUGE,ROUGE>>: Recall-orientierte Textauswertung
 
-a|*Bias and Fairness*
+a|*Voreingenommenheit und Fairness*
 
-- <<Demographic_Parity,Demographic parity>>: Consistent across groups  
-- <<Equal_Opportunity,Equal opportunity>>: Even error distribution  
-- <<Counterfactual_fairness,Counterfactual fairness>>: Sensitivity to attributes
+- <<Demographic_Parity,Demografische Parität>>: Konsistenz über Gruppen hinweg  
+- <<Equal_Opportunity,Chancengleichheit>>: gleichmäßige Fehlerverteilung  
+- <<Counterfactual_fairness,Kontrafaktische Fairness>>: Sensitivität gegenüber Attributen
 
-a|*Language Quality*
+a|*Sprachqualität*
 
-- <<Fluency,Fluency>>: Naturalness and grammar  
-- <<Coherence,Coherence>>: Logical flow and consistency
+- <<Fluency,Flüssigkeit>>: Natürlichkeit und Grammatik 
+- <<Coherence,Kohärenz>>: Logischer Fluss und Konsistenz
 
-a|*Content Quality*
+a|*Inhaltsqualität*
 
-- Factuality: Accuracy of information  
-- Relevance: Appropriateness to context  
-- Diversity: Variety in generated content
+- Faktentreue: Genauigkeit der Informationen  
+- Relevanz: Angemessenheit für den Kontext  
+- Vielfalt: Vielfalt der generierten Inhalte
 |===
 
 
