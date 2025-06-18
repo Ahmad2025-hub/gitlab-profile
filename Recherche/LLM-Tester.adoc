@@ -1,5 +1,3 @@
-
-
 = Rechercheprotokoll: Automatisiertes Testen von LLM-Metriken
 :doctype: article
 :icons: font
