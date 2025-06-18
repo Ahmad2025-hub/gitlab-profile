@@ -2,7 +2,6 @@
 :toc:
 :toclevels: 2
 
-
 == Ziel der Recherche
 
 Ziel dieser Recherche ist es, Verfahren und Werkzeuge zu identifizieren, mit denen Metriken zur Bewertung von LLMs automatisiert getestet und validiert werden können. Dabei sollen sowohl bestehende Metriken als auch neue Ansätze zur Evaluation berücksichtigt werden.
@@ -174,8 +173,6 @@ Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort. Es ka
 
 * Ich habe bereits einige Zeit damit verbracht eine lokale Version von DeepEval zum laufen zu bringen (https://deepeval.com/docs/getting-started#create-your-first-test-run[Quick-Start-Guide]). Bisher klappt das aber nicht. Es sieht so aus als wäre der API-Key aktuell das Problem, da man einen gänzlich kostenlosen braucht, da ansonsten die Meldung ``You exceeded your current quota, please check your plan and billing details`` auftaucht.
 
-'''
-
 === RAGAs
 
 Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z. B. Suchsysteme oder Chatbots mit Datenbankzugriff. Es prüft: War der Kontext relevant? War die Antwort korrekt? Wurde das Wissen korrekt benutzt? Ein Spezialtest für LLMs mit Suchfunktion.
@@ -186,15 +183,11 @@ Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z. B. Suchsy
 
 * In Bezug auf den primären Nutzen unserer Software scheint es die bessere Wahl als DeepEval zu sein, da RAGA auf: „Suchsysteme oder Chatbots mit Datenbankzugriff“ abgeschnitten ist. Jedoch: ein vertrauenswürdiger Post auf https://www.reddit.com/r/LangChain/comments/1bijg75/why_is_everyone_using_ragas_for_rag_evaluation/?show=original[Reddit,role=external,window=_blank] beschreibt Probleme beim Nutzen, da RAGA auf keiner wissenschaftlichen Basis fundierte Thesen liefert, sprich die genutzte Metrik nur mit Skepsis genutzt werden sollte. Das könnte ein Problem mit den Ergebnissen der Auswertung zur Folge haben – die Maßstäbe für die geplante Bewertung der Ergebnisse also zunichtemachen. 
 
-'''
-
 === Langfuse
 
 Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein LLM Fehler macht – mit Logs und Statistiken. Man kann es in ein Chatbot-System einbauen und danach die Gespräche analysieren. Ein Monitoring-System für LLMs
 
 * Die Dokumentation scheint umfangreicher als bei den anderen Tools zu sein, jedoch nicht das Maß an Komplexität zu sprengen. Das Tool ist eher für die Analyse und Visualisierungen der Antworten gedacht und nicht für die Beurteilung
-
-'''
 
 == Fazit
 
