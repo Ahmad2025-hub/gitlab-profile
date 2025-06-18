@@ -203,7 +203,7 @@ playwright ist ein modernes UI-Test-Framework, das in der Regel über `npm` inst
 
 === hypothesis
 
-hypothesis wird als Ergänzung zu pytest verwendet. Es generiert automatisch viele verschiedene Eingabewerte, um Funktionen auf unerwartete Verhalten zu prüfen. Es eignet sich besonders für sicherheitskritische oder mathematisch komplexe Logik, bei der viele Kombinationen durchdacht sein müssen. Installation erfolgt über `pip install hypothesis`.
+hypothesis wird als Ergänzung zu pytest verwendet. Es generiert automatisch viele verschiedene Eingabewerte, um Funktionen auf unerwartetes Verhalten zu prüfen. Es eignet sich besonders für sicherheitskritische oder mathematisch komplexe Logik, bei der viele Kombinationen durchdacht sein müssen. Installation erfolgt über `pip install hypothesis`.
 
 === robot framework
 
