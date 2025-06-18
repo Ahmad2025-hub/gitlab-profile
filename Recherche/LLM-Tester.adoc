@@ -1,32 +1,6 @@
 = Rechercheprotokoll: Automatisiertes Testen von LLM-Metriken
 :toc:
-:toclevels: 1
-
-== Ziel der Recherche
-
-== Ausgangsfragen
-
-== Systeme
-
-=== DeepEval
-=== LightEval
-=== lm-eval-harness
-=== G-Eval
-=== DAG
-=== QAG
-=== RAGAs
-=== Langfuse
-=== MLflow Evaluate
-=== HELM
-
-== Welches System sollten wir nutzen?
-
-=== DeepEval
-=== RAGAs
-=== Langfuse
-== Fazit
-
-== Quellen
+:toclevels: 2
 
 
 == Ziel der Recherche
@@ -173,7 +147,7 @@ Ein sehr großes Forschungstool, das viele LLMs systematisch miteinander verglei
 
 == Welches System sollten wir nutzen?
 
-=== DeepEval:
+=== DeepEval
 
 Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort. Es kann auch mit GPT-4 prüfen, ob die Antwort Sinn ergibt. Es ist wie ein Lehrer, der eine Antwort anschaut und Noten vergibt. Ein Schnelltest für LLMs – wie ein Quiz. Der Fokus liegt auf kontextbasierten, semantischen und benutzerdefinierten Tests
 
@@ -202,7 +176,7 @@ Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort. Es ka
 
 '''
 
-=== RAGAs:
+=== RAGAs
 
 Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z. B. Suchsysteme oder Chatbots mit Datenbankzugriff. Es prüft: War der Kontext relevant? War die Antwort korrekt? Wurde das Wissen korrekt benutzt? Ein Spezialtest für LLMs mit Suchfunktion.
 
@@ -214,7 +188,7 @@ Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z. B. Suchsy
 
 '''
 
-=== Langfuse:
+=== Langfuse
 
 Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein LLM Fehler macht – mit Logs und Statistiken. Man kann es in ein Chatbot-System einbauen und danach die Gespräche analysieren. Ein Monitoring-System für LLMs
 
@@ -222,7 +196,7 @@ Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein
 
 '''
 
-== Fazit:
+== Fazit
 
 Ich habe mich im detailliertesten mit DeepEval beschäftigt. Hierbei spielte das Problem des nicht-zum-laufen-bekommen die größte Rolle, da wie erwähnt der API-Key Probleme bereitet. Ansonsten scheint es aber wirklich kein Hexenwerk zu sein. Es ist übersichtlich und mit 10 minuten Recherche hat man bereits einen ganz guten Überblick darüber, wie es funktioniert. Die Komplexität hält sich in Grenzen, während die Funktionalitäten (vor Allem mit Metriken) ein sehr breites Feld abdecken. Man müsste sehen wie gut es einsetzbar für Datenbank bezogene Antworten ist; hierbei könnten Goldens (vordefinierte Referenzantworten) eine mögliche Lösung darstellen.
 
