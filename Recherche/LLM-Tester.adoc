@@ -33,7 +33,7 @@ Leichtgewichtiges Evaluations-Framework für Standardbenchmarks.
 
 .Positive Aspekte
 * *Schnelles Setup*: Innerhalb von Minuten einsatzbereit und lauffähig auf Standardbenchmarks.
-* *Multi-Backend*: Unterstützt lokale HF-Modelle ebenso wie Remote-Inference über API – ermöglicht flexible Nutzung in On-Premise- und Cloud-Umgebungen.
+* *Multi-Backend*: Unterstützt lokale Hugging-Face-Modelle ebenso wie Remote-Inference über API – ermöglicht flexible Nutzung in On-Premise- und Cloud-Umgebungen.
 * *Modularität*: Eigene Tasks können definiert werden, z.B. ein Minimal-RAG-Flow als Custom Task.
 
 .Negative Aspekte
