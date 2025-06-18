@@ -221,7 +221,7 @@ Erfasster Zeitaufwand:
 
 == Yannick Poitzsch (Developer)
 
-Erfasster Zeitaufwand: 0h 0m
+Erfasster Zeitaufwand: 24h 15m
 
 [cols="4*"]
 |===
@@ -240,6 +240,11 @@ Erfasster Zeitaufwand: 0h 0m
 |Open WebUI und Projektbericht
 |link:{issues-base}203[#203], link:{issues-base}228[#228]
 |5h 15m
+|0%
+
+|Reviews
+|link:{issues-base}196[#196]
+|0m
 |0%
 
 |Verschlossene Tür
