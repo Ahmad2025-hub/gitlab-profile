@@ -98,8 +98,8 @@ Erfasster Zeitaufwand:
 |
 
 |Reviews
-|link:{issues-base}179[#179], link:{issues-base}185[#185]
-|1h 40m
+|link:{issues-base}179[#179], link:{issues-base}185[#185], link:{issues-base}204[#204]
+|2h 20m
 |
 
 |Anleitung zur lokalen Ausführung von Open WebUI erstellen
@@ -109,7 +109,7 @@ Erfasster Zeitaufwand:
 
 |Dockerfile und docker compose für den Produktivbetrieb erstellen
 |link:{issues-base}187[#187]
-|1h
+|1h 30m
 |
 
 |Entwicklungsumgebung lokal testen
@@ -119,7 +119,7 @@ Erfasster Zeitaufwand:
 
 |Projektbericht bereitstellen
 |link:{issues-base}221[#221]
-|1h
+|45m
 |
 
 |Diskussion
