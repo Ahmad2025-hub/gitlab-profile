@@ -142,10 +142,10 @@ Kurze Vorstellungen der Erledigten Issues auf die kurz eingegangen wurden.
 |===
 |Issue |Anmerkung 
 
-|link:{gitlab-open-fork}4[#185]
+|link:{issues-base}4[#185]
 |Open WebUI automatisch auf Server deployen
 
-|link:{open-webui-fork#6}6[#187]
+|link:{issues-base}6[#187]
 |Dockerfile und docker
 
 |link:{issues-base}233[#233]
