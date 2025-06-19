@@ -49,6 +49,8 @@
 
 === Stand-up
 
+Leitung: @florian.wolf.1
+
 [cols="1,1,1"]
 |===
 |Person |Erledigt(Done) |Geplant(To-Do)
