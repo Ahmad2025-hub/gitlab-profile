@@ -245,7 +245,6 @@ Erfasster Zeitaufwand: 43h 20m
 
 == Benjamin Klopf (Developer)
 
-
 Erfasster Zeitaufwand: 37,17h 
 
 [cols="1,1,1,1"]
