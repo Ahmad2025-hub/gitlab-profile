@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-06-12: Stand-up und Auswertung der Recherchen
+= Protokoll 2025-06-12: Auswertung der Recherchen
 
 == Formalia
 
@@ -36,7 +36,18 @@
 . Yannick Poitzsch
 ====
 
-== Stand-up
+== Ergebnisse
+
+=== Deadlines
+
+* *Absolutes Ende Donnerstag 17:30 (Termin mit Samuel)*
+* Recherche Issues morgen 15 Uhr abgeschlossen (nur noch Reviewer Approval ausstehend)
+* Feature Issues am Montag 18 Uhr in Status:Review im Team
+* Feature Issues am Dienstag 18 Uhr in Status:Review für Reviewer
+* Feature Issues am Mittwoch 13:45 Uhr Status:Done
+* Projektbericht Donnerstag 17:15 Status:Review. Bis auf Reviewer Approval abgeschlossen, Reviewer geben vorher auch schon Feedback.
+
+=== Stand-up
 
 [cols="1,1,1"]
 |===
@@ -99,21 +110,12 @@
 |neuem Issue zuwenden
 |===
 
-== Ergebnisse
+==== Ergebnisse
 
 * Genug Issues zum Bearbeiten wurden bereitgestellt
 * User Stories im Organisations-Repository, die in anderem Repo bearbeitet werden, müssen auf das Organisations-Repository verlinken
 
-=== Deadlines
-
-* *Absolutes Ende Donnerstag 17:30 (Termin mit Samuel)*
-* Recherche Issues morgen 15 Uhr abgeschlossen (nur noch Reviewer Approval ausstehend)
-* Feature Issues am Montag 18 Uhr in Status:Review im Team
-* Feature Issues am Dienstag 18 Uhr in Status:Review für Reviewer
-* Feature Issues am Mittwoch 13:45 Uhr Status:Done
-* Projektbericht Donnerstag 17:15 Status:Review. Bis auf Reviewer Approval abgeschlossen, Reviewer geben vorher auch schon Feedback.
-
-== Schätzen neuer Issues
+=== Schätzen neuer Issues
 
 [cols="1,1,1"]
 |===
@@ -132,12 +134,12 @@
 |5
 |===
 
-== Prozess Bewertung
+=== Auswertung der Recherchen
 
 Die Entscheidung für die Testframeworks Pytest und Playwright wurde festgehalten.
 Außerdem wurden die Ergebnisse der Recherchen zu den LLMs und den LLM-Metriken ausgewertet und diskutiert. Der Fokus wurde dabei auf die nächsten Schritte für das Team gelegt und es wurde evaluiert welche Daten und Methoden wir als Team erstellen bzw. generieren müssen und was das Team bereits von existierenden Systemen verwenden kann.
 
-=== Antwort-Qualitätskontrolle
+==== Antwort-Qualitätskontrolle
 
 * 1000 Fragen, daraus 50 als repräsentative Stichprobe beim Sponsor bewerten lassen
 * Mind. ein Drittel zugestimmt
@@ -145,9 +147,9 @@ Außerdem wurden die Ergebnisse der Recherchen zu den LLMs und den LLM-Metriken 
 * In Zukunft kann dem Bewertungssystem vertraut werden und menschlicher Input ist nicht mehr notwendig
 * Benchmark-Referenz ca. 8000 Fragen
 
-=== Domainspezifische LLM-Metriken erstellen link:{issues-base}179[#179]
+==== Domainspezifische LLM-Metriken erstellen link:{issues-base}179[#179]
 
-==== Was brauchen wir?
+===== Was brauchen wir?
 
 * Wir brauchen Fragen
 ** Samuel?
@@ -159,7 +161,7 @@ Außerdem wurden die Ergebnisse der Recherchen zu den LLMs und den LLM-Metriken 
 * Excel bewerten lassen durch Samu und weitere Betreuer
 * Metriken berechnen und Korrelationen bewerten
 
-==== Was soll das LLM tun?
+===== Was soll das LLM tun?
 
 * Gesetze oder Urteile vorschlagen
 * Konkrete Handlungsempfehlung
@@ -167,13 +169,13 @@ Außerdem wurden die Ergebnisse der Recherchen zu den LLMs und den LLM-Metriken 
 * Zuständigkeit
 * (Disclaimer als KI)
 
-==== Wer ist die Zielgruppe?
+===== Wer ist die Zielgruppe?
 
 * (Verweis auf Personas)
 * Berufsbetreuer
 * Ehrenamtliche Betreuer
 
-==== Wofür braucht es die Bewertung?
+===== Wofür braucht es die Bewertung?
 
 * Qualitätskontrolle
 * Korrektheit
