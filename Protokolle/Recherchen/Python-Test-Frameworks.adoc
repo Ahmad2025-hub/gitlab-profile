@@ -277,8 +277,7 @@ Mit testcontainers lassen sich echte Dienste (z. B. Datenbanken, Message Broker 
 
 Herkömmliche Tests mit Mock-Umgebungen sind oft ungenau oder aufwendig. Testcontainers löst dies, indem es echte Dienste in einer kontrollierten Umgebung bereitstellt - für stabilere und aussagekräftigere Tests.
 
-image::Recherche-Python-Test-Framework.png[width=60%]
-*Abbildung 1: Welche Probleme lösen Testcontainer?*
+*Welche Probleme lösen Testcontainer?*
 
 Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann - zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
 
@@ -326,12 +325,14 @@ Gut für spätere Systemtests, z. B. Login und Gesamtabläufe.
 == Weiterführende Links
 
 === Grundlagen & Konzepte
+
 * https://de.wikipedia.org/wiki/Framework[Was ist ein Framework?]
 * https://www.geeksforgeeks.org/best-python-testing-frameworks/[Was ist ein Test-Framework?]
 * https://de.wikipedia.org/wiki/Modultest[Was ist ein Unit-Test?]
 * https://de.wikipedia.org/wiki/Integrationstest[Was ist ein Integrationstest?]
 
 === Dokumentation zu Frameworks
+
 * https://docs.python.org/3/library/unittest.html[unittest]
 * https://docs.pytest.org/en/latest/[pytest]
 * https://docs.nose2.io/en/latest/[nose2]
