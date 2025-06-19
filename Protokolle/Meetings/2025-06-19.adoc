@@ -17,6 +17,7 @@
 .Teilnehmer
 [%collapsible]
 ====
+. Samuel Hauk (Sponsor)
 . Ahmad Al Khatib
 . Benjamin Klopf
 . Daniel Kretschmer
@@ -33,6 +34,7 @@
 . Wanda Silberhorn
 . Yannick Poitzsch
 ====
+
 == Ergebnisse
 
 === Stand-up
@@ -45,7 +47,7 @@ Leitung: @daniel.kretschmer
 
 |Daniel
 |Issues abgeschlossen, Vision für Sprint 3 besprochen 
-|Weitere Issues abschließen
+|Sprint abschließen
 
 |Kevin
 |OpenWebUI getestet, Reviews bearbeitet 
@@ -57,7 +59,7 @@ Leitung: @daniel.kretschmer
 
 |Mose 
 |Issues abgeschlossen, Vision für Sprint 3 besprochen 
-|Weitere Issues abschließen, Projektbericht fertigstellen
+|Sprint abschließen, Projektbericht fertigstellen
 
 |Jakob
 |Reviews bearbeitet 
@@ -65,7 +67,7 @@ Leitung: @daniel.kretschmer
 
 |Flo
 |Lokale Ausführung WebUI, Vision für Sprint 3 besprochen
-|Weitere Issues abschließen
+|Sprint abschließen
 
 |Benjamin 
 |Recherche abgeschlossen, Reviews bearbeitet 
@@ -104,9 +106,11 @@ Leitung: @daniel.kretschmer
 |Auf Issues warten
 |===
 
+=== Sprint Review
+
 ==== Produktvorstellung
 
-Vorstellung des KI-Namens: **HauKi** für den Projektsponsor. 
+Vorstellung des KI-Namens: *HauKI*
 
 *Prozessüberblick*
 
@@ -132,9 +136,9 @@ Den jetzigen Stand dem Projektsponsor vorgefürt. Dabei auf **Aussehen**, dem **
 *Metrik-Durchlauf (Judith)* 
    Entwicklung und Einbindung von Metriken.
 
-=== Vorstellung von Erledigten Issues
+=== Vorstellung der abgeschlossenen Issues
 
-Kurze Vorstellungen der Erledigten Issues auf die kurz eingegangen wurden. 
+Kurze Vorstellungen der erledigten Issues auf die kurz eingegangen wurde. 
 
 [cols="1,1"]
 |===
@@ -163,54 +167,50 @@ Kurze Vorstellungen der Erledigten Issues auf die kurz eingegangen wurden.
 
 |link:{issues-base}53[#53]
 |Ordnungssystem mit Labels 
-
 |===
 
 === Sprint 3 
 
-*Architektur-Vorstellung*
+==== Architektur-Vorstellung
 
-Die aktuelle Software Architektur der Ersten Version wurde vorgestellt.
+Die aktuell geplante Softwarearchitektur wurde vorgestellt.
 Grundlage: Bild was aktuell in Issue link:{issues-base}231[#231] zu finden ist. 
-
-*Bewertung der Architektur*
 
 Die Qualität des Projekts hängt maßgeblich von der Evaluation der Ausgaben ab.
 Hinweis: Ohne klare Evaluationsergebnisse ist die Leistung schwer einzuschätzen.
 
-*Diskussion zu Metriken*
+==== Diskussion zu Metriken
 
-Gespräch mit Booth über mögliche Metriken.
+Gespräch mit Both über mögliche Metriken.
 Problem: Metriken allein sind nicht verlässlich genug (abhängig von den Ausgaben).
 Lösungsansatz: Metriken zusätzlich mit einem Goldstandard testen.
 
-*Zeitplan & Prioritäten*
+==== Zeitplan & Prioritäten
 
-Dringend: Die Evaluation muss bis ende nächste Woche abgeschlossen sein.
+Dringend: Die App zur Evaluation muss bis Ende nächster Woche nutzbar sein.
 Begründung: Die nächsten Schritte/Wochen bauen auf diesen Ergebnissen auf.
 
 ==== Neue Issues
 
-Die neuen Issues sollen von jedem vor dem Meeting gelesen und verstanden werden.
-Falls Unklarheiten bestehen, rechtzeitig nachfragen (z. B. Kommentar im Issue). Das Feedback soll weitesgehend bis Samstag 15 Uhr beabreitet werden. 
+Die neuen Issues sollen von jedem vor dem nächsten Meeting gelesen und verstanden werden.
+Falls Unklarheiten bestehen, nachfragen (z. B. Kommentar im Issue). Das Feedback soll bis Samstag 15 Uhr gegeben worden sein. 
 
 Ziel: Jeder soll vor dem Mittwochsmeeting die Issues bewerten können.
 
-Wenn die Anforderungen bekannt sind, können diese auch vor dem Meeting am Mittwoch bearbeitet werden, sobald sie freigeschaltet wurden.
-Die Schätzung soll bis Montag 15 Uhr Abgeschlossen sein. 
+Wenn die Anforderungen geklärt sind, können diese auch vor dem Meeting am Mittwoch bearbeitet werden.
+Die Schätzung soll bis Montag 15 Uhr abgeschlossen sein. 
 
 link:{issues-base}234[#234], link:{issues-base}236[#236], link:{issues-base}237[#237], link:{issues-base}238[#238], link:{issues-base}239[#239], link:{issues-base}240[#240], link:{issues-base}241[#241]
 
-Jeder Merge Request enthält Explizite Referenz auf das jeweilige Issues (z.B bei beiden Repositories) diese sollen verlinkt und geschlossen werden, um den aktuellen Stand zu dokumentieren und Platz für neue Aufgaben zu schaffen.
+Jeder Merge Request muss explizite Referenz auf das zugehörige Issue im Organisation-Repo haben. Für das automatische Schließen mittels der `Closes #123, gitlab-profile#1234` Formulierung in der Beschreibung. Zur Übersicht die Verlinkung mittels dem Linked-Items-Abschnitt. Genaueres zum Workflow mit Issues über mehrere Repos hinweg wird in einem kommenden Issue in die CONTRIBUTING.adoc eingetragen.
 
 === Projektberichte 
 
-Die Projektberichte sollen bis Freitag 10 Uhr abgeschlossen und gepusht sein. 
+Die Projektberichte sollen bis Freitag 10 Uhr bereit für den Merge sein.
 
 == Agenda
 
-. Stand-Up
-. Produktvorstellung
-. Vorstellung von Erledigten Issues
-. Sprint 3 
-. Projektberichte
+. Stand-up
+. Sprint Review
+. Vision & Planung Sprint 3
+. Besprechung Unterlagen von Samuel zu `Widersprüche im SGB`
