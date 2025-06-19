@@ -2,9 +2,6 @@
 
 = Protokoll 2025-06-12: Stand-up und Auswertung der Recherchen
 
-In diesem Meeting wurde ein Stand-up durchgeführt, um den aktuellen Stand des Projektes und aller Teammitglieder zu bestimmen.
-Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die Recherchearbeit einiger Teammitglieder ausgewerttet und nachfolgdende Schritte überlegt, wie das Projekt fortgesetzt wird.
-
 == Formalia
 
 [cols="1,1,1,1"]
@@ -104,8 +101,8 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 
 == Ergebnisse
 
-- genug Issues zum Bearbeiten wurden bereitgestellt
-- User Stories im Organisations-Repository, die in anderem Repo bearbeitet werden, müssen auf das Organisations-Repository verlinken
+* Genug Issues zum Bearbeiten wurden bereitgestellt
+* User Stories im Organisations-Repository, die in anderem Repo bearbeitet werden, müssen auf das Organisations-Repository verlinken
 
 === Deadlines
 
@@ -140,13 +137,15 @@ Darauf folgend wurden neue, bereitgestellte Issues geschätzt und umfassend die 
 Die Entscheidung für die Testframeworks Pytest und Playwright wurde festgehalten.
 Außerdem wurden die Ergebnisse der Recherchen zu den LLMs und den LLM-Metriken ausgewertet und diskutiert. Der Fokus wurde dabei auf die nächsten Schritte für das Team gelegt und es wurde evaluiert welche Daten und Methoden wir als Team erstellen bzw. generieren müssen und was das Team bereits von existierenden Systemen verwenden kann.
 
-=== Antwort-Qualitätskontrolle link:{issues-base}179[#179]
+=== Antwort-Qualitätskontrolle
 
 * 1000 Fragen, daraus 50 als repräsentative Stichprobe beim Sponsor bewerten lassen
 * Mind. ein Drittel zugestimmt
 * Höchste Korrelation der Bewertung mit Bewertungssystem abgleichen, alle anderen wegwerfen
 * In Zukunft kann dem Bewertungssystem vertraut werden und menschlicher Input ist nicht mehr notwendig
 * Benchmark-Referenz ca. 8000 Fragen
+
+=== Domainspezifische LLM-Metriken erstellen {issues-base}179[#179]
 
 ==== Was brauchen wir?
 
