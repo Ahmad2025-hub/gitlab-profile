@@ -41,6 +41,8 @@
 
 === Stand-up
 
+Leitung: @daniel.kretschmer
+
 [cols="1,1,1"]
 |===
 |Person |Erledigt (Done) |Geplant (To-Do)
