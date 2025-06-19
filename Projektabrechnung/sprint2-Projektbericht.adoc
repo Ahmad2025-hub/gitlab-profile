@@ -150,14 +150,33 @@ Erfasster Zeitaufwand: 32h 30m
 |1,0 %
 |===
 
-== Ramón Hinke
+== Ramón Hinke (Developer)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand: 21h 30m
 
 [cols="1,1,1,1"]
 |===
 |Thema |Issues |Zeitaufwand |Prozentangabe
 
+|Meetings
+|link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122]
+|13h 30m
+|63%
+
+|Pipeline für automatische Tests einrichten
+|link:{issues-base}186[#186]
+|4h 30m
+|21%
+
+|Entwicklungsumgebung lokal testen
+|link:{issues-base}203[#203]
+|2h 30m
+|12%
+
+|Projektbericht bereitstellen
+|link:{issues-base}235[#235]
+|1h
+|5%
 |===
 
 == Wanda Silberhorn (Developer)
