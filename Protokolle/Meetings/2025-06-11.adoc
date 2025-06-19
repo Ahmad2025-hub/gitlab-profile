@@ -36,6 +36,8 @@
 . Yannick Poitzsch
 ====
 
+== Ergebnisse
+
 === Stand-up
 
 Leitung: @mose.schmiedel
