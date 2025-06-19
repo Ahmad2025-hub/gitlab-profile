@@ -78,53 +78,44 @@ Erfasster Zeitaufwand:
 
 Erfasster Zeitaufwand: 32h 30m
 
-[cols="4*"]
+[cols="3*"]
 |===
-|Thema |Issues |Zeitaufwand |Prozentangabe
+|Thema |Issues |Prozentangabe
 
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|17h
 |52,3 %
 
 |Servereinweisung
 |link:{issues-base}191[#191]
-|1h
 |3,1 %
 
 |Protokoll schreiben
 |link:{issues-base}134[#134]
-|1h
 |3,1 %
 
 |Reviews
 |link:{issues-base}179[#179], link:{issues-base}185[#185], link:{issues-base}204[#204]
-|2h 50m
 |8,8 %
 
 |Anleitung zur lokalen Ausführung von Open WebUI erstellen
 |link:{issues-base}180[#180]
-|7h 35m
 |23,3 %
 
 |Dockerfile und docker compose für den Produktivbetrieb erstellen
 |link:{issues-base}187[#187]
-|1h 30m
 |4,6 %
 
 |Entwicklungsumgebung lokal testen
 |link:{issues-base}203[#203]
-|30m
 |1,5 %
 
 |Projektbericht bereitstellen
 |link:{issues-base}221[#221]
-|45m
 |2,3 %
 
 |Diskussion
 |link:{issues-base}150[#150]
-|20m
 |1,0 %
 |===
 
