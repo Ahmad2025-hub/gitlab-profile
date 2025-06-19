@@ -221,7 +221,7 @@ Erfasster Zeitaufwand:
 
 == Yannick Poitzsch (Developer)
 
-Erfasster Zeitaufwand: 27h 30m
+Erfasster Zeitaufwand: 28h 15m
 
 [cols="4*"]
 |===
@@ -229,7 +229,7 @@ Erfasster Zeitaufwand: 27h 30m
 
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|16h 45m "+?+?"
+|16h 45m ?
 |0%
 
 |Recherche und Verständnis
@@ -244,7 +244,7 @@ Erfasster Zeitaufwand: 27h 30m
 
 |Reviews
 |link:{issues-base}196[#196], link:{issues-base}221[#221]
-|0m
+|45m
 |0%
 
 |Verschlossene Tür
