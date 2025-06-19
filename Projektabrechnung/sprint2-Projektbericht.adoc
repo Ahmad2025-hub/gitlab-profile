@@ -100,7 +100,7 @@ Erfasster Zeitaufwand: 32h 30m
 |Reviews
 |link:{issues-base}179[#179], link:{issues-base}185[#185], link:{issues-base}204[#204]
 |2h 50m
-|8,7 %
+|8,8 %
 
 |Anleitung zur lokalen Ausführung von Open WebUI erstellen
 |link:{issues-base}180[#180]
