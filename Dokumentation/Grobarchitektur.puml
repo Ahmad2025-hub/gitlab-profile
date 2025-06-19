@@ -1,29 +1,36 @@
 @startuml grobarchitektur
 
-() "HauKI Chat" as website
+skinparam {
+    nodesep 80
+}
+
+() "HauKI-\nchat" as website
 
 frame "Server" {
     [OpenWebUI] as owui
+    website - owui
 
     () "Ollama" as ollama
 
-    [Local LLM] as llm
+    [Local LLM] - ollama
 
-    note bottom of llm
-        Open Source LLMs wie z. B.: Llama3, gemma3, Mistral, etc.
-    end note
+    owui --> ollama
+
+    ' note bottom of llm
+    '     Open Source LLMs wie z. B.: Llama3, gemma3, Mistral, etc.
+    ' end note
 }
 
 frame "OpenRouter" {
-    () "OpenAI API" as openai
-
     [OpenRouter] as or
-}
 
-website - owui
-owui --> ollama
-ollama - llm
-owui --> openai
-openai - or
+    () "OpenAI\nAPI" as openai 
+    openai - or
+    owui -r-> openai
+
+    [space] as h
+    hide h
+    or -[hidden]d-> h
+}
 
 @enduml
