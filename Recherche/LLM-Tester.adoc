@@ -191,7 +191,7 @@ Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein
 
 == Fazit
 
-Ich habe mich im detailliertesten mit DeepEval beschäftigt. Hierbei spielte das Problem des nicht-zum-laufen-bekommen die größte Rolle, da wie erwähnt der API-Key Probleme bereitet. Ansonsten scheint es aber wirklich kein Hexenwerk zu sein. Es ist übersichtlich und mit 10 minuten Recherche hat man bereits einen ganz guten Überblick darüber, wie es funktioniert. Die Komplexität hält sich in Grenzen, während die Funktionalitäten (vor Allem mit Metriken) ein sehr breites Feld abdecken. Man müsste sehen wie gut es einsetzbar für Datenbank bezogene Antworten ist; hierbei könnten Goldens (vordefinierte Referenzantworten) eine mögliche Lösung darstellen.
+Ich habe mich im detailliertesten mit DeepEval beschäftigt. Hierbei spielte das Problem des nicht-zum-laufen-bekommen die größte Rolle, da wie erwähnt der API-Key Probleme bereitet. Ansonsten scheint es aber wirklich kein Hexenwerk zu sein. Es ist übersichtlich und mit 10 Minuten Recherche hat man bereits einen ganz guten Überblick darüber, wie es funktioniert. Die Komplexität hält sich in Grenzen, während die Funktionalitäten (vor allem mit Metriken) ein sehr breites Feld abdecken. Man müsste sehen wie gut es einsetzbar für Datenbank bezogene Antworten ist; hierbei könnten Goldens (vordefinierte Referenzantworten) eine mögliche Lösung darstellen.
 
 RAGA hört sich von der Kurzbeschreibung passender an, jedoch ist hierbei die Dokumentation unübersichtlicher. Meine Vermutung wäre dass wir hier mehr damit beschäftigt wären herauszufinden wie man etwas ausführt, als zu verstehen, was die Ausführung überhaupt macht.
 
