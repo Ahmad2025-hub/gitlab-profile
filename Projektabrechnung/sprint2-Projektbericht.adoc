@@ -241,11 +241,11 @@ Erfasster Zeitaufwand: 32h 15m
 
 |Reviews
 |link:{issues-base}196[#196], link:{issues-base}221[#221]
-|2,1%
+|2,3%
 
 |Verschlossene Tür
 |link:{issues-base}229[#229]
-|1%
+|0,8%
 
 |===
 
