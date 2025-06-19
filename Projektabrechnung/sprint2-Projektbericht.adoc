@@ -16,20 +16,43 @@ Erfasster Zeitaufwand:
 
 == Florian Wolf (Product Owner)
 
-Erfasster Zeitaufwand: 35h 23m
+Erfasster Zeitaufwand: 40h 23m
 
-[cols="4*"]
+[cols="3*"]
 |===
-|Thema |Issues |Zeit |Prozentangabe
-|Pipeline |link:{issues_base}223[#223] | 0h 15m 0s | 0.71%
-|Protokoll |link:{issues_base}200[#200], link:{issues_base}219[#219] | 0h 30m 0s | 1.42%
-|Meeting |link:{issues_base}117[#117], link:{issues_base}118[#118], link:{issues_base}120[#120], link:{issues_base}122[#122], link:{issues_base}123[#123], link:{issues_base}192[#192] | 22h 0m 0s | 62.18%
-|Projektabrechnung |link:{issues_base}230[#230] | 0h 45m 0s | 2.12%
-|Testing |link:{issues_base}203[#203] | 0h 20m 0s | 0.94%
-|Kontakt Projektsponsor |link:{issues_base}190[#190], link:{issues_base}215[#215] | 1h 25m 0s | 4.00%
-|Warten |link:{issues_base}229[#229] | 0h 15m 0s | 0.71%
-|Organisation |link:{issues_base}53[#53], link:{issues_base}57[#57], link:{issues_base}59[#59], link:{issues_base}155[#155], link:{issues_base}163[#163], link:{issues_base}164[#164], link:{issues_base}193[#193], link:{issues_base}222[#222] | 6h 57m 0s | 19.66%
-|Review |link:{issues_base}156[#156], link:{issues_base}159[#159], link:{issues_base}161[#161], link:{issues_base}162[#162], link:{issues_base}177[#177], link:{issues_base}178[#178], link:{issues_base}181[#181], link:{issues_base}183[#183], link:{issues_base}204[#204], link:{issues_base}232[#232] | 2h 38m 0s | 7.45%
+|Thema |Issues |Prozentangabe
+
+|Kontakt Projektsponsor 
+|link:{issues_base}#190[#190], link:{issues_base}#215[#215] 
+|3.5%
+
+|Meeting 
+|link:{issues_base}#117[#117], link:{issues_base}#118[#118], link:{issues_base}#120[#120], link:{issues_base}#122[#122], link:{issues_base}#123[#123], link:{issues_base}#192[#192] 
+|64.4%
+
+|Organisation 
+|link:{issues_base}#53[#53], link:{issues_base}#57[#57], link:{issues_base}#59[#59], link:{issues_base}#155[#155], link:{issues_base}#163[#163], link:{issues_base}#164[#164], link:{issues_base}#193[#193], link:{issues_base}#205[#205], link:{issues_base}#222[#222] 
+|19.1%
+
+|Pipeline 
+|link:{issues_base}#223[#223], link:{issues_base}#233[#233] 
+|1.2%
+
+|Projektabrechnung 
+|link:{issues_base}#230[#230] 
+|3.1%
+
+|Protokoll 
+|link:{issues_base}#200[#200], link:{issues_base}#219[#219] 
+|1.2%
+
+|Review 
+|link:{issues_base}#156[#156], link:{issues_base}#159[#159], link:{issues_base}#161[#161], link:{issues_base}#162[#162], link:{issues_base}#170[#170], link:{issues_base}#177[#177], link:{issues_base}#178[#178], link:{issues_base}#181[#181], link:{issues_base}#183[#183], link:{issues_base}#204[#204], link:{issues_base}#232[#232] 
+|6.7%
+
+|Testing 
+|link:{issues_base}#203[#203] 
+|0.8%
 |===
 
 == Mose Schmiedel (Technical Lead)
