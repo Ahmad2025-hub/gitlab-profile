@@ -326,14 +326,12 @@ Gut für spätere Systemtests, z. B. Login und Gesamtabläufe.
 == Weiterführende Links
 
 === Grundlagen & Konzepte
-
 * https://de.wikipedia.org/wiki/Framework[Was ist ein Framework?]
 * https://www.geeksforgeeks.org/best-python-testing-frameworks/[Was ist ein Test-Framework?]
 * https://de.wikipedia.org/wiki/Modultest[Was ist ein Unit-Test?]
 * https://de.wikipedia.org/wiki/Integrationstest[Was ist ein Integrationstest?]
 
 === Dokumentation zu Frameworks
-
 * https://docs.python.org/3/library/unittest.html[unittest]
 * https://docs.pytest.org/en/latest/[pytest]
 * https://docs.nose2.io/en/latest/[nose2]
