@@ -31,9 +31,9 @@ Die Kürzel für die Protokolle sind wie folgt aufgebaut
 
 == Archiv
 
-- link:{meeting-protocol-base}2025-06-10.adoc[2025-06-10S Abstimmung Sponsor MVP]
-- link:{meeting-protocol-base}2025-06-05.adoc[2025-06-05 Projektstatus & Stand-up]
-- link:{meeting-protocol-base}2025-06-04.adoc[2025-06-04 Projektstatus & Review-Prozess-Check-in]
+- link:{meeting-protocol-base}2025-06-10S.adoc[2025-06-10S Abstimmung Sponsor MVP]
+- link:{meeting-protocol-base}2025-06-05.adoc[2025-06-05 Projektstatus]
+- link:{meeting-protocol-base}2025-06-04.adoc[2025-06-04 Einführung Stand-up, Projektstatus & Review-Prozess-Check-in]
 - link:{meeting-protocol-base}2025-05-28.adoc[2025-05-28 Sprint Planning 1 & 2]
 - link:{meeting-protocol-base}2025-05-22.adoc[2025-05-22 Sprint Review & Retrospektive]
 - link:{meeting-protocol-base}2025-05-21.adoc[2025-05-21 Lösungsideen]

@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-06-04: Projektstatus & Review-Prozess-Check-in
+= Protokoll 2025-06-04: Einführung Stand-up, Projektstatus & Review-Prozess-Check-in
 
 == Formalia
 
