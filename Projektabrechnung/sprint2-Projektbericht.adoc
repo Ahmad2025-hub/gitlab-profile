@@ -189,7 +189,7 @@ Erfasster Zeitaufwand:
 <<<<<<< HEAD
 =======
 Meetings #119, #118, #120, #121, #122, #123
-1h 30m, 1h, 2h 30m, 3h 15m
+1h 30m, 1h, 2h 30m, 3h 15m, 2h 15m, (3h 15m?)
 
 zwei meetings stehen noch aus
 
@@ -199,14 +199,14 @@ Recherchen #177, #183
 2h 15m, 1h 30m, 3h 30m, 10m, 20m, 3h 20m, 1h, 10m, 20m
 
 Deployment Server #185
-1h 30m, 20m, 3h, 1h, 15m
+1h 30m, 20m, 3h, 1h, 15m, 45m, 1h
 hier noch zeit hinzufügen von den näcshten Tagen
 
 Entwicklung Lokal testen
 #203 3h
 
 Projektabrechnung #206
-25m
+35m
 auch noch fertig machen
 
 Reviews #178 #180 #188 #204
