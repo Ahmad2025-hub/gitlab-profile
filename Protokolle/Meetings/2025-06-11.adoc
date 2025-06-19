@@ -1,6 +1,6 @@
-= Protokoll 2025-06-11: StandUp & organisatorische Diskussionen
+:issues-Base: ../../issues/
 
-:issuePath: https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues
+= Protokoll 2025-06-11: Stand-up & organisatorische Diskussionen
 
 == Formalia
 
@@ -36,7 +36,7 @@
 . Yannick Poitzsch
 ====
 
-== Stand-up
+=== Stand-up
 
 Leitung: @mose.schmiedel
 
@@ -109,13 +109,13 @@ Leitung: @mose.schmiedel
 |Auf neues Issue zum bearbeiten warten
 |===
 
-== Stand-up-Ergebnisse
+=== Stand-up-Ergebnisse
 
 . Teamstand up-to-date bringen
 . Organisatorische Fragen klären
 . Weiteren Ablauf für den Sprint bzw. Semester klären
 
-== Scrum Poker
+=== Scrum Poker
 
 Leitung: @mose.schmiedel
 
@@ -123,58 +123,63 @@ Leitung: @mose.schmiedel
 |===
 |Issue |Anmerkung |Aufwandsschätzung (Weight für GitLab)
 
-|link:{issuePath}/202[#202]
+|link:{issuePath}202[#202]
 |Pipeline für LLM-Metrik/Benchmarks einrichten
 |5
 
-|link:{issuePath}/199[#199]
+|link:{issuePath}199[#199]
 |Anforderungen aus Opal in Issues bzw. Epics überführen
 |8
 
-|link:{issuePath}/198[#198]
+|link:{issuePath}198[#198]
 |Projektbericht bereitstellen
 |3
 
-|link:{issuePath}/197[#197]
+|link:{issuePath}197[#197]
 |Issues bereitstellen
 |3
 
-|link:{issuePath}/196[#196]
+|link:{issuePath}196[#196]
 |README.adoc erweitern
 |5
 
-|link:{issuePath}/195[#195]
+|link:{issuePath}195[#195]
 |Sprint 2 Tags für Abgabe setzen
 |0
 
-|link:{issuePath}/194[#194]
+|link:{issuePath}194[#194]
 |Hauptrepository in Opal einreichen
 |0
 
-|link:{issuePath}/185[#185]
+|link:{issuePath}185[#185]
 |Open WebUI automatisch auf Server deployen
 |5
 |===
 
-== kurze Erläuterung der Issue-Boards
+=== Erläuterung der Issue-Boards
 
-Refinement:
+==== Refinement
+
 Hier kommen alle Issues rein, die als Idee irgendwie im Raum stehen. Sie werden grob zusammengefasst, ohne Struktur oder Abschätzung der Schwierigkeit. Sie dienen nur dazu, dass man sehen kann welche Ideen es gäbe und werden ggf. in Zukunft bearbeitet.
 
-Estimation:
+==== Estimation
+
 Die Issues, die von der Refinement-Phase kommen, werden vom Team von der Schwierigkeit abgeschätzt. Hier entsteht ein konkreter Plan, was mit dem Issue passieren soll.
 
-Backlog:
+==== Backlog
+
 Issues, welche von der Estimation fertiggestellt wurden, kommen hierher. Sie werden nach der SCRUM-Methode für den nächsten Sprint vorbehalten um einsehen zu können, welche Ideen während eines laufenden Sprints kamen. Zu Erinnerung: in einem laufenden Sprint werden keine neuen Aufgaben hinzugefügt, sondern getrackt um sie ggf. in einem weiteren Sprint abzuarbeiten. Der jeweilige Sprint dient nur dazu, die bereits bekannten Aufgaben zu bearbeiten.
 
+=== weitere Anmerkungen
 
-== weitere Anmerkungen
-
-Im Meeting ging es allgemein viel über die Planung des restlichen Sprints. Zusätzlich hat uns @mose.schmiedel gezeigt, wie man sich auf die HTWK-Rechner per SSH anmelden kann. Hierfür sollen wir uns für das Passwort an Mose selbst melden, da es vorerst nicht öffentlich (online) zur Verfügung gestellt wird.
+Im Meeting ging es allgemein viel über die Planung des restlichen Sprints. Zusätzlich hat uns @mose.schmiedel gezeigt, wie man sich auf die HTWK-Rechner per SSH anmelden kann. Hierfür sollen wir uns für das Passwort an Mose selbst melden, da es vorerst nicht öffentlich (online) zur Verfügung gestellt wird. Einige Gruppenmitglieder haben es sich bereits lokal aufgeschrieben, sodass man es sich nicht zwingend von @mose.schmiedel einholen muss.
 Zusätzlich wurden Regeln zur gemeinsamen Arbeit geklärt und darauf Wert gelegt, den Style der Reviews bzw. Recherchen mehr zu beachten.
 
+=== Agenda
 
-== Agenda
+. Stand-up
+. Daily Scrum Diskussion
+. Feedback Reviews
+. Zusammenfassung Sponsortreffen
+. Issues schätzen
 
-. Morgen (12.06.): Meeting findet vsl. von 17:15-20:30 Uhr statt
-. Morgen (12.06.): Metriken für LLMs beschließen
