@@ -182,5 +182,3 @@ Zusätzlich wurden Regeln zur gemeinsamen Arbeit geklärt und darauf Wert gelegt
 . Feedback Reviews
 . Zusammenfassung Sponsortreffen
 . Issues schätzen
-
-
