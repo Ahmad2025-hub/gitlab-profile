@@ -112,7 +112,7 @@ link:{issues-base}121[#121],
 link:{issues-base}122[#122] 
 |38%
 
-|Recherche zu eigener Metrik
+|Recherche "eigene Metrik erstellen"
 |link:{issues-base}179[#179]
 |12%
 
