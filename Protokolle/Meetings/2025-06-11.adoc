@@ -1,4 +1,4 @@
-:issues-Base: ../../issues/
+:issues-base: ../../issues/
 
 = Protokoll 2025-06-11: Stand-up & organisatorische Diskussionen
 
