@@ -106,7 +106,7 @@ Erfasster Zeitaufwand: 1.720 min; 28,67 h
 |link:{issues-base}181[#181]
 |13,67%
 
-|Jakob-Docker
+|Docker: Entwicklungsumgebung lokal testen
 |link:{issues-base}180[#180]
 |11,35%
 
