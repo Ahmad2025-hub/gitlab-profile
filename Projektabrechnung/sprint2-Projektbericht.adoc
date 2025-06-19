@@ -269,7 +269,7 @@ Erfasster Zeitaufwand: 37,17h
 
 |Protokoll schreiben 
 |link:{issues-base}139[#139]
-|
+|4%
 
 |Entwicklungsumgebung lokal testen
 |link:{issues-base}203[#203]
