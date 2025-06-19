@@ -384,7 +384,6 @@ Erfasster Zeitaufwand: 28h 12m
 
 |Recherche:Python-Test-Framework
 |link:{issues-base}182[#182]
-|9h
 |28.85%
 
 |Entwicklungsumgebung lokal testen
