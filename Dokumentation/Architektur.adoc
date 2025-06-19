@@ -1,0 +1,6 @@
+== Architektur
+
+[plantuml]
+----
+include::./Grobarchitektur.puml[]
+----
