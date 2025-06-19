@@ -1,0 +1,213 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-06-19: Einführung Stand-up, Projektstatus & Review-Prozess-Check-in
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-06-19
+|17:15 bis 20:40 Uhr
+|LI119-S
+|@benjamin.klopf
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Mose Schmiedel
+. Parnian Hajian
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+== Ergebnisse
+
+=== Stand-up
+
+Leitung: @daniel.kretschmer
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Daniel
+|Issues abgeschlossen, Vision für Sprint 3 besprochen 
+|Weitere Issues abschließen
+
+|Kevin
+|OpenWebUI getestet, Reviews bearbeitet 
+|Protokoll fertigstellen
+
+|Wanda
+|Pipeline bearbeitet 
+|Projektbericht fertigstellen
+
+|Mose 
+|Issues abgeschlossen, Vision für Sprint 3 besprochen 
+|Weitere Issues abschließen, Projektbericht fertigstellen
+
+|Jakob
+|Reviews bearbeitet 
+|Projektbericht abschließen
+
+|Flo
+|Lokale Ausführung WebUI, Vision für Sprint 3 besprochen
+|Weitere Issues abschließen
+
+|Benjamin 
+|Recherche abgeschlossen, Reviews bearbeitet 
+|Projektbericht und Protokoll abschließen
+
+|Jonas 
+|Protokoll abgeschlossen
+|Projektbericht beenden
+
+|Matthes 
+|Recherche abgeschlossen
+|Projektbericht beenden
+
+|Parni
+|Reviews bearbeitet
+|Projektbericht beenden
+
+|Judith 
+|Recherche abgeschlossen, Reviews bearbeitet 
+|Projektbericht beenden
+
+|Yannik 
+|Reviews bearbeitet 
+|Projektbericht beenden
+
+|Matthes
+|Recherche abgeschlossen
+|Issue übernehmen
+
+|Ahmad 
+|Entwicklungsumgebung getestet
+|Projektbericht beenden
+
+|Mate 
+|Recherche abgeschlossen 
+|Auf Issues warten
+|===
+
+==== Produktvorstellung
+
+Vorstellung des KI-Namens: **HauKi**
+
+Prozessüberblick:
+
+Dem Projektsponsor einen Überblick verschafft. 
+
+**Recherche**  
+   Umfangreiche Informationssammlung zu bestehenden Lösungen, Technologien und Anforderungen. 
+
+**Open WebUI**  
+   Evaluation und Anpassung eines bestehenden Interfaces zur lokalen Ausführung. 
+
+**Pipeline**  
+   Aufbau einer durchgängigen CI/CD-Pipeline zur Automatisierung von Tests, Deployments und Metrik-Auswertungen. 
+
+Den jetzigen Stand dem Projektsponsor vorgefürt. Dabei auf **Aussehen**, dem **Account-System**, die **Funktionsweise** und dem **Ziel**  eingegangen. 
+
+Die Pipelines die Vorgestellt wurden:
+
+**Deploy-Pipeline (Wanda)**  
+   Open WebUI automatisch auf Server deployen.
+
+**Test-Pipeline**  
+   Führt automatisch Tests durch. 
+
+**Metrik-Durchlauf (Judith)**  
+   Entwicklung und Einbindung von Metriken.
+
+=== Vorstellung von Erledigten Issues
+
+Kurze Vorstellungen der Erledigten Issues auf die kurz eingegangen wurden. 
+
+[cols="1,1"]
+|===
+|Issue |Anmerkung 
+
+|link:{gitlab-open-fork}4[#4]
+|Open WebUI automatisch auf Server deployen
+
+|link:{open-webui-fork#6}6[#6]
+|Dockerfile und docker
+
+|link:{issues-base}233[#233]
+|Git bug – Git Ci nicht für jeden MR in main 
+
+|link:{issues-base}57[#57]
+|Template für Bug issue anlegen 
+
+|link:{issues-base}193[#193]
+|Wiki ins Repository überführen 
+
+|link:{issues-base}85[#85]
+|Protokoll Workflow 
+
+|link:{issues-base}215[#215]
+|Einladung des Projekt Sponsors
+
+|link:{issues-base}53[#53]
+|Einladung des Projekt Sponsors
+
+|===
+
+=== Sprint 3 
+
+Architektur-Vorstellung
+
+Die aktuelle Software Architektur der Ersten Version wurde vorgestellt.
+Grundlage: Bild was aktuell in Issue link:{issues-base}231[#231] zu finden ist. 
+
+Bewertung der Architektur
+
+Die Qualität des Projekts hängt maßgeblich von der Evaluation der Ausgaben ab.
+Hinweis: Ohne klare Evaluationsergebnisse ist die Leistung schwer einzuschätzen.
+
+Diskussion zu Metriken
+
+Gespräch mit Booth über mögliche Metriken.
+Problem: Metriken allein sind nicht verlässlich genug (abhängig von den Ausgaben).
+Lösungsansatz: Metriken zusätzlich mit einem Goldstandard testen.
+
+Zeitplan & Prioritäten
+
+Dringend: Die Evaluation muss bis ende nächste Woche abgeschlossen sein.
+Begründung: Die nächsten Schritte/Wochen bauen auf diesen Ergebnissen auf.
+
+==== Neue Issues
+
+Die neuen Issues sollen von jedem vor dem Meeting gelesen und verstanden werden.
+Falls Unklarheiten bestehen, rechtzeitig nachfragen (z. B. Kommentar im Issue). Das Feedback soll weitesgehend bis Samstag 15 Uhr beabreitet werden. 
+
+Ziel: Jeder soll vor dem Mittwochsmeeting die Issues bewerten können.
+
+Wenn die Anforderungen bekannt sind, können diese auch vor dem Meeting am Mittwoch bearbeitet werden, sobald sie freigeschaltet wurden.
+
+
+link:{issues-base}234[#234], link:{issues-base}236[#236], link:{issues-base}237[#237], link:{issues-base}238[#238], link:{issues-base}239[#239], link:{issues-base}240[#240], link:{issues-base}241[#241]
+
+Jeder Merge Request enthält Explizite Referenz auf das jeweilige Issues (z.B bei beiden Repositories) diese sollen verlinkt und geschlossen werden, um den aktuellen Stand zu dokumentieren und Platz für neue Aufgaben zu schaffen.
+
+== Agenda
+
+. Stand-Up
+. Produktvorstellung
+. Vorstellung von Erledigten Issues
+. Sprint 3 
