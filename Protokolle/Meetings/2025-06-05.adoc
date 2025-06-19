@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-06-05: Projektstatus & Stand-up
+= Protokoll 2025-06-05: Projektstatus
 
 == Formalia
 
@@ -37,7 +37,11 @@
 . Yannick Poitzsch
 ====
 
-== Stand-up
+== Ergebnisse
+
+=== Stand-up
+
+Leitung: @daniel.kretschmer
 
 [cols="1,1,1"]
 |===
@@ -112,7 +116,7 @@
 |Reviews und neues Issue
 |===
 
-== Stand-up Ergebnisse
+==== Ergebnisse
 
 . Bitte zu Issues immer direkt eintragen damit andere sehen wer sich bereits damit beschäftigt
 . Gute Aufteilung der Reviews und allgemein der Arbeit im ganzen Team gewünscht
