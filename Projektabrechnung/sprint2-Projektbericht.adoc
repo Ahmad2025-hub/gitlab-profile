@@ -223,33 +223,28 @@ Erfasster Zeitaufwand:
 
 Erfasster Zeitaufwand: 32h 15m
 
-[cols="4*"]
+[cols="3*"]
 |===
-|Thema |Issues |Zeitaufwand |Prozentangabe
+|Thema |Issues |Prozentangabe
 
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|20h 45m
 |64,3%
 
 |Recherche und Verständnis
 |link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}179[#179], link:{issues-base}183[#183]
-|5h 15m
 |16,3%
 
 |Open WebUI und Projektbericht
 |link:{issues-base}203[#203], link:{issues-base}228[#228]
-|5h 15m
 |16,3%
 
 |Reviews
 |link:{issues-base}196[#196], link:{issues-base}221[#221]
-|45m
 |2,1%
 
 |Verschlossene Tür
 |link:{issues-base}229[#229]
-|15m
 |1%
 
 |===
