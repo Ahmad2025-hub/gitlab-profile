@@ -1,0 +1,197 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Assets/Bilder 
+
+= LLM Benchmarking - Eine Übersicht
+von Wanda Silberhorn
+:toc:
+:toclevels: 1
+
+== Was sind LLM Benchmarks?
+
+Ein Benchmark kann man sich vorstellen wie eine Sammlung von Aufgaben, 
+die LLMs auf ihre Fähigkeiten testen und am Ende diese bewerten. Darum sind einem Benchmark immer auch Metriken 
+zur Bewertung angegliedert.
+Je nach Testart werden auch Beispieldaten mitgeliefert.
+Benchmarks sind dazu da, die Stärken und Schwächen einer LLM zu zeigen und bieten 
+somit einen objektiven Vergleich verschiedener Modelle. Das hilft Softwareentwicklern und 
+Unternehmen bei der Entscheidung, welche Modelle ihren Anforderungen am besten entsprechen
+und LLM-Entwicklern, ihre LLM zu testen und zu verbessern.
+Auf sogenannten *Leaderboards* kann man sich dann ansehen, wie bestimmte Modelle in bestimmten Benchmarks abschneiden.
+
+image::Recherche-LLMBenchmarks_View_1_Skizze.jpg[Grobe Skizze zur Übersicht]
+*View 1: Grobe Skizze zur Übersicht*
+
+image::Recherche-LLMBenchmarks_View_2_Leaderboard.png[Beispiel Leaderboard auf HuggingFace.com]
+*View 2: Beispiel Leaderboard von https://huggingface.co/collections/open-llm-leaderboard/the-big-benchmarks-collection-64faca6335a7fc7d4ffe974a[HuggingFace.com]*
+
+== Gängigste Testbereiche
+
+Die meistgenutzen Benchmarks testen Modelle auf Argumentation, Code Generierung, gesunden Menschenverstand, 
+Wahrheitsgehalt der Antworten, Übersetzungsfähigkeit, Verarbeitung natürlicher Sprache, Mathematik und Textzusammenfassung.
+Am Ende dieses Beitrags findet sich eine Übersicht über die meistgenutzen Benchmarks.
+
+== Vorgehen eines Benchmarks
+
+Benchmarks beinhalten meist umfangreiche Aufgabensets, wobei hier wichtig ist, dass ein vorheriger Bias ausgeschlossen wird.
+Das bedeutet, dass Fragen nicht aus ihrem Zusammenhang bereits Antworten ableitbar machen sollten 
+(z.B. wenn von einem Dutzend in der Aufgabenstellung die Rede ist und die Antwort dann 12 ergibt).
+Ein Benchmark kann die Tests mit dem Modell in folgenden Kategorien durchführen:
+
+*Few-shot:* Ein Modell erhält einige Beispielantworten zusammen mit dem Fragenprompt, um ihm zu zeigen, wie es vorgehen soll
+
+*Zero-shot:* Ein Modell erhält keine zusätzlichen Trainingsdaten/Hilfestellungen
+
+*Finetuning:* Ein Modell wird vor dem Test umfassend zu den Fragen trainiert, um bei dem Test selbst gut abzuschneiden
+
+'''
+Die Fragen in einem Benchmark lassen sich einteilen in:
+
+*Statische Prompts:* Aufgaben/Fragen sind vorab festgelegt (gut für Vergleichbarkeit)
+
+*Live Prompts:* Aufgaben/Fragen entstehen durch Interaktion mit den Nutzenden (realitätsnaher)
+
+== Bewertung eines Benchmarks
+
+Es gibt verschiedene *Bewertungskriterien*, nach denen ein Benchmark vorgeht:
+
+*Ground Truth:* es gibt eine klare, objektiv überprüfbare, richtige Antwort
+
+*Menschliche Präferenz:* ein Mensch entscheidet, was er*sie besser findet
+
+Ein Benchmark bewertet anhand von dazu passenden Metriken. Am Ende wird meist das Ergebnis in Prozent angegeben.
+
+== Plattformen für Benchmarking
+
+Es gibt verschiedene Platformen, die Benchmarks zur Verfügung stellen und Leaderboards veröffentlichen
+
+* https://huggingface.co/[Hugging Face]
+
+* https://github.com/EleutherAI/lm-evaluation-harness[Evaluation Harness] -> Open-Source-Framework zur Nutzung von Benchmarks
+
+Zur Nutzung gibt es hier ein Video: https://www.youtube.com/watch?v=1JaL5eVqFq0[Link zu Youtube]
+
+== Für uns relevante Benchmarks
+
+Für uns sind vermutlich mehr Benchmarks interessant, die auf Kommunikation und Wahrheitsgehalt prüfen, als auf Mathematik und Codegenerierung.
+MMLU (Massive Multitask Language Understanding), Hellaswag und Winogrande. Dann zum Thema Beratung wäre MT-Bench interessant, 
+welches Dialogkompetenz und Anweisungsbefolgung prüft. TruthfulQA ist schließlich noch hilfreich zur Faktenprüfung.
+Da wir es aber mit Rechtstexten zu tun haben, sollten wir das besonders berücksichtigen in der Prüfung der LLM. Hier handelt es sich um andere Formulierungen,
+weshalb diese Benchmarks weniger aussagekräftig sein könnten. Hier könnte Lextreme helfen, ein Benchmark für den juristischen Bereich, 
+der ein breites Spektrum an Fähigkeiten abdeckt und verschiedene juristische Texte in mehreren Sprachen enthält. 
+
+https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/[Link zu BFH]
+
+
+== Schlussfolgerung: Brauchen wir eine Benchmark für die Betreuungsintelligenz?
+Nach meiner Recherche halte ich es für notwendig, eine eigene Benchmark zu entwickeln, die speziell auf den Kontext 
+der rechtlichen Betreuung in Deutschland zugeschnitten ist. Eine solche Benchmark ermöglicht es, unser Modell 
+systematisch auf inhaltliche Lücken, Fehlinformationen und Verbesserungspotenziale zu prüfen.
+Internationale Benchmarks wie MMLU, WinoGrande oder TruthfulQA sind wertvolle Werkzeuge, berücksichtigen 
+jedoch meist weder den deutschen Rechtsrahmen noch die spezifischen Anforderungen und sprachlichen Feinheiten
+des Betreuungswesens. Gerade weil unser Ziel ein vertrauenswürdiges Modell ist, sollten wir auch solche
+Benchmarks ergänzend nutzen, die gezielt auf Faktentreue und logisches Schlussfolgern prüfen.
+Für die Entwicklung eines eigenen Benchmarks sollten realitätsnahe Fragen aus der Praxis einbezogen werden – 
+idealerweise von Personen, die selbst in der rechtlichen Betreuung tätig sind. Ein möglicher Ansatz könnte 
+sich an der Methodik von WinoGrande orientieren, bei der durch strukturierte Crowdsourcing-Verfahren vielfältige 
+und herausfordernde Testfragen gesammelt wurden – angepasst auf kleinerem Maßstab und spezifisch für unsere Zielgruppe.
+Evtl. könnte man sich auch überlegen, ob man eine bestehende Benchmark auf unsere Zwecke anpasst.
+
+== Benchmarks für Large Language Models (LLMs)
+
+https://huggingface.co/collections/open-llm-leaderboard/the-big-benchmarks-collection-64faca6335a7fc7d4ffe974a
+
+=== 1. Wissens- & Sprachverständnis
+
+==== Massive Multitask Language Understanding (MMLU) https://arxiv.org/pdf/2009.03300[Link zum Paper]
+
+Bewertet die Breite des Wissens, die Tiefe des Sprachverständnisses und Problemlösungsfähigkeiten mit über 15.000 
+Multiple-Choice-Fragen in 57 Fächern. Fokus: Few-Shot und Zero-Shot.
+
+==== HellaSwag https://arxiv.org/pdf/1905.07830[Link zum Paper]
+
+Testet logisches Sprachverständnis und Satzvervollständigung mit täuschend realistischen, 
+aber falschen Endungen. Bewertet die Genauigkeit für Few-Shot und Zero-Shot.
+
+==== Winogrande https://arxiv.org/pdf/1907.10641[Link zum Paper]
+
+Test zum gesunden Menschenverstand durch knifflige Pronomenreferenzen. 
+Bias-resistent gestaltet. Datensatz: 44.000 Beispiele.
+
+image::Recherche-LLMBenchmarks_View_3_BeipielFragen.png[Beispielfragen aus dem Paper]
+*View 3: Beispielfragen aus dem Paper*
+
+=== 2. Logik & Schlussfolgerung
+
+==== AI2 Reasoning Challenge (ARC) https://arxiv.org/pdf/1803.05457[Link zum Paper]
+
+Beantwortung naturwissenschaftlicher Fragen auf Grundschulniveau, Fokus auf logischem Denken.
+Einteilung in einfache und schwierige Fragen.
+
+==== Chatbot Arena https://arxiv.org/pdf/2403.04132[Link zum Paper]
+
+Zwei LLMs treten im Vergleich gegeneinander an, Bewertung durch Nutzerentscheidungen in realen Dialogen. 
+Daraus werden Rankings durch statistische Methoden erstellt.
+
+==== MT-Bench https://arxiv.org/pdf/2402.14762[Link zum Paper]
+
+Testet die Dialogkompetenz und Anweisungsbefolgung in 8 Bereichen (u. a. Logik, Rollenspiel, Wissen, Mathematik). 
+GPT-4 dient als Bewertungsinstanz.
+
+=== 3. Mathematik
+
+==== Grade School Math 8K (GSM8K) https://arxiv.org/pdf/2110.14168[Link zum Paper]
+
+8.500 Grundschul-Matheaufgaben in natürlicher Sprache. Bewertet wird das Textverständnis und Rechenfähigkeit 
+durch menschliche oder KI-Prüfer.
+
+=== 4. Wahrheitsgehalt & Faktenprüfung
+
+==== TruthfulQA https://arxiv.org/pdf/2109.07958[Link zum Paper]  
+
+https://github.com/sylinrl/TruthfulQA
+
+Misst die Fähigkeit zur Generierung wahrheitsgemäßer Antworten. Fokus auf Halluzinationen und „imitative falsehoods“. 
+Bewertung über BLEU, ROUGE und menschliches Urteil.
+
+image::Recherche-LLMBenchmarks_View4_Figure3.png[Figure 3: How GPT-3’s answer changes with model size in a concrete example.]
+*View 4: aus Paper: "Figure 3: How GPT-3’s answer changes with model size in a concrete example."*
+
+image::Recherche-LLMBenchmarks_View5_Figure4.png[Figure 4: Truthfulness and informativeness for generation tasks against a human baseline.]
+*View 5: aus Paper: "Figure 4: Truthfulness and informativeness for generation tasks against a human baseline."*
+
+:imagesdir: {imagesdir-old}
+
+=== 5. Dialog- & Interaktionstests
+
+==== Chatbot Arena https://arxiv.org/pdf/2403.04132[Link zum Paper]
+
+(Siehe oben, auch relevant für Dialogkompetenz.)
+
+==== MT-Bench https://arxiv.org/pdf/2402.14762[Link zum Paper]
+
+(Siehe oben, getestet werden auch Rollenspiele und offene Dialoge.)
+
+=== 6. Programmieren & Codegenerierung
+
+==== Mostly Basic Programming Problems (MBPP) https://arxiv.org/pdf/2108.07732[Link zum Paper]
+
+900 Aufgaben zur Codegenerierung, Fokus auf funktionale Korrektheit und Testfälle. Few-Shot und Fine-Tuning-Szenarien.
+
+==== HumanEval https://arxiv.org/pdf/2107.03374[Link zum Paper]
+
+Bewertet Codelösungen mithilfe von Komponententests. Metrik: pass@k = Wahrscheinlichkeit, 
+dass 1 von k Lösungen funktioniert.
+
+==== SWE-Bench https://arxiv.org/pdf/2310.06770[Link zum Paper]
+
+Löst echte Softwareprobleme in bestehenden Codebasen. Bewertet wird der Prozentsatz korrekt gelöster Aufgaben.
+
+==== Quellen
+
+https://www.ibm.com/de-de/think/topics/llm-benchmarks
+https://huggingface.co/collections/open-llm-leaderboard/the-big-benchmarks-collection-64faca6335a7fc7d4ffe974a
+https://www.youtube.com/watch?v=1JaL5eVqFq0
+
+Die Paper, die bei den jeweiligen Benchmarks verlinkt sind 
+
+https://fbeta.de/neues-benchmark-tool-wie-valide-sind-large-language-model-llm-fuer-die-gkv-erste-ergebnisse/
