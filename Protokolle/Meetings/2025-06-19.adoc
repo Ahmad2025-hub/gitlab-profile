@@ -106,32 +106,30 @@ Leitung: @daniel.kretschmer
 
 ==== Produktvorstellung
 
-Vorstellung des KI-Namens: **HauKi**
+Vorstellung des KI-Namens: **HauKi** für den Projektsponsor. 
 
-Prozessüberblick:
+*Prozessüberblick*
 
-Dem Projektsponsor einen Überblick verschafft. 
-
-**Recherche**  
+*Recherche* 
    Umfangreiche Informationssammlung zu bestehenden Lösungen, Technologien und Anforderungen. 
 
-**Open WebUI**  
+*Open WebUI* 
    Evaluation und Anpassung eines bestehenden Interfaces zur lokalen Ausführung. 
 
-**Pipeline**  
+*Pipeline* 
    Aufbau einer durchgängigen CI/CD-Pipeline zur Automatisierung von Tests, Deployments und Metrik-Auswertungen. 
 
 Den jetzigen Stand dem Projektsponsor vorgefürt. Dabei auf **Aussehen**, dem **Account-System**, die **Funktionsweise** und dem **Ziel**  eingegangen. 
 
-Die Pipelines die Vorgestellt wurden:
+*Die Pipelines die Vorgestellt wurden*
 
-**Deploy-Pipeline (Wanda)**  
+*Deploy-Pipeline (Wanda)*  
    Open WebUI automatisch auf Server deployen.
 
-**Test-Pipeline**  
+*Test-Pipeline*  
    Führt automatisch Tests durch. 
 
-**Metrik-Durchlauf (Judith)**  
+*Metrik-Durchlauf (Judith)* 
    Entwicklung und Einbindung von Metriken.
 
 === Vorstellung von Erledigten Issues
@@ -170,23 +168,23 @@ Kurze Vorstellungen der Erledigten Issues auf die kurz eingegangen wurden.
 
 === Sprint 3 
 
-Architektur-Vorstellung
+*Architektur-Vorstellung*
 
 Die aktuelle Software Architektur der Ersten Version wurde vorgestellt.
 Grundlage: Bild was aktuell in Issue link:{issues-base}231[#231] zu finden ist. 
 
-Bewertung der Architektur
+*Bewertung der Architektur*
 
 Die Qualität des Projekts hängt maßgeblich von der Evaluation der Ausgaben ab.
 Hinweis: Ohne klare Evaluationsergebnisse ist die Leistung schwer einzuschätzen.
 
-Diskussion zu Metriken
+*Diskussion zu Metriken*
 
 Gespräch mit Booth über mögliche Metriken.
 Problem: Metriken allein sind nicht verlässlich genug (abhängig von den Ausgaben).
 Lösungsansatz: Metriken zusätzlich mit einem Goldstandard testen.
 
-Zeitplan & Prioritäten
+*Zeitplan & Prioritäten*
 
 Dringend: Die Evaluation muss bis ende nächste Woche abgeschlossen sein.
 Begründung: Die nächsten Schritte/Wochen bauen auf diesen Ergebnissen auf.
