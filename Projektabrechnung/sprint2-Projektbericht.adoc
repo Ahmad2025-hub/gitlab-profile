@@ -377,32 +377,32 @@ Erfasster Zeitaufwand: 28h 12m
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123]
 |13h 50m
-|
+|49.05%
 
 |Reviews
 |link:{issues-base}183[#183], link:{issues-base}181[#181], link:{issues-base}178[#178], link:{issues-base}177[#177], link:{issues-base}188[#188]
 |1h 22m
-|
+|4.85%
 
 |Recherche:Python-Test-Framework
 |link:{issues-base}182[#182]
 |9h
-|
+|31.91%
 
 |Entwicklungsumgebung lokal testen
 |link:{issues-base}203[#203]
 |2h
-|
+|7.09%
 
 |Projektbericht/Sprint1
 |link:{issues-base}156[#156]
 |1h
-|
+|3.55%
 
 |Projektbericht/Sprint2 bereitstellen
 |link:{issues-base}211[#211]
 |1h
-|
+|3.55%
 
 |===
 
