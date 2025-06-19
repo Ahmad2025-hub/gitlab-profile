@@ -443,7 +443,7 @@ Erfasster Zeitaufwand: 30h 44m
 |3,3%
 
 |Reviews
-|link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}182[#182], link:{issues-base}183[#183]
+|link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}182[#182], link:{issues-base}183[#183], link:{issues-base}187[#187], link:{issues-base}208[#208], link:{issues-base}228[#228]
 |10,2%
 |===
 
