@@ -376,7 +376,7 @@ Erfasster Zeitaufwand: 28h 12m
 
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|13h 50m
+|16h 50m
 |
 
 |Reviews
