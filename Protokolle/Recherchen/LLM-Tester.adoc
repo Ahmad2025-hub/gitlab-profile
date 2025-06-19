@@ -1,0 +1,215 @@
+= Rechercheprotokoll: Automatisiertes Testen von LLM-Metriken
+:toc:
+:toclevels: 2
+
+== Ziel der Recherche
+
+Ziel dieser Recherche ist es, Verfahren und Werkzeuge zu identifizieren, mit denen Metriken zur Bewertung von LLMs automatisiert getestet und validiert werden können. Dabei sollen sowohl bestehende Metriken als auch neue Ansätze zur Evaluation berücksichtigt werden.
+
+== Ausgangsfragen
+
+* Welche Systeme gibt es bereits, um automatisch LLMs zu bewerten bzw. LLM-Metriken auszurechnen?
+* Was sind die Vor- und Nachteile der einzelnen Systeme?
+* Welches System sollten wir nutzen?
+
+== Systeme
+
+=== DeepEval
+
+Open-Source; geeignet für generative Aufgaben; flexibel konfigurierbar.  
+Stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort.
+
+.Positive Aspekte
+* *RAG-spezifische Metriken*: Bewertet, ob Klientendaten und Dokumente korrekt in die Antwort einfließen (Faithfulness, Answer Relevancy).
+* *Synthesizer*: Generiert automatisch Testfragen auf Basis vorhandener Daten, falls keine Gold-Datenbank vorhanden ist.
+* *LLM-as-a-Judge (G-Eval)*: Prüft, ob eine Antwort z.B. Haftungsausschlüsse enthält oder den geforderten Ton trifft.
+* *CI/CD-Integration via Pytest*: Ermöglicht automatisierte Prüfungen bei jedem Commit im Deployment-Prozess.
+
+.Negative Aspekte
+* *Visualisierung nur extern*: Keine eigene Open-Source-UI zur Ergebnisdarstellung verfügbar. Auswertung erfordert eigene Dashboards oder Dritt-Tools auf Basis von CSV/JSON-Exports.
+* *Einarbeitungsaufwand*: Die Kombination aus DeepEval, RAGAs, QAG und G-Eval erfordert vertieftes Verständnis zur korrekten Konfiguration aller Module.
+
+=== LightEval
+
+Leichtgewichtiges Evaluations-Framework für Standardbenchmarks.
+
+.Positive Aspekte
+* *Schnelles Setup*: Innerhalb von Minuten einsatzbereit und lauffähig auf Standardbenchmarks.
+* *Multi-Backend*: Unterstützt lokale Hugging-Face-Modelle ebenso wie Remote-Inference über API – ermöglicht flexible Nutzung in On-Premise- und Cloud-Umgebungen.
+* *Modularität*: Eigene Tasks können definiert werden, z.B. ein Minimal-RAG-Flow als Custom Task.
+
+.Negative Aspekte
+* *Kein nativer RAG-Support*: Fokus liegt auf klassischen Prompt-Antwort-Benchmarks. Retrieval muss separat implementiert werden.
+* *Eingeschränkte Kontrolle über Metriken*: Erweiterte Metriken wie Contextual Recall oder Answer Relevancy müssen manuell ergänzt werden, um Inhalte zuverlässig zu überprüfen.
+
+=== lm-eval-harness
+
+Umfassendes Benchmark-Framework für Sprachmodelle.
+
+.Positive Aspekte
+* *Extrem flexibel & umfangreich*: Enthält Hunderte vordefinierte Benchmarks (MMLU, ARC, HellaSwag, Winogrande etc.) und ist kompatibel mit HF- sowie OpenAI-basierten Modellen. Unterstützt Tests in Bereichen wie Sprachverständnis, Logik und Codierung.
+* *Multi-Provider-Support*: Ermöglicht das Testen lokaler Modelle oder externer APIs; eignet sich gut für vergleichende Analysen.
+
+.Negative Aspekte
+* *Komplexe Einrichtung*: Die initiale Konfiguration ist aufwendiger. Für einfache RAG-Prototypen eventuell zu komplex, da ein externer Retrieval-Layer ergänzt werden muss.
+* *Kein nativer RAG-Flow*: Erwartet Eingabe-Antwort-Paare ohne Anbindung an Wissensdatenbanken. Für RAG-Anwendungen ist zusätzlicher Code notwendig, um Retrieval und Prompt-Generierung zu integrieren.
+
+=== G-Eval
+
+Nutzt LLMs selbst zur qualitativen Bewertung („LLM as a Judge“).  
+Man sagt GPT-4: „Bewerte diese Antwort auf Verständlichkeit und Wahrheit.“ GPT-4 gibt dann eine Note.
+
+.Positive Aspekte
+* *Qualitatives Scoring*: Durch den Einsatz leistungsfähiger LLMs als "Richter" können Stil, Tonfall, Lesbarkeit oder Empathie in Antworten automatisch bewertet werden – besonders relevant für Anwendungsfälle mit betreuendem Charakter.
+* *Subjektivitätsabbildung*: Unterstützt Chain-of-Thought-Prompts, wodurch nicht nur faktische Korrektheit, sondern auch weiche Kriterien wie Tonalität erfasst werden können.
+
+.Negative Aspekte
+* *Kostenintensität*: Die Nutzung von G-Eval erfordert mehrere Modellaufrufe pro Testfall (z.B. Antwortgenerierung + Bewertung), was bei umfangreichen Test-Suiten zu hohen Inferenzkosten führen kann.
+* *Inkonsistenzen und Bias*: LLM-Richter zeigen teilweise inkonsistente Urteile bei ähnlichen Eingaben und können bestehende Datenverzerrungen übernehmen, was zu uneinheitlicher Bewertung führt.
+
+=== DAG
+
+Regelbasierte, deterministische Metriken, gut für reproduzierbare Auswertungen.  
+Ein Tool, das Regeln verwendet, um Antworten automatisch zu prüfen. Zum Beispiel: „Wenn das Wort *falsch* drin ist → Fehler“.
+
+.Positive Aspekte
+* *Extrem schnelle Ausführung*: Eignet sich für den Einsatz in Echtzeit-CI/CD-Pipelines, um Änderungen automatisiert auf unerwünschte Phrasen zu überprüfen.
+
+.Negative Aspekte
+* *Kein Verständnis für Inhalt*: Bietet keine semantische Bewertung; fachliche Korrektheit oder Relevanz der Antwort kann nicht beurteilt werden.
+* *Pflegeaufwand des Regelwerks*: Bei wachsenden Inhalten oder sich ändernder Dokumentation muss das Regelset kontinuierlich aktualisiert werden (z. B. neue Schlüsselbegriffe oder komplexere Formulierungen), um zuverlässige Ergebnisse zu gewährleisten.
+
+=== QAG
+
+Speziell für die Bewertung von Question-Answer- und RAG-Systemen.  
+Ein Tool zur Bewertung von Frage-Antwort-Systemen (z.B. Chatbots oder Suchassistenten).
+
+.Positive Aspekte
+* *Präzise QA-Bewertung*: Bewertet gezielt, ob eine Antwort zur gestellten Frage passt und den relevanten Kontext einbezieht.
+* *Referenzfrei möglich*: Kann auch ohne Gold-Referenz genutzt werden – z.B. durch Kombination mit LLM-as-a-Judge.
+
+.Negative Aspekte
+* *Begrenzt auf QA-Strukturen*: Eignet sich nur für klar strukturierte Frage-Antwort-Formate. Bei komplexeren Anfragen (z.B. in betreuenden Szenarien) sind zusätzliche Metriken erforderlich.
+* *Abhängigkeit von LLM-Richtern*: Die referenzfreie Variante erfordert ein leistungsstarkes Modell zur Bewertung (z.B. GPT-4), was sowohl Kosten als auch Implementierungsaufwand erhöht.
+
+=== RAGAs
+
+Fokus auf Metriken für Retrieval-Augmented Generation, inkl. Halluzinationsprüfung.  
+Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z.B. Suchsysteme oder Chatbots mit Datenbankzugriff.
+
+.Positive Aspekte
+* *RAG-spezialisiert*: Bewertet gezielt Metriken wie Contextual Recall und Answer Relevancy – essenziell für den korrekten Umgang mit eingebundenen Klientendaten.
+* *Automatische Testdaten-Synthese*: Erzeugt synthetische Fragen aus vorhandenen Daten und prüft, ob das Modell passende Antworten liefert.
+
+.Negative Aspekte
+* *Keine eigene UI*: Ergebnisse werden im JSON- oder CSV-Format bereitgestellt; zur grafischen Auswertung ist ein separates Dashboard erforderlich.
+* *Junges Projekt / eingeschränkte Dokumentation*: Begrenzte Anzahl an Beispielen, insbesondere für deutschsprachige RAG-Anwendungen. Erhöhter Einarbeitungsaufwand bei komplex strukturierten Datenbeständen.
+
+=== Langfuse
+
+Monitoring, Tracing und Analyse von LLM-Outputs im Produktionsumfeld.  
+Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein LLM Fehler macht – mit Logs und Statistiken.
+
+.Positive Aspekte
+* *Live-Monitoring & Observability*: Erfasst Metriken wie Latenz, Fehlerraten, Hallucination Scores und Moderationswarnungen in Echtzeit.
+* *Automatisches Scoring*: Über `@observe()`-Decorator oder manuelles Logging lassen sich sämtliche LLM-Aufrufe protokollieren. Damit können z. B. automatisiert Prüfungen wie „Hallucination Score < 0.1“ umgesetzt werden.
+
+.Negative Aspekte
+* *Kein tiefgehendes Benchmarking*: Langfuse dient primär als Logging- und Analyse-Tool. Inhaltebezogene Metriken wie „Faithfulness“ oder „Contextual Recall“ müssen über zusätzliche Tools wie RAGAs oder DeepEval ergänzt werden.
+* *Betriebsfokus*: Im frühen Prototyp-Stadium kann Langfuse überdimensioniert sein, da zunächst eine inhaltliche Grund-Evaluation implementiert werden muss.
+
+=== MLflow Evaluate
+
+Integration von Evaluationsmetriken in ML-Pipelines und MLOps.  
+Ein Tool aus dem Machine-Learning-Bereich. Es kann LLMs mit Standard-Metriken wie BLEU oder ROUGE bewerten.
+
+.Positive Aspekte
+* *MLOps-Integration*: Automatische Bewertung jeder neuen LLM-Version mit Darstellung und Vergleich in MLflow-Dashboards.
+* *Kombination heuristischer und LLM-Metriken*: Ermöglicht paralleles Ausführen von klassischen Metriken wie BLEU/ROUGE (z.B. bei FAQ-Antworten) und LLM-as-Judge.
+
+.Negative Aspekte
+* *MLflow-Kenntnisse erforderlich*: Aufbau eines MLflow-Servers inklusive Artifactory oder MinIO erfordert umfangreiche Infrastruktur und Konfiguration.
+* *API-Kosten bei LLM-Richtern*: Nutzung von GPT-4 als Judge verursacht Kosten. MLflow ersetzt zudem nicht den Bedarf nach spezifischen RAG-Metriken (z.B. RAGAs).
+
+=== HELM
+
+Forschungstool für systematische, vergleichende Evaluierung von LLMs (z.B. Fairness, Robustheit, Effizienz).  
+Ein sehr großes Forschungstool, das viele LLMs systematisch miteinander vergleicht.
+
+.Positive Aspekte
+* *Sehr umfassend*: Prüft, ob ein Bot im deutschsprachigen Kontext robust ist, keine Fehlinformationen halluziniert und unbeabsichtigte diskriminierende Formulierungen vermeidet.
+* *Web-UI & Leaderboards*: Ergebnisse sind öffentlich vergleichbar mit anderen Systemen.
+
+.Negative Aspekte
+* *Riesiger Ressourcenbedarf*: Installation erfordert mehrere Dutzend GB an Benchmarks sowie zahlreiche Abhängigkeiten (HuggingFace, TensorFlow, PyTorch, diverse Sprachmodelle).
+* *Primär Forschungsfokus*: Schwerpunkt liegt auf internationalen Vergleichsstudien; nicht optimiert für schnelle Anpassung an deutschsprachige RAG-Anwendungen.
+
+== Welches System sollten wir nutzen?
+
+=== DeepEval
+
+Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort. Es kann auch mit GPT-4 prüfen, ob die Antwort Sinn ergibt. Es ist wie ein Lehrer, der eine Antwort anschaut und Noten vergibt. Ein Schnelltest für LLMs – wie ein Quiz. Der Fokus liegt auf kontextbasierten, semantischen und benutzerdefinierten Tests
+
+* Hört sich gut an. Es ist open source und hat ein gutes Tutorial dahinter. Man kann sich relativ leicht einarbeiten und sehen, wie man mit einfachen Python-Skripten die Antwort einer LLM testen kann. 
+
+* Bietet verschiedene Metriken zur Evaluierung an
+
+** Answer Relevancy
+** Faithfulness
+** Contextual Precision
+** Contextual Recall
+** Contextual Relevancy
+** Task Completion
+** Tool Correctness
+** Bias
+** Toxicity
+** Summarization
+** Prompt Alignment
+** Hallucination
+** Json Correctness
+** insg. 30+
+
+* Meiner Meinung nach auf den ersten Blick eine sehr gute Wahl. Einfach aber vollständig bzw. weitreichend. Man müsste in Tests sehen wie es sich schlägt; vor Allem in Bezug auf die Richtigkeit (Answer Relevancy, Contextual Relevancy) der rechtlichen Beratung. 
+
+* Ich habe bereits einige Zeit damit verbracht eine lokale Version von DeepEval zum laufen zu bringen (https://deepeval.com/docs/getting-started#create-your-first-test-run[Quick-Start-Guide]). Bisher klappt das aber nicht. Es sieht so aus als wäre der API-Key aktuell das Problem, da man einen gänzlich kostenlosen braucht, da ansonsten die Meldung ``You exceeded your current quota, please check your plan and billing details`` auftaucht.
+
+=== RAGAs
+
+Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z. B. Suchsysteme oder Chatbots mit Datenbankzugriff. Es prüft: War der Kontext relevant? War die Antwort korrekt? Wurde das Wissen korrekt benutzt? Ein Spezialtest für LLMs mit Suchfunktion.
+
+* Auf den ersten Blick nicht so übersichtlich wie DeepEval. Auf GitHub ist in der README eine kleine Einführung beschrieben, wie man RAGA für die eigene App nutzt. Ich habe es nicht bei mir lokal ausprobiert, sondern mir nur einen Überblick über die Funktionalitäten verschafft. Es ist Open-Source.
+
+*  Metriken: es gibt anscheinend weniger als mit DeepEval. Auf https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/[dieser Seite,role=external,window=_blank] sieht man die Verfügbaren; jedoch sind diese eher auf die Performance bezogen.
+
+* In Bezug auf den primären Nutzen unserer Software scheint es die bessere Wahl als DeepEval zu sein, da RAGA auf: „Suchsysteme oder Chatbots mit Datenbankzugriff“ abgeschnitten ist. Jedoch: ein vertrauenswürdiger Post auf https://www.reddit.com/r/LangChain/comments/1bijg75/why_is_everyone_using_ragas_for_rag_evaluation/?show=original[Reddit,role=external,window=_blank] beschreibt Probleme beim Nutzen, da RAGA auf keiner wissenschaftlichen Basis fundierte Thesen liefert, sprich die genutzte Metrik nur mit Skepsis genutzt werden sollte. Das könnte ein Problem mit den Ergebnissen der Auswertung zur Folge haben – die Maßstäbe für die geplante Bewertung der Ergebnisse also zunichtemachen. 
+
+=== Langfuse
+
+Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein LLM Fehler macht – mit Logs und Statistiken. Man kann es in ein Chatbot-System einbauen und danach die Gespräche analysieren. Ein Monitoring-System für LLMs
+
+* Die Dokumentation scheint umfangreicher als bei den anderen Tools zu sein, jedoch nicht das Maß an Komplexität zu sprengen. Das Tool ist eher für die Analyse und Visualisierungen der Antworten gedacht und nicht für die Beurteilung
+
+== Fazit
+
+Ich habe mich im detailliertesten mit DeepEval beschäftigt. Hierbei spielte das Problem des nicht-zum-laufen-bekommen die größte Rolle, da wie erwähnt der API-Key Probleme bereitet. Ansonsten scheint es aber wirklich kein Hexenwerk zu sein. Es ist übersichtlich und mit 10 Minuten Recherche hat man bereits einen ganz guten Überblick darüber, wie es funktioniert. Die Komplexität hält sich in Grenzen, während die Funktionalitäten (vor allem mit Metriken) ein sehr breites Feld abdecken. Man müsste sehen wie gut es einsetzbar für Datenbank bezogene Antworten ist; hierbei könnten Goldens (vordefinierte Referenzantworten) eine mögliche Lösung darstellen.
+
+RAGA hört sich von der Kurzbeschreibung passender an, jedoch ist hierbei die Dokumentation unübersichtlicher. Meine Vermutung wäre dass wir hier mehr damit beschäftigt wären herauszufinden wie man etwas ausführt, als zu verstehen, was die Ausführung überhaupt macht.
+
+Langfuse kommt nicht in Frage, da es kein Einsatzgebiet für die Evaluation bereitstellt, sondern nur ein GUI zur Visualisierung der Evaluation. Man könnte es auf lange Sicht jedoch mit Sicherheit einbinden, da es alles etwas angenehmer anzusehen macht.
+
+In einem Satz:
+
+DeepEval hört sich am sinnvollsten an.
+
+== Quellen
+
+* https://deepeval.com/docs/getting-started
+* https://huggingface.co/docs/lighteval/index
+* https://www.eleuther.ai/projects/large-language-model-evaluation
+* https://deepeval.com/docs/metrics-dag
+* https://deepeval.com/docs/metrics-llm-evals
+* https://docs.ragas.io/en/stable/
+* https://arxiv.org/abs/2305.17002
+* https://langfuse.com
+* https://mlflow.org/docs/latest/model-evaluation/
+* https://arxiv.org/abs/2211.09110

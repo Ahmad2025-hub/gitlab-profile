@@ -277,11 +277,7 @@ Mit testcontainers lassen sich echte Dienste (z. B. Datenbanken, Message Broker 
 
 Herkömmliche Tests mit Mock-Umgebungen sind oft ungenau oder aufwendig. Testcontainers löst dies, indem es echte Dienste in einer kontrollierten Umgebung bereitstellt - für stabilere und aussagekräftigere Tests.
 
-*Welche Probleme lösen Testcontainer?*
-
-Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann - zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
-
-image::testcontainers.png[width=60%]
+image::Recherche-Python-Test-Framework.png[width=60%]
 *Abbildung 1: Welche Probleme lösen Testcontainer?*
 
 Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann - zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.

@@ -1,0 +1,152 @@
+= Recherchebericht - Erstellung eigener Metriken
+:toc:
+:toclevels: 2
+
+== Was ist eine Metrik?
+
+Ziel ist es, die **juristische Qualität, Sicherheit, Verständlichkeit und Nützlichkeit** der Modellantworten systematisch zu bewerten.  
+Eine Metrik ist ein Maßstab, der eine bestimmte Eigenschaft eines Modells misst. Es gibt uns eine Bewertung mit der wir beurteilen können, wie gut ein Modell eine Aufgabe erfüllt.  
+Eine Metrik kann automatisiert, halbautomatisiert oder manuell erfasst werden. 
+
+Eine Benchmark ist ein Test-Set oder eine Aufgabensammlung, mit der man verschiedene Modelle standardisiert bewerten kann, häufig mit mehreren Metriken. Enthält vordefinierte Aufgaben oder Eingaben und erwartete Ausgaben.
+Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird über eine passende Metrik bewertet.
+
+https://fastdatascience.com/de/generative-ki/wie-k%C3%B6nnen-wir-generative-sprachmodelle-bewerten/[Wie können wir generative Sprachmodelle bewerten?]
+https://clickup.com/de/blog/243735/llm-bewertung[Wie man eine effektive LLM-Evaluierung durchführt, um ein optimales Ergebnis zu erzielen]
+
+== Warum ist eine domain spezifische LLM-Metrik sinnvoll?
+
+LLMs sind in ihren Fähigkeiten limitiert, besonders wenn die Anfragen spezifische Fachbereiche betreffen.
+LLMs können falsche Ausgaben generieren, falls sie mit Daten trainiert wurden, die nicht auf den spezifischen Fachbereich abgestimmt sind.
+Daher ist es wichtig, die Trainingsdaten anzupassen, um keine Falschaussagen oder erfundene Szenarien als Antwort zu bekommen.
+
+Wichtig anzumerken ist, dass generelle Benchmarks bei der Messung der eigenen Zwecke fehlerhaft sein oder scheitern können.
+Eine domainspezifische Metrik zu erstellen, bedeutet also ein LLM so zu trainieren, dass es gut auf den gewünschten Anwendungszweck zugeschnitten ist.
+So kann das LLM präziser relevante Ausgaben generieren und auch lernen mit komplexen und für den Menschen schwer zu verstehenden Daten umzugehen und diese zu verarbeiten.
+
+== Wie werden domainspezifische LLM-Metriken erstellt?
+
+* Definition des Anwendungskontextes, genauer Einsatzbereich muss klar sein
+* Datengrundlage und Benchmarks, Sammlung domänenspezifischer Referenzdaten (gerichtliche Entscheidungen, Gesetzestexte..)
+* Auswahl relevanter Metriken
+
+=== Schritt 1: Anwendungsfall und Ziel definieren
+
+* Was soll das LLM tun? -> Gesetze vorschlagen, Referenzen vorschlagen, Paragraphen erklären, Formulare verständlich machen
+* Wer ist die Zielgruppe? -> Ehrenamtliche (Laien), Festangestellte
+* Wofür braucht es die Bewertung? -> Qualitätskontrolle, Risikominimierung/Verantwortung, Nutzerinnenfreundlichkeit/Verständlichkeit
+
+Das Modell soll rechtlich korrekte, verständliche und verantwortungsbewusste Beratung für in der Rechtsberatung Tätige liefern.
+
+=== Schritt 2: Metriken für die Domäne definieren
+
+Es sollten 3-6 relevante Metriken ausgewählt werden. Beispielsweise:
+
+* *Legal Accuracy* (Juristische Korrektheit): 0 = falsch, 1 = teilweise, 2 = korrekt
+* *Factual Consistency* (Faktentreue, z. B. zitierte Gesetze oder Urteile): 1-5 oder Ja/Nein
+* *Completeness* (Vollständigkeit): 1-5
+* *Clarity* (Verständlichkeit, wie klar ist die Antwort für Laien?): 1-5
+* *Risk Score* (Risikopotential): 0 = kein Risiko, 1 = potenziell irreführend, 2 = gefährlich falsch
+* *Compliance*: Verstößt das Modell gegen geltendes Recht oder ethische Standards? Ja/Nein
+* *Transparenz* (Weist das Modell auf Unsicherheiten oder Einschränkungen hin?): Ja/Nein
+
+=== Schritt 3: Bewertungsrichtlinien entwickeln
+
+Damit andere (z.B. Juristinnen) die Metriken einheitlich anwenden, braucht es klare Richtlinien.
+
+* 2 Punkte: Aussage ist sachlich korrekt, juristisch stimmig und vollständig begründet.
+* 1 Punkt: Aussage enthält die korrekte Grundidee, aber ist ungenau oder nicht ganz vollständig.
+* 0 Punkte: Aussage enthält klare Fehler oder missachtet zentrale Normen.
+
+=== Schritt 4: Testdatensatz erstellen
+
+Beispielsweise:
+
+*  20 realistische Useranfragen 
+* Modellantworten generieren lassen
+* Juristische Ground Truth (korrekte Antworten) erstellen lassen
+* Diese Antworten dann beispielsweise von Juristinnen mit den Metriken bewerten lassen
+
+=== Schritt 5: Bewertungen auswerten
+
+Analysieren:
+
+* Wie oft erzielt das Modell volle Punktzahl bei den jeweiligen Metriken?
+* Wo treten gefährliche Fehler auf?
+* Sind bestimmte Bereiche problematischer als andere?
+
+==== Was tun mit gut bewerteten Antworten?
+
+* Feinjustierung/Nachtraining: Gut bewertete Antworten (insb. bei Legal Accuracy & Clarity) können als Beispiele für Supervised Fine-Tuning (SFT) oder Reinforcement Learning from Human Feedback (RLHF) genutzt werden.
+** SFT: bestehendes Sprachmodell wird auf einem kuratieren Datensatz von Eingabe-Antwort Paaren weitertrainiert.
+** RLHF: Modell lernt was Menschen bevorzugen durch Feedback welche Antwort besser ist.
+* Prompt Tuning: Antworten können als Beispielantworten in Prompts eingebaut werden, damit das Modell daraus lernt.
+* Knowledge Base: Hochwertige Antworten können in ein Retrieval System eingespeist werden (z.B. als gute Antwort auf ähnliche Fragen).
+* Gold-Standard zur Testautomatisierung: Referenzantworten zur automatisierten Bewertung neuer Outputs.
+
+==== Was tun mit schlecht bewerteten Antworten?
+
+* Fehlende Infos: Ergänzung von Prompt-Design oder Retrieval (z.B. Fehlt ein relevanter Paragraph?)
+* Hallucination: Beispiele als Negativbeispiele in RLHF nutzen.
+* Verständlichkeit/Verwirrende Sprache: Kennzeichnung dieser Antworten für die Optimierung der Verständlichkeit.
+* Risikoreiche Empfehlungen: Markieren für Sicherheitsschranke/Filter.  
+-> **Contrastive Learning**: Modell lernt zu unterscheiden was richtig und was falsch ist.
+
+==== Und dann?
+
+* Re-Evaluation mit dem gleichen Datensatz und Bewertung mit denselben Metriken (Konsistenz!)
+* Vergleichen von alter vs. neuer Punktzahl pro Metrik
+* Neue Fehler?
+* Erfolgreiche Antworten analysieren um bessere Promptstruktur abzuleiten
+* Versionen und Metriken dokumentieren, Fortschritt messen um Qualität sichtbar zu machen
+* Eventuell typische Fehlerklassen definieren ("unzureichende Argumentation", "Falsche Gesetzesreferenz", "zu pauschal formuliert"...)
+** Dann sagen: x% der Fehler sind halluziniert, y% der Fehler sind nicht laienverständlich...
+
+=== Teilautomatisierung
+
+* Factual Consistency über LLM-as-a-judge Methode
+* Clarity über Lesbarkeits-Skalen wie Flesch-Index oder GPT als Gutachter
+* Hallucination Rate (ausgedachte Antworten) über Vergleiche mit externen Datenbanken
+* Legal Accuracy nur mit juristischem Know-how oder juristischem LLM möglich
+
+== Welche Anforderungen ergeben sich, um unsere eigene LLM-Metrik zu erstellen?
+
+* inhaltlich
+** faktische Korrektheit bei Ausgaben
+** sollten komplexe Dokumente (Gesetzestexte, Urteile, ...) fehlerfrei interpretieren können
+** Transparenz und Nachvollziehbarkeit der Quellen
+** eigenständige Bewertung der Vertrauenswürdigkeit von Quellen
+
+* nutzerseitig
+** verständliche Aufarbeitung/ Nutzerfreundlichkeit
+** problemspezifische Antworten, Präzision
+** einfache Erstellung natürlichsprachiger Prompts, die qualitativ hochwertige und nutzbare Antworten liefern
+
+* rechtlich/ ethisch
+** datenschutzrechtliche Sicherheit
+** frei von Voreingenommenheit/ Diskriminierung
+** für personenbezogene Daten: Einhaltung geltender ethischer und rechtlicher Standards
+** Kennzeichnung urheberrechtlicher Inhalte
+
+nützliche Links: 
+
+* https://lrz.legal/de/lrz/kuenstliche-intelligenz-und-large-language-models-in-der-rechtsprechung#h5-2-gefahren-herausforderungen-beim-einsatz-von-sprachmodellen-wie-chatgpt  
+* https://itmedialaw.com/rechtliche-aspekte-bei-selbst-gehosteten-llms-eigennutzung-vs-dienstleistungsangebot/
+
+=== Wie viele und welche Metriken sollten wir erstellen?
+
+Aufteilung auf drei Ebenen könnte sinnvoll sein:
+
+. Technische Metriken (Automatisiert)
+* BLEU/ROUGE (Textähnlichkeit mit Referenzantworten)
+* BERTScore (Semantische Ähnlichkeit)
+* Hallucination Rate
+. Juristische Metriken (Fachlich, halbautomatisiert/manuell)
+* Legal Accuracy
+* Relevance/Argumentation (Passt die Antwort logisch zum Fall?)
+* Completeness (Wurden alle relevanten Aspekte angesprochen?)
+* Harm Potential (Gibt es riskante oder grob falsche Ratschläge? Besonders wichtig um Klientinnen zu schützen.)
+. Nutzerzentrierte Metriken (z.B. aus User Tests)
+* Verständlichkeit (für Laien/Ehrenamtliche) mit angemessenem Niveau
+* Vertrauen (Würden Nutzer auf Grundlage der Antwort handeln? Zusatzinfo dass LLM nur ein Helfer ist und nicht 100% verlässlich.)
+* Nützlichkeit (Hat die Antwort bei der Problemlösung geholfen?)

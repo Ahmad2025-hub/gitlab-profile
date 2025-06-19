@@ -1,0 +1,123 @@
+= Rechercheprotokoll: LLMs mit Fokus auf deutsches Recht
+:toc:
+:toclevels: 1
+
+== Ziel der Recherche
+
+Ziel ist es, einen Überblick über verfügbare LLMs mit Spezialisierung auf deutsches Recht zu erhalten, um später bei der Auswahl eines LLMs auf diese Möglichkeiten zu berücksichtigen.
+
+== Ausgangsfragen
+
+* Welche LLMs gibt es bereits, die auf deutsches Recht ausgelegt sind?
+* Wie einsetzbar sind diese?
+* Ist es sinnvoll, diese zu nutzen?
+
+== Erkenntnisse der Uni Bern
+
+Die Fachhochschule in Bern (BFH) beschäftigt sich mit dem Einsatz von LLMs im Rechtswesen.
+Sie kamen unter anderem zu dem Ergebnis, dass kleinere, spezifisch trainierte Sprachmodelle oft bessere Resultate liefern, als große generische Modelle. 
+"Solche Sprachmodelle können mit den internen Daten einer Organisation auf einen spezifischen Anwendungsfall trainiert werden. 
+Mit der Verwendung von Open-Source Basismodellen hat dies den zusätzlichen, grossen Vorteil, dass geschäftskritische Daten oftmals die Organisation nicht verlassen müssen, weil sowohl das Training als auch der Betrieb der Sprachmodelle on-premise geschehen kann." https://www.bfh.ch/dam/jcr:a3b4b524-74d8-4fa6-b287-e8f2abaa38c5/2024_Legal%20NLP%20(Public%20Sector%20Perspectives).pdf[Paper: Der Einsatz von grossen und kleinen Sprachmodellen im Rechtswesen]
+
+Auf dieser Website der BFH findet man viele Paper und Modelle zu diesem Thema: https://www.bfh.ch/de/forschung/forschungsbereiche/public-sector-transformation/kompetenzen/kuenstliche-intelligenz-und-grosse-sprachmodelle-im-rechtswesen-ressourcen-und-publikationen/
+
+== Bundesgericht in der Schweiz
+
+Das Bundesgericht in der Schweiz setzt Sprachmodelle ein, um die Arbeit der Richter*innen zu erleichtern, indem z.B. Quellen leichter auffindbar werden.
+Hier gibt es ein Video dazu: https://www.youtube.com/watch?v=aUdRC86w5S0
+
+== NLP-Modelle gegenüber LLMs: Unterschiede und Bedeutung
+
+In den nachfolgenden Modellen handelt es sich um *NLPs und nicht um LLMs*, darum jetzt eine kurze Erklärung:
+LLMs (Large Language Models) lassen sich grundsätzlich in zwei Kategorien einteilen: Modelle zur Analyse (Encoder-only) und Modelle zur Generierung (Decoder-only). 
+Die hier vorgestellten Sprachmodelle gehören zu den Encoder-only-Modellen und werden im Bereich Natural Language Processing (NLP) eingesetzt. 
+Sie dienen der Analyse und strukturierten Verarbeitung von Sprache, nicht der freien Texterzeugung und sind darum für Beratungsfunktionen ungeeignet.
+
+Solche NLP-Modelle sind eher geeignet für Aufgaben wie Dokumentklassifikation (z. B. Rechtsgebiete), Named Entity Recognition (z. B. Kläger, Gesetze, Gerichte), Sentiment-Analyse oder das Erkennen von Vertragselementen (z. B. Kündigungsklauseln, Zahlungsfristen). 
+Sie gelten als schnell, effizient und gut erklärbar und bieten eine leichtgewichtige, robuste Alternative zu generativen LLMs – insbesondere bei spezialisierten, eng umrissenen Aufgaben.
+
+In vielen Anwendungen werden analytische (Encoder) und generative (Decoder) Modelle kombiniert eingesetzt – zum Beispiel für strukturierte Datenerkennung und gleichzeitige textbasierte Nutzerinteraktion. 
+Auch für unser Projekt bietet sich dieser Ansatz an, z. B. für das automatische Ausfüllen von Formularfeldern oder das Klassifizieren juristischer Texte vor einer dialogbasierten Weiterverarbeitung.
+
+==== Legal XLM Longformer Base
+
+https://huggingface.co/joelniklaus/legal-xlm-longformer-base: 
+
+* "a multilingual dataset from various legal sources covering 24 languages."
+
+* Language(s) (NLP): bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv
+
+* Basiert auf longformer base Architektur
+
+==== Legal XLM Roberta Large and Legal XLM RoBERTa Large
+
+https://huggingface.co/joelniklaus/legal-xlm-roberta-large
+
+https://huggingface.co/joelniklaus/legal-xlm-roberta-base
+
+* "a multilingual dataset from various legal sources covering 24 languages."
+
+* Language(s) (NLP): bg, cs, da, de, el, en, es, et, fi, fr, ga, hr, hu, it, lt, lv, mt, nl, pl, pt, ro, sk, sl, sv
+
+* Basiert auf RoBERTa Architektur
+
+== Modelle für deutsches Recht
+
+==== Legal German RoBERTa base
+
+https://huggingface.co/joelniklaus/legal-german-roberta-base
+
+https://huggingface.co/joelniklaus/legal-german-roberta-large (Hier aber keine detaillierten Infos)
+
+=== Fazit zu den NLPs
+
+Diese NLPs könnten eine gute Möglichkeit für analytische Aufgaben in unserem Projekt sein, wie etwa Dokumentklassifikation, etc. – also für die Aufgaben, die nicht direkt die Betreuenden beraten sollen. 
+Dafür benötigen wir eine generative LLM (Decoder).
+Generative LLMs, die auf deutsches Recht trainiert sind, konnte ich noch keine finden. Hier ist es aber eher sinnvoll, sich ein generatives Sprachmodell wie z.B. LLaMA zu nehmen und es für unsere Anwendung auf deutsches Rechtswesen zu trainieren, als ein analytisches NLP zu einem generativen LLM umformen zu wollen.
+Dazu sind im folgenden noch Benchmarks und mögliche Trainingsdatensätze gelistet.
+
+== Andere Erkenntnisse: Benchmark + Trainingsdatensätze
+
+=== Benchmark
+
+==== Lextreme
+
+In dem Paper wird ein mehrsprachiger *Multi-Task-Benchmark* für den juristischen Bereich vorgestellt, der ein breites Spektrum an Fähigkeiten abdeckt und verschiedene juristische Texte in mehreren Sprachen enthält. -> https://arxiv.org/pdf/2301.13126[Link zu Lextreme]
+
+Es ist ein vielseitiger Benchmark, der speziell für den juristischen Bereich entwickelt wurde. Mehrere Datensätze innerhalb von LEXTREME enthalten spezifisch deutsche Rechtsdokumente oder Dokumente, die in Deutschland oder einem deutschsprachigen Rechtsraum (wie der Schweiz) entstanden sind, wie z.B.: *German Argument Mining* (siehe unten).
+
+=== Juristische Datensätze zum trainieren
+
+==== Multi Legal Pile
+
+In diesem Beitrag wird ein großes mehrsprachiges juristisches Korpus vorgestellt, das die Leistung bei einer Reihe von juristischen NLP-Aufgaben verbessert:
+https://arxiv.org/pdf/2306.02069
+
+==== German Argument Mining
+
+Außerdem wird für Lextreme ein deutscher Datensatz verwendent: GAM (German Argument Mining). 
+Dieser wurde 2021 an der TU München erstellt und enthält über 32.000 Gerichtsurteile aus Deutschland.
+https://www.scitepress.org/PublishedPapers/2021/101873/101873.pdf[Hier das Paper dazu]
+
+"In dieser Arbeit werden zwei deutsche juristische Textkorpora vorgestellt:
+Das erste Korpus enthält 32.748 Entscheidungen von 131 deutschen Gerichten, ergänzt um Metadaten.
+Das zweite Korpus ist eine Teilmenge davon und besteht aus 200 zufällig ausgewählten Urteilen, die annotiert wurden. Die Annotation umfasst die Komponenten Schlussfolgerung, Definition und Subsumtion im sogenannten Urteilsstil (deutscher juristischer Schreibstil).
+Diese Annotationen ermöglichen es, Machine-Learning-Modelle zu trainieren, die automatisch Teile des deutschen juristischen Schreibstils erkennen können."
+
+==== Multi Legal SBD
+
+https://arxiv.org/pdf/2305.01211
+
+MultiLegalSBD ist ein umfassender Datensatz zur Erkennung von Satzgrenzen (Sentence Boundary Detection, SBD) in mehrsprachigen juristischen Texten. 
+Die Autoren betonen die Herausforderungen der SBD im Rechtsbereich aufgrund komplexer Satzstrukturen und die suboptimale Leistung bestehender Modelle in diesem speziellen Kontext. 
+Sie präsentieren und bewerten neue monolinguale und mehrsprachige Modelle (CRF, BiLSTM-CRF und Transformer), die signifikante Leistungsverbesserungen bei der SBD in mehreren Sprachen aufweisen und sogar eine gute Leistung bei ungesehenen Sprachen in einem Zero-Shot-Experiment demonstrieren. 
+
+== Herausforderungen, die sich aus den Forschungsergebnissen ableiten lassen
+
+Das Problem bei Gesetzestexten scheint die juristische Fachsprache zu sein, auf die eine LLM erst trainiert werden muss.
+Dabei scheint es vorallen nicht leicht zu sein, die Satzgrenzen zu erkennen. Außerdem werden oft seitenlange Dokumente referenziert, deren Inhalt und Hauptargumente abzuleiten ein sehr komplexes Verständnis und eine hohe Aufmerksamkeitsspanne erfordern.
+Zwar gibt es Datensätze zum trainieren der Modelle, nur braucht es vermutlich eine eigens für Betreuungsrecht zugeschnittene Variante, um auf lange Sicht verlässliche Ergebnisse zu liefern.
+Ein Beispiel könnte man sich eventuell an dem Bundesgericht in der Schweiz nehmen, für das die Hochschule Bern die Datensätze lokal trainiert und eine 90%ige Trefferquote liefert (Wobei 90% gemessen mit welcher Metrik konnte ich aus dem Vortrag nicht ableiten). Wobei hier vermutlich auch eher ein NLP als eine generatives LLM verwendet wurde. 
+Final würde ich sagen, es ist vermutlich besser, ein eigenes generatives Sprachmodell auf deutsche Gesetze zu trainieren und somit auf unseren Anwendungsfall zuzuschneiden. 
+Dafür können die oben gelisteten Tools und Datensätze hilfreich sein. Außerdem würde ich für bestimmte Aufgaben ein NLP vorschlagen (strukturierter, regelbasierter, datengetriebener). 
+Dafür könnte man ev. eines der oben genannten NLPs genauer testen.
