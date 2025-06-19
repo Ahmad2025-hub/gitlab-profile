@@ -92,35 +92,30 @@ Erfasster Zeitaufwand: 34h
 
 == Matthes Böttcher (Developer)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand: 1.720 min; 28,67 h
 
-[cols="4*"]
+[cols="1,1,1"]
 |===
-|Thema |Issues |Zeitaufwand |Prozentangabe
+|Thema |Issues |Prozentangabe
 
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|20,167h
 |70,36%
 
 |Recherche
 |link:{issues-base}181[#181]
-|3,916h
 |13,67%
 
 |Jakob-Docker
 |link:{issues-base}180[#180]
-|3,25h
 |11,35%
 
 Protokoll
 |link:{issues-base}136[#136]
-|1h
 |3,46%
 
 |Zeit in Projektbericht einfügen
 |link:{issues-base}214[#214]
-|20m
 |1,16%
 
 |===
