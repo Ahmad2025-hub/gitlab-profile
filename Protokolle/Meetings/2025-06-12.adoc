@@ -145,7 +145,7 @@ Außerdem wurden die Ergebnisse der Recherchen zu den LLMs und den LLM-Metriken 
 * In Zukunft kann dem Bewertungssystem vertraut werden und menschlicher Input ist nicht mehr notwendig
 * Benchmark-Referenz ca. 8000 Fragen
 
-=== Domainspezifische LLM-Metriken erstellen {issues-base}179[#179]
+=== Domainspezifische LLM-Metriken erstellen link:{issues-base}179[#179]
 
 ==== Was brauchen wir?
 
