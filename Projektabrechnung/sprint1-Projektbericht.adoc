@@ -380,23 +380,24 @@ Erfasster Zeitaufwand: 14h 10m
 
 Erfasster Zeitaufwand: 20h 9m
 
-[cols="4*"]
+[cols="3*"]
 |===
 |Thema |Issues |Zeitaufwand |Prozentangabe
 
 |Meetings
-|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65], link:{issues-base}92[#92], link:{issues-base}93[#93]
-|18h 34m
-|92,23%
+|link:{issues-base}6[#6], link:{issues-base}10[#10], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}15[#15], link:{issues-base}65[#65]
+|85,78%
+
+|Papier-Prototypen erstellen: Kontaktvermittlung, Newsticker
+|link:{issues-base}92[#92], link:{issues-base}93[#93]
+|6,45%
 
 |Time-Management und Issue-Dokumentation
 |link:{issues-base}87[#87], link:{issues-base}88[#88]
-|45m
 |3,77%
 
 |Name in README eintragen (Hausaufgabe)
 |link:{issues-base}21[#21], link:{issues-base}27[#27]
-|50m
 |4%
 |===
 
