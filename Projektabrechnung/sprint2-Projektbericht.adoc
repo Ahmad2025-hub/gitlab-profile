@@ -68,7 +68,7 @@ Erfasster Zeitaufwand: 36h 56m
 |13.5%
 
 |Meeting
-|link:{issues_base}118[#118] link:{issues_base}117[#117] link:{issues_base}119[#119] link:{issues_base}120[#120] link:{issues_base}192[#192] link:{issues_base}121[#121] link:{issues_base}123[#123]
+|link:{issues_base}118[#118], link:{issues_base}117[#117], link:{issues_base}119[#119], link:{issues_base}120[#120], link:{issues_base}192[#192], link:{issues_base}121[#121], link:{issues_base}123[#123]
 |45.5%
 
 |Nachbereitung Meeting
