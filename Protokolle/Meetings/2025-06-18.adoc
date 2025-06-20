@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-06-18: Open Workspace & Retrospektive 
+= Protokoll 2025-06-18: Open Workspace & Sprint-Retrospektive 
 
 == Formalia
 
