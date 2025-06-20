@@ -416,7 +416,7 @@ Erfasster Zeitaufwand: 28h 12m
 
 == Judith Schmiedchen (Developer)
 
-Erfasster Zeitaufwand: 30h 44m
+Erfasster Zeitaufwand: 30h 49Fix:m
 
 [cols="3*"]
 |===
