@@ -65,14 +65,29 @@ Erfasster Zeitaufwand:
 
 |===
 
-== Parnian Hajian
+== Parnian Hajian (Developer)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand: 34h
 
-[cols="1,1,1"]
+[cols="3*"]
 |===
 |Thema |Issues |Prozentangabe
 
+|Meetings
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
+|55%
+
+|Recherche: Metriken zur LLM-Antwort-Bewertung
+|link:{issues-base}178[#178]
+|21%
+
+|Reviews und Testen 
+|link:{issues-base}177[#177], link:{issues-base}179[#179], link:{issues-base}180[#180], link:{issues-base}183[#183], link:{issues-base}203[#203]
+|20%
+
+|Projektbericht
+|link:{issues-base}209[#209]
+|4%
 |===
 
 == Matthes Böttcher
