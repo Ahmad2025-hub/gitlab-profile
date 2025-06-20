@@ -65,15 +65,15 @@ Erfasster Zeitaufwand: 36h 56m
 
 |Vorbereitung Meeting
 |link:{issues_base}117[#117], link:{issues_base}118[#118], link:{issues_base}123[#123], link:{issues_base}124[#124], link:{issues_base}192[#192] 
-|13.5%
+|13,5%
 
 |Meeting
 |link:{issues_base}118[#118], link:{issues_base}117[#117], link:{issues_base}119[#119], link:{issues_base}120[#120], link:{issues_base}192[#192], link:{issues_base}121[#121], link:{issues_base}123[#123]
-|45.5%
+|45,5%
 
 |Nachbereitung Meeting
 |link:{issues_base}117[#117], link:{issues_base}118[#118], link:{issues_base}120[#120], link:{issues_base}122[#122], link:{issues_base}218[#218]
-|11.5%
+|11,5%
 
 |Issues erstellen
 |link:{issues_base}163[#163], link:{issues_base}185[#185],link:{issues_base}186[#186], link:{issues_base}188[#188]
@@ -85,11 +85,11 @@ Erfasster Zeitaufwand: 36h 56m
 
 |Diskussion
 |link:{issues_base}180[#180]
-|0.5%
+|0,5%
 
 |Server Management
 |link:{issues_base}185[#185], link:{issues_base}185[#185], link:{issues_base}191[#191]
-|5.5%
+|5,5%
 
 |GitLab Organisation (Repository-Einstellungen, OpenWebUI forken, etc.)
 |link:{issues_base}180[#180], link:{issues_base}185[#185]
@@ -97,7 +97,7 @@ Erfasster Zeitaufwand: 36h 56m
 
 |Konsultation
 |link:{issues_base}218[#218]
-|3.5%
+|3,5%
 
 |Review
 |link:{issues_base}177[#177], link:{issues_base}183[#183], link:{issues_base}179[#179], link:{issues_base}202[#202], link:{issues_base}178[#178], link:{issues_base}185[#185], link:{issues_base}180[#180], link:{issues_base}178[#178], link:{issues_base}188[#188], link:{issues_base}187[#187], link:{issues_base}187[#187], link:{issues_base}179[#179], link:{issues_base}181[#181], link:{issues_base}178[#178], link:{issues_base}177[#177]
@@ -105,11 +105,11 @@ Erfasster Zeitaufwand: 36h 56m
 
 |PlantUML Layout
 |link:{issues_base}196[#196]
-|4.5%
+|4,5%
 
 |Warten vor verschlossener Tür
 |link:{issues_base}229[#229]
-|0.5%
+|0,5%
 |===
 
 [cols="4*"]
