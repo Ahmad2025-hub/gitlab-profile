@@ -11,7 +11,7 @@
 |2025-06-18
 |14:00 bis 17:00 Uhr
 |LI119-S
-|Kevin Viehweger
+|@kevin.viehweger
 |===
 
 .Teilnehmer
@@ -38,6 +38,8 @@
 
 == Ergebnisse
 === Stand-up
+
+Leitung: @florian.wolf.1 Dauer: 10 Minuten
 
 [cols="1,1,1"]
 |===
@@ -116,9 +118,20 @@
 
 === Anmerkungen zu Reviews 
 
-. Konsultation mit Prof. Both -> Infos am Donnerstag 
-. Zeit protokollieren, insbesondere Wartezeit
-. Agiles Vorgehen aus Scrum Prozess noch nicht sehr effizient, weil nur ein Ticket auf Done ist. Deswegen Ziel: sinnvolle Reviews und Issues auf Zustand "Done" kriegen.
+==== Beispiel gutes Review: 
+
+„Open WebUI automatisch auf Server deployen" link:{issues-base}4[#4]
+
+==== Positiv: 
+. Konkrete und sehr spezifische Änderungsvorschläge 
+. Direkt auf den Punkt gebracht 
+. Auch Fragen zur Vertiefung, nicht nur Änderungsvorschläge
+. Sehr gut, weil prägnant und präzise, nicht zu viel und auf das Sachliche konzentriert
+
+==== Anmerkungen der Master
+-	Konsistenz der Formatierung wahren, um Qualitätsstandard zu erhalten 
+-	DoDs beachten, diese gegebenenfalls als Reviewer abhaken
+-	nicht mehr als 3 Leute einen Merge Request reviewen, wenn noch andere ohne Review erledigt werden können
 
 === Retrospektive
 
@@ -195,8 +208,4 @@ Hat sich etabliert, dass Deadlines so gelegt werden, dass keine Arbeit am Wochen
 . Stand-up
 . Anmerkungen Reviews
 . Open Workspace
-. Sprint Retrospektive 
-
-
-
-
+. Sprint-Retrospektive 
