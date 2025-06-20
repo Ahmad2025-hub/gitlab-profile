@@ -2,7 +2,7 @@
 :imagesdir: Assets/Bilder
 :issues-base: ../../issues/
 
-= Protokoll 2025-06-19: Einführung Stand-up, Projektstatus & Review-Prozess-Check-in
+= Protokoll 2025-06-19: Sprint Review & Sprint 3 Ausblick
 
 == Formalia
 
@@ -42,6 +42,7 @@
 === Stand-up
 
 Leitung: @daniel.kretschmer
+Dauer: 10 Minuten
 
 [cols="1,1,1"]
 |===
@@ -68,7 +69,7 @@ Leitung: @daniel.kretschmer
 |Projektbericht abschließen
 
 |Flo
-|Lokale Ausführung WebUI, Vision für Sprint 3 besprochen
+|Lokale Ausführung Open WebUI, Vision für Sprint 3 besprochen
 |Sprint abschließen
 
 |Benjamin
