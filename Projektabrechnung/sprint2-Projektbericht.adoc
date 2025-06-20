@@ -95,31 +95,31 @@ Erfasster Zeitaufwand: 31h 45m
 
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|60,4 %
+|60,4%
 
 |Recherche 
 |link:{issues-base}177[#177]
-|15,7 %
+|15,7%
 
 |Protokoll 
 |link:{issues-base}138[#138]
-|7,3 %
+|7,3%
 
 |Reviews
 |link:{issues-base}179[#179]
-|3,8 %
+|3,8%
 
 |Testing
 |link:{issues-base}203[#203]
-|6,3 %
+|6,3%
 
 |Projektabrechnung
 |link:{issues-base}217[#217]
-|5,7 %
+|5,7%
 
-|verschlossene Tür
+|Verschlossene Tür
 |link:{issues-base}229[#229]
-|0,8 %
+|0,8%
 |===
 
 == Julia Liese (Developer)
