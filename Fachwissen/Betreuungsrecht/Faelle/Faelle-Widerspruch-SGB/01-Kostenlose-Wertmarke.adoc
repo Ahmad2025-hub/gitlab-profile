@@ -1,0 +1,69 @@
+:urteile-dir: ../../Urteile/
+
+= Fall 1: Kostenlose Wertmarke bei Hilfe zur Pflege
+
+== Situation
+
+Beantragung einer kostenlosen Wertmarke für Klientin.
+
+== Entscheidung der Behörde
+
+Ablehnung der kostenfreien Ausstellung.
+
+== Begründung der Behörde
+
+Eine kostenfreie Ausstellung wegen des Bezugs von Hilfe zur Pflege nach dem 7. Kapitel des SGB XII ist nach § 228 Abs. 4 SGB IX nicht möglich.
+Daher wird um Überweisung der Eigenbeteiligung gebeten. Erst im Anschluss könne eine Wertmarke ausgestellt werden.
+
+== Widerspruchsbegründung durch Betreuer
+
+Im Anhang wurde ein Urteil des Bundessozialgerichtes zum Sachverhalt übermittelt (siehe link:{urteile-dir}Urteil-B_9_SB_2_23_R[Urteil]).
+
+== Rückmeldung der Behörde auf Widerspruch
+
+Vielen Dank für die Information – diese war der Behörde noch nicht bekannt.
+Die Führungsebene müsse eingebunden werden, da es sich noch nicht um ein gültiges Urteil handele.
+Dies könne ca. zwei Wochen dauern.
+Bei dringendem Bedarf könne man sich direkt an die Vorgesetzte wenden.
+
+== Ausgang
+
+Kostenlose Wertmarke wurde erteilt.
+
+== Kontextinformationen zur Klientin
+
+* Schwerbehinderung liegt vor
+* Klientin lebt im Pflegeheim
+* Einkommen: Hilfe zur Pflege + Rente
+* Pflegegrad 3
+
+== Anfrage an Betreuungsintelligenz
+
+Hallo,
+ich habe eine Ablehnung zur kostenfreien Wertmarke für Klientin XY bekommen.
+(Kontext zu XY ist dem System bekannt – sonst Abfrage)
+
+Kannst du mir sagen, wie und ob ich eine Wertmarke für meine Klientin bekomme?
+
+== Antwort von Betreuungsintelligenz
+
+Hallo Samuel,
+ja, deine Klientin ist tatsächlich berechtigt, eine kostenfreie Wertmarke zu erhalten.
+Dies geht u.a. aus dem Urteil link:{urteile-dir}Urteil-B_9_SB_2_23_R[B 9 SB 2/23 R] hervor.
+Soll ich dir einen Widerspruch formulieren?
+
+== Widerspruchsentwurf
+
+[quote]
+____
+Widerspruch gegen den Bescheid vom XY
+Betrifft: XXX XXXX Aktenzeichen XXXXX
+
+Sehr geehrtes Sozialamt,
+
+zu Ihrem Schreiben vom XX lege ich Widerspruch ein.
+
+Im Rahmen des Urteils link:{urteile-dir}Urteil-B_9_SB_2_23_R[B 9 SB 2/23 R] ist die Erstellung einer kostenfreien Wertmarke unter den Bedingungen, welche meine Klientin erfüllt, möglich.
+
+Ich bitte höflichst um Beachtung und Ausstellung einer kostenfreien Wertmarke.
+____

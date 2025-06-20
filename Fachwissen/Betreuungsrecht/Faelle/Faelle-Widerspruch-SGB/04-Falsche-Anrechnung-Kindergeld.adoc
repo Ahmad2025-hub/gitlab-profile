@@ -1,0 +1,58 @@
+= Fall 4: Falsche Anrechnung von Kindergeld und Unterhaltsvorschuss nach Auszug eines Kindes
+
+== Situation
+
+Klientin bekommt einen Bürgergeldbescheid.
+Unterhaltsvorschuss und Kindergeld werden für ein Kind angerechnet, das nicht mehr im Haushalt lebt.
+
+== Widerspruchsbegründung durch Betreuer
+
+Das Einkommen von Frau XXX ist falsch berechnet.
+Weder Unterhaltsvorschuss noch Kindergeld liegen vor, da das betreffende Kind nicht mehr im Haushalt lebt.
+
+== Rückmeldung der Behörde auf Widerspruch
+
+Dem Widerspruch wird in vollem Umfang entsprochen.
+
+== Ausgang
+
+Der Bürgergeldbescheid wird angepasst.
+
+== Kontextinformationen
+
+* Ein Kind ist aus dem Haushalt ausgezogen.
+* Der Fehler wurde nur durch intensive Prüfung des Bescheids entdeckt.
+
+== Anfrage an Betreuungsintelligenz
+
+Hallo,
+
+ich habe den angehängten Bescheid bekommen.
+Bitte überprüfe ihn.
+Denk daran, dass Kind XY nicht mehr im Haushalt lebt.
+
+== Antwort von Betreuungsintelligenz
+
+Hallo,
+
+die Überprüfung hat ergeben, dass Unterhaltsvorschuss und Kindergeld für das Kind XY noch berechnet wurden.
+Soll ich dir einen Widerspruch schreiben?
+
+== Widerspruchsentwurf
+
+[quote]
+____
+Widerspruch gegen den Bescheid vom XY
+Betrifft: XXX XXX Aktenzeichen XXXXXXXXXXXXXX
+
+Sehr geehrtes Jobcenter,
+
+gegen Ihren Bescheid vom XY lege ich Widerspruch ein.
+
+Es wurde für Kind XY weiterhin Kindergeld und Unterhaltsvorschuss angerechnet, obwohl das Kind nicht mehr im Haushalt lebt.
+
+Ich bitte um Berücksichtigung dieses Umstands und eine Neuberechnung der Leistungen.
+
+Mit freundlichen Grüßen
+Samuel
+____
