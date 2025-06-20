@@ -36,7 +36,6 @@
 . Yannick Poitzsch
 ====
 
-== Ergebnisse
 === Stand-up
 
 Leitung: @florian.wolf.1 Dauer: 10 Minuten
