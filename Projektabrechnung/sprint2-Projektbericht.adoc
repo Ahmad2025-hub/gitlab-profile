@@ -330,7 +330,7 @@ Erfasster Zeitaufwand: 33h 30m
 
 |Entwicklungsumgebung lokal testen
 |link:{issues-base}203[#203]
-|8,2
+|8,2%
 
 |Projektabrechnung
 |link:{issues-base}216[#216]
