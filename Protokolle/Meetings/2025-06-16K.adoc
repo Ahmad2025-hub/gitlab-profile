@@ -72,7 +72,7 @@ image::Protokoll-LLM-Antwort-Pipeline.png[Diagramm für die Verarbeitung von LLM
 * HTWK bietet eigene LLM-Instanz an
 ** HAWKI https://hawki.hawk.de/
 ** https://hawki2.htwk-leipzig.de/
-** Tizian Werstat Client für HTWK KI
+** Tizian Werstat hat einen Client für HTWK KI geschrieben, kann eventuell genutzt werden
 * Prozess der viele Personen aktiviert
 ** Möglichst parallel
 ** Feedback einholen und direkt wieder verwenden
