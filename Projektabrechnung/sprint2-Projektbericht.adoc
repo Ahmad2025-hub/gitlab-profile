@@ -590,4 +590,4 @@ Danach werden in der Weboberfläche eine Liste von Fragen und zugehörigen Antwo
 Dabei erscheinen pro Frage mehrere Antworten, welche auf unterschiedlichen Weise erzeugt wurden.
 Pro Antwort kann vom Nutzer eine Bewertung "hilfreich" oder "unbrauchbar" abgegeben werden.
 Die Bewertungen können solange verändert werden, bis sie mit Klick auf einen Knopf "Bewertungen absenden" an das Backend-System übermittelt und dort gespeichert werden.
-Antworten, für welche schon eine Bewertung übermittelt wurde, werden danach nicht noch einmal angezeigt. 
+Antworten, für welche schon eine Bewertung übermittelt wurde, werden danach nicht noch einmal angezeigt.
