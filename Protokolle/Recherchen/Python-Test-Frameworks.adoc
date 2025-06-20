@@ -20,7 +20,7 @@ Ein Unit-Test prüft einzelne, kleine Funktionen oder Methoden in dem Code. Dabe
 
 == Was ist ein Integrationstest?
 
-Ein Integrationstest prüft gemeinsames Arbeiten von Programmen, ob die richtig zusammen funktionieren. Zum Beispiel, ob dein Code Daten richtig in die Datenbank schreibt oder eine API Anfrage richtig verarbeitet  wird.
+Ein Integrationstest prüft das gemeinsame Arbeiten von Programmen, ob sie richtig zusammen funktionieren. Zum Beispiel, ob dein Code Daten richtig in die Datenbank schreibt oder eine API Anfrage richtig verarbeitet  wird.
 
 == Was ist ein Web-UI Test-Framework?
 
