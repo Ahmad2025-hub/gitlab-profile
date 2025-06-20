@@ -1,37 +1,33 @@
-:imagesdir-old: {imagesdir}
-:imagesdir: Assets/Bilder
-
 = Python-Test-Frameworks
 :toc:
 :toclevels: 1
 
 == Was sind Frameworks?
 
-Ein Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dabei helfen kann bestimmte Aufgaben schneller und strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen. Indem eine Art vorgefertigte Werkzeuge bereitgestellt werden.
+Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dir dabei hilft, bestimmte Aufgaben schneller und strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen.
 
 == Spezielle Test-Frameworks
 
-Ein Test-Framework ist automatisierter Code. Dadurch kann man überprüfen, ob Code wie gedacht funktioniert und man spart viel Zeit dadurch.
+Ein Test-Framework ist automatisierter Code. Durch den kannst du überprüfen, ob dein Code richtig funktioniert und man spart viel Zeit dadurch. 
 
 == Warum brauchen wir ein Framework?
 
 * Standardisierte Abläufe können zu einer Zeitersparnis führen und für Klarheit und Struktur sorgen
 * Es erleichtert Testaufgaben, weil bereits viel Vorarbeit (z. B. Testläufe, Assertions, Setup-Logik) im Framework enthalten is
-* Es ist Standard in professioneller Softwareentwicklung
 * Es ermöglicht zuverlässige Tests – wenn sie gut geschrieben sind
 * Es lässt sich in CI/CD-Pipelines einbinden
 
 == Was ist ein Unit-Test?
 
-Ein Unit-Test prüft einzelne, kleine Funktionen oder Methoden im Code. Dabei wird getestet, ob diese Funktion ganz unabhängig vom Rest des Programms, das tut, was sie soll. 
+Ein Unit-Test prüft einzelne, kleine Funktionen oder Methoden in dem Code. Dabei wird getestet, ob diese Funktion ganz unabhängig vom Rest des Programms, das tut, was sie soll.
 
 == Was ist ein Integrationstest?
 
-Ein Integrationstest prüft gemeinsames Arbeiten von Programmen, ob die richtig zusammen funktionieren. Zum Beispiel, ob eine Funktion Daten richtig in die Datenbank schreibt oder eine API-Anfrage richtig verarbeitet wird.
+Ein Integrationstest prüft gemeinsames Arbeiten von Programmen, ob die richtig zusammen funktionieren. Zum Beispiel, ob dein Code Daten richtig in die Datenbank schreibt oder eine API Anfrage richtig verarbeitet  wird.
 
 == Was ist ein Web-UI Test-Framework?
 
-Ein Web-UI-Test-Framework wird verwendet um automatisch die Benutzeroberfläche einer Webanwendung zu testen. Dabei wird z. B. geprüft ob Buttons funktionieren, Eingabefelder korrekt reagieren, Seitenwechsel oder Formularübermittlung wie erwartet ablaufen.
+Ein Web-UI-Testframework wird verwendet um automatisch die Benutzeroberfläche einer Webanwendung zu testen. Dabei wird z.B. geprüft ob Buttons funktionieren, Eingabefelder korrekt reagieren, Seitenwechsel oder Formularübermittlung wie erwartet ablaufen.
 
 == Übersicht der Frameworks
 
@@ -195,11 +191,11 @@ pytest ist leichtgewichtig und benötigt keine besonderen Abhängigkeiten – es
 
 === testcontainers
 
-Für testcontainers ist eine funktionierende Docker-Umgebung erforderlich, da es Container wie z. B. Datenbanken, Redis oder Kafka automatisch startet. Die Tests laufen lokal oder in CI/CD-Pipelines realitätsnah. Besonders gut funktioniert es in Kombination mit pytest, wo man mit wenig Code vollständige Testszenarien aufbauen kann.
+Für testcontainers ist eine funktionierende Docker-Umgebung erforderlich, da es Container wie z.B. Datenbanken, Redis oder Kafka automatisch startet. Die Tests laufen lokal oder in CI/CD-Pipelines realitätsnah. Besonders gut funktioniert es in Kombination mit pytest, wo man mit wenig Code vollständige Testszenarien aufbauen kann.
 
 === playwright
 
-playwright ist ein modernes UI-Test-Framework, das in der Regel über `npm` installiert wird. Es benötigt `Node.js` und lädt beim ersten Start die Browser automatisch herunter. Besonders gut passt es in Webprojekte mit Frontend-Komponenten, und lässt sich leicht in CI/CD integrieren (z. B. GitHub Actions). Auch Screenshots und Videoaufnahmen lassen sich automatisiert erzeugen.
+playwright ist ein modernes UI-Testframework, das in der Regel über `npm` installiert wird. Es benötigt `Node.js` und lädt beim ersten Start die Browser automatisch herunter. Besonders gut passt es in Webprojekte mit Frontend-Komponenten, und lässt sich leicht in CI/CD integrieren (z. B. GitHub Actions). Auch Screenshots und Videoaufnahmen lassen sich automatisiert erzeugen.
 
 === hypothesis
 
@@ -207,7 +203,7 @@ hypothesis wird als Ergänzung zu pytest verwendet. Es generiert automatisch vie
 
 === robot framework
 
-Das Robot Framework lässt sich ebenfalls mit `pip` installieren und nutzt sogenannte Libraries (z. B. SeleniumLibrary oder BrowserLibrary), um z. B. Web-Oberflächen zu testen. Es ist besonders nützlich, wenn man Tests mit wenig Programmieraufwand, aber guter Lesbarkeit schreiben will.
+Das Robot Framework lässt sich ebenfalls mit `pip` installieren und nutzt sogenannte Libraries (z.B. SeleniumLibrary oder BrowserLibrary), um z.B. Web-Oberflächen zu testen. Es ist besonders nützlich, wenn man Tests mit wenig Programmieraufwand, aber guter Lesbarkeit schreiben will.
 
 === behave
 
@@ -224,7 +220,7 @@ doctest ist bereits in der Standardbibliothek von Python enthalten und benötigt
 pytest ist eine mögliche Basis für automatisierte Tests. Es wird genutzt, um:
 
 * einzelne Funktionen zu überprüfen z. B. ob der Chatbot inhaltlich passende Antwort liefert
-* verschiede Programmteile miteinander zu testen z. B. ob das Login korrekt mit der Datenbank funktioniert
+* verschiedene Programmteile miteinander zu testen z. B. ob das Login korrekt mit der Datenbank funktioniert
 
 *Warum pytest?*
 
