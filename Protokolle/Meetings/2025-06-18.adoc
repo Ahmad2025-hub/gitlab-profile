@@ -120,7 +120,7 @@ Leitung: @florian.wolf.1 Dauer: 10 Minuten
 
 ==== Beispiel gutes Review: 
 
-„Open WebUI automatisch auf Server deployen" link:{issues-base}4[#4]
+„Open WebUI automatisch auf Server deployen" link:{issues-base}185[#185]
 
 ==== Positiv: 
 . Konkrete und sehr spezifische Änderungsvorschläge 
