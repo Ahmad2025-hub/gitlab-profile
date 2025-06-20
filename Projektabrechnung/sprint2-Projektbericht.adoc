@@ -100,7 +100,7 @@ Erfasster Zeitaufwand: 36h 56m
 |3.5%
 
 |Review
-|link:{issues_base}177[#177] link:{issues_base}183[#183] link:{issues_base}179[#179] link:{issues_base}202[#202] link:{issues_base}178[#178] link:{issues_base}185[#185] link:{issues_base}180[#180] link:{issues_base}178[#178] link:{issues_base}188[#188] link:{issues_base}187[#187] link:{issues_base}187[#187] link:{issues_base}179[#179] link:{issues_base}181[#181] link:{issues_base}178[#178] link:{issues_base}177[#177]
+|link:{issues_base}177[#177], link:{issues_base}183[#183], link:{issues_base}179[#179], link:{issues_base}202[#202], link:{issues_base}178[#178], link:{issues_base}185[#185], link:{issues_base}180[#180], link:{issues_base}178[#178], link:{issues_base}188[#188], link:{issues_base}187[#187], link:{issues_base}187[#187], link:{issues_base}179[#179], link:{issues_base}181[#181], link:{issues_base}178[#178], link:{issues_base}177[#177]
 |9%
 
 |PlantUML Layout
