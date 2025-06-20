@@ -197,7 +197,7 @@ Idee von Open Workspace als Raum um Fragen zu stellen/Probleme lösen
 
 ==== Keine Arbeit am Wochenende erwarten
 
-Es sollen keine Deadlines auf Wochenenden gelegt werden, sodass keine Arbeit am Wochenende erfolgen muss und auch Antworten oder Reaktionen sollen in der Zeit nicht erwartet werden.
+Hat sich etabliert, dass Deadlines so gelegt werden, dass keine Arbeit am Wochenende erfolgen muss.
 
 == Agenda
 
