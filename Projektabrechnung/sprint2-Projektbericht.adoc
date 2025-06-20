@@ -572,3 +572,24 @@ Erfasster Zeitaufwand: 30h 25m
 |===
 
 == Beschreibung der gelieferten Funktionalität
+
+=== Pilot
+
+Die Pilotversion der Betreuungsintelligenz umfasst ein Chatsystem, welches es ermöglicht mit dem KI-Modell für Widersprüche für Sozialleistungen nach SGB ("HauKI") zu kommunizieren.
+Dieses System ist mittels Webbrowser über die URL http://alpha2.schmiednet.de öffentlich erreichbar.
+Für die Nutzung des Chatsystems ist ein Benutzerkonto erforderlich.
+Um das Pilotsystem zu testen wurde ein Testbenutzer mit der E-Mail-Adresse `mctester@schmiednet.de` und dem Passwort `test` angelegt.
+Sobald man sich im System angemeldet hat, kann man in einem Textfeld Anfragen an HauKI eingeben und abschicken.
+Außerdem kann man auch Dateien hochladen, welche beim Verarbeiten der Anfrage berücksichtigt werden.
+Man kann auch Antworten erneut generieren lassen und weiterführende Anfragen stellen, welche den vorherigen Chatverlauf berücksichtigen.
+Ebenso können neue Chats gestartet werden, sodass man mehrere Chatverläufe abspeichern und zu einem späteren Zeitpunkt weiterführen kann.
+
+=== Minimum Viable Product (MVP)
+
+Im MVP der Betreuungsintelligenz kommt zu dem Pilotsystem eine weitere Weboberfläche hinzu, welche es ermöglicht Antworten, welche während des Optimierungsprozesses von HauKI generiert wurden, zu bewerten.
+Zuerst muss der Nutzer einen Benutzernamen in einem Textfeld eingeben und mit einem Knopf "Einloggen" an das Backend-System übermitteln.
+Danach werden in der Weboberfläche eine Liste von Fragen und zugehörigen Antworten angezeigt.
+Dabei erscheinen pro Frage mehrere Antworten, welche auf unterschiedlichen Weise erzeugt wurden.
+Pro Antwort kann vom Nutzer eine Bewertung "hilfreich" oder "unzureichend" abgegeben werden.
+Die Bewertungen können solange verändert werden, bis sie mit Klick auf einen Knopf "Bewertungen absenden" an das Backend-System übermittelt und dort gespeichert werden.
+Antworten, für welche schon eine Bewertung übermittelt wurde, werden danach nicht noch einmal angezeigt.
