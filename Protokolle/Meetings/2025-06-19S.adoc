@@ -112,6 +112,8 @@ Dauer: 10 Minuten
 
 === Sprint Review
 
+Dauer: 55 Minuten
+
 Vorstellung des KI-Arbeitsnamens: *HauKI*
 
 ==== Ablauf
