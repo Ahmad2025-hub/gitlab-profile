@@ -110,7 +110,7 @@ Erfasster Zeitaufwand: 28h 40 min
 |link:{issues-base}180[#180]
 |11,35%
 
-Protokoll
+|Protokoll
 |link:{issues-base}136[#136]
 |3,46%
 
