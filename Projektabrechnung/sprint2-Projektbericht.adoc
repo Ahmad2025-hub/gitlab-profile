@@ -6,12 +6,71 @@
 
 == Daniel Kretschmer (Scrum Master)
 
-Erfasster Zeitaufwand:
+Erfasster Zeitaufwand: 56h 30m
 
-[cols="4*"]
+[cols="3*"]
 |===
-|Thema |Issues |Zeitaufwand |Prozentangabe
+|Thema |Issues |Prozentangabe
 
+|Meetings
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123], link:{issues-base}192[#192]
+|36,87%
+
+|Review
+|link:{issues-base}134[#134], link:{issues-base}135[#135], link:{issues-base}136[#136], link:{issues-base}137[#137], link:{issues-base}139[#139], link:{issues-base}156[#156], link:{issues-base}162[#162], link:{issues-base}164[#164], link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}179[#179], link:{issues-base}180[#180], link:{issues-base}181[#181], link:{issues-base}182[#182], link:{issues-base}183[#183], link:{issues-base}185[#185], link:{issues-base}186[#186], link:{issues-base}188[#188], link:{issues-base}204[#204], link:{issues-base}208[#208], link:{issues-base}209[#209], link:{issues-base}211[#211], link:{issues-base}216[#216], link:{issues-base}219[#219], link:{issues-base}220[#220], link:{issues-base}223[#223], link:{issues-base}225[#225], link:{issues-base}226[#226], link:{issues-base}228[#228], link:{issues-base}235[#235]
+|20,64%
+
+|Meeting Vorbereitung
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123], link:{issues-base}192[#192], link:{issues-base}198[#198], link:{issues-base}218[#218]
+|13,42%
+
+|Meeting Nachbereitung
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}218[#218]
+|6,63%
+
+|Wiki-Inhalt ins Repository überführen
+|link:{issues-base}193[#193], link:{issues-base}201[#201]
+|5,89%
+
+|Prozesse definieren
+|link:{issues-base}53[#53], link:{issues-base}57[#57], link:{issues-base}81[#81], link:{issues-base}85[#85], link:{issues-base}155[#155], link:{issues-base}159[#159]
+|4,83%
+
+|Nachbereitung Abgabe Sprint 1
+|link:{issues-base}161[#161]
+|2,94%
+
+|Konsultation
+|link:{issues-base}218[#218]
+|2,21%
+
+|Recherche
+|link:{issues-base}59[#59], link:{issues-base}148[#148]
+|2,06%
+
+|Einweisung in die Server bzw. deren Nutzung
+|link:{issues-base}191[#191]
+|1,77%
+
+|Anforderungen aus Opal in Issues bzw. Epics überführen
+|link:{issues-base}199[#199]
+|1,18%
+
+|Pipeline bleibt im Status Checking pipeline status hängen
+|link:{issues-base}224[#224]
+|0,59%
+
+|Verschlossene Tür
+|link:{issues-base}229[#229]
+|0,44%
+
+|Mail an Sponsor schreiben
+|link:{issues-base}190[#190]
+|0,29%
+
+|Entwicklungsumgebung lokal testen
+|link:{issues-base}203[#203]
+|0,15%
 |===
 
 == Florian Wolf (Product Owner)
@@ -64,7 +123,7 @@ Erfasster Zeitaufwand: 36h 56m
 |Thema |Issues |Prozentangabe
 
 |Vorbereitung Meeting
-|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}123[#123], link:{issues-base}124[#124], link:{issues-base}192[#192] 
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}123[#123], link:{issues-base}124[#124], link:{issues-base}192[#192]
 |13,5%
 
 |Meeting
