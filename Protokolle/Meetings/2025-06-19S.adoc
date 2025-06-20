@@ -158,7 +158,9 @@ Kurze Vorstellungen der erledigten Issues auf die kurz eingegangen wurde.
 * Einladung des Projekt Sponsors link:{issues-base}215[#215]
 * Ordnungssystem mit Labels link:{issues-base}53[#53]
 
-=== Sprint 3
+=== Sprint 3 Ausblick
+
+Dauer: 45 Minuten
 
 ==== Architektur-Vorstellung
 
