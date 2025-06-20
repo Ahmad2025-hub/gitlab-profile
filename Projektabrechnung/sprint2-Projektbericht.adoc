@@ -243,15 +243,38 @@ Erfasster Zeitaufwand: 43h 20m
 |4,3%
 |===
 
-== Benjamin Klopf
+== Benjamin Klopf (Developer)
+
+Erfasster Zeitaufwand: 37h 10m
 
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
-|
-|
-|
+|Meetings
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
+|54%
+
+|Reviews
+|link:{issues-base}186[#186], link:{issues-base}182[#182], link:{issues-base}156[#156]
+|4%
+
+|Projektbericht bereitstellen
+|link:{issues-base}225[#225]
+|3%
+
+|Recherche: LLM-Metriken automatisch testen
+|link:{issues-base}181[#181]
+|22%
+
+|Protokoll schreiben 
+|link:{issues-base}139[#139]
+|4%
+
+|Entwicklungsumgebung lokal testen
+|link:{issues-base}203[#203]
+|5h
+|13%
 |===
 
 == Jonas Schwabe
