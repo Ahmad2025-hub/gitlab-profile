@@ -4,7 +4,7 @@
 
 == Was sind Frameworks?
 
-Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dir dabei hilft, bestimmte Aufgaben schneller und strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen.
+Ein Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dir dabei hilft, bestimmte Aufgaben schneller und strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen.
 
 == Spezielle Test-Frameworks
 
