@@ -182,6 +182,11 @@ a|
 
 == Technische Abhängigkeiten & häufig verwendete Kombinationen
 
+=== unittest
+
+Ist intergrierte Test-Framework in Python und orientiert sich am bekannten xUnit-Standard. Es hat den Vorteil das es ohne zusätzliche Installation sofort einsatzbereit, da es Teil der Standardbibliothek ist.
+Die Struktur basiert auf Testklassen mit Methoden, die bestimmte Testfälle abdecken. setUp() und tearDown() erleichtern die Vorbereitung und Nachbereitung von Tests. unittest eignet sich gut für klassische Unit-Tests und ist besonders gut, wenn Projekte möglichst wenige extern Abhängigkeiten haben sollen. Es lässt sich auch mit Tools wie coverage.py oder mock kombinieren.
+
 === pytest
 
 pytest ist leichtgewichtig und benötigt keine besonderen Abhängigkeiten – es lässt sich einfach mit `pip install pytest` installieren. Besonders praktisch ist die gute Kombinierbarkeit mit Tools wie hypothesis oder testcontainers. Auch UI-Testtools wie selenium oder playwright lassen sich gut mit pytest kombinieren.
