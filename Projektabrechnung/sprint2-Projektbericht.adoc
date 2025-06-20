@@ -57,7 +57,60 @@ Erfasster Zeitaufwand: 40h 23m
 
 == Mose Schmiedel (Technical Lead)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand: 36h 56m
+
+[cols="1,1,1"]
+|===
+|Thema |Issues |Prozentangabe
+
+|Vorbereitung Meeting
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}123[#123], link:{issues-base}124[#124], link:{issues-base}192[#192] 
+|13,5%
+
+|Meeting
+|link:{issues-base}118[#118], link:{issues-base}117[#117], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}192[#192], link:{issues-base}121[#121], link:{issues-base}123[#123]
+|45,5%
+
+|Nachbereitung Meeting
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}218[#218]
+|11,5%
+
+|Issues erstellen
+|link:{issues-base}163[#163], link:{issues-base}185[#185],link:{issues-base}186[#186], link:{issues-base}188[#188]
+|3%
+
+|Standup
+|link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122]
+|2%
+
+|Diskussion
+|link:{issues-base}180[#180]
+|0,5%
+
+|Server Management
+|link:{issues-base}185[#185], link:{issues-base}185[#185], link:{issues-base}191[#191]
+|5,5%
+
+|GitLab Organisation (Repository-Einstellungen, OpenWebUI forken, etc.)
+|link:{issues-base}180[#180], link:{issues-base}185[#185]
+|1%
+
+|Konsultation
+|link:{issues-base}218[#218]
+|3,5%
+
+|Review
+|link:{issues-base}177[#177], link:{issues-base}183[#183], link:{issues-base}179[#179], link:{issues-base}202[#202], link:{issues-base}178[#178], link:{issues-base}185[#185], link:{issues-base}180[#180], link:{issues-base}178[#178], link:{issues-base}188[#188], link:{issues-base}187[#187], link:{issues-base}187[#187], link:{issues-base}179[#179], link:{issues-base}181[#181], link:{issues-base}178[#178], link:{issues-base}177[#177]
+|9%
+
+|PlantUML Layout
+|link:{issues-base}196[#196]
+|4,5%
+
+|Warten vor verschlossener Tür
+|link:{issues-base}229[#229]
+|0,5%
+|===
 
 [cols="4*"]
 |===
