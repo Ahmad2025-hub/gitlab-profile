@@ -44,7 +44,7 @@ image::Protokoll-LLM-Antwort-Pipeline.png[Diagramm für die Verarbeitung von LLM
 * Accuracy nicht ganz passend, 3 wertige Logik(?) notwendig
 * Score egal, was der User wahrnimmt ist entscheidend
 * ATS (applicant tracking system) -> Wahr: +1, nicht beantwortbar: 0, Falsch: -1
-** Summe(Antworten)/Anzahl(Antworten)
+** Bewertung = (Summe Antwortbewertungen)/ (Anzahl Antworten)
 * Alle Experimente müssen gespeichert werden
 ** link:https://pocketbase.io[PocketBase]
 ** link:https://supabase.com[Supabase]
