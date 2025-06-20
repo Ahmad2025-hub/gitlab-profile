@@ -107,7 +107,7 @@ Leitung: @mose.schmiedel
 |DeepEval zur lokalen Ausführung bereitstellen; Docker-System von @jakob.glueck lokal ausführen 
 
 |Jonas
-|Reviews anschauen; recherche ist abgeschlossen
+|Reviews anschauen; Recherche ist abgeschlossen
 |Auf neues Issue zum bearbeiten warten
 |===
 
