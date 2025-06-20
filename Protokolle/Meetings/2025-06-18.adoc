@@ -128,9 +128,9 @@ Leitung: @florian.wolf.1 Dauer: 10 Minuten
 . Sehr gut, weil prägnant und präzise, nicht zu viel und auf das Sachliche konzentriert
 
 ==== Anmerkungen der Master
--	Konsistenz der Formatierung wahren, um Qualitätsstandard zu erhalten 
--	DoDs beachten, diese gegebenenfalls als Reviewer abhaken
--	nicht mehr als 3 Leute einen Merge Request reviewen, wenn noch andere ohne Review erledigt werden können
+. Konsistenz der Formatierung wahren, um Qualitätsstandard zu erhalten 
+. DoDs beachten, diese gegebenenfalls als Reviewer abhaken
+. Nicht mehr als 3 Leute einen Merge Request reviewen, wenn noch andere ohne Review erledigt werden können
 
 === Retrospektive
 
