@@ -80,7 +80,7 @@ Erfasster Zeitaufwand: 36h 56m
 |3%
 
 |Standup
-|link:{issues_base}120[#120] link:{issues_base}121[#121] link:{issues_base}122[#122]
+|link:{issues_base}120[#120], link:{issues_base}121[#121], link:{issues_base}122[#122]
 |2%
 
 |Diskussion
