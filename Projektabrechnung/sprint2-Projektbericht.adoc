@@ -397,7 +397,6 @@ Erfasster Zeitaufwand: 28h 12m
 |Projektbericht/Sprint2 bereitstellen
 |link:{issues-base}211[#211]
 |3.21%
-
 |===
 
 == Judith Schmiedchen
