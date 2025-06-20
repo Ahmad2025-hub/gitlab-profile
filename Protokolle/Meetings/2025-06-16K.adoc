@@ -1,6 +1,6 @@
 :imagesdir-old: {imagesdir}
 :imagesdir: Assets/Bilder
-:issues-base: ../../issues
+:issues-base: ../../issues/
 
 = Protokoll 2025-06-16K Antwortqualität
 
