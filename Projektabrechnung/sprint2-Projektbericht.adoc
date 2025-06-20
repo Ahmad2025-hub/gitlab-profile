@@ -424,9 +424,9 @@ Erfasster Zeitaufwand: 33h 30m
 |2,2%
 |===
 
-== Mohammed Ahmed Ali Omar
+== Mohammed Ahmed Ali Omar (Developer)
 
-Erfasster Zeitaufwand: 22h 25m
+Erfasster Zeitaufwand: 23h 10m
 
 [cols="1,1,1"]
 |===
@@ -434,23 +434,23 @@ Erfasster Zeitaufwand: 22h 25m
 
 |Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
-|67,9%
+|65,9%
 
 |Reviews
 |link:{issues-base}179[#179], link:{issues-base}182[#182]
-|4,1%
+|4%
 
 |GitLab CI Pipeline erstellen
 |link:{issues-base}188[#188]
-|10,6%
+|10,3%
 
 |Entwicklungsumgebung lokal testen
 |link:{issues-base}203[#203]
-|14,3%
+|13,9%
 
 |Projektbericht bereitstellen
 |link:{issues-base}226[#226]
-|3,1%
+|5,9%
 |===
 
 == Ahmad Alkhatib (Developer)
