@@ -585,6 +585,7 @@ Man kann auch Antworten erneut generieren lassen und weiterführende Anfragen st
 Ebenso können neue Chats gestartet werden, sodass man mehrere Chatverläufe abspeichern und zu einem späteren Zeitpunkt weiterführen kann.
 
 === Minimum Viable Product (MVP)
+
 Im MVP der Betreuungsintelligenz kommt zu dem Pilotsystem eine weitere Weboberfläche hinzu, welche es ermöglicht Antworten, welche während des Optimierungsprozesses von HauKI generiert wurden, zu bewerten.
 Zuerst muss der Nutzer einen Benutzernamen in einem Textfeld eingeben und mit einem Knopf "Einloggen" an das Backend-System übermitteln.
 Danach werden in der Weboberfläche eine Liste von Fragen und zugehörigen Antworten angezeigt.
