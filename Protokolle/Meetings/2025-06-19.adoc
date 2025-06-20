@@ -48,38 +48,38 @@ Leitung: @daniel.kretschmer
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Daniel
-|Issues abgeschlossen, Vision für Sprint 3 besprochen 
+|Issues abgeschlossen, Vision für Sprint 3 besprochen
 |Sprint abschließen
 
 |Kevin
-|OpenWebUI getestet, Reviews bearbeitet 
+|OpenWebUI getestet, Reviews bearbeitet
 |Protokoll fertigstellen
 
 |Wanda
-|Pipeline bearbeitet 
+|Pipeline bearbeitet
 |Projektbericht fertigstellen
 
-|Mose 
-|Issues abgeschlossen, Vision für Sprint 3 besprochen 
+|Mose
+|Issues abgeschlossen, Vision für Sprint 3 besprochen
 |Sprint abschließen, Projektbericht fertigstellen
 
 |Jakob
-|Reviews bearbeitet 
+|Reviews bearbeitet
 |Projektbericht abschließen
 
 |Flo
 |Lokale Ausführung WebUI, Vision für Sprint 3 besprochen
 |Sprint abschließen
 
-|Benjamin 
-|Recherche abgeschlossen, Reviews bearbeitet 
+|Benjamin
+|Recherche abgeschlossen, Reviews bearbeitet
 |Projektbericht und Protokoll abschließen
 
-|Jonas 
+|Jonas
 |Protokoll abgeschlossen
 |Projektbericht beenden
 
-|Matthes 
+|Matthes
 |Recherche abgeschlossen
 |Projektbericht beenden
 
@@ -87,96 +87,80 @@ Leitung: @daniel.kretschmer
 |Reviews bearbeitet
 |Projektbericht beenden
 
-|Judith 
-|Recherche abgeschlossen, Reviews bearbeitet 
+|Judith
+|Recherche abgeschlossen, Reviews bearbeitet
 |Projektbericht beenden
 
-|Yannik 
-|Reviews bearbeitet 
+|Yannik
+|Reviews bearbeitet
 |Projektbericht beenden
 
 |Matthes
 |Recherche abgeschlossen
 |Issue übernehmen
 
-|Ahmad 
+|Ahmad
 |Entwicklungsumgebung getestet
 |Projektbericht beenden
 
-|Mate 
-|Recherche abgeschlossen 
+|Mate
+|Recherche abgeschlossen
 |Auf Issues warten
 |===
 
 === Sprint Review
 
+Vorstellung des KI-Arbeitsnamens: *HauKI*
+
+==== Ablauf
+
+* Recherche
++
+Umfangreiche Informationssammlung zu bestehenden Lösungen, Technologien und Anforderungen.
+
+* Open WebUI
++
+Evaluation und Anpassungen zur lokalen Ausführung.
+
+* Pipeline
++
+Aufbau einer durchgängigen CI/CD-Pipeline zur Automatisierung von Tests, Deployments und Metrik-Auswertungen.
+
 ==== Produktvorstellung
 
-Vorstellung des KI-Namens: *HauKI*
+Den jetzigen Stand dem Projektsponsor vorgefürt. Dabei auf *Aussehen*, dem *Account-System*, die *Funktionsweise* von Open WebUI gezeigt und auf *Ziel* eingegangen.
 
-*Prozessüberblick*
-
-*Recherche* 
-   Umfangreiche Informationssammlung zu bestehenden Lösungen, Technologien und Anforderungen. 
-
-*Open WebUI* 
-   Evaluation und Anpassung eines bestehenden Interfaces zur lokalen Ausführung. 
-
-*Pipeline* 
-   Aufbau einer durchgängigen CI/CD-Pipeline zur Automatisierung von Tests, Deployments und Metrik-Auswertungen. 
-
-Den jetzigen Stand dem Projektsponsor vorgefürt. Dabei auf **Aussehen**, dem **Account-System**, die **Funktionsweise** und dem **Ziel**  eingegangen. 
-
-*Die Pipelines die Vorgestellt wurden*
-
-*Deploy-Pipeline (Wanda)*  
-   Open WebUI automatisch auf Server deployen.
-
-*Test-Pipeline*  
-   Führt automatisch Tests durch. 
-
-*Metrik-Durchlauf (Judith)* 
-   Entwicklung und Einbindung von Metriken.
+* Pipelines
+** Deploy
++
+Open WebUI automatisch auf Server deployen.
+** Test
++
+Führt automatisch Tests durch.
+** Metrik-Durchlauf
++
+Entwicklung und Einbindung von Metriken.
 
 === Vorstellung der abgeschlossenen Issues
 
-Kurze Vorstellungen der erledigten Issues auf die kurz eingegangen wurde. 
+Kurze Vorstellungen der erledigten Issues auf die kurz eingegangen wurde.
 
-[cols="1,1"]
-|===
-|Issue |Anmerkung 
+* Open WebUI automatisch auf Server deployen link:{issues-base}185[#185]
+* Dockerfile und docker link:{issues-base}187[#187]
+* Git bug – Git Ci nicht für jeden MR in main link:{issues-base}233[#233]
+* Template für Bug issue anlegen link:{issues-base}57[#57]
+* Wiki ins Repository überführen link:{issues-base}193[#193]
+* Protokoll Workflow link:{issues-base}85[#85]
+* Einladung des Projekt Sponsors link:{issues-base}215[#215]
+* Ordnungssystem mit Labels link:{issues-base}53[#53]
 
-|link:{issues-base}185[#185]
-|Open WebUI automatisch auf Server deployen
-
-|link:{issues-base}187[#187]
-|Dockerfile und docker
-
-|link:{issues-base}233[#233]
-|Git bug – Git Ci nicht für jeden MR in main 
-
-|link:{issues-base}57[#57]
-|Template für Bug issue anlegen 
-
-|link:{issues-base}193[#193]
-|Wiki ins Repository überführen 
-
-|link:{issues-base}85[#85]
-|Protokoll Workflow 
-
-|link:{issues-base}215[#215]
-|Einladung des Projekt Sponsors
-
-|link:{issues-base}53[#53]
-|Ordnungssystem mit Labels 
-|===
-
-=== Sprint 3 
+=== Sprint 3
 
 ==== Architektur-Vorstellung
 
 Die aktuell geplante Softwarearchitektur wurde vorgestellt.
-Grundlage: Bild was aktuell in Issue link:{issues-base}231[#231] zu finden ist. 
+
+image::Protokoll-Architektur.png[Architektur für das Projekt]
 
 Die Qualität des Projekts hängt maßgeblich von der Evaluation der Ausgaben ab.
 Hinweis: Ohne klare Evaluationsergebnisse ist die Leistung schwer einzuschätzen.
@@ -195,18 +179,18 @@ Begründung: Die nächsten Schritte/Wochen bauen auf diesen Ergebnissen auf.
 ==== Neue Issues
 
 Die neuen Issues sollen von jedem vor dem nächsten Meeting gelesen und verstanden werden.
-Falls Unklarheiten bestehen, nachfragen (z. B. Kommentar im Issue). Das Feedback soll bis Samstag 15 Uhr gegeben worden sein. 
+Falls Unklarheiten bestehen, nachfragen (z. B. Kommentar im Issue). Das Feedback soll bis Samstag 15 Uhr gegeben worden sein.
 
 Ziel: Jeder soll vor dem Mittwochsmeeting die Issues bewerten können.
 
 Wenn die Anforderungen geklärt sind, können diese auch vor dem Meeting am Mittwoch bearbeitet werden.
-Die Schätzung soll bis Montag 15 Uhr abgeschlossen sein. 
+Die Schätzung soll bis Montag 15 Uhr abgeschlossen sein.
 
 link:{issues-base}234[#234], link:{issues-base}236[#236], link:{issues-base}237[#237], link:{issues-base}238[#238], link:{issues-base}239[#239], link:{issues-base}240[#240], link:{issues-base}241[#241]
 
 Jeder Merge Request muss explizite Referenz auf das zugehörige Issue im Organisation-Repo haben. Für das automatische Schließen mittels der `Closes #123, gitlab-profile#1234` Formulierung in der Beschreibung. Zur Übersicht die Verlinkung mittels dem Linked-Items-Abschnitt. Genaueres zum Workflow mit Issues über mehrere Repos hinweg wird in einem kommenden Issue in die CONTRIBUTING.adoc eingetragen.
 
-=== Projektberichte 
+=== Projektberichte
 
 Die Projektberichte sollen bis Freitag 10 Uhr bereit für den Merge sein.
 
