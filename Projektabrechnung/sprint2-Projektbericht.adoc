@@ -6,7 +6,7 @@
 
 == Daniel Kretschmer (Scrum Master)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand:
 
 [cols="4*"]
 |===
@@ -22,36 +22,36 @@ Erfasster Zeitaufwand: 40h 23m
 |===
 |Thema |Issues |Prozentangabe
 
-|Kontakt Projektsponsor 
-|link:{issues-base}190[#190], link:{issues-base}215[#215] 
+|Kontakt Projektsponsor
+|link:{issues-base}190[#190], link:{issues-base}215[#215]
 |3,5%
 
-|Meeting 
-|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123], link:{issues-base}192[#192] 
+|Meeting
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123], link:{issues-base}192[#192]
 |64,4%
 
-|Organisation 
-|link:{issues-base}53[#53], link:{issues-base}57[#57], link:{issues-base}59[#59], link:{issues-base}155[#155], link:{issues-base}163[#163], link:{issues-base}164[#164], link:{issues-base}193[#193], link:{issues-base}205[#205], link:{issues-base}222[#222] 
+|Organisation
+|link:{issues-base}53[#53], link:{issues-base}57[#57], link:{issues-base}59[#59], link:{issues-base}155[#155], link:{issues-base}163[#163], link:{issues-base}164[#164], link:{issues-base}193[#193], link:{issues-base}205[#205], link:{issues-base}222[#222]
 |19,1%
 
-|Pipeline 
-|link:{issues-base}223[#223], link:{issues-base}233[#233] 
+|Pipeline
+|link:{issues-base}223[#223], link:{issues-base}233[#233]
 |1,2%
 
-|Projektabrechnung 
-|link:{issues-base}230[#230] 
+|Projektabrechnung
+|link:{issues-base}230[#230]
 |3,1%
 
-|Protokoll 
-|link:{issues-base}200[#200], link:{issues-base}219[#219] 
+|Protokoll
+|link:{issues-base}200[#200], link:{issues-base}219[#219]
 |1,2%
 
-|Review 
-|link:{issues-base}156[#156], link:{issues-base}159[#159], link:{issues-base}161[#161], link:{issues-base}162[#162], link:{issues-base}170[#170], link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}181[#181], link:{issues-base}183[#183], link:{issues-base}204[#204], link:{issues-base}232[#232] 
+|Review
+|link:{issues-base}156[#156], link:{issues-base}159[#159], link:{issues-base}161[#161], link:{issues-base}162[#162], link:{issues-base}170[#170], link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}181[#181], link:{issues-base}183[#183], link:{issues-base}204[#204], link:{issues-base}232[#232]
 |6,7%
 
-|Testing 
-|link:{issues-base}203[#203] 
+|Testing
+|link:{issues-base}203[#203]
 |0,8%
 |===
 
@@ -112,12 +112,6 @@ Erfasster Zeitaufwand: 36h 56m
 |0,5%
 |===
 
-[cols="4*"]
-|===
-|Thema |Issues |Zeitaufwand |Prozentangabe
-
-|===
-
 == Parnian Hajian (Developer)
 
 Erfasster Zeitaufwand: 34h
@@ -134,7 +128,7 @@ Erfasster Zeitaufwand: 34h
 |link:{issues-base}178[#178]
 |21%
 
-|Reviews und Testen 
+|Reviews und Testen
 |link:{issues-base}177[#177], link:{issues-base}179[#179], link:{issues-base}180[#180], link:{issues-base}183[#183], link:{issues-base}203[#203]
 |20%
 
@@ -172,9 +166,9 @@ Erfasster Zeitaufwand: 28h 40m
 |1,16%
 |===
 
-== Kevin Viehweger (Developer) 
+== Kevin Viehweger (Developer)
 
-Erfasster Zeitaufwand: 31h 45m 
+Erfasster Zeitaufwand: 31h 45m
 
 [cols="1,1,1"]
 |===
@@ -184,11 +178,11 @@ Erfasster Zeitaufwand: 31h 45m
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
 |60,4%
 
-|Recherche 
+|Recherche
 |link:{issues-base}177[#177]
 |15,7%
 
-|Protokoll 
+|Protokoll
 |link:{issues-base}138[#138]
 |7,3%
 
@@ -328,7 +322,7 @@ Erfasster Zeitaufwand: 43h 20m
 |===
 |Thema |Issues |Prozentangabe
 
-|Meetings 
+|Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#119], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
 |39,2%
 
@@ -348,11 +342,11 @@ Erfasster Zeitaufwand: 43h 20m
 |link:{issues-base}203[#203]
 |6,9%
 
-|Projektbericht bereitstellen 
+|Projektbericht bereitstellen
 |link:{issues-base}206[#206]
 |1,3%
 
-|Reviews 
+|Reviews
 |link:{issues-base}178[#178], link:{issues-base}180[#180], link:{issues-base}188[#188], link:{issues-base}204[#204]
 |4,3%
 |===
@@ -381,7 +375,7 @@ Erfasster Zeitaufwand: 37h 10m
 |link:{issues-base}181[#181]
 |22%
 
-|Protokoll schreiben 
+|Protokoll schreiben
 |link:{issues-base}139[#139]
 |4%
 
@@ -519,16 +513,6 @@ Erfasster Zeitaufwand: 30h 49m
 |10,4%
 |===
 
-== Moritz Schulz
-
-Erfasster Zeitaufwand: 
-
-[cols="1,1,1"]
-|===
-|Thema |Issues |Prozentangabe
-
-|===
-
 == Yannick Poitzsch (Developer)
 
 Erfasster Zeitaufwand: 32h 15m
@@ -556,7 +540,6 @@ Erfasster Zeitaufwand: 32h 15m
 |Verschlossene Tür
 |link:{issues-base}229[#229]
 |0,8%
-
 |===
 
 == Máté Károly Váradi (Developer)
