@@ -147,7 +147,6 @@ Erfasster Zeitaufwand: 22h 25m
 
 |Entwicklungsumgebung lokal testen
 |link:{issues-base}203[#203]
-|5h
 |14,3%
 
 |Projektbericht bereitstellen
