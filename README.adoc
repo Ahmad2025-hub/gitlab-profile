@@ -4,11 +4,18 @@
 
 Die Betreuungsintelligenz soll den Arbeitsalltag von rechtlichen Betreuern durch digitale Innovation, rechtliche Sicherheit und effiziente Prozessgestaltung revolutionieren.
 
-== Links
+== Demo Instanz
 
-link:http://sp23.imn.htwk-leipzig.de[Demo Instanz] +
-user: `mctester@schmiednet.de` +
-password: `test`
+[cols="3*"]
+|===
+|Link |Username |Password
+
+|http://sp23.imn.htwk-leipzig.de
+|`mctester@schmiednet.de`
+|`test`
+|===
+
+== Links
 
 https://mattermost.dit.htwk-leipzig.de/projekt2025-h-betreuungsintelligenz/[Mattermost]
 
