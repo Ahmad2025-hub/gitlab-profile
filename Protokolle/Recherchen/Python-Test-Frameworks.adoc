@@ -188,15 +188,15 @@ Ist ein integriertes Test-Framework in Python und orientiert sich am bekannten x
 
 === pytest
 
-pytest ist leichtgewichtig und benötigt keine besonderen Abhängigkeiten – es lässt sich einfach mit `pip install pytest` installieren. Besonders praktisch ist die gute Kombinierbarkeit mit Tools wie hypothesis oder testcontainers. Auch UI-Testtools wie selenium oder playwright lassen sich gut mit pytest kombinieren.
+pytest ist leichtgewichtig und benötigt keine besonderen Abhängigkeiten – es lässt sich einfach mit `pip install pytest` installieren. Besonders praktisch ist die gute Kombinierbarkeit mit Tools wie hypothesis oder testcontainers. Auch UI-Testtools wie selenium oder Playwright lassen sich gut mit pytest kombinieren.
 
 === testcontainers
 
 Für testcontainers ist eine funktionierende Docker-Umgebung erforderlich, da es Container wie z.B. Datenbanken, Redis oder Kafka automatisch startet. Die Tests laufen lokal oder in CI/CD-Pipelines realitätsnah. Besonders gut funktioniert es in Kombination mit pytest, wo man mit wenig Code vollständige Testszenarien aufbauen kann.
 
-=== playwright
+=== Playwright
 
-playwright ist ein modernes UI-Testframework, das in der Regel über `npm` installiert wird. Es benötigt `Node.js` und lädt beim ersten Start die Browser automatisch herunter. Besonders gut passt es in Webprojekte mit Frontend-Komponenten, und lässt sich leicht in CI/CD integrieren (z. B. GitHub Actions). Auch Screenshots und Videoaufnahmen lassen sich automatisiert erzeugen.
+Playwright ist ein modernes UI-Testframework, das in der Regel über `npm` installiert wird. Es benötigt `Node.js` und lädt beim ersten Start die Browser automatisch herunter. Besonders gut passt es in Webprojekte mit Frontend-Komponenten, und lässt sich leicht in CI/CD integrieren (z. B. GitHub Actions). Auch Screenshots und Videoaufnahmen lassen sich automatisiert erzeugen.
 
 === hypothesis
 
@@ -278,17 +278,17 @@ Herkömmliche Tests mit Mock-Umgebungen sind oft ungenau oder aufwendig. Testcon
 
 Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann - zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
 
-=== 3. playwright für UI-Tests
+=== 3. Playwright für UI-Tests
 
-playwright testet die Weboberfläche automatisch. Es prüft z. B.:
+Playwright testet die Weboberfläche automatisch. Es prüft z. B.:
 
 * Ob ein Nutzer sich erfolgreich einloggt
 * Ob Formulare korrekt funktionieren
 * Ob nach Updates das Frontend fehlerfrei bleibt
 
-*Warum playwright?*
+*Warum Playwright?*
 
-In unserem Projekt gibt es eine Weboberfläche über die rechtliche Betreuer mit dem System interagieren (Login, Eingaben, etc.) diese Oberfläche muss zuverlässig funktionieren, besonders wenn Änderungen am Code gemacht werden. Mit playwright können wir diese Abläufe automatisch testen - es „klickt“ und „tippt“ wie ein echter Nutzer.
+In unserem Projekt gibt es eine Weboberfläche über die rechtliche Betreuer mit dem System interagieren (Login, Eingaben, etc.) diese Oberfläche muss zuverlässig funktionieren, besonders wenn Änderungen am Code gemacht werden. Mit Playwright können wir diese Abläufe automatisch testen - es „klickt“ und „tippt“ wie ein echter Nutzer.
 
 .Website-Screenshot mit Playwright:
 [source,python]
