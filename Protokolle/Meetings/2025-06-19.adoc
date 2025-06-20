@@ -1,3 +1,5 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Assets/Bilder
 :issues-base: ../../issues/
 
 = Protokoll 2025-06-19: Einführung Stand-up, Projektstatus & Review-Prozess-Check-in
@@ -214,3 +216,5 @@ Die Projektberichte sollen bis Freitag 10 Uhr bereit für den Merge sein.
 . Sprint Review
 . Vision & Planung Sprint 3
 . Besprechung Unterlagen von Samuel zu `Widersprüche im SGB`
+
+:imagesdir: {imagesdir-old}
