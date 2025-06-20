@@ -1,1 +1,130 @@
-= Retrospektive Sprint 2 Ergebnishttps://my.echometerapp.com/r/hBRdvnBNiKN== Feedback=== Was sollten wir beibehalten?==== Positive Atmosphäre10 Stimmen* Gute Laune und positive Atmosphäre im Team* Motivation * tolle Leistung durch die Master ==== Orga / Meetings1 Stimme* Snacks und gemeinsames Arbeiten* Standups* konstruktive Diskussionen=== Womit sollten wir aufhören?==== „Die Sache mit der Tür“5 Stimmen* vor verschlossener Tür stehen* Herr Both nicht nerven wollen, dass er die Tür aufschließt==== Reviews aus ChatGPT und Co kopieren4 Stimmen==== Fehlzeiten4 Stimmen* unangekündigtes Fehlen bei Terminen* keine Pünktlichkeit* zu spät kommen ohne Absprache==== Bei Besprechungen nebenbei arbeiten und dadurch nicht richtig teilnehmen1 Stimme=== Womit sollten wir anfangen?==== Arbeitsverteilung/ mehr Arbeit15 Stimmen* Aufgaben früher planen und zum Bearbeiten bereitstellen (DoR)* weitere Issues anlegen* Aufgaben gerecht verteilen* bessere Arbeitsverteilung==== Unsere KI6 Stimmen* mehr Arbeiten an der KI, dass wir ein Ergebnis haben* einen Name für die KI festlegen==== Meeting an der frischen Luft 2 Stimmen=== Wovon sollten wir mehr machen?==== Open Workspace12 Stimmen* mehr Zeit für Open Workspace schaffen * Einmal pro Woche bei einem Treffen genauso eine abgesprochene Arbeitszeit einräumen, damit man nicht nur allein an Issues arbeitet, sondern Merge Requests schneller durch bekommt * Meetings evtl. knapper gestalten und mehr Zeit für gemeinsame Arbeit bereitstellen* Teamwork* Mehr Zeit für gemeinsames arbeiten, da mir, wenn ich allein arbeite, oft direktes Feedback fehlt==== Deadlines4 Stimmen* Issues zügiger abschließen* frühzeitig Aufgaben bearbeiten, damit genug Zeit für Review und Verbesserungsprozess ist * (wichtige) Deadlines den Mitgliedern wirklich reinhämmern damit man diese nicht verschläft* Deadline für Issues pro Woche legen, also Issues die unbedingt diese Woche abgegeben werden sollen==== Initiative / eigenverantwortliches Arbeiten2 Stimmen* Initiative zeigen* Sich aktiv einbringen* Auf Teammitglieder bei Fragen zugehen==== Label / Status / Reviewprozess1 Stimme* DoD bei Reviews beachten* Issues in Status::In Progress oder Status::Review setzen, wenn sie bearbeitet werden, bzw. auf ein Review warten* Labels beachten und Status richtig setzen* Reviews basierend auf Definition of Done* Verlinken von Menschen in Kommentaren damit man es auch angezeigt bekommt wenn einen etwas betrifft* Anweisungen genau definieren* Kritisches Feedback in Reviews geben* Status Label an Merge Request einfügen* Klären wer Anmerkungen als gelöst markiert === Wovon sollten wir weniger machen?==== Meetingzeit reduzieren9 Stimmen* Zeit pro Person pro Meeting reduzieren* Meetings zu lange ziehen bei Sommerhitze==== Workflow6 Stimmen* Abstimmungen für die Gewichtung von Issues sind gut und wichtig, aber nehmen sehr viel Zeit in Anspruch. Hier evtl. was überlegen, dass es etwas flotter geht* Reviews pro Issue
+= Retrospektive Sprint 2 Ergebnis
+
+https://my.echometerapp.com/r/hBRdvnBNiKN
+
+== Feedback
+
+=== Was sollten wir beibehalten?
+
+==== Positive Atmosph√§re
+
+10 Stimmen
+
+* Gute Laune und positive Atmosph√§re im Team
+* Motivation 
+* tolle Leistung durch die Master 
+
+==== Orga / Meetings
+
+1 Stimme
+
+* Snacks und gemeinsames Arbeiten
+* Standups
+* konstruktive Diskussionen
+
+=== Womit sollten wir aufh√∂ren?
+
+==== "Die Sache mit der T√ºr"
+
+5 Stimmen
+
+* vor verschlossener T√ºr stehen
+* Herr Both nicht nerven wollen, dass er die T√ºr aufschlie√üt
+
+==== Reviews aus ChatGPT und Co kopieren
+
+4 Stimmen
+
+==== Fehlzeiten
+
+4 Stimmen
+
+* unangek√ºndigtes Fehlen bei Terminen
+* keine P√ºnktlichkeit
+* zu sp√§t kommen ohne Absprache
+
+==== Bei Besprechungen nebenbei arbeiten und dadurch nicht richtig teilnehmen
+
+1 Stimme
+
+=== Womit sollten wir anfangen?
+
+==== Arbeitsverteilung/ mehr Arbeit
+
+15 Stimmen
+
+* Aufgaben fr√ºher planen und zum Bearbeiten bereitstellen (DoR)
+* weitere Issues anlegen
+* Aufgaben gerecht verteilen
+* bessere Arbeitsverteilung
+==== Unsere KI
+
+6 Stimmen
+
+* mehr Arbeiten an der KI, dass wir ein Ergebnis haben
+* einen Name f√ºr die KI festlegen
+
+==== Meeting an der frischen Luft 
+
+2 Stimmen
+
+=== Wovon sollten wir mehr machen?
+
+==== Open Workspace
+
+12 Stimmen
+
+* mehr Zeit f√ºr Open Workspace schaffen 
+* Einmal pro Woche bei einem Treffen genauso eine abgesprochene Arbeitszeit einr√§umen, damit man nicht nur allein an Issues arbeitet, sondern Merge Requests schneller durch bekommt 
+* Meetings evtl. knapper gestalten und mehr Zeit f√ºr gemeinsame Arbeit bereitstellen
+* Teamwork
+* Mehr Zeit f√ºr gemeinsames arbeiten, da mir, wenn ich allein arbeite, oft direktes Feedback fehlt
+
+==== Deadlines
+
+4 Stimmen
+
+* Issues z√ºgiger abschlie√üen
+* fr√ºhzeitig Aufgaben bearbeiten, damit genug Zeit f√ºr Review und Verbesserungsprozess ist 
+* (wichtige) Deadlines den Mitgliedern wirklich reinh√§mmern damit man diese nicht verschl√§ft
+* Deadline f√ºr Issues pro Woche legen, also Issues die unbedingt diese Woche abgegeben werden sollen
+
+==== Initiative / eigenverantwortliches Arbeiten
+
+2 Stimmen
+
+* Initiative zeigen
+* Sich aktiv einbringen
+* Auf Teammitglieder bei Fragen zugehen
+
+==== Label / Status / Reviewprozess
+
+1 Stimme
+
+* DoD bei Reviews beachten
+* Issues in Status::In Progress oder Status::Review setzen, wenn sie bearbeitet werden, bzw. auf ein Review warten
+* Labels beachten und Status richtig setzen
+* Reviews basierend auf Definition of Done
+* Verlinken von Menschen in Kommentaren damit man es auch angezeigt bekommt wenn einen etwas betrifft
+* Anweisungen genau definieren
+* Kritisches Feedback in Reviews geben
+* Status Label an Merge Request einf√ºgen
+* Kl√§ren wer Anmerkungen als gel√∂st markiert 
+
+=== Wovon sollten wir weniger machen?
+
+==== Meetingzeit reduzieren
+
+9 Stimmen
+
+* Zeit pro Person pro Meeting reduzieren
+* Meetings zu lange ziehen bei Sommerhitze
+
+==== Workflow
+
+6 Stimmen
+
+* Abstimmungen f√ºr die Gewichtung von Issues sind gut und wichtig, aber nehmen sehr viel Zeit in Anspruch. Hier evtl. was √ºberlegen, dass es etwas flotter geht
+* Reviews pro Issue
+
+

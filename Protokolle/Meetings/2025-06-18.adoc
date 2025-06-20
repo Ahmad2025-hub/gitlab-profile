@@ -1,2 +1,211 @@
-:issues-base: ../../issues/= Protokoll 2025-06-18: Open Workspace & Retrospektive == Formalia[cols="1,1,1,1"]|===|Datum |Zeit |Ort |ProtokollfŸhrer|2025-06-18|14:00 bis 17:00 Uhr|LI119-S|Kevin Viehweger|===15 min vor verschlossener TŸr gewartet ( 13:45 Ð 14:00 Uhr) .Teilnehmer[%collapsible]====. Ahmad Al Khatib. Benjamin Klopf. Daniel Kretschmer. Florian Wolf. Jakob GlŸck. Jonas Schwabe. Judith Schmiedchen. Julia Liese. Kevin Viehweger. M‡tŽ K‡roly V‡radi. Matthes Bšttcher. Mohammed Ahmed Ali Omar. Mose Schmiedel. Parnian Hajian. Ram—n Hinke. Wanda Silberhorn. Yannick Poitzsch======= Stand-up[cols="1,1,1"]|===|Person |Erledigt (Done) |Geplant (To-Do)|Ahmad |Reviews bearbeitet|Weiter Merge Requests reviewen |Benjamin|Reviews bearbeitet|Reviews beenden, Merge Request fertigstellen |Daniel|Konsultation mit Prof. Both, Merge Requests fertiggestellt, Recherchen reviewed|Issues und Merge Requests beenden  |Florian|Reviews bearbeitet, InternaÕs |Fragen klŠren, fŸr Sprint Planning Aufgaben vorbereiten |Jakob |Protokoll angeschaut, Issue fertiggestellt, Issue fŸr Docker Compose Review bereit gemacht, andere Issues reviewed |Merge Request fertigstellen, andere reviewen|Jonas|Reviews bearbeitet, Protokoll von Donnerstag bearbeitet, Lokalen Test probiert |Projektbericht beenden  |Judith|Issues weiter bearbeitet, Projektbericht angelegt|Reviews machen, Issue beenden |Julia|Pipeline fŸr Tests bearbeitet  |Reviews beenden |Kevin|Reviews bearbeitet, Protokoll vorbereitet, Open Web UI getestet|Reviews beenden, Issue beenden, Projektbericht & Protokoll fertigstellen   |M‡tŽ|Reviews bearbeitet|auf Issue warten |Matthes|Reviews und Issues bearbeitet|Issues und Reviews fŸr Sprint 2 fertigstellen|Mose|Reviewed, docker-file, Konsultation mit Prof. Both, †berlegungen fŸr Sprint 3|Reviews und Issues beenden 
-|Ram—n|Nicht viel, alles angeschaut |Reviews beenden |Parni|Reviews bearbeitet, Pipeline angeschaut|Reviews beenden, Projektbericht fertigstellen|Wanda|Pipeline fŸr Server weiter gemacht|Reviews beenden, Merge Request fertigstellen |Yannick|Reviews bearbeitet und Open Web UI getestet|Reviews beenden, Merge Request fertigstellen |===== Stand-up Ergebnisse. Konsultation mit Prof. Both -> Infos am Donnerstag . Zeit protokollieren, insbesondere Wartezeit. Agiles Vorgehen aus Scrum Prozess noch nicht sehr effizient, weil nur ein Ticket auf Done ist. Deswegen Ziel: sinnvolle Reviews und Issues auf Zustand ãDoneÒ kriegen.== Anmerkungen zu Reviews . Konsultation mit Prof. Both -> Infos am Donnerstag . Zeit protokollieren, insbesondere Wartezeit. Agiles Vorgehen aus Scrum Prozess noch nicht sehr effizient, weil nur ein Ticket auf Done ist. Deswegen Ziel: sinnvolle Reviews und Issues auf Zustand ãDoneÒ kriegen.=== Retrospektive18.06.2025 - Dauer: 01:34:37 - 17 Teilnehmende - 49 Antworten - 1 Whiteboard - Ma§nahmen (9 Neu, 4 Abgeschlossen)link:../Retrospektiven/Sprint-2.adoc[Feedback]=== Ma§nahmen=== Neu==== Teamgeist ausbauenFŸr den Teamgeist wurde vorgeschlagen, zum Abschluss des Semesters die Methode ãWarmer RŸckenÒ durchzufŸhren, um eine wertschŠtzende AtmosphŠre zu fšrdern. NOTE: Aktion "Warmer RŸcken" zum Abschluss des SemestersVerantwortlich Ð WandaNOTE: Gemeinsames Teamevent planenVerantwortlich Ð Florian Wolf ==== Wartezeiten Wartezeiten sollen weiter minimiert bzw. protokolliert werden NOTE: Erneut Info an Prof. Both; Hr. HšppnerNOTE: Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortlichen versŠumt wurdenVerantwortlich Ð Florian Wolf ==== Aufgaben / Effizienz Idee: In den Mittwoch Meetings einen Open Workspace fŸr gemeinsames Arbeiten einrŠumen NOTE: Power HourVerantwortlich Ð Florian Wolf ==== Besser Aufgaben kommunizierenBekanntgabe, dass Issues geschŠtzt werden kšnnen Ÿber Mattermost, sodass diese vorher gesichtet werden kšnnenVerantwortlich ==== Tool fŸr Ticketestimation Tool zum geheime SchŠtze heben heraussuchenVerantwortlich Ð Mose Schmiedel === Abgeschlossen ==== Protokollarbeit verteilen  Protokolle werden fŸr Sprint 2 doppelt gefŸhrt (Bachelor + Master); Bachelor Hauptverantwortlich und Master ergŠnzend.NOTE: neue Rolle: Protokollant==== Reviewaufgaben aufteilenIdee: Jeder MR wird zuerst von einem Bachelor gereviewed und Master reviewen erst im zweiten Schritt.NOTE: @Master bereiten Review-Workshop vorNOTE: Allg. mehr Leute mit Approverechten==== Zeit fŸr Fragen einplanenIdee von Open Workspace als Raum um Fragen zu stellen/Probleme lšsen==== Keine Arbeit am Wochenende erwartenEs sollen keine Deadlines auf Wochenenden gelegt werden, sodass keine Arbeit am Wochenende erfolgen muss und auch Antworten oder Reaktionen sollen in der Zeit nicht erwartet werden.== Agenda. Stand-up. Anmerkungen Reviews. Open Workspace. Sprint Retrospektive 
+:issues-base: ../../issues/
+
+= Protokoll 2025-06-18: Open Workspace & Retrospektive 
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |ProtokollfÃ¼hrer
+
+|2025-06-18
+|14:00 bis 17:00 Uhr
+|LI119-S
+|Kevin Viehweger
+|===
+
+15 min vor verschlossener TÃ¼r gewartet ( 13:45 - 14:00 Uhr) 
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glï¿½ck
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Mate Karoly Varadi
+. Matthes BÃ¶ttcher
+. Mohammed Ahmed Ali Omar
+. Mose Schmiedel
+. Parnian Hajian
+. Ramon Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+=== Stand-up
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Ahmad 
+|Reviews bearbeitet
+|Weiter Merge Requests reviewen 
+
+|Benjamin
+|Reviews bearbeitet
+|Reviews beenden, Merge Request fertigstellen 
+
+|Daniel
+|Konsultation mit Prof. Both, Merge Requests fertiggestellt, Recherchen reviewed
+|Issues und Merge Requests beenden  
+
+|Florian
+|Reviews bearbeitet, Interna's 
+|Fragen klÃ¤ren, fÃ¼r Sprint Planning Aufgaben vorbereiten 
+
+|Jakob 
+|Protokoll angeschaut, Issue fertiggestellt, Issue fÃ¼r Docker Compose Review bereit gemacht, andere Issues reviewed 
+|Merge Request fertigstellen, andere reviewen
+
+|Jonas
+|Reviews bearbeitet, Protokoll von Donnerstag bearbeitet, Lokalen Test probiert 
+|Projektbericht beenden  
+
+|Judith
+|Issues weiter bearbeitet, Projektbericht angelegt
+|Reviews machen, Issue beenden 
+
+|Julia
+|Pipeline fÃ¼r Tests bearbeitet  
+|Reviews beenden 
+
+|Kevin
+|Reviews bearbeitet, Protokoll vorbereitet, Open Web UI getestet
+|Reviews beenden, Issue beenden, Projektbericht & Protokoll fertigstellen   
+
+|Mate
+|Reviews bearbeitet
+|auf Issue warten 
+
+|Matthes
+|Reviews und Issues bearbeitet
+|Issues und Reviews fÃ¼r Sprint 2 fertigstellen
+
+|Mose
+|Reviewed, docker-file, Konsultation mit Prof. Both, Ã¼berlegungen fÃ¼r Sprint 3
+|Reviews und Issues beenden 
+
+
+|Ramon
+|Nicht viel, alles angeschaut 
+|Reviews beenden 
+
+|Parni
+|Reviews bearbeitet, Pipeline angeschaut
+|Reviews beenden, Projektbericht fertigstellen
+
+|Wanda
+|Pipeline fÃ¼r Server weiter gemacht
+|Reviews beenden, Merge Request fertigstellen 
+
+|Yannick
+|Reviews bearbeitet und Open Web UI getestet
+|Reviews beenden, Merge Request fertigstellen 
+|===
+
+== Stand-up Ergebnisse
+
+. Konsultation mit Prof. Both -> Infos am Donnerstag 
+. Zeit protokollieren, insbesondere Wartezeit
+. Agiles Vorgehen aus Scrum Prozess noch nicht sehr effizient, weil nur ein Ticket auf Done ist. Deswegen Ziel: sinnvolle Reviews und Issues auf Zustand "Done" kriegen.
+
+== Anmerkungen zu Reviews 
+
+. Konsultation mit Prof. Both -> Infos am Donnerstag 
+. Zeit protokollieren, insbesondere Wartezeit
+. Agiles Vorgehen aus Scrum Prozess noch nicht sehr effizient, weil nur ein Ticket auf Done ist. Deswegen Ziel: sinnvolle Reviews und Issues auf Zustand "Done" kriegen.
+
+=== Retrospektive
+
+18.06.2025 - Dauer: 01:34:37 - 17 Teilnehmende - 49 Antworten - 1 Whiteboard - MaÃŸnahmen (9 Neu, 4 Abgeschlossen)
+
+link:../Retrospektiven/Sprint-2.adoc[Feedback]
+
+=== MaÃŸnahmen
+
+=== Neu
+
+==== Teamgeist ausbauen
+
+FÃ¼r den Teamgeist wurde vorgeschlagen, zum Abschluss des Semesters die Methode Warmer RÃ¼cken durchzufÃ¼hren, um eine wertschÃ¤tzende AtmosphÃ¤re zu fÃ¶rdern. 
+
+NOTE: Aktion "Warmer RÃ¼cken" zum Abschluss des Semesters
+
+Verantwortlich @Wanda
+
+NOTE: Gemeinsames Teamevent planen
+
+Verantwortlich @Florian Wolf 
+
+==== Wartezeiten 
+
+Wartezeiten sollen weiter minimiert bzw. protokolliert werden 
+
+NOTE: Erneut Info an Prof. Both; Hr. HÃ¶ppner
+
+NOTE: Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortlichen versï¿½umt wurden
+
+Verantwortlich @Florian Wolf 
+
+==== Aufgaben / Effizienz 
+
+Idee: In den Mittwoch Meetings einen Open Workspace fÃ¼r gemeinsames Arbeiten einrï¿½umen 
+
+NOTE: Power Hour
+
+Verantwortlich @Florian Wolf 
+
+==== Besser Aufgaben kommunizieren
+
+Bekanntgabe, dass Issues geschï¿½tzt werden kï¿½nnen ï¿½ber Mattermost, sodass diese vorher gesichtet werden kï¿½nnen
+
+Verantwortlich 
+
+==== Tool fÃ¼r Ticketestimation 
+
+Tool zum geheime SchÃ¤tze heben heraussuchen
+
+Verantwortlich @Mose Schmiedel 
+
+
+=== Abgeschlossen 
+
+==== Protokollarbeit verteilen  
+
+Protokolle werden fÃ¼r Sprint 2 doppelt gefï¿½hrt (Bachelor + Master); Bachelor Hauptverantwortlich und Master ergÃ¤nzend.
+
+NOTE: neue Rolle: Protokollant
+
+==== Reviewaufgaben aufteilen
+
+Idee: Jeder MR wird zuerst von einem Bachelor gereviewed und Master reviewen erst im zweiten Schritt.
+
+NOTE: @Master bereiten Review-Workshop vor
+
+NOTE: Allg. mehr Leute mit Approverechten
+
+==== Zeit fÃ¼r Fragen einplanen
+
+Idee von Open Workspace als Raum um Fragen zu stellen/Probleme lÃ¶sen
+
+==== Keine Arbeit am Wochenende erwarten
+
+Es sollen keine Deadlines auf Wochenenden gelegt werden, sodass keine Arbeit am Wochenende erfolgen muss und auch Antworten oder Reaktionen sollen in der Zeit nicht erwartet werden.
+
+== Agenda
+
+. Stand-up
+. Anmerkungen Reviews
+. Open Workspace
+. Sprint Retrospektive 
+
+
+
+
