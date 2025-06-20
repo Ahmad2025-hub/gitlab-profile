@@ -23,7 +23,7 @@
 . Benjamin Klopf
 . Daniel Kretschmer
 . Florian Wolf
-. Jakob Gl�ck
+. Jakob Glück
 . Jonas Schwabe
 . Judith Schmiedchen
 . Julia Liese
@@ -150,13 +150,13 @@ Wartezeiten sollen weiter minimiert bzw. protokolliert werden
 
 NOTE: Erneut Info an Prof. Both; Hr. Höppner
 
-NOTE: Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortlichen vers�umt wurden
+NOTE: Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortlichen versäumt wurden
 
 Verantwortlich @Florian Wolf 
 
 ==== Aufgaben / Effizienz 
 
-Idee: In den Mittwoch Meetings einen Open Workspace für gemeinsames Arbeiten einr�umen 
+Idee: In den Mittwoch Meetings einen Open Workspace für gemeinsames Arbeiten einräumen 
 
 NOTE: Power Hour
 
@@ -164,7 +164,7 @@ Verantwortlich @Florian Wolf
 
 ==== Besser Aufgaben kommunizieren
 
-Bekanntgabe, dass Issues gesch�tzt werden k�nnen �ber Mattermost, sodass diese vorher gesichtet werden k�nnen
+Bekanntgabe, dass Issues geschätzt werden können über Mattermost, sodass diese vorher gesichtet werden können
 
 Verantwortlich 
 
@@ -179,7 +179,7 @@ Verantwortlich @Mose Schmiedel
 
 ==== Protokollarbeit verteilen  
 
-Protokolle werden für Sprint 2 doppelt gef�hrt (Bachelor + Master); Bachelor Hauptverantwortlich und Master ergänzend.
+Protokolle werden für Sprint 2 doppelt geführt (Bachelor + Master); Bachelor Hauptverantwortlich und Master ergänzend.
 
 NOTE: neue Rolle: Protokollant
 
