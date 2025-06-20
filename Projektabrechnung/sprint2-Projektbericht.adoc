@@ -90,14 +90,33 @@ Erfasster Zeitaufwand: 34h
 |4%
 |===
 
-== Matthes Böttcher
+== Matthes Böttcher (Developer)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand: 28h 40m
 
 [cols="1,1,1"]
 |===
 |Thema |Issues |Prozentangabe
 
+|Meetings
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
+|70,36%
+
+|Recherche
+|link:{issues-base}181[#181]
+|13,67%
+
+|Docker: Entwicklungsumgebung lokal testen
+|link:{issues-base}180[#180]
+|11,35%
+
+|Protokoll
+|link:{issues-base}136[#136]
+|3,46%
+
+|Zeit in Projektbericht einfügen
+|link:{issues-base}214[#214]
+|1,16%
 |===
 
 == Kevin Viehweger (Developer) 
