@@ -95,10 +95,6 @@ link:Projektabrechnung[]
 |1185
 |✅
 
-|Moritz Schulz
-|1796
-|✅
-
 |Ramon Hinke
 |1825
 |✅
