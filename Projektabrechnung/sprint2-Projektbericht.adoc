@@ -256,7 +256,7 @@ Erfasster Zeitaufwand: 37h 10m
 |54%
 
 |Reviews
-|link:{issues-base}186[#186], link:{issues-base}182[#182], link:{issues-base}156[#156],
+|link:{issues-base}186[#186], link:{issues-base}182[#182], link:{issues-base}156[#156]
 |4%
 
 |Projektbericht bereitstellen
