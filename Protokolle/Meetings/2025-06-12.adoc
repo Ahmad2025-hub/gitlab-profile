@@ -1,0 +1,190 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-06-12: Auswertung der Recherchen
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-06-12
+|17:15 bis 20:30 Uhr
+|LI119-S
+|@jonas.schwabe
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Andreas Both (Dozent)
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Moritz Schulz
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Ergebnisse
+
+=== Deadlines
+
+* *Absolutes Ende Donnerstag 17:30 (Termin mit Samuel)*
+* Recherche Issues morgen 15 Uhr abgeschlossen (nur noch Reviewer Approval ausstehend)
+* Feature Issues am Montag 18 Uhr in Status:Review im Team
+* Feature Issues am Dienstag 18 Uhr in Status:Review für Reviewer
+* Feature Issues am Mittwoch 13:45 Uhr Status:Done
+* Projektbericht Donnerstag 17:15 Status:Review. Bis auf Reviewer Approval abgeschlossen, Reviewer geben vorher auch schon Feedback.
+
+=== Stand-up
+
+Leitung: @florian.wolf.1
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt(Done) |Geplant(To-Do)
+
+|Flo
+|Issues aufgeräumt und verfeinert, um Übersichtlichkeit zu bewahren
+|offen für neue AufgabenissuePath
+
+|Ramon
+|Probleme mit der Pipeline fixed
+|neuem Issue zuwenden / Reviews angehen
+
+|Benjamin
+|aktuelle Issues beendet
+|neuem Issue zuwenden / Reviews angehen
+
+|Wanda
+|Recherche überarbeitet und mit docker deployment beschäftigt
+|neuem Issue zuwenden
+
+|Julia
+|Recherche überarbeitet
+|neuem Issue zuwenden
+
+|Daniel
+|mit Umzug des Wikis beschäftigt und Plan für restlichen Sprint erarbeitet
+|angefangene Dinge beenden
+
+|Mose
+|neue Issues zum Schätzen erstellt
+|Backlog für Sprint 3 zum Schätzen erarbeiten
+
+|Kevin
+|Recherche bearbeitet und MRs reviewed
+|fortsetzen der Aufgaben
+
+|Yannick
+|Issues beendet
+|neuen Issues und Reviews zuwenden
+
+|Judith
+|Reviews gemacht und Issue bearbeitet, angefangen Pipelines nachzuvollziehen
+|weiter am Isse arbeiten
+
+|Parni
+|mit Web-UI und Docker beschäftigt, Reviews bearbeitet
+|Probleme mit Web-UI und Docker beheben, Issue fertigstellen
+
+|Matthes
+|Docker Container bearbeitet, Protokoll fertiggestellt
+|neuem Issue zuwenden
+
+|Jonas
+|Reviews bearbeitet in Protokollstruktur eingelesen
+|Protokoll fertigstellen und neuem Issue und Reviews zuwenden
+
+|Mate
+|Recherche beendet, Reviews begonnen
+|neuem Issue zuwenden
+|===
+
+==== Ergebnisse
+
+* Genug Issues zum Bearbeiten wurden bereitgestellt
+* User Stories im Organisations-Repository, die in anderem Repo bearbeitet werden, müssen auf das Organisations-Repository verlinken
+
+=== Schätzen neuer Issues
+
+[cols="1,1,1"]
+|===
+|Issue |Anmerkung |Aufwandsschätzung (Weight für GitLab)
+
+|link:{issues-base}203[#203]
+|Entwicklungsumgebung lokal testen
+|3
+
+|link:{issues-base}204[#204]
+|Pipeline für end-to-end Test
+|8
+
+|link:{issues-base}207[#207]
+|end-to-end Test für Basischatfunktion
+|5
+|===
+
+=== Auswertung der Recherchen
+
+Die Entscheidung für die Testframeworks Pytest und Playwright wurde festgehalten.
+Außerdem wurden die Ergebnisse der Recherchen zu den LLMs und den LLM-Metriken ausgewertet und diskutiert. Der Fokus wurde dabei auf die nächsten Schritte für das Team gelegt und es wurde evaluiert welche Daten und Methoden wir als Team erstellen bzw. generieren müssen und was das Team bereits von existierenden Systemen verwenden kann.
+
+==== Antwort-Qualitätskontrolle
+
+* 1000 Fragen, daraus 50 als repräsentative Stichprobe beim Sponsor bewerten lassen
+* Mind. ein Drittel zugestimmt
+* Höchste Korrelation der Bewertung mit Bewertungssystem abgleichen, alle anderen wegwerfen
+* In Zukunft kann dem Bewertungssystem vertraut werden und menschlicher Input ist nicht mehr notwendig
+* Benchmark-Referenz ca. 8000 Fragen
+
+==== Domainspezifische LLM-Metriken erstellen link:{issues-base}179[#179]
+
+===== Was brauchen wir?
+
+* Wir brauchen Fragen
+** Samuel?
+** Facebook?
+** Eigene?
+*** Urteile
+* Fragen werden in verschiedene LLMs gegeben und Antworten erzeugen
+* Frage und Antwort in Excel
+* Excel bewerten lassen durch Samu und weitere Betreuer
+* Metriken berechnen und Korrelationen bewerten
+
+===== Was soll das LLM tun?
+
+* Gesetze oder Urteile vorschlagen
+* Konkrete Handlungsempfehlung
+* Beispiel für Widerspruch (Generieren)
+* Zuständigkeit
+* (Disclaimer als KI)
+
+===== Wer ist die Zielgruppe?
+
+* (Verweis auf Personas)
+* Berufsbetreuer
+* Ehrenamtliche Betreuer
+
+===== Wofür braucht es die Bewertung?
+
+* Qualitätskontrolle
+* Korrektheit
+* Verständlichkeit
+
+== Agenda
+
+. Stand-up
+. Daily Scrum Diskussion
+. Issues schätzen
