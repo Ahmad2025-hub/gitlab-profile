@@ -10,12 +10,9 @@ Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dir dabei 
 
 Ein Test-Framework ist automatisierter Code. Durch den kannst du überprüfen, ob dein Code richtig funktioniert und man spart viel Zeit dadurch. 
 
-== Warum brauchen wir ein Framework?
+== Vorteile von Frameworks
 
-* Standardisierte Abläufe können zu einer Zeitersparnis führen und für Klarheit und Struktur sorgen
-* Es erleichtert Testaufgaben, weil bereits viel Vorarbeit (z. B. Testläufe, Assertions, Setup-Logik) im Framework enthalten is
-* Es ermöglicht zuverlässige Tests – wenn sie gut geschrieben sind
-* Es lässt sich in CI/CD-Pipelines einbinden
+Frameworks bieten eine einheitliche Struktur und nehmen Entwicklern viel Routinearbeit ab. Sie erleichtern das Testen durch integrierte Funktionen und lassen sich problemlos in moderne Entwicklungsprozesse wie CI/CD-Pipelines einbinden. In der professionellen Softwareentwicklung sind sie deshalb heute Standard.
 
 == Was ist ein Unit-Test?
 
@@ -224,8 +221,8 @@ pytest ist eine mögliche Basis für automatisierte Tests. Es wird genutzt, um:
 
 *Warum pytest?*
 
-Es ist leicht und verständlich und erfordert wenig Code. Kann mit anderen Tools kombiniert werden (z. B. hypothesis & testcontainers).
-Weitere ähnliche Test-Frameworks sind z. B. unittest, nose2 oder tox o. ä.
+Es ist leicht und verständlich und erfordert wenig Code. Kann mit anderen Tools kombiniert werden (z.B. hypothesis & testcontainers).
+Weitere ähnliche Test-Frameworks sind z. B. unittest, nose2 oder tox.
 
 .Beispiel:
 [source,python]
