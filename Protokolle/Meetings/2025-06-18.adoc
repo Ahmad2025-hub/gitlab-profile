@@ -36,9 +36,13 @@
 . Yannick Poitzsch
 ====
 
+== Ergebnisse
+
 === Stand-up
 
-Leitung: @florian.wolf.1 Dauer: 10 Minuten
+Leitung: @florian.wolf.1 
+
+Dauer: 10 Minuten
 
 [cols="1,1,1"]
 |===
@@ -146,30 +150,30 @@ link:../Retrospektiven/Sprint-2.adoc[Feedback]
 
 Für den Teamgeist wurde vorgeschlagen, zum Abschluss des Semesters die Methode Warmer Rücken durchzuführen, um eine wertschätzende Atmosphäre zu fördern. 
 
-NOTE: Aktion "Warmer Rücken" zum Abschluss des Semesters
-
+* Aktion "Warmer Rücken" zum Abschluss des Semesters
++
 Verantwortlich @Wanda
 
-NOTE: Gemeinsames Teamevent planen
-
+* Gemeinsames Teamevent planen
++
 Verantwortlich @Florian Wolf 
 
 ====== Wartezeiten 
 
 Wartezeiten sollen weiter minimiert bzw. protokolliert werden 
 
-NOTE: Erneut Info an Prof. Both; Hr. Höppner
+* Erneut Info an Prof. Both; Hr. Höppner
 
-NOTE: Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortlichen versäumt wurden
-
+* Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortlichen versäumt wurden
++
 Verantwortlich @Florian Wolf 
 
 ====== Aufgaben / Effizienz 
 
 Idee: In den Mittwoch Meetings einen Open Workspace für gemeinsames Arbeiten einräumen 
 
-NOTE: Power Hour
-
+* Power Hour
++
 Verantwortlich @Florian Wolf 
 
 ====== Besser Aufgaben kommunizieren
