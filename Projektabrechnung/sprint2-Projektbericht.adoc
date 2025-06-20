@@ -92,7 +92,7 @@ Erfasster Zeitaufwand: 34h
 
 == Matthes Böttcher (Developer)
 
-Erfasster Zeitaufwand: 28h 40 min
+Erfasster Zeitaufwand: 28h 40m
 
 [cols="1,1,1"]
 |===
