@@ -574,6 +574,7 @@ Erfasster Zeitaufwand: 30h 25m
 == Beschreibung der gelieferten Funktionalität
 
 === Pilot
+
 In der Pilotversion der Betreuungsintelligenz umfasst ein Chatsystem, welches es ermöglicht mit dem KI-Modell für Widersprüche für Sozialleistungen nach SGB "HauKI" zu kommunizieren.
 Dieses System ist mittels Webbrowser über die URL http://alpha2.schmiednet.de öffentlich erreichbar.
 Für die Nutzung des Chatsystems ist ein Benutzerkonto erforderlich.
