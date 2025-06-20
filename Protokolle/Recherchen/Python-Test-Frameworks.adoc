@@ -184,8 +184,7 @@ a|
 
 === unittest
 
-Ist intergrierte Test-Framework in Python und orientiert sich am bekannten xUnit-Standard. Es hat den Vorteil das es ohne zusätzliche Installation sofort einsatzbereit, da es Teil der Standardbibliothek ist.
-Die Struktur basiert auf Testklassen mit Methoden, die bestimmte Testfälle abdecken. setUp() und tearDown() erleichtern die Vorbereitung und Nachbereitung von Tests. unittest eignet sich gut für klassische Unit-Tests und ist besonders gut, wenn Projekte möglichst wenige extern Abhängigkeiten haben sollen. Es lässt sich auch mit Tools wie coverage.py oder mock kombinieren.
+Ist ein integriertes Test-Framework in Python und orientiert sich am bekannten xUnit-Standard. Es hat den Vorteil das es ohne zusätzliche Installation sofort einsatzbereit ist, da es Teil der Standardbibliothek ist. Die Struktur basiert auf Testklassen mit Methoden, die bestimmte Testfälle abdecken. setUp() und tearDown() erleichtern die Vorbereitung und Nachbereitung von Tests. unittest eignet sich gut für klassische Unit-Tests und ist besonders gut, wenn Projekte möglichst wenige externe Abhängigkeiten haben sollen. Es lässt sich auch mit Tools wie coverage.py oder mock kombinieren.
 
 === pytest
 
