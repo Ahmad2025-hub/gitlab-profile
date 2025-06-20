@@ -16,12 +16,43 @@ Erfasster Zeitaufwand:
 
 == Florian Wolf (Product Owner)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand: 40h 23m
 
 [cols="3*"]
 |===
 |Thema |Issues |Prozentangabe
 
+|Kontakt Projektsponsor 
+|link:{issues-base}190[#190], link:{issues-base}215[#215] 
+|3,5%
+
+|Meeting 
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123], link:{issues-base}192[#192] 
+|64,4%
+
+|Organisation 
+|link:{issues-base}53[#53], link:{issues-base}57[#57], link:{issues-base}59[#59], link:{issues-base}155[#155], link:{issues-base}163[#163], link:{issues-base}164[#164], link:{issues-base}193[#193], link:{issues-base}205[#205], link:{issues-base}222[#222] 
+|19,1%
+
+|Pipeline 
+|link:{issues-base}223[#223], link:{issues-base}233[#233] 
+|1,2%
+
+|Projektabrechnung 
+|link:{issues-base}230[#230] 
+|3,1%
+
+|Protokoll 
+|link:{issues-base}200[#200], link:{issues-base}219[#219] 
+|1,2%
+
+|Review 
+|link:{issues-base}156[#156], link:{issues-base}159[#159], link:{issues-base}161[#161], link:{issues-base}162[#162], link:{issues-base}170[#170], link:{issues-base}177[#177], link:{issues-base}178[#178], link:{issues-base}181[#181], link:{issues-base}183[#183], link:{issues-base}204[#204], link:{issues-base}232[#232] 
+|6,7%
+
+|Testing 
+|link:{issues-base}203[#203] 
+|0,8%
 |===
 
 == Mose Schmiedel (Technical Lead)
