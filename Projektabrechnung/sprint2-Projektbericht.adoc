@@ -575,16 +575,16 @@ Erfasster Zeitaufwand: 30h 25m
 
 === Pilot
 
-In der Pilotversion der Betreuungsintelligenz umfasst ein Chatsystem, welches es ermöglicht mit dem KI-Modell für Widersprüche für Sozialleistungen nach SGB "HauKI" zu kommunizieren.
+Die Pilotversion der Betreuungsintelligenz umfasst ein Chatsystem, welches es ermöglicht mit dem KI-Modell für Widersprüche für Sozialleistungen nach SGB ("HauKI") zu kommunizieren.
 Dieses System ist mittels Webbrowser über die URL http://alpha2.schmiednet.de öffentlich erreichbar.
 Für die Nutzung des Chatsystems ist ein Benutzerkonto erforderlich.
 Um das Pilotsystem zu testen wurde ein Testbenutzer mit der E-Mail-Adresse `mctester@schmiednet.de` und dem Passwort `test` angelegt.
-Sobald man sich im System angemeldet hat, kann man Anfragen an HauKI mit in einem Textfeld eingeben und abschicken.
+Sobald man sich im System angemeldet hat, kann man in einem Textfeld Anfragen an HauKI eingeben und abschicken.
 Außerdem kann man auch Dateien hochladen, welche beim Verarbeiten der Anfrage berücksichtigt werden.
-Desweiteren kann man auch Antworten erneut generieren lassen und selbstverständlich weiterführende Anfragen stellen, welche den vorherigen Chatverlauf berücksichtigen.
-Zuletzt können auch neue Chats gestartet werden, sodass man mehrere Chatverläufe abspeichern und zu einem späteren Zeitpunkt weiterführen kann.
+Man kann auch Antworten erneut generieren lassen und weiterführende Anfragen stellen, welche den vorherigen Chatverlauf berücksichtigen.
+Ebenso können neue Chats gestartet werden, sodass man mehrere Chatverläufe abspeichern und zu einem späteren Zeitpunkt weiterführen kann.
 
-=== MVP
+=== Minimum Viable Product (MVP)
 Im MVP der Betreuungsintelligenz kommt zu dem Pilotsystem eine weitere Weboberfläche hinzu, welche es ermöglicht Antworten, welche während des Optimierungsprozesses von HauKI generiert wurden, zu bewerten.
 Zuerst muss der Nutzer einen Benutzernamen in einem Textfeld eingeben und mit einem Knopf "Einloggen" an das Backend-System übermitteln.
 Danach werden in der Weboberfläche eine Liste von Fragen und zugehörigen Antworten angezeigt.
