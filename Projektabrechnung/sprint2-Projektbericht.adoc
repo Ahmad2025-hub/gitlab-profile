@@ -133,7 +133,7 @@ Erfasster Zeitaufwand: 22h 25m
 |===
 |Thema |Issues |Prozentangabe
 
-Meetings
+|Meetings
 |link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}121[#121], link:{issues-base}122[#122], link:{issues-base}123[#123]
 |67,9%
 
