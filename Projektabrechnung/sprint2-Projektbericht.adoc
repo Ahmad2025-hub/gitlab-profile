@@ -8,9 +8,9 @@
 
 Erfasster Zeitaufwand: 
 
-[cols="3*"]
+[cols="4*"]
 |===
-|Thema |Issues |Prozentangabe
+|Thema |Issues |Zeitaufwand |Prozentangabe
 
 |===
 
@@ -59,9 +59,9 @@ Erfasster Zeitaufwand: 40h 23m
 
 Erfasster Zeitaufwand: 
 
-[cols="3*"]
+[cols="4*"]
 |===
-|Thema |Issues |Prozentangabe
+|Thema |Issues |Zeitaufwand |Prozentangabe
 
 |===
 
