@@ -74,14 +74,49 @@ Erfasster Zeitaufwand:
 
 |===
 
-== Jakob Glück
+== Jakob Glück (Developer)
 
-Erfasster Zeitaufwand: 
+Erfasster Zeitaufwand: 32h 30m
 
-[cols="1,1,1"]
+[cols="3*"]
 |===
 |Thema |Issues |Prozentangabe
 
+|Meetings
+|link:{issues-base}117[#117], link:{issues-base}118[#118], link:{issues-base}119[#119], link:{issues-base}120[#120], link:{issues-base}122[#122], link:{issues-base}123[#123]
+|52,3 %
+
+|Servereinweisung
+|link:{issues-base}191[#191]
+|3,1 %
+
+|Protokoll schreiben
+|link:{issues-base}134[#134]
+|3,1 %
+
+|Reviews
+|link:{issues-base}179[#179], link:{issues-base}185[#185], link:{issues-base}204[#204]
+|8,8 %
+
+|Anleitung zur lokalen Ausführung von Open WebUI erstellen
+|link:{issues-base}180[#180]
+|23,3 %
+
+|Dockerfile und docker compose für den Produktivbetrieb erstellen
+|link:{issues-base}187[#187]
+|4,6 %
+
+|Entwicklungsumgebung lokal testen
+|link:{issues-base}203[#203]
+|1,5 %
+
+|Projektbericht bereitstellen
+|link:{issues-base}221[#221]
+|2,3 %
+
+|Diskussion
+|link:{issues-base}150[#150]
+|1,0 %
 |===
 
 == Ramón Hinke
