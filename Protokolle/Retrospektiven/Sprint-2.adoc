@@ -127,5 +127,3 @@ https://my.echometerapp.com/r/hBRdvnBNiKN
 
 * Abstimmungen für die Gewichtung von Issues sind gut und wichtig, aber nehmen sehr viel Zeit in Anspruch. Hier evtl. was überlegen, dass es etwas flotter geht
 * Reviews pro Issue
-
-
