@@ -6,10 +6,6 @@
 
 Ein Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dabei hilft, bestimmte Aufgaben schneller und strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen.
 
-== Spezielle Test-Frameworks
-
-Ein Test-Framework ist automatisierter Code. Dadurch kann man überprüfen, ob Code wie gedacht funktioniert und man spart viel Zeit dadurch. 
-
 == Vorteile von Frameworks
 
 Frameworks bieten eine einheitliche Struktur und nehmen Entwicklern viel Routinearbeit ab. Sie erleichtern das Testen durch integrierte Funktionen und lassen sich problemlos in moderne Entwicklungsprozesse wie CI/CD-Pipelines einbinden. In der professionellen Softwareentwicklung sind sie deshalb heute Standard.
