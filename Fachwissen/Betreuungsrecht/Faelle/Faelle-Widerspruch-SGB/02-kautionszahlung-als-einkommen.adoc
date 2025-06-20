@@ -10,20 +10,20 @@ Guthaben aus einer Betriebskostenabrechnung wird als Einkommen angerechnet und s
 
 == Widerspruchsbegründung durch Betreuer
 
-Entgegen Ihrer Annahme ist die einmalige Rückzahlung einer Kaution kein Einkommen, sondern fällt unter den Begriff des Vermögens.  
-Das in der Kaution bestehende Vermögen wurde dem Vermieter bis zum Wegfall des Sicherungszwecks zur Verfügung gestellt.  
+Entgegen Ihrer Annahme ist die einmalige Rückzahlung einer Kaution kein Einkommen, sondern fällt unter den Begriff des Vermögens.
+Das in der Kaution bestehende Vermögen wurde dem Vermieter bis zum Wegfall des Sicherungszwecks zur Verfügung gestellt.
 Die Rückzahlung (actus contrarius) stellt einen Vermögenszufluss dar.
 
 == Rückmeldung der Behörde auf Widerspruch
 
-Der Bescheid vom … wird zurückgenommen.  
+Der Bescheid vom … wird zurückgenommen.
 Die Kautionsrückzahlung stellt Vermögen dar und kann daher nicht als Einkommen im Monat 11/24 herangezogen werden.
 
 Der Widerspruch ist begründet.
 
-Die Kaution stellt Vermögen im Sinne des § 90 SGB XII dar.  
-Die hinterlegte Kaution stellte bereits zum Zeitpunkt der Kostenübernahme der ungedeckten Heimkosten am … Vermögen dar.  
-Zu diesem Zeitpunkt wurde die Vermögensfreigrenze für die beantragten Leistungen nicht überschritten.  
+Die Kaution stellt Vermögen im Sinne des § 90 SGB XII dar.
+Die hinterlegte Kaution stellte bereits zum Zeitpunkt der Kostenübernahme der ungedeckten Heimkosten am … Vermögen dar.
+Zu diesem Zeitpunkt wurde die Vermögensfreigrenze für die beantragten Leistungen nicht überschritten.
 Daher erfolgt auch keine Anrechnung der Kautionsrückzahlung im Zuflussmonat XX.
 
 == Ausgang
@@ -32,51 +32,51 @@ Guthaben wird nicht als Einkommen angerechnet.
 
 == Kontextinformationen zum Klienten
 
-* Klient lebt im Pflegeheim  
-* Bezieht Sozialhilfe  
-* Hat eine Schwerbehinderung  
+* Klient lebt im Pflegeheim
+* Bezieht Sozialhilfe
+* Hat eine Schwerbehinderung
 * Pflegegrad 3
 
 == Anfrage an Betreuungsintelligenz
 
-Hallo,  
+Hallo,
 mein Klient hat nachfolgenden Bescheid erhalten:
 
-Entweder: Betreuungsintelligenz erkennt Bescheid und liest Fehler selbstständig aus  
+Entweder: Betreuungsintelligenz erkennt Bescheid und liest Fehler selbstständig aus
 Oder: Der Anwender beschreibt den Fehler, falls er ihm aufgefallen ist.
 
-Ich sehe im Bescheid, dass mein Klient weniger Geld bekommt, weil eine Nebenkostenabrechnung als Einkommen angerechnet wurde.  
+Ich sehe im Bescheid, dass mein Klient weniger Geld bekommt, weil eine Nebenkostenabrechnung als Einkommen angerechnet wurde.
 Gib mir bitte Bescheid, ob in dem Bescheid alles in Ordnung ist.
 
 == Antwort von Betreuungsintelligenz
 
-Hallo Samuel,  
+Hallo Samuel,
 tatsächlich ist nach meiner Information im Bescheid ein Fehler.
 
-Kaution stellt Vermögen im Sinne des § 90 SGB XII dar, während sie im Bescheid als Einkommen angerechnet wurde.  
-Ein Urteil mit dem Aktenzeichen link:{urteil-dir}Urteil-S_6_AS_12_07[S 6 AS 12/07] weist eine ähnliche Konstellation auf.  
+Kaution stellt Vermögen im Sinne des § 90 SGB XII dar, während sie im Bescheid als Einkommen angerechnet wurde.
+Ein Urteil mit dem Aktenzeichen link:{urteil-dir}Urteil-S_6_AS_12_07[S 6 AS 12/07] weist eine ähnliche Konstellation auf.
 Soll ich dir einen kurzen Widerspruch schreiben?
 
 == Widerspruchsentwurf
 
 [quote]
 ____
-Widerspruch gegen den Bescheid vom XY  
+Widerspruch gegen den Bescheid vom XY
 Betrifft: XXX XXX Aktenzeichen XXXXXXXXXXXXXX
 
 Sehr geehrtes Sozialamt,
 
 gegen Ihren Bescheid vom XY lege ich Widerspruch ein.
 
-Kaution stellt Vermögen im Sinne des § 90 SGB XII dar.  
-Die hinterlegte Kaution stellte bereits zum Zeitpunkt der Kostenübernahme der ungedeckten Heimkosten am XY Vermögen dar.  
-Zu diesem Zeitpunkt wurde die Vermögensfreigrenze für die beantragten Leistungen nicht überschritten.  
+Kaution stellt Vermögen im Sinne des § 90 SGB XII dar.
+Die hinterlegte Kaution stellte bereits zum Zeitpunkt der Kostenübernahme der ungedeckten Heimkosten am XY Vermögen dar.
+Zu diesem Zeitpunkt wurde die Vermögensfreigrenze für die beantragten Leistungen nicht überschritten.
 Im Weiteren kann daher auch keine Anrechnung der Kautionsrückzahlung im Zuflussmonat XY erfolgen.
 
 Ich bitte auch um Beachtung des Urteils mit dem Aktenzeichen link:{urteil-dir}Urteil-S_6_AS_12_07[S 6 AS 12/07], aus welchem ebenfalls hervorgeht, dass Kautionsrückzahlungen nicht als Einkommen anrechenbar sind.
 
 Ich bitte um Beachtung und Änderung des Bescheides.
 
-Mit freundlichen Grüßen  
+Mit freundlichen Grüßen
 Samuel
 ____

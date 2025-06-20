@@ -2,8 +2,8 @@
 
 == Situation
 
-Klientin bekommt Grundsicherung nur für 6 Monate bewilligt.  
-Die Angemessenheit der Wohngröße wird bemängelt, da das Kind ausgezogen ist.  
+Klientin bekommt Grundsicherung nur für 6 Monate bewilligt.
+Die Angemessenheit der Wohngröße wird bemängelt, da das Kind ausgezogen ist.
 Ein Umzug wird gefordert – neue Unterkunftskosten sollen nicht übernommen werden.
 
 == Begründung der Behörde
@@ -25,7 +25,7 @@ Zusätzlich:
 
 Zur Wohnsituation und Umgangsrecht:
 
-* Verweis auf Urteil *BSG 2019 – Az. B 14 AS 43/18 R*:  
+* Verweis auf Urteil *BSG 2019 – Az. B 14 AS 43/18 R*:
   Umgangsrecht kann im Einzelfall zu erhöhtem Wohnraumbedarf führen – mehrere Faktoren sind zu berücksichtigen:
 ** Ausgestaltung des Umgangsrechtes
 ** Alter des Kindes
@@ -46,12 +46,12 @@ Der Widerspruch ist gemäß § 84 SGG zulässig und begründet.
 
 * Die Grundsicherung soll regulär für 12 Monate bewilligt werden.
 * Die Corona-Ausnahmeregelung schließt eine Überprüfung der Angemessenheit aus.
-* Die ärztliche Bescheinigung belegt eindeutig die Umzugsunfähigkeit aus gesundheitlichen Gründen.  
+* Die ärztliche Bescheinigung belegt eindeutig die Umzugsunfähigkeit aus gesundheitlichen Gründen.
   Der Erhalt der aktuellen Wohnung wird dringend empfohlen.
 
 == Ausgang
 
-* Bescheid wird auf 12 Monate verlängert.  
+* Bescheid wird auf 12 Monate verlängert.
 * Klientin darf im bisherigen Wohnumfeld verbleiben.
 
 == Besonderheit
@@ -66,23 +66,23 @@ Bezug auf Corona-Sonderregelung.
 
 == Kontextinformationen zur Klientin
 
-* Psychisch erkrankt  
-* Pflegegrad 3  
-* Das Kind besucht sie alle 14 Tage  
+* Psychisch erkrankt
+* Pflegegrad 3
+* Das Kind besucht sie alle 14 Tage
 * Ein Umzug ist medizinisch nicht vertretbar
 
 == Anfrage an Betreuungsintelligenz
 
-Hallo,  
-ich habe nachfolgenden Bescheid bekommen.  
-Leistung wird nur für 6 Monate bewilligt, da die Wohnung als zu groß gilt.  
+Hallo,
+ich habe nachfolgenden Bescheid bekommen.
+Leistung wird nur für 6 Monate bewilligt, da die Wohnung als zu groß gilt.
 Grund: Die Tochter ist ausgezogen, kommt aber alle 14 Tage zu Besuch.
 
 Kann ich dagegen Widerspruch einlegen?
 
 == Antwort von Betreuungsintelligenz
 
-Hallo,  
+Hallo,
 ja, du kannst gegen beide Punkte Widerspruch einlegen:
 
 * Zur Wohnsituation verweise auf das Urteil *BSG 2019 – Az. B 14 AS 43/18 R*
@@ -94,7 +94,7 @@ Soll ich einen Widerspruch formulieren?
 
 [quote]
 ____
-Widerspruch gegen den Bescheid vom XY  
+Widerspruch gegen den Bescheid vom XY
 Betrifft: XXX XXX Aktenzeichen XXXXXXXXXXXXXX
 
 Sehr geehrtes Sozialamt,
@@ -103,21 +103,21 @@ gegen Ihren Bescheid vom XY lege ich Widerspruch ein.
 
 Die nicht vollständige Übernahme von Heiz- und Wohnkosten aufgrund des Auszugs des Kindes ist nicht zulässig.
 
-Ich bitte höflichst um Beachtung des BSG-Urteils aus 2019 (Az. B 14 AS 43/18 R).  
+Ich bitte höflichst um Beachtung des BSG-Urteils aus 2019 (Az. B 14 AS 43/18 R).
 Sofern Eltern getrennt leben, können u. a. folgende Faktoren die Wohnkosten beeinflussen:
 
-* Ausgestaltung des Umgangsrechtes  
-* Alter des Kindes  
-* Lebenssituation  
-* Wohnverhältnis des umgangsberechtigten Elternteils  
+* Ausgestaltung des Umgangsrechtes
+* Alter des Kindes
+* Lebenssituation
+* Wohnverhältnis des umgangsberechtigten Elternteils
 
 Es ist nicht zulässig, diese Einzelfallbewertung durch eine städtische Richtlinie aus 2006 zu ersetzen.
 
-Zusätzlich ist meine Klientin psychisch schwer erkrankt.  
+Zusätzlich ist meine Klientin psychisch schwer erkrankt.
 Ein Umzug würde zu einer erheblichen gesundheitlichen Verschlechterung führen.
 
 Ich bitte um Beachtung.
 
-Mit freundlichen Grüßen  
+Mit freundlichen Grüßen
 Samuel
 ____

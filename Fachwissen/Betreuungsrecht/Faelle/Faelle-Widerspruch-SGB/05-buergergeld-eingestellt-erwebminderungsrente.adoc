@@ -2,9 +2,9 @@
 
 == Situation
 
-Das Bürgergeld für einen Klienten wird nicht weitergewährt.  
-Grund: Eine Erwerbsunfähigkeitsrente wurde genehmigt.  
-Der Klient fällt nun formal in den Bereich der Sozialhilfe und soll von der Rente leben, obwohl diese nicht ausreicht.  
+Das Bürgergeld für einen Klienten wird nicht weitergewährt.
+Grund: Eine Erwerbsunfähigkeitsrente wurde genehmigt.
+Der Klient fällt nun formal in den Bereich der Sozialhilfe und soll von der Rente leben, obwohl diese nicht ausreicht.
 
 == Begründung der Behörde
 
@@ -18,9 +18,9 @@ Begründung:
 
 Rechtsgrundlagen:
 
-* § 40 Abs. 1 und 2 SGB II  
-* § 330 Abs. 3 SGB III  
-* § 48 Abs. 1 SGB X  
+* § 40 Abs. 1 und 2 SGB II
+* § 330 Abs. 3 SGB III
+* § 48 Abs. 1 SGB X
 * §§ 7 Abs. 1, 8 SGB II
 
 == Widerspruchsbegründung durch Betreuer
@@ -41,10 +41,10 @@ Rechtliche Grundlage für den Widerspruch:
 
 == Rückmeldung der Behörde auf Widerspruch
 
-Der Bescheid vom XXXX wird aufgehoben.  
+Der Bescheid vom XXXX wird aufgehoben.
 Dem Widerspruch wird in vollem Umfang entsprochen.
 
-* Der Klient erhält weiterhin übergangsweise Bürgergeld.  
+* Der Klient erhält weiterhin übergangsweise Bürgergeld.
 * Die Erwerbsminderungsrente in Höhe von 108,09 EUR wird angerechnet.
 
 == Entscheidung
@@ -53,25 +53,25 @@ Bürgergeld wird weitergezahlt.
 
 == Kontextinformationen
 
-* Klient hat bisher Bürgergeld bezogen.  
-* Erwerbsminderungsrente wurde neu bewilligt.  
-* Die Rente reicht nicht zur Deckung des Lebensunterhalts.  
-* Die Bewilligung der ergänzenden Sozialhilfe steht noch aus.  
+* Klient hat bisher Bürgergeld bezogen.
+* Erwerbsminderungsrente wurde neu bewilligt.
+* Die Rente reicht nicht zur Deckung des Lebensunterhalts.
+* Die Bewilligung der ergänzenden Sozialhilfe steht noch aus.
 * Ohne Weiterzahlung müsste der Klient von 108,09 EUR monatlich leben.
 
 == Anfrage an Betreuungsintelligenz
 
-Hallo,  
+Hallo,
 
-ich habe die angehängte Ablehnung erhalten.  
-Mein Klient bekommt nun kein Bürgergeld mehr, aber auch noch keine Sozialhilfe – die ist noch in Bearbeitung.  
+ich habe die angehängte Ablehnung erhalten.
+Mein Klient bekommt nun kein Bürgergeld mehr, aber auch noch keine Sozialhilfe – die ist noch in Bearbeitung.
 Was mache ich jetzt? Mein Klient kann ja nicht von 108,09 EUR Rente leben.
 
 == Antwort von Betreuungsintelligenz
 
-Hallo Samuel,  
+Hallo Samuel,
 
-du hast vollkommen recht – dein Klient kann nicht nur von der Rente leben.  
+du hast vollkommen recht – dein Klient kann nicht nur von der Rente leben.
 Das Jobcenter ist in diesem Fall verpflichtet, die Leistungen vorläufig weiterzuzahlen.
 
 Soll ich dir einen passenden Widerspruch ausformulieren?
@@ -80,7 +80,7 @@ Soll ich dir einen passenden Widerspruch ausformulieren?
 
 [quote]
 ____
-Widerspruch gegen den Bescheid vom XY  
+Widerspruch gegen den Bescheid vom XY
 Betrifft: XXX XXX Aktenzeichen XXXXXXXXXXXXXX
 
 Sehr geehrtes Jobcenter,
@@ -95,6 +95,6 @@ Da die Grundsicherung bisher nicht bewilligt wurde, ist zur Sicherung des Lebens
 
 Ich bitte um Beachtung und um Weiterzahlung des Bürgergeldes.
 
-Mit freundlichen Grüßen  
+Mit freundlichen Grüßen
 Samuel
 ____
