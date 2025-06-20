@@ -48,7 +48,7 @@ image::Protokoll-LLM-Antwort-Pipeline.png[Diagramm für die Verarbeitung von LLM
 * Alle Experimente müssen gespeichert werden
 ** link:https://pocketbase.io[PocketBase]
 ** link:https://supabase.com[Supabase]
-** link:https://https://supabase.com/docs/reference/python/rpc[Supabase Python SDK]
+** link:https://supabase.com/docs/reference/python/rpc[Supabase Python SDK]
 ** Tracken, welche Antwort, wie erzeugt wurde
 *** IDs vergeben → UUID bietet sich an, da unabhängig (größtenteils) ohne Konflikte erzeugbar
 *** Frage verknüpfen
