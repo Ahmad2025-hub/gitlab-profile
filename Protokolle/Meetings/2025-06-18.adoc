@@ -89,7 +89,7 @@ Leitung: @florian.wolf.1 Dauer: 10 Minuten
 |Issues und Reviews für Sprint 2 fertigstellen
 
 |Mose
-|Reviewed, docker-file, Konsultation mit Prof. Both, überlegungen für Sprint 3
+|Reviews, Dockerfile, Konsultation mit Prof. Both, Überlegungen für Sprint 3
 |Reviews und Issues beenden 
 
 |Ramon

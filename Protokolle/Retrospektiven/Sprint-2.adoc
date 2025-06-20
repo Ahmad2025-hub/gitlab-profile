@@ -63,7 +63,7 @@ https://my.echometerapp.com/r/hBRdvnBNiKN
 6 Stimmen
 
 * mehr Arbeiten an der KI, dass wir ein Ergebnis haben
-* einen Name für die KI festlegen
+* einen Namen für die KI festlegen
 
 ==== Meeting an der frischen Luft 
 
@@ -79,7 +79,7 @@ https://my.echometerapp.com/r/hBRdvnBNiKN
 * Einmal pro Woche bei einem Treffen genauso eine abgesprochene Arbeitszeit einräumen, damit man nicht nur allein an Issues arbeitet, sondern Merge Requests schneller durch bekommt 
 * Meetings evtl. knapper gestalten und mehr Zeit für gemeinsame Arbeit bereitstellen
 * Teamwork
-* Mehr Zeit für gemeinsames arbeiten, da mir, wenn ich allein arbeite, oft direktes Feedback fehlt
+* Mehr Zeit für gemeinsames Arbeiten, da mir, wenn ich allein arbeite, oft direktes Feedback fehlt
 
 ==== Deadlines
 
