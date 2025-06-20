@@ -14,8 +14,6 @@
 |Kevin Viehweger
 |===
 
-15 min vor verschlossener Tür gewartet ( 13:45 - 14:00 Uhr) 
-
 .Teilnehmer
 [%collapsible]
 ====
@@ -38,6 +36,7 @@
 . Yannick Poitzsch
 ====
 
+== Ergebnisse
 === Stand-up
 
 [cols="1,1,1"]
@@ -57,7 +56,7 @@
 |Issues und Merge Requests beenden  
 
 |Florian
-|Reviews bearbeitet, Interna's 
+|Reviews bearbeitet, Internas 
 |Fragen klären, für Sprint Planning Aufgaben vorbereiten 
 
 |Jakob 
@@ -92,7 +91,6 @@
 |Reviewed, docker-file, Konsultation mit Prof. Both, überlegungen für Sprint 3
 |Reviews und Issues beenden 
 
-
 |Ramon
 |Nicht viel, alles angeschaut 
 |Reviews beenden 
@@ -110,13 +108,13 @@
 |Reviews beenden, Merge Request fertigstellen 
 |===
 
-== Stand-up Ergebnisse
+==== Ergebnisse
 
 . Konsultation mit Prof. Both -> Infos am Donnerstag 
-. Zeit protokollieren, insbesondere Wartezeit
+. Zeiten protokollieren, insbesondere Wartezeit und Dauer von regelmäßigen Agendapunkten
 . Agiles Vorgehen aus Scrum Prozess noch nicht sehr effizient, weil nur ein Ticket auf Done ist. Deswegen Ziel: sinnvolle Reviews und Issues auf Zustand "Done" kriegen.
 
-== Anmerkungen zu Reviews 
+=== Anmerkungen zu Reviews 
 
 . Konsultation mit Prof. Both -> Infos am Donnerstag 
 . Zeit protokollieren, insbesondere Wartezeit
@@ -128,11 +126,11 @@
 
 link:../Retrospektiven/Sprint-2.adoc[Feedback]
 
-=== Maßnahmen
+==== Maßnahmen
 
-=== Neu
+===== Neu
 
-==== Teamgeist ausbauen
+====== Teamgeist ausbauen
 
 Für den Teamgeist wurde vorgeschlagen, zum Abschluss des Semesters die Methode Warmer Rücken durchzuführen, um eine wertschätzende Atmosphäre zu fördern. 
 
@@ -144,7 +142,7 @@ NOTE: Gemeinsames Teamevent planen
 
 Verantwortlich @Florian Wolf 
 
-==== Wartezeiten 
+====== Wartezeiten 
 
 Wartezeiten sollen weiter minimiert bzw. protokolliert werden 
 
@@ -154,7 +152,7 @@ NOTE: Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortliche
 
 Verantwortlich @Florian Wolf 
 
-==== Aufgaben / Effizienz 
+====== Aufgaben / Effizienz 
 
 Idee: In den Mittwoch Meetings einen Open Workspace für gemeinsames Arbeiten einräumen 
 
@@ -162,40 +160,33 @@ NOTE: Power Hour
 
 Verantwortlich @Florian Wolf 
 
-==== Besser Aufgaben kommunizieren
+====== Besser Aufgaben kommunizieren
 
 Bekanntgabe, dass Issues geschätzt werden können über Mattermost, sodass diese vorher gesichtet werden können
 
 Verantwortlich 
 
-==== Tool für Ticketestimation 
+====== Tool für Ticketestimation 
 
 Tool zum geheime Schätze heben heraussuchen
 
 Verantwortlich @Mose Schmiedel 
 
+===== Abgeschlossen 
 
-=== Abgeschlossen 
+====== Protokollarbeit verteilen  
 
-==== Protokollarbeit verteilen  
+Prozess etabliert, dass jedes Mal eine andere Person Protokoll schreibt.
 
-Protokolle werden für Sprint 2 doppelt geführt (Bachelor + Master); Bachelor Hauptverantwortlich und Master ergänzend.
+====== Reviewaufgaben aufteilen
 
-NOTE: neue Rolle: Protokollant
+Prozess etabliert, gesamtes Team führt Reviews durch. Approval Rules so eingerichtet, dass mind. ein Master approved haben muss.
 
-==== Reviewaufgaben aufteilen
+====== Zeit für Fragen einplanen
 
-Idee: Jeder MR wird zuerst von einem Bachelor gereviewed und Master reviewen erst im zweiten Schritt.
+Regelmäßige Open-Workspace-Zeiten als Raum um Fragen zu stellen bzw. Probleme zu lösen.
 
-NOTE: @Master bereiten Review-Workshop vor
-
-NOTE: Allg. mehr Leute mit Approverechten
-
-==== Zeit für Fragen einplanen
-
-Idee von Open Workspace als Raum um Fragen zu stellen/Probleme lösen
-
-==== Keine Arbeit am Wochenende erwarten
+====== Keine Arbeit am Wochenende erwarten
 
 Hat sich etabliert, dass Deadlines so gelegt werden, dass keine Arbeit am Wochenende erfolgen muss.
 
