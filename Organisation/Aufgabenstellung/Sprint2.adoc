@@ -23,6 +23,7 @@ Hinweis: Helfen Sie sich gegenseitig ("Vier Augen sehen mehr als zwei.")!
 == 2. Daten im Haupt-Repository
 
 === a) README.adoc
+
 Im Root-Verzeichnis dieses Git-Repository muss eine Datei README.adoc (AsciiDoctor-Format) existieren, die mindestens die Inhalte enthält bzw. verlinkt, welche nachfolgend dargestellt sind (bitte nutzen Sie ADOC-Überschriften zur Strukturierung und das https://docs.asciidoctor.org/asciidoc/latest/toc/[TOC Macro]).
 Soweit nicht nachfolgend verändert, müssen die gleichen Informationen wie im Sprint 1 abgelegt werden.
 Achten Sie darauf, diese Informationen entsprechend zu aktualisieren.
@@ -35,6 +36,7 @@ Die Darstellung muss als PlantUML-Diagramm erfolgen.
 Hinweis: Achten Sie auf Konsistenz zu den durchgeführten Aufgaben.
 
 === b) Issues
+
 Bis zum o. g. Datum müssen alle aktuellen GitLab-Issues (also genau diejenigen, die im aktuellen Sprint bearbeitet wurde) hier abgelegt werden.
 Diese exportieren Sie auf Ihrer Issues-Seite (https://gitlab.imn.htwk-leipzig.de/<group>/<project>/-/issues, Export-Button).
 Starten Sie diesen Prozess nicht zu spät, da der Versand an Ihre E-Mail-Adresse erfolgt.
@@ -50,6 +52,7 @@ Hinweis: Dies wird für den Sprint 1 nicht durch die Dozenten ausgewertet und di
 Hinweis: Nur die so erfassten Issues und deren Inhalte (z. B. verlinkten Commits usw.) werden später in die Bewertung einbezogen.
 
 === c) Projektbericht
+
 Legen Sie die Datei sprint2-Projektbericht.adoc im Ordner "Projektabrechnung" mit den folgenden Inhalten ab.
 Überschrift 1. Ordnung: "Projektbericht: 2. Sprint"
 TOC-Makro (sodass alle nachfolgenden Namen automatisch im Inhaltsverzeichnis darstellt werden)
