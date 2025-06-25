@@ -1,0 +1,288 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-06-25: Sprint 3 Plannung und issues schätzen
+
+== Formalia
+
+[cols="4*"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-06-25
+|13:45 bis 17:00 Uhr
+|LI119-S
+|@parnian.hajian
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Tobias Höppner (Dozent)
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jonas Schwabe
+. Judith Schmiedchen
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Ahmad Al Khatib
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Ergebnisse
+
+=== Projektvision 
+
+Leitung: @wanda.silberhorn, @daniel.kretschmer
+
+Dauer: 10 Minuten
+
+Nach den Anforderungen von Prof. Both soll jede Person in der Lage sein, die Projektvision in drei Minuten erklären zu können. Diese ist auch relevant für die Bewertung. Unsere Projektvision lautet wie folgt:
+
+* Wir entwickeln einen Chatbot, der in der Lage ist, auf soziale und rechtliche Fragen zu antworten. Die generierten Antworten werden anschließend den Personen zur Verfügung gestellt, deren Bewertung für uns wichtig ist. Diese Personen können die Antworten dann als "_hilfreich_" oder "_unzureichend_" bewerten.
+Sowohl die gestellten Fragen als auch die Antworten und die jeweiligen Bewertungen werden in einer Datenbank gespeichert. Diese Daten dienen zur kontinuierlichen Verbesserung des Chatbots.
+Unser übergeordnetes Ziel ist es, die Qualität des Chatbots durch besseren Kontextbezug zu steigern, sodass er am Ende Antworten liefern kann, die für die jeweiligen Personas – beispielsweise Samuel – wirklich hilfreich sind.
+
+== Stand-up
+
+Leitung: @daniel.kretschmer
+
+Dauer: 20 Minuten
+
+[cols="3*"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Daniel
+|Sprint 2 abgeschlossen, Issues geschrieben, heutigen Termin vorbereitet, Planning für nächsten Sprint abgeschlossen, Reviews durchgeführt, am Wochenende Issues passend zu Modul-Anforderungen erstellt
+|Umsetzung der heutigen Themen, Weiterarbeit für morgen geplant
+
+|Ramon
+|Verpasste Termine nachgeholt, neue Issues gelesen und bewertet
+|Weitere Nachholarbeit oder Übernahme eines neuen Issues
+
+|Mate
+|Sprint-2-Issues abgeschlossen, neue Issues angeschaut
+|Wird sich ein neues Issue eintragen und je nach heutigem Meeting weitere Aufgaben übernehmen
+
+|Mose
+|Reviews vom letzten Sprint, mit Streamlit gearbeitet, Tool zur Ticket-Schätzung auf SvelteKit umgebaut, sich mit Klassendiagramm und Umsetzung beschäftigt, sowie das Issue von Wanda reviewed
+|Hauki-Evaluation reviewen, hoffentlich bis nächste Woche deployen
+
+|Yannik
+|Neue Issues bewertet
+|Wird sich bis morgen einem Issue zuweisen
+
+|Judith
+|Neue Issues geschätzt, bei SvelteKit-Issue von Wanda unterstützt, mit dem HauKIvaluation-Formular-Issue experimentiert
+|Prüfen, was noch machbar ist
+
+|Parnian
+|Neue Issues gelesen und geschätzt
+|Protokoll schreiben und ein neues Issue auswählen
+
+|Jakob
+|Am Freitag noch beim Merge Request mitgemacht, Issues geschätzt und Review zu Wandas Issue gemacht, Docker-Compose-File fürs Deployment erstellt, über das Wochenende Supabase (Datenbank-Tool) angeschaut
+|Weitere technische Umsetzung basierend auf Meeting-Ergebnissen
+
+|Florian
+|Tickets zum Schreiben und Bearbeiten gesichtet, mit Mose am Skript für Hauki-Evaluation gearbeitet
+|Weitere Arbeit an Chat-Inhalten und Hauki-Skripten
+
+|Benjamin
+|Am Wochenende neue Issues gelesen, geschätzt, sich intensiv mit einigen Themen beschäftigt
+|Wird sich mit offenen Fragen aus der eigenen Recherche weiter auseinandersetzen
+
+|Ahmad
+|Neue Issues gelesen und geschätzt, Issue zur Basis-Chatfunktion (Playwright) ausgewählt, Beispielcode erstellt
+|Weitere Entwicklung und Test der Chatfunktion
+
+|Wanda
+|Am SvelteKit-Issue gearbeitet
+|Gemeinsam mit Judith an der Deployment-Pipeline arbeiten
+|===
+
+=== Ergebnisse
+
+* Heute konnten wir mehr Feature-Issues abschließen als noch am vergangenen Mittwoch.
+* Moritz hat sich entschieden, das Team zu verlassen, da er das Gefühl hatte, nicht ausreichend zum Projekt beitragen zu können.
+
+== Klassendiagramm / Entity-Relationship-Diagramm
+
+Leitung: @mose.schmiedel
+
+Dauer: 30 Minuten
+
+* Das Klassendiagramm dient aktuell dem Verständnis der Projektstruktur und Abläufe, soll später aber als vollständiges UML-Diagramm umgesetzt werden.
+* Änderungen müssen nachvollziehbar mit den jeweiligen Bewertungen durch Samuel verknüpft sein.
+* Wir arbeiten momentan auf Basis einer theoretischen Annahme. Erst nach Samuels Rückmeldung können wir die Antworten bewerten und ggf. anpassen. 
+* Die Antworten werden auf einer Skala von -1 "_unzureichend_" bis 11 "_hilfreich_" bewertet; die Werte 0–10 bleiben vorerst offen, um später eine feinere Skala entwickeln zu können.
+
+Das Diagramm wird in verschiedene Teile unterteilt:
+
+. Question: Eine vom Nutzer gestellte Frage.
+. Experiment: Eine Hypothese oder Annahme, entspricht einem Issue.
+. Run: Führt ein Experiment aus und erzeugt Antworten unter Verwendung eines bestimmten Modells. 
+. Datenbank (append-only): Fragen und Antworten werden gespeichert, aber weder gelöscht noch überschrieben, da auch ungenutzte Daten zur Verbesserung des Modells beitragen können.
+
+== Schätzen neuer Issues
+
+Dauer: 45 Minuten
+
+Leitung: @florian.wolf
+
+[cols="3*"]
+|===
+|Issue |Beschreibung |Weight für GitLab
+
+|link:{issues-base}167[#167]
+|Fehler im Testsystem nachvollziehen
+|5
+
+|link:{issues-base}168[#168]
+|Version des Testsystems einsehen
+|2
+
+|link:{issues-base}172[#172]
+|Hinweis auf fehlende Verbindlichkeit der Antwort
+|verschoben, erst Samuel fragen
+
+|link:{issues-base}175[#175]
+|Promptkatalog entwerfen
+|verschoben 
+
+|link:{issues-base}176[#176]
+|Verschiedene Modelle automatisiert testen können
+|verschoben 
+
+|link:{issues-base}231[#231]
+|Grobarchitektur für Sprint 3 erweitern
+|5
+
+|link:{issues-base}234[#234]
+|Start SvelteKit
+|5
+
+|link:{issues-base}236[#236]
+|Deployment-Pipeline für SvelteKit 
+|3
+
+|link:{issues-base}237[#237]
+|Docker-Compose für Produktivumgebung SvelteKit
+|5
+
+|link:{issues-base}238[#238]
+|Verbindung zur Datenbank
+|3
+
+|link:{issues-base}239[#239]
+|HauKIvaluation ist über /evaluation erreichbar
+|5
+
+|link:{issues-base}240[#240]
+|Anwendung für verschiedene Nutzer
+|8
+
+|link:{issues-base}241[#241]
+|Formular in der Anwendung zum Bewerten der Frage/Antwort-Kombination
+|8
+
+|link:{issues-base}242[#242]
+|Label "Kommunikation mit Sponsor" anlegen
+|1
+
+|link:{issues-base}245[#245]
+|Repositories in README verlinken
+|2
+
+|link:{issues-base}246[#246]
+|Labels für andere Repositories anlegen
+|2
+
+|link:{issues-base}251[#251]
+|Sprint-3-Tags für Abgabe setzen
+|2
+
+|link:{issues-base}256[#256]
+|Termin für Sprint Review festlegen
+|2
+
+|link:{issues-base}257[#257]
+|Labels exportieren
+|2
+
+|link:{issues-base}262[#262]
+|Abschnitt über die Zeitaufwendungen aktiver Mitglieder im Projektbericht ergänzen
+|8
+
+|link:{issues-base}264[#264]
+|Video-Upload
+|5
+|===
+
+== Organisatorische Änderungen
+
+Dauer: 30 Minuten
+
+Leitung: @daniel.kretschmer
+
+- Abwesenheiten direkt im Issue kommentieren
+- Einführung von Standardbegriffen für Timetracking, idealerweise automatische Erstellung (bzw. durch eine verantwortliche Person)
+- Jede Person soll genau ein aktives Issue haben; neue Issues erst nach Abschluss übernehmen
+- Issues nur übernehmen, wenn sie zeitnah bearbeitet werden können
+- Commit-Messages gemäß Konvention schreiben und verständlich benennen, was genau geändert wurde
+- Beim Timetracking eine kurze Zusammenfassung der geleisteten Arbeit angeben
+- Issues in der Beschreibung verlinken
+
+== Konventionen für Issues, Merge Requests & Reviews
+
+Dauer: 30 Minuten
+
+Leitung: @daniel.kretschmer, @mose.schmiedel
+
+- *Reviewablauf*
+* Merge Requests (MR) übernehmen alle Labels des zugehörigen Issues – außer dem *Status*-Label
+* *Status*-Labels werden ausschließlich im *Organisations-Repository* gepflegt
+* Zu jedem Issue im spezifischen Repo gibt es ein entsprechendes Issue im Organisations-Repo:
+** Im *spezifischen Repo*: alle Labels *ohne* Status
+** Im *Organisations-Repo*: alle Labels inklusive Status
+* Merge Requests werden basierend auf dem Issue im spezifischen Repo erstellt
+* MRs beginnen mit dem Status `Status::Draft`
+* Nach Abschluss der Arbeit:
+** `Status::Draft` wird entfernt
+** `Status::Review` wird gesetzt
+** Im *Organisations-Repo* wird der Status ebenfalls auf `Status::Review` gesetzt
+* Reviewer prüft die Akzeptanzkriterien und hakt sie ab
+* Bei Nachbesserungsbedarf: Review mit Bewertung *"Change Requested"*
+* Dabei entstehen Review-Threads. Diese sollen als *"gelöst"* markiert werden – nicht von der Person, die am Issue arbeitet, sondern idealerweise vom Reviewer bzw. einer anderen Review-Person
+* Nachbesserung erfolgt → Reviewer wird erneut zur Prüfung angefragt
+
+- Git push –force-with-lease nach rebase
+* Bei Rebase: `git push --force-with-lease` verwenden, um versehentliches Überschreiben von Änderungen zu vermeiden
+* `--force-with-lease` stellt sicher, dass der Push nur erfolgt, wenn die lokale Version der Branches mit der Remote-Version übereinstimmt.
+
+== Agenda
+
+. Wiedergabe Projektvision
+. Stand-up
+. Daily Scrum Diskussion
+. Moritz hat das Projekt verlassen
+. Klassendiagramm
+. Besprechung Schätzung
+. Sprint Planning 1 & 2
+. Organisatorische Änderungen besprechen
+.. Abwesenheiten
+.. Time-Tracking
+.. Forcierung Commit Message Rules
+.. Issue- & Merge-Request-Lifecycle
+. Open Workspace / Power (Half) Hour
+. Reviews
+.. Review Suggestfunktion
+.. Konvention „gelöst markieren“ von Review-Threads
+. Git push –force-with-lease nach rebase
+. Wiedergabe Projektvision
