@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-06-25: Sprint 3 Plannung und issues schätzen
+= Protokoll 2025-06-25: Sprint Planning und Issues schätzen
 
 == Formalia
 
@@ -21,6 +21,7 @@
 . Benjamin Klopf
 . Daniel Kretschmer
 . Florian Wolf
+. Jakob Glück
 . Jonas Schwabe
 . Judith Schmiedchen
 . Máté Károly Váradi
@@ -38,17 +39,19 @@
 
 === Projektvision 
 
-Leitung: @wanda.silberhorn, @daniel.kretschmer
+Leitung: @daniel.kretschmer
 
 Dauer: 10 Minuten
 
-Nach den Anforderungen von Prof. Both soll jede Person in der Lage sein, die Projektvision in drei Minuten erklären zu können. Diese ist auch relevant für die Bewertung. Unsere Projektvision lautet wie folgt:
+Nach den Anforderungen von Prof. Both soll jede Person in der Lage sein, die Projektvision in drei Minuten erklären zu können. Diese ist auch relevant für die Bewertung. 
 
-* Wir entwickeln einen Chatbot, der in der Lage ist, auf soziale und rechtliche Fragen zu antworten. Die generierten Antworten werden anschließend den Personen zur Verfügung gestellt, deren Bewertung für uns wichtig ist. Diese Personen können die Antworten dann als "_hilfreich_" oder "_unzureichend_" bewerten.
+Unsere Projektvision lautet wie folgt:
+
+Wir entwickeln einen Chatbot, der in der Lage ist, auf soziale und rechtliche Fragen zu antworten. Die generierten Antworten werden anschließend den Personen zur Verfügung gestellt, deren Bewertung für uns wichtig ist. Diese Personen können die Antworten dann als "_hilfreich_" oder "_unzureichend_" bewerten.
 Sowohl die gestellten Fragen als auch die Antworten und die jeweiligen Bewertungen werden in einer Datenbank gespeichert. Diese Daten dienen zur kontinuierlichen Verbesserung des Chatbots.
 Unser übergeordnetes Ziel ist es, die Qualität des Chatbots durch besseren Kontextbezug zu steigern, sodass er am Ende Antworten liefern kann, die für die jeweiligen Personas – beispielsweise Samuel – wirklich hilfreich sind.
 
-== Stand-up
+=== Stand-up
 
 Leitung: @daniel.kretschmer
 
@@ -107,12 +110,12 @@ Dauer: 20 Minuten
 |Gemeinsam mit Judith an der Deployment-Pipeline arbeiten
 |===
 
-=== Ergebnisse
+==== Ergebnisse
 
-* Heute konnten wir mehr Feature-Issues abschließen als noch am vergangenen Mittwoch.
+* Bis heute konnten wir in diesem Sprint bereits mehr Feature-Issues abschließen als im vorherigen Sprint bis zum vergangenen Mittwoch.
 * Moritz hat sich entschieden, das Team zu verlassen, da er das Gefühl hatte, nicht ausreichend zum Projekt beitragen zu können.
 
-== Klassendiagramm / Entity-Relationship-Diagramm
+=== Klassendiagramm / Entity-Relationship-Diagramm
 
 Leitung: @mose.schmiedel
 
@@ -130,7 +133,7 @@ Das Diagramm wird in verschiedene Teile unterteilt:
 . Run: Führt ein Experiment aus und erzeugt Antworten unter Verwendung eines bestimmten Modells. 
 . Datenbank (append-only): Fragen und Antworten werden gespeichert, aber weder gelöscht noch überschrieben, da auch ungenutzte Daten zur Verbesserung des Modells beitragen können.
 
-== Schätzen neuer Issues
+=== Schätzen neuer Issues
 
 Dauer: 45 Minuten
 
@@ -225,7 +228,7 @@ Leitung: @florian.wolf
 |5
 |===
 
-== Organisatorische Änderungen
+=== Organisatorische Änderungen
 
 Dauer: 30 Minuten
 
@@ -239,11 +242,11 @@ Leitung: @daniel.kretschmer
 - Beim Timetracking eine kurze Zusammenfassung der geleisteten Arbeit angeben
 - Issues in der Beschreibung verlinken
 
-== Konventionen für Issues, Merge Requests & Reviews
+=== Konventionen für Issues, Merge Requests & Reviews
 
 Dauer: 30 Minuten
 
-Leitung: @daniel.kretschmer, @mose.schmiedel
+Leitung: @daniel.kretschmer
 
 - *Reviewablauf*
 * Merge Requests (MR) übernehmen alle Labels des zugehörigen Issues – außer dem *Status*-Label
@@ -252,15 +255,17 @@ Leitung: @daniel.kretschmer, @mose.schmiedel
 ** Im *spezifischen Repo*: alle Labels *ohne* Status
 ** Im *Organisations-Repo*: alle Labels inklusive Status
 * Merge Requests werden basierend auf dem Issue im spezifischen Repo erstellt
-* MRs beginnen mit dem Status `Status::Draft`
+* MRs beginnen mit dem Zustand `Draft`
 * Nach Abschluss der Arbeit:
-** `Status::Draft` wird entfernt
+** Zustand `Draft` wird entfernt
 ** `Status::Review` wird gesetzt
 ** Im *Organisations-Repo* wird der Status ebenfalls auf `Status::Review` gesetzt
 * Reviewer prüft die Akzeptanzkriterien und hakt sie ab
 * Bei Nachbesserungsbedarf: Review mit Bewertung *"Change Requested"*
 * Dabei entstehen Review-Threads. Diese sollen als *"gelöst"* markiert werden – nicht von der Person, die am Issue arbeitet, sondern idealerweise vom Reviewer bzw. einer anderen Review-Person
 * Nachbesserung erfolgt → Reviewer wird erneut zur Prüfung angefragt
+
+=== Erklärung Git
 
 - Git push –force-with-lease nach rebase
 * Bei Rebase: `git push --force-with-lease` verwenden, um versehentliches Überschreiben von Änderungen zu vermeiden
@@ -280,7 +285,6 @@ Leitung: @daniel.kretschmer, @mose.schmiedel
 .. Time-Tracking
 .. Forcierung Commit Message Rules
 .. Issue- & Merge-Request-Lifecycle
-. Open Workspace / Power (Half) Hour
 . Reviews
 .. Review Suggestfunktion
 .. Konvention „gelöst markieren“ von Review-Threads
