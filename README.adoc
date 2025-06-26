@@ -25,6 +25,20 @@ link:Fachwissen[]
 
 link:Protokolle[]
 
+=== Repositories
+
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki/-/tree/e9d01cb654fff8dfaad3db3dadfcee5a95b731c5/[HauKI]: Zentrales Element von HauKI zur Verbesserung der Antwortqualität
+
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/haukibase/-/tree/e43fa2390d6348baa6b0fa86f7fd2243f6f18cf5/[HauKIbase]: Storagebackend von HauKI
+
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/open-webui-fork/-/tree/8cded170fe4293aebe2d27cb2effa372ab1a156a/[HauKIchat]: Der Chat von HauKI, basierend auf dem Open-Source-Programm OpenWebUI
+
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/haukivaluation/-/tree/6228ff4bf985751b21e440c037511c8f983be91a/[HauKIvaluation]: Frontend für die Evaluation von Antworten zur Verbesserung der Antwortqualität von HauKI
+
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/tree/90d1ff2b4cdae3251d2da35d50932df96f6ae5ae/[Organisation]: Das Zentrale organisatorische Repository zur Planung und Entwicklung des Programms HauKI
+
+
+
 == Projektursprung
 
 Ideengeber des Projekts ist das Betreuungsbüro *Rechtliche Betreuung Hauk*, in welchem Vater (vom Amtsgericht bestellter Betreuer) und Sohn (Sozialpädagoge in Ausbildung) gemeinsam arbeiten. Sie betreuen aktuell ca. 85 Menschen. Sie sind in verschiedensten regionalen und überregionalen Netzwerken unterwegs. Die Arbeit hat sich in den letzten Jahren extrem verkompliziert durch steigende Anforderungen auf behördlicher, sozialer aber auch juristischer Ebene.
