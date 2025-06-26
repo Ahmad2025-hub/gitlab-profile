@@ -12,9 +12,6 @@ Das Projekt verwendet folgende Labels
 |Aufgabe
 |Aufgabe des Teams.
 
-|Backend
-|Serverseitige Logik, Datenverarbeitung und Schnittstellen der Anwendung.
-
 |Bug
 |Bestehender Fehler.
 
@@ -27,8 +24,20 @@ Das Projekt verwendet folgende Labels
 |Feature
 |Neue Funktionalität.
 
-|Frontend
-|Benutzeroberfläche und die direkte Nutzerinteraktion der Anwendung.
+|GitLab-Extractor
+|
+
+|HauKI
+|
+
+|HauKIbase
+|
+
+|HauKIchat
+|
+
+|HauKIvaluation
+|
 
 |Meeting
 |Für Treffen relevant.
@@ -48,14 +57,14 @@ Das Projekt verwendet folgende Labels
 |Protokoll
 |Protokoll zum Festhalten von Ergebnissen (eines Treffens).
 
+|Sponsor
+|Sponsor ist in irgendeiner Form beteiligt.
+
 |Status::Backlog
 |Issue befindet sich im Backlog. Die DoR ist erfüllt, es wurde ein Aufwand geschätzt und somit ist das Issue bereit, umgesetzt zu werden.
 
 |Status::Blocking
 |Issue kann nicht weiter bearbeitet werden, da es von anderen Arbeiten blockiert wird. Dieser Status soll immer mit einem Warten-Label kombiniert werden, damit der Grund der Behinderung ersichtlich ist.
-
-|Status::Done
-|Issue wurde bearbeitet, gereviewed und DoD ist vollständig.
 
 |Status::Estimation
 |Issue wurde klar ausformuliert, erfüllt die DoR und muss jetzt geschätzt werden.
@@ -68,6 +77,27 @@ Das Projekt verwendet folgende Labels
 
 |Status::Review
 |Issue wurde fertig bearbeitet und kann gereviewed werden.
+
+|Target::HauKI
+|
+
+|Target::HauKIbase
+|
+
+|Target::HauKIchat
+|
+
+|Target::HauKIvaluation
+|
+
+|Target::GitLab-Extractor
+|
+
+|Target::Ticket-Estimation
+|
+
+|Ticket-Estimation
+|
 
 |Warten::Anderes Issue
 |Die Weiterbearbeitung des Issues ist blockiert, da es auf ein anderes Issue warten muss.
