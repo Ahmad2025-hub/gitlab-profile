@@ -72,7 +72,9 @@ Dauer: 20 Minuten
 |Mate
 |Sprint-2-Issues abgeschlossen, neue Issues angeschaut
 |Wird sich ein neues Issue eintragen und je nach heutigem Meeting weitere Aufgaben übernehmen
-
+|Mohammed
+|bei stand-up nicht anwesend
+|bei stand-up nicht anwesend
 |Mose
 |Reviews vom letzten Sprint, mit Streamlit gearbeitet, Tool zur Ticket-Schätzung auf SvelteKit umgebaut, sich mit Klassendiagramm und Umsetzung beschäftigt, sowie das Issue von Wanda reviewed
 |Hauki-Evaluation reviewen, hoffentlich bis nächste Woche deployen
