@@ -93,9 +93,17 @@ Dauer: 20 Minuten
 |Am Freitag noch beim Merge Request mitgemacht, Issues geschätzt und Review zu Wandas Issue gemacht, Docker-Compose-File fürs Deployment erstellt, über das Wochenende Supabase (Datenbank-Tool) angeschaut
 |Weitere technische Umsetzung basierend auf Meeting-Ergebnissen
 
+|Matthes
+|Hat sich die neuen Issues angeschaut und geschätzt. Zeigt Interesse am Videodreh und fragt konkret: Was soll in einem solchen Video gezeigt werden?
+|Umsetzung der heute besprochenen Themen. Wird sich ein neues Issue zuweisen
+
 |Florian
 |Tickets zum Schreiben und Bearbeiten gesichtet, mit Mose am Skript für Hauki-Evaluation gearbeitet
 |Weitere Arbeit an Chat-Inhalten und Hauki-Skripten
+
+|Jonas
+|Neue Issues gelesen und geschätzt
+|Wird sich nach dem Meeting ein passendes Issue auswählen
 
 |Benjamin
 |Am Wochenende neue Issues gelesen, geschätzt, sich intensiv mit einigen Themen beschäftigt
