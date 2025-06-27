@@ -274,15 +274,15 @@ Leitung: @daniel.kretschmer
 === [[suggested_changes]] Review: Suggested Changes Funktion 
 
 * Mit einem aktuellen GitLab-Update steht im Merge-Request-Review nun die sogenannte _„Suggested Changes“_-Funktion zur Verfügung.
-* Reviewer können damit direkt Änderungsvorschläge im gesamten Review-Inhalt einreichen. Diese Vorschläge lassen sich vom Autor einzeln oder gesammelt als Batch über _„Apply Suggestion“_ übernehmen, wodurch mehrere Änderungen effizient in einem Schritt umgesetzt werden können.
-* Die Funktion erspart das manuelle Übertragen von Feedback, da Vorschläge direkt übernommen werden können. Das spart Zeit und vermeidet Fehler.
+* Reviewer können damit direkt Änderungsvorschläge im gesamten Review-Inhalt einreichen. Diese Vorschläge lassen sich vom Autor einzeln oder gesammelt als Batch über _„Apply suggestion“_ bzw. _„Add suggestion to batch“_ übernehmen, wodurch mehrere Änderungen effizient in einem Schritt umgesetzt werden können.
+* Die Funktion erspart das manuelle Übertragen von Feedback, da Vorschläge direkt übernommen werden können. Das spart Zeit und vermeidet Fehler. Außerdem wird der Verfasser der Vorschläge direkt als Co-Author in der Commit-Message angegeben.
 * Sobald alle Vorschläge umgesetzt wurden, erhält der ursprüngliche Reviewer automatisch eine Benachrichtigung und kann zur abschließenden Review zurückkehren.
 
 === Erklärung Git
 
-- Git push --force-with-lease nach rebase
-* Bei Rebase: `git push --force-with-lease` verwenden, um versehentliches Überschreiben von Änderungen zu vermeiden
-* `--force-with-lease` stellt sicher, dass der Push nur erfolgt, wenn die lokale Version der Branches mit der Remote-Version übereinstimmt.
+- Nach Rebase `git push --force-with-lease` nutzen, um die veränderte Historie zu pushen.
+* `git push --force-with-lease` verwenden, um versehentliches Überschreiben von Änderungen zu vermeiden, im Gegensatz zum einfachen Force-Push
+** Es wird sichergestellt, dass der Push nur erfolgt, wenn keine neuen Commits in der Zwischenzeit erfolgt sind.
 
 == Agenda
 
