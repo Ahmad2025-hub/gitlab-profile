@@ -212,90 +212,14 @@ doctest ist bereits in der Standardbibliothek von Python enthalten und benötigt
 
 == Empfehlung für das Projektteam
 
-=== 1. pytest als zentrales Test-Framework
+Für unser Projekt empfehlen wir folgende Kombination von Test-Frameworks basierend auf den jeweiligen Einsatzzwecken:
 
-pytest ist eine mögliche Basis für automatisierte Tests. Es wird genutzt, um:
+* `pytest` für Unit- und Integrationstests aufgrund der einfachen Syntax und breiten Erweiterbarkeit.
+* `testcontainers` zur Durchführung realistischer Integrationstests mit echten Diensten wie PostgreSQL oder Redis.
+* `Playwright` für automatische UI-Tests der Weboberfläche, um typische Nutzerinteraktionen zuverlässig zu prüfen.
 
-* Einzelfunktionen zu testen: z. B. ob eine Funktion berechne_summe(3, 5) tatsächlich den erwarteten Wert 8 zurückgibt.
-* verschiedene Programmteile miteinander zu testen z. B. ob das Login korrekt mit der Datenbank funktioniert
+Diese Auswahl ermöglicht ein effektives Test-Setup mit guter Abdeckung aller relevanten Systemebenen.
 
-*Warum pytest?*
-
-Es ist leicht und verständlich und erfordert wenig Code. Kann mit anderen Tools kombiniert werden (z.B. hypothesis & testcontainers).
-Weitere ähnliche Test-Frameworks sind z. B. unittest, nose2 oder tox.
-
-.Beispiel:
-[source,python]
-----
-def inc(x):
-    return x + 1
-
-def test_answer():
-    assert inc(3) == 5
-----
-
-.Output:
-[source,python]
-----
-$ pytest
-=========================== test session starts ============================
-platform linux -- Python 3.x.y, pytest-8.x.y, pluggy-1.x.y
-rootdir: /home/sweet/project
-collected 1 item
-
-test_sample.py F                                                     [100%]
-
-================================= FAILURES =================================
-_______________________________ test_answer ________________________________
-
-    def test_answer():
->       assert inc(3) == 5
-E       assert 4 == 5
-E        +  where 4 = inc(3)
-
-test_sample.py:6: AssertionError
-========================= short test summary info ==========================
-FAILED test_sample.py::test_answer - assert 4 == 5
-============================ 1 failed in 0.12s =============================
-----
-
-=== 2. Testcontainers ist ein Python-Test-Framework 
-
-Mit testcontainers lassen sich echte Dienste (z. B. Datenbanken, Message Broker oder APIs) in isolierten Docker-Containern für Tests starten. Das Framework ermöglicht zuverlässige Integrationstests, die reale, für uns relevante, Anwendungsfälle abdecken, wie:
-
-* Datenbankintegration: Liest der Chatbot Patientendaten korrekt aus der Datenbank?
-* Dokumentenerstellung: Werden PDF-Vorlagen mit den richtigen Patientendaten befüllt?
-
-*Warum testcontainers?*
-
-Herkömmliche Tests mit Mock-Umgebungen sind oft ungenau oder aufwendig. Testcontainers löst dies, indem es echte Dienste in einer kontrollierten Umgebung bereitstellt - für stabilere und aussagekräftigere Tests.
-
-*Welche Probleme lösen Testcontainer?*
-
-Testcontainer helfen dabei, die abgebildete Microservice-Architektur realistisch zu testen. Es startet wichtige Abhängigkeiten wie Datenbanken, Kafka oder S3 in Docker-Containern, damit man den eigenen Service („My Service“) einfach und zuverlässig testen kann - zum Beispiel mit End-to-End- oder Integrationstests, ohne echte Produktionssysteme zu verwenden.
-
-=== 3. Playwright für UI-Tests
-
-Playwright testet die Weboberfläche automatisch. Es prüft z. B.:
-
-* Ob ein Nutzer sich erfolgreich einloggt
-* Ob Formulare korrekt funktionieren
-* Ob nach Updates das Frontend fehlerfrei bleibt
-
-*Warum Playwright?*
-
-In unserem Projekt gibt es eine Weboberfläche über die rechtliche Betreuer mit dem System interagieren (Login, Eingaben, etc.) diese Oberfläche muss zuverlässig funktionieren, besonders wenn Änderungen am Code gemacht werden. Mit Playwright können wir diese Abläufe automatisch testen - es „klickt“ und „tippt“ wie ein echter Nutzer.
-
-.Website-Screenshot mit Playwright:
-[source,python]
-----
-import { test } from '@playwright/test';
-
-test('Page Screenshot', async ({ page }) => {
-  await page.goto('https://playwright.dev/');
-  await page.screenshot({ path: `example.png` });
-});
-----
 
 == Optionale Frameworks
 
