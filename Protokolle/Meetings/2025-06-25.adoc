@@ -249,7 +249,7 @@ Leitung: @daniel.kretschmer
 - Commit-Messages gemäß Konvention schreiben und verständlich benennen, was genau geändert wurde
 - Beim Timetracking eine kurze Zusammenfassung der geleisteten Arbeit angeben
 - Bei Erstellung von Issues in den spezifischen Repos Issues im Orga-Repo in der Beschreibung ergänzen und untereinander verlinken
-- Bei Reviews die <<suggested-changes, „Suggested Changes“-Funktion>> verwenden, um Feedback direkt als konkrete Änderungsvorschläge einzureichen
+- Bei Reviews die <<suggested-changes, „Suggested Changes“>>-Funktion verwenden, um Feedback direkt als konkrete Änderungsvorschläge einzureichen
 
 === Konventionen für Issues, Merge Requests & Reviews
 
