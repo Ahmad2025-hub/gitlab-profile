@@ -31,6 +31,7 @@ Die Kürzel für die Protokolle sind wie folgt aufgebaut
 
 == Archiv
 
+- link:{meeting-protocol-base}2025-06-26.adoc[2025-06-26: Organisation & Issues schätzen]
 - link:{meeting-protocol-base}2025-06-19S.adoc[2025-06-19S: Sprint Review & Sprint 3 Ausblick]
 - link:{meeting-protocol-base}2025-06-18.adoc[2025-06-18: Open Workspace & Sprint-Retrospektive]
 - link:{meeting-protocol-base}2025-06-16K.adoc[2025-06-16K: Antwortqualität]

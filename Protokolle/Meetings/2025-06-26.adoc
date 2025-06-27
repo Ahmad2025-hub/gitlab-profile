@@ -1,0 +1,288 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-06-26: Organisation & Issues schätzen
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-06-26
+|17:15 bis 20:30 Uhr
+|LI119-S
+|@judith.schmiedchen
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmad Ali Omar
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch 
+====
+
+Start: 17.30 (verschlossene Tür)
+
+== Projektvision I
+
+Dauer: 15min
+
+Schicksalsentscheidung: Matthes
+
+* unsere Motivation: Sozialarbeiter sehen sich im rechtlichen Bereich mit Schwierigkeiten konfrontiert, weil keine Ausbildung (nicht ganz richtig: gibt seit ein paar Jahren Ausbildung, außerdem ist Zertifikat nötig für Beruf)
+* Idee des Sponsors: Hilfestellung durch KI
+* übergeordnetes Ziel: KI-Anwendung, die Fragen zur rechtlichen Betreuung beantworten kann
+* Wie sollen gute Antoworten geliefert werden? -> Daten aus Evaluation, die in Datenbank festgehalten werden, aus denen sich Tendenzen zum Trainieren der KI ergeben
+
+=== Was ist die "Blackbox KI"? (Beantwortung durch Wanda)
+
+. Fragen generieren & beantworten (Fragenkatalog)
+. KI nicht selbst trainieren, sondern Prompt engineering: besserer Kontext bei Prompts damit möglichst beste Antwort kommt (Anmerkung: es gibt einen Unterschied zwischen prompt engineering und Kontext Erweiterung, wir erweitern aber einfach die Anfragen)
+
+=== Ziel MVP:
+
+* lauffähige KI, die Antworten gibt (nicht korrekt)
+
+Ergänzung durch Master: 
+
+* wichtigster Aspekt: nachweislich bessere Antworten als andere KIs auf dem Markt
+* nicht generell, sondern Spzeialisierung auf sehr konkrete, begrenzte Fragen (keine Allgemeingültigkeit)
+
+=== Was macht "HauKIvaluation"? (Beantwortung durch Wanda)
+
+* Fragen mit unterschiedlichen Antworten den Betreuern vorlegen und aus deren Bewertung die Qualität der KI beurteilen
+* Beispiel: wir haben der KI 5 verschiedene Dokumente gegeben und stellen fest, dass Dokument 2 immer sehr hilfreich für Antwortqualität ist, während Dokument 5 eher unnütz ist und ggf. ausgeschlossen werden kann
+
+[NOTE]
+README im Orga-Repo tendenziell zum Nachlesen der Vision da (gerne Feedback an die Master, falls Unvollständigkeiten auffallen)
+
+== Ergebnisse
+
+=== Stand-up
+
+Dauer: 10min
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Daniel
+|einige Reviews gemacht, Vorbereitung Meeting, Master-Brainstorming: Gestaltung der Anfragen (Klassen, DB, Experimente), neue Labels erstellen
+|Protokolle reviewen
+
+|Yannick
+|neue Issues schätzen
+|neues Issue wählen und bearbeiten
+
+|Parni
+|Protokoll Nachbearbeitung (fertig zum Review)
+|neues Issue wählen und bearbeiten
+
+|Jonas
+|neue Issues schätzen, hat sich in eins eingetragen
+|Issue bearbeiten
+
+|Benjamin
+|in ein Issue eingeschrieben: Recherche dazu
+|Issue bearbeiten
+
+|Flo
+|Master-Brainstroming, Issue Refinement, HauKI-Labor einrichten
+|Beschäftigung mit Supabase, weiter am Labor arbeiten
+
+|Matthes
+|neue Issues schätzen, Review von Parnis Protokoll, neues Issue bearbeiten
+|Issue bearbeiten, Gedanken zum Video
+
+|Jakob
+|Supabase aufsetzen (Recherche und lokale Experimente: funktionert?), in Issue zur DB eingeschreiben
+|Issue fertigstellen
+
+|Wanda
+|Deploymentpipeline (Problem: kein Zugriff auf Moses Server, ist in Arbeit)
+|Abwarten wegen Pipeline, dann fertigstellen; Grundstruktur Poster (mit Julia) sonst neues Issue suchen
+
+|Judith
+|neue Issues schätzen, Formular bearbeiten, Protokoll vorbereiten
+|Protokoll & Formular fertigstellen, Auseinandersetzung mit Video
+
+|Ramón
+|neue Issues schätzen
+|neues Issue wählen und bearbeiten
+
+|Máté
+|Recherche bearbeiten (Review bitte), in neues Issue eingetragen
+|neues Issue bearbeiten
+
+|Mohammed
+|Protokoll lesen, neue Issues angeschaut
+|neues Issue wählen und bearbeiten
+|===
+
+
+=== Daily Scrum Diskussion
+
+Dauer: 8min
+
+. Yannick: Lebenzeit Issue
+* neue Issues sind noch im refinement, aber Leute haben sich schon eingeschrieben -> soll es nicht erst im Backlog sein?
+* Antwort Daniel: ja, sollen eigentlich erst im Backlog sein, aber zur schnelleren Bearbeitung darf man sich schon eher eintragen, selbst wenn es noch nicht geschätzt ist 
+* aktuell betrifft es nur die Experimente/ Labor: ist noch alles sehr unklar, deswegen hat sich da gerade nur Flo eingeschrieben
+
+. Jonas: Zeitaufwand zum Schätzen
+* vorher Schätzen während des Meetings: wie wird es von zu Hause aus erfasst?
+* Antowrt Flo: wenn es länger dauert (5-10m), kann man sich direkt ans entsprechende Issue Zeit schreiben
+* evtl. zentrales "Zeitschätz-Issue" daüfr einführen (Vorschlag: ins "Issue erstellen"-Issue der Master eintragen (link:{issues-base}205[#205]))
+
+=== Ergänzung Workflow 
+
+Dauer: 8min
+
+* Weight wird nur im Issue im Organisation-Repository angegeben
+* Statistik wird sonst verfälscht, weil es doppelt erfasst wird (deswegen nicht im "Klon" erfassen)
+
+==== neue Labels
+
+* Target: wo soll Issue umgesetzt werden? (Repo) -> bzw. in welchen Repo befindet sich Issue (tendenziell soll das irgendwann automatisiert ablaufen)
+
+==== Reviews
+
+* bitte Vorschläge der Reviewer mit entsprechender Funktion direkt umsetzen, weil thread direkt automatisch geschlossen wird 
+* Commit Message kann man so belassen wie vorgeschlagen (wichtig: "co-authored" drin lassen) (nicht vom Ausgegrauten verunsichern lassen, das wird direkt so übernommen)
+
+==== Ergänzung Rebase
+
+* "rerere": bei mehrfachem Rebase Cache von Git benutzen
+* zweite Variante: vor Rebase eigene Commits im Branch squashen, weil dann gibt es nur einen Merge Konflikt zu lösen (keine Lösung für uns, weil wir wollen ja die Historie)
+=> _Fazit: da müssen wir einfach durch_
+
+== Power (Half) Hour 
+
+[NOTE]
+Erinnerung: 10min für Modul Evaluation (falls es länger dauert: zu Hause machen)
+
+== Besprechung Issue Schätzung 
+
+Dauer: 30min
+
+[cols="1,1,1,1"]
+|===
+|Nummer |Beschreibung |Gewicht |Anmerkungen
+
+|link:{issues-base}266[#266]
+|Issues aus Maßnahmen aus letzter Retro erstellen
+|3
+|keine Neuschätzung nötig
+
+|link:{issues-base}267[#267]
+|HauKI Chat läuft auf HTWK Server
+|2
+a|
+* Neuschätzung nach kurzer Diskussion (Mehrheitsentscheid)
+* Hinweis: es müssen nur Variablen ausgetauscht werden
+
+|link:{issues-base}269[#269]
+|Docker setup für Supabase für produktivbetrieb erstellen
+|5
+|keine Neuschätzung nötig
+
+|link:{issues-base}270[#270]
+|ER Diagramm in Datenbank implementieren
+|5
+a|
+* Neuschätzung nach Diskussion 
+* ER-Diagramm ist mittlerweile vorhanden: "cuid" (Moses Wunsch) -> bei Implementierungsproblemen an Master richten
+* Idee Wanda: Person darf nur einen Eintrag haben -> kann man damit gleich realisieren, dass Personen Fragen nur einmal beantworten können? -> Kombination aus User, Frage und Antwort soll unique sein (*siehe Kommentar im Issue*) (in Abstimmung mit Mose Diagramm anpassen)
+* Kommentar Jakob: Tabellenstruktur aufzubauen ist schwierig, ansonsten viel copy-pasten; gute Tutorials vorhanden; Fleißarbeit, hoher Zeitaufwand
+
+|link:{issues-base}271[#271]
+|Deploymentpipeline für Supabase
+|5
+|keine Neuschätzung
+
+|link:{issues-base}274[#274]
+|Jeder User darf eine Frage/Antwort Kombination nur einmal bewerten
+|5
+|keine Neuschätzung
+
+|link:{issues-base}276[#276]
+|Grober Plan für die Umsetzung des Posters
+|5
+a|
+* keine Neuschätzung, aber Diskussion, wie detailliert das "grobe" Konzept sein soll:
+** ungefähre Struktur ist klar
+** detailliert genug, um daraus folgende Schritte abzuleiten
+** handvoll Arbeitspakete festgelegt 
+|===
+
+== Erinnerung Reviews 
+
+Dauer: 5min
+
+* bitte nach wie vor durchführen, aber müssen nicht so viele Reviewer sein wie im letzten Sprint
+* schlechtes Beispiel: Jakob musste für sein Issue dreimal nachfragen
+* nach wie vor soll Workflow mit 1 Bachelor + 1 Master eingehalten werden
+
+[WARNING]
+Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeitplan funktioniert nicht!
+
+== Produktvision II 
+
+Dauer: 25min
+
+Schicksalsentscheidung: Jonas
+
+* wir wollen Betreuern unter die Arme greifen durch KI, die präzise bei der Beantwortung von Fragen helfen kann
+* großer Fragenkatalog inkl. Antworten, die von Betreuern bewertet werden: daraus ergibt sich Katalog
+* mit Katalog soll die KI ihre Antworten verbessern
+* unsere Antwort soll durch Katalog besser sein als die Antwort anderer LLMs
+* spezifisch angepasst auf Betreuer -> Fokus auf Widerspruche im SGB
+* zum Katalog: Kontext anreichern, um bessere Antwortqualität zu verbessern
+
+=== Stichwort: Elevator Pitch
+
+=> _Vision verkaufen_ ("für die Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
+
+* beispielsweise fängt man dabei mit der Motivation/ Zielstellung an und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab
+* Daniel ist optimistisch, dass die Projektvisionen bald schon besser laufen werden :)
+
+=== Diskussion: soll Vision immer mit ins Protokoll?
+
+* Daniel: für Protokollant gute Übung zum Merken und gut zum Nachlesen im Protokoll, allerdings ist das Ganze natürlich mühsam
+* Matthes: wäre in Ordnung, wenn es drin wäre
+* Yannick: mühselig, lieber Projetkvision an einer Stelle, anstatt hektisch mitgeschrieben (Wanda schließt sich an)
+
+=> Gruppe hat sich mehrheitlich *dagegen* entschieden
+
+== letzter Appell 
+
+Dauer: 5min
+
+* jeder soll bitte Issue haben, alles andere können wir uns nicht leisten
+* Daniel will noch Due Dates ergänzen
+* trotzdem soll niemand sein Wochenende opfern!
+* auch blockierte Issues gerne schon anfangen, sofern ausreichend Kontext vorhanden ist (Erinnerung: man kann auch auf andere Branches außer main rebasen, wenn sie aufeinander aufbauen (so geht alles seinen richtigen Weg))
+
+== ab 19:45 Uhr: Open Workspace
+
+== Agenda
+// Planung für das Meeting, wird normalerweise von den Mastern erstellt
+. Wiedergabe Projektvision
+. Stand-up
+. Daily Scrum Diskussion
+. Ergänzung Workflow
+. Ergänzung Git Rebase Merge Konflikte
+. Modul Evaluation
+. Besprechung Issue Schätzung
+. Wiedergabe Projektvision
