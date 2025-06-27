@@ -43,12 +43,12 @@ Schicksalsentscheidung: Matthes
 * unsere Motivation: Sozialarbeiter sehen sich im rechtlichen Bereich mit Schwierigkeiten konfrontiert, weil keine Ausbildung (nicht ganz richtig: gibt seit ein paar Jahren Ausbildung, außerdem ist Zertifikat nötig für Beruf)
 * Idee des Sponsors: Hilfestellung durch KI
 * übergeordnetes Ziel: KI-Anwendung, die Fragen zur rechtlichen Betreuung beantworten kann
-* Wie sollen gute Antoworten geliefert werden? -> Daten aus Evaluation, die in Datenbank festgehalten werden, aus denen sich Tendenzen zum Trainieren der KI ergeben
+* Wie sollen gute Antworten geliefert werden? -> Daten aus Evaluation, die in Datenbank festgehalten werden, aus denen sich Tendenzen zum Trainieren der KI ergeben
 
 === Was ist die "Blackbox KI"? (Beantwortung durch Wanda)
 
 . Fragen generieren & beantworten (Fragenkatalog)
-. KI nicht selbst trainieren, sondern Prompt engineering: besserer Kontext bei Prompts damit möglichst beste Antwort kommt (Anmerkung: es gibt einen Unterschied zwischen prompt engineering und Kontext Erweiterung, wir erweitern aber einfach die Anfragen)
+. KI nicht selbst trainieren, sondern Prompt Engineering: besserer Kontext bei Prompts, damit möglichst beste Antwort kommt (Anmerkung: es gibt einen Unterschied zwischen Prompt Engineering und Kontext-Erweiterung, wir erweitern aber einfach die Anfragen)
 
 === Ziel MVP:
 
@@ -57,7 +57,7 @@ Schicksalsentscheidung: Matthes
 Ergänzung durch Master: 
 
 * wichtigster Aspekt: nachweislich bessere Antworten als andere KIs auf dem Markt
-* nicht generell, sondern Spzeialisierung auf sehr konkrete, begrenzte Fragen (keine Allgemeingültigkeit)
+* nicht generell, sondern Spezialisierung auf sehr konkrete, begrenzte Fragen (keine Allgemeingültigkeit)
 
 === Was macht "HauKIvaluation"? (Beantwortung durch Wanda)
 
@@ -111,7 +111,7 @@ Dauer: 10min
 
 |Wanda
 |Deploymentpipeline (Problem: kein Zugriff auf Moses Server, ist in Arbeit)
-|Abwarten wegen Pipeline, dann fertigstellen; Grundstruktur Poster (mit Julia) sonst neues Issue suchen
+|Abwarten wegen Pipeline, dann fertigstellen; Grundstruktur Poster (mit Julia), sonst neues Issue suchen
 
 |Judith
 |neue Issues schätzen, Formular bearbeiten, Protokoll vorbereiten
@@ -136,14 +136,14 @@ Dauer: 10min
 Dauer: 8min
 
 . Yannick: Lebenzeit Issue
-* neue Issues sind noch im refinement, aber Leute haben sich schon eingeschrieben -> soll es nicht erst im Backlog sein?
+* neue Issues sind noch im Refinement, aber Leute haben sich schon eingeschrieben -> soll es nicht erst im Backlog sein?
 * Antwort Daniel: ja, sollen eigentlich erst im Backlog sein, aber zur schnelleren Bearbeitung darf man sich schon eher eintragen, selbst wenn es noch nicht geschätzt ist 
 * aktuell betrifft es nur die Experimente/ Labor: ist noch alles sehr unklar, deswegen hat sich da gerade nur Flo eingeschrieben
 
 . Jonas: Zeitaufwand zum Schätzen
 * vorher Schätzen während des Meetings: wie wird es von zu Hause aus erfasst?
-* Antowrt Flo: wenn es länger dauert (5-10m), kann man sich direkt ans entsprechende Issue Zeit schreiben
-* evtl. zentrales "Zeitschätz-Issue" daüfr einführen (Vorschlag: ins "Issue erstellen"-Issue der Master eintragen (link:{issues-base}205[#205]))
+* Antwort Flo: wenn es länger dauert (5-10min), kann man sich direkt ans entsprechende Issue Zeit schreiben
+* evtl. zentrales "Zeitschätz-Issue" dafür einführen (Vorschlag: ins "Issue erstellen"-Issue der Master eintragen (link:{issues-base}205[#205]))
 
 === Ergänzung Workflow 
 
@@ -154,7 +154,7 @@ Dauer: 8min
 
 ==== neue Labels
 
-* Target: wo soll Issue umgesetzt werden? (Repo) -> bzw. in welchen Repo befindet sich Issue (tendenziell soll das irgendwann automatisiert ablaufen)
+* Target: wo soll Issue umgesetzt werden? (Repo) -> bzw. in welchen Repo befindet sich Issue gerade (tendenziell soll das irgendwann automatisiert ablaufen)
 
 ==== Reviews
 
@@ -165,6 +165,7 @@ Dauer: 8min
 
 * "rerere": bei mehrfachem Rebase Cache von Git benutzen
 * zweite Variante: vor Rebase eigene Commits im Branch squashen, weil dann gibt es nur einen Merge Konflikt zu lösen (keine Lösung für uns, weil wir wollen ja die Historie)
+
 => _Fazit: da müssen wir einfach durch_
 
 == Power (Half) Hour 
@@ -261,7 +262,7 @@ Schicksalsentscheidung: Jonas
 
 * Daniel: für Protokollant gute Übung zum Merken und gut zum Nachlesen im Protokoll, allerdings ist das Ganze natürlich mühsam
 * Matthes: wäre in Ordnung, wenn es drin wäre
-* Yannick: mühselig, lieber Projetkvision an einer Stelle, anstatt hektisch mitgeschrieben (Wanda schließt sich an)
+* Yannick: mühselig, lieber Projektvision an einer Stelle, anstatt hektisch mitgeschrieben (Wanda schließt sich an)
 
 => Gruppe hat sich mehrheitlich *dagegen* entschieden
 
