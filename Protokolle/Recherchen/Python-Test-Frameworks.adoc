@@ -6,21 +6,21 @@
 
 Ein Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dabei hilft, bestimmte Aufgaben schneller und strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen.
 
-== Vorteile von Frameworks
+== Vorteile von Test-Frameworks
 
-Frameworks bieten eine einheitliche Struktur und nehmen Entwicklern viel Routinearbeit ab. Sie erleichtern das Testen durch integrierte Funktionen und lassen sich problemlos in moderne Entwicklungsprozesse wie CI/CD-Pipelines einbinden. In der professionellen Softwareentwicklung sind sie deshalb heute Standard.
+Test-Frameworks bieten eine einheitliche Struktur und nehmen Entwicklern viel Routinearbeit ab. Sie erleichtern das Testen durch integrierte Funktionen und lassen sich problemlos in moderne Entwicklungsprozesse wie CI/CD-Pipelines einbinden. In der professionellen Softwareentwicklung sind sie deshalb heute Standard.
 
 == Was ist ein Unit-Test?
 
-Ein Unit-Test prüft einzelne, kleine Funktionen oder Methoden in dem Code. Dabei wird getestet, ob diese Funktion ganz unabhängig vom Rest des Programms, das tut, was sie soll.
+Ein Unit-Test prüft einzelne, kleine Funktionen oder Methoden eines Projekts. Dabei wird getestet, ob diese Funktion, ganz unabhängig vom Rest des Programms, sich wie erwartet verhält.
 
 == Was ist ein Integrationstest?
 
-Ein Integrationstest prüft das gemeinsame Arbeiten von Programmen, ob sie richtig zusammen funktionieren. Zum Beispiel, ob dein Code Daten richtig in die Datenbank schreibt oder eine API Anfrage richtig verarbeitet  wird.
+Ein Integrationstest prüft die Zusammenarbeit von Komponenten, ob diese richtig miteinander funktionieren. Zum Beispiel, ob eine Funktion Daten korrekt in die Datenbank schreibt oder eine API-Anfrage richtig verarbeitet wird.
 
-== Was ist ein Web-UI Test-Framework?
+== Was ist ein End-to-End-Test-Framework?
 
-Ein Web-UI-Testframework wird verwendet um automatisch die Benutzeroberfläche einer Webanwendung zu testen. Dabei wird z.B. geprüft ob Buttons funktionieren, Eingabefelder korrekt reagieren, Seitenwechsel oder Formularübermittlung wie erwartet ablaufen.
+Ein End-to-End-Test-Framework wird verwendet um automatisch die Benutzeroberfläche einer Webanwendung zu testen. Dabei wird z.B. geprüft ob Buttons funktionieren, Eingabefelder korrekt reagieren, Seitenwechsel oder Formularübermittlung wie erwartet ablaufen.
 
 == Übersicht der Frameworks
 
@@ -53,7 +53,7 @@ Ein Web-UI-Testframework wird verwendet um automatisch die Benutzeroberfläche e
 |Testet Web, Datenbank, Programme mit Schlüsselwörtern
 
 |Behave
-|Integrationstest / BDD
+|Integrationstest / Behavior-Driven Development (BDD)
 |Testet Abläufe in Alltagssprache
 
 |Testcontainers
@@ -115,7 +115,7 @@ a|
 |Hypothesis
 a|
 * Testet automatisch viele (auch ungewöhnliche) Eingabe
-* Spart viel Zeit beim Testschreiben
+* Spart viel Zeit beim Tests schreiben
 * Gut für Sicherheit und Fehlervermeidung
 a|
 * Höhere Einstiegshürde
