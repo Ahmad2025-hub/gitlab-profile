@@ -271,8 +271,7 @@ Leitung: @daniel.kretschmer
 * Dabei entstehen Review-Threads. Diese sollen als *"gelöst"* markiert werden – nicht von der Person, die am Issue arbeitet, sondern idealerweise vom Reviewer bzw. einer anderen Review-Person
 * Nachbesserung erfolgt → Reviewer wird erneut zur Prüfung angefragt
 
-[[suggested_changes]]
-=== Review: Suggested Changes Funktion 
+=== [[suggested_changes]] Review: Suggested Changes Funktion 
 
 * Mit einem aktuellen GitLab-Update steht im Merge-Request-Review nun die sogenannte _„Suggested Changes“_-Funktion zur Verfügung.
 * Reviewer können damit direkt Änderungsvorschläge im gesamten Review-Inhalt einreichen. Diese Vorschläge lassen sich vom Autor einzeln oder gesammelt als Batch über _„Apply Suggestion“_ übernehmen, wodurch mehrere Änderungen effizient in einem Schritt umgesetzt werden können.
