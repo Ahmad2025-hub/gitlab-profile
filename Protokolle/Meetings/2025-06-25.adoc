@@ -39,13 +39,12 @@
 
 === Projektvision 
 
-Leitung: @daniel.kretschmer
-
+Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
 Nach den Anforderungen von Prof. Both soll jede Person in der Lage sein, die Projektvision wiedergeben zu können. Diese ist auch relevant für die Bewertung.
 
-Unsere Projektvision lautet wie folgt:
+Unsere Projektvision wurde von @wanda.silberhorn und @parnian.hajian wie folgt wiedergegeben:
 
 Wir entwickeln einen Chatbot, der in der Lage ist, auf soziale und rechtliche Fragen zu antworten. Die generierten Antworten werden anschließend den Personen zur Verfügung gestellt, deren Bewertung für uns wichtig ist. Diese Personen können die Antworten dann als "_hilfreich_" oder "_unzureichend_" bewerten.
 Sowohl die gestellten Fragen als auch die Antworten und die jeweiligen Bewertungen werden in einer Datenbank gespeichert. Diese Daten dienen zur kontinuierlichen Verbesserung des Chatbots.
@@ -53,8 +52,7 @@ Unser übergeordnetes Ziel ist es, die Qualität des Chatbots durch besseren Kon
 
 === Stand-up
 
-Leitung: @daniel.kretschmer
-
+Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
 [cols="3*"]
@@ -74,10 +72,10 @@ Dauer: 20 Minuten
 |Wird sich ein neues Issue eintragen und je nach heutigem Meeting weitere Aufgaben übernehmen
 
 |Mohammed
-2+| bei stand-up nicht anwesend 
+2+| War bei Stand-up nicht anwesend 
 
 |Mose
-|Reviews vom letzten Sprint, mit Streamlit gearbeitet, Tool zur Ticket-Schätzung auf SvelteKit umgebaut, sich mit Klassendiagramm und Umsetzung beschäftigt, sowie das Issue von Wanda reviewed
+|Reviews vom letzten Sprint, mit Streamlit gearbeitet, Tool zur Ticket-Schätzung auf SvelteKit umgebaut, sich mit Klassendiagramm und Umsetzung beschäftigt sowie das Issue von Wanda reviewed
 |Hauki-Evaluation reviewen, hoffentlich bis nächste Woche deployen
 
 |Yannik
@@ -93,7 +91,7 @@ Dauer: 20 Minuten
 |Protokoll schreiben und ein neues Issue auswählen
 
 |Jakob
-|Am Freitag noch beim Merge Request mitgemacht, Issues geschätzt und Review zu Wandas Issue gemacht, Docker-Compose-File fürs Deployment erstellt, über das Wochenende Supabase (Datenbank-Tool) angeschaut
+|Am Freitag noch bei den Reviews der Merge Requests mitgemacht, Issues geschätzt und Review zu Wandas Issue gemacht, Docker-Compose-File fürs Deployment erstellt, über das Wochenende Supabase (Datenbank-Tool) angeschaut
 |Weitere technische Umsetzung basierend auf Meeting-Ergebnissen
 
 |Matthes
@@ -105,8 +103,8 @@ Dauer: 20 Minuten
 |Wird sich nach dem Meeting ein passendes Issue auswählen
 
 |Florian
-|Tickets zum Schreiben und Bearbeiten gesichtet, mit Mose am Skript für Hauki-Evaluation gearbeitet
-|Weitere Arbeit an Chat-Inhalten und Hauki-Skripten
+|Tickets zum Schreiben und Bearbeiten gesichtet, mit Mose am Skript für HauKIvaluation gearbeitet
+|Weitere Arbeit an Chat-Inhalten und HauKI-Skripten
 
 |Benjamin
 |Am Wochenende neue Issues gelesen, geschätzt, sich intensiv mit einigen Themen beschäftigt
@@ -128,27 +126,27 @@ Dauer: 20 Minuten
 
 === Klassendiagramm / Entity-Relationship-Diagramm
 
-Leitung: @mose.schmiedel
-
+Leitung: @mose.schmiedel +
 Dauer: 30 Minuten
 
 * Das Klassendiagramm dient aktuell dem Verständnis der Projektstruktur und Abläufe, soll später aber als vollständiges UML-Diagramm umgesetzt werden.
 * Änderungen müssen nachvollziehbar mit den jeweiligen Bewertungen durch Samuel verknüpft sein.
 * Wir arbeiten momentan auf Basis einer theoretischen Annahme. Erst nach Samuels Rückmeldung können wir die Antworten bewerten und ggf. anpassen. 
-* Die Antworten werden auf einer Skala von -1 "_unzureichend_" bis 11 "_hilfreich_" bewertet; die Werte 0–10 bleiben vorerst offen, um später eine feinere Skala entwickeln zu können.
+* Die Antworten werden mit -1 "_unzureichend_" oder 11 "_hilfreich_" bewertet; die Werte für eine Skala von 0–10 bleiben vorerst offen, um später eine feinere Skala entwickeln zu können.
 
 Das Diagramm wird in verschiedene Teile unterteilt:
 
-. Question: Eine vom Nutzer gestellte Frage.
+. Question: Eine Frage aus unserem erarbeiteten Fragenkatalog.
 . Experiment: Eine Hypothese oder Annahme, entspricht einem Issue.
 . Run: Führt ein Experiment aus und erzeugt Antworten unter Verwendung eines bestimmten Modells. 
-. Datenbank (append-only): Fragen und Antworten werden gespeichert, aber weder gelöscht noch überschrieben, da auch ungenutzte Daten zur Verbesserung des Modells beitragen können.
+. Datenbank (append-only): Fragen und Antworten werden gespeichert, aber weder gelöscht noch überschrieben. Gleiches gilt für zusätzliche Ressourcen zum Anreichern des Kontexts.
+
+Generell sollen alle generierten Daten gespeichert werden, sodass Experimente nachvollziehbar und reproduzierbar sind. Auch nicht erfolgreiche Experimente können Erkenntnisse bringen, um die Antwortqualität zu verbessern.
 
 === Schätzen neuer Issues
 
-Dauer: 45 Minuten
-
-Leitung: @florian.wolf
+Dauer: 45 Minuten +
+Leitung: @florian.wolf.1 
 
 [cols="3*"]
 |===
@@ -172,7 +170,7 @@ Leitung: @florian.wolf
 
 |link:{issues-base}176[#176]
 |Verschiedene Modelle automatisiert testen können
-|verschoben 
+|Zurückgestellt 
 
 |link:{issues-base}231[#231]
 |Grobarchitektur für Sprint 3 erweitern
@@ -241,8 +239,7 @@ Leitung: @florian.wolf
 
 === Organisatorische Änderungen
 
-Dauer: 30 Minuten
-
+Dauer: 30 Minuten +
 Leitung: @daniel.kretschmer
 
 - Abwesenheiten direkt im Issue kommentieren
@@ -251,15 +248,13 @@ Leitung: @daniel.kretschmer
 - Issues nur übernehmen, wenn sie zeitnah bearbeitet werden können
 - Commit-Messages gemäß Konvention schreiben und verständlich benennen, was genau geändert wurde
 - Beim Timetracking eine kurze Zusammenfassung der geleisteten Arbeit angeben
-- Issues in der Beschreibung verlinken
+- Bei Erstellung von Issues in den spezifischen Repos Issues im Orga-Repo in der Beschreibung ergänzen und untereinander verlinken
 
 === Konventionen für Issues, Merge Requests & Reviews
 
-Dauer: 30 Minuten
-
+Dauer: 30 Minuten +
 Leitung: @daniel.kretschmer
 
-- *Reviewablauf*
 * Merge Requests (MR) übernehmen alle Labels des zugehörigen Issues – außer dem *Status*-Label
 * *Status*-Labels werden ausschließlich im *Organisations-Repository* gepflegt
 * Zu jedem Issue im spezifischen Repo gibt es ein entsprechendes Issue im Organisations-Repo:
@@ -269,8 +264,7 @@ Leitung: @daniel.kretschmer
 * MRs beginnen mit dem Zustand `Draft`
 * Nach Abschluss der Arbeit:
 ** Zustand `Draft` wird entfernt
-** `Status::Review` wird gesetzt
-** Im *Organisations-Repo* wird der Status ebenfalls auf `Status::Review` gesetzt
+** Im *Organisations-Repo* wird der Status des Issues auf `Status::Review` gesetzt
 * Reviewer prüft die Akzeptanzkriterien und hakt sie ab
 * Bei Nachbesserungsbedarf: Review mit Bewertung *"Change Requested"*
 * Dabei entstehen Review-Threads. Diese sollen als *"gelöst"* markiert werden – nicht von der Person, die am Issue arbeitet, sondern idealerweise vom Reviewer bzw. einer anderen Review-Person
@@ -278,7 +272,7 @@ Leitung: @daniel.kretschmer
 
 === Erklärung Git
 
-- Git push –force-with-lease nach rebase
+- Git push --force-with-lease nach rebase
 * Bei Rebase: `git push --force-with-lease` verwenden, um versehentliches Überschreiben von Änderungen zu vermeiden
 * `--force-with-lease` stellt sicher, dass der Push nur erfolgt, wenn die lokale Version der Branches mit der Remote-Version übereinstimmt.
 
@@ -299,5 +293,5 @@ Leitung: @daniel.kretschmer
 . Reviews
 .. Review Suggestfunktion
 .. Konvention „gelöst markieren“ von Review-Threads
-. Git push –force-with-lease nach rebase
+. Git push --force-with-lease nach rebase
 . Wiedergabe Projektvision
