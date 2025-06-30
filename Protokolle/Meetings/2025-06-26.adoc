@@ -47,7 +47,7 @@ Wiedergabe der Projektvision von Matthes:
 * übergeordnetes Ziel: KI-Anwendung, die Fragen zur rechtlichen Betreuung beantworten kann
 * Wie sollen gute Antworten geliefert werden? -> Daten aus Evaluation, die in Datenbank festgehalten werden, aus denen sich Tendenzen zum Trainieren der KI ergeben
 
-=== Was ist die "Blackbox KI"? (Beantwortung durch Wanda)
+Was ist die "Blackbox KI"? (Beantwortung durch Wanda)
 
 . Fragen generieren & beantworten (Fragenkatalog)
 . KI nicht selbst trainieren, sondern Prompt Engineering: besserer Kontext bei Prompts, damit möglichst beste Antwort kommt (Anmerkung: es gibt einen Unterschied zwischen Prompt Engineering und Kontext-Erweiterung, wir erweitern aber einfach die Anfragen)
@@ -65,9 +65,6 @@ Ergänzung durch Master:
 
 * Fragen mit unterschiedlichen Antworten den Betreuern vorlegen und aus deren Bewertung die Qualität der KI beurteilen
 * Beispiel: wir haben der KI fünf verschiedene Dokumente gegeben und stellen fest, dass Dokument zwei immer sehr hilfreich für Antwortqualität ist, während Dokument fünf eher unnütz ist und ggf. ausgeschlossen werden kann
-
-[NOTE]
-README im Orga-Repo tendenziell zum Nachlesen der Vision da (gerne Feedback an die Master, falls Unvollständigkeiten auffallen)
 
 == Ergebnisse
 
@@ -142,7 +139,7 @@ Dauer: 8min
 * Antwort Daniel: ja, sollen eigentlich erst im Backlog sein, aber zur schnelleren Bearbeitung darf man sich schon eher eintragen, selbst wenn es noch nicht geschätzt ist 
 * aktuell betrifft es nur die Experimente/ Labor: ist noch alles sehr unklar, deswegen hat sich da gerade nur Flo eingeschrieben
 
-. Jonas: Zeitaufwand zum Schätzen
+. Frage Jonas: Zeitaufwand zum Schätzen
 * Wie wird die Zeit, die man Zuhause für das Schätzen von Issues aufwendet, erfasst?
 * Antwort Flo: wenn es länger dauert (5-10min), kann man sich direkt ans entsprechende Issue Zeit schreiben
 * evtl. zentrales "Zeitschätz-Issue" dafür einführen (Vorschlag: ins "Issue erstellen"-Issue der Master eintragen (link:{issues-base}205[#205]))
