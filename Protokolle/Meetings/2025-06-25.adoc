@@ -1,4 +1,6 @@
 :issues-base: ../../issues/
+:toc: 
+:toclevels: 2
 
 = Protokoll 2025-06-25: Sprint Planning und Issues schätzen
 
@@ -249,7 +251,7 @@ Leitung: @daniel.kretschmer
 - Commit-Messages gemäß Konvention schreiben und verständlich benennen, was genau geändert wurde
 - Beim Timetracking eine kurze Zusammenfassung der geleisteten Arbeit angeben
 - Bei Erstellung von Issues in den spezifischen Repos Issues im Orga-Repo in der Beschreibung ergänzen und untereinander verlinken
-- Bei Reviews die „Suggested Changes“-Funktion verwenden, um Feedback direkt als konkrete Änderungsvorschläge einzureichen
+- Bei Reviews die <<Review: Suggested Changes Funktion, „Suggested Changes“>>-Funktion verwenden, um Feedback direkt als konkrete Änderungsvorschläge einzureichen
 
 === Konventionen für Issues, Merge Requests & Reviews
 
@@ -276,7 +278,7 @@ Leitung: @daniel.kretschmer
 * Mit einem aktuellen GitLab-Update steht im Merge-Request-Review nun die sogenannte _„Suggested Changes“_-Funktion zur Verfügung.
 * Reviewer können damit direkt Änderungsvorschläge im gesamten Review-Inhalt einreichen. Diese Vorschläge lassen sich vom Autor einzeln oder gesammelt als Batch über _„Apply suggestion“_ bzw. _„Add suggestion to batch“_ übernehmen, wodurch mehrere Änderungen effizient in einem Schritt umgesetzt werden können.
 * Die Funktion erspart das manuelle Übertragen von Feedback, da Vorschläge direkt übernommen werden können. Das spart Zeit und vermeidet Fehler. Außerdem wird der Verfasser der Vorschläge direkt als Co-Author in der Commit-Message angegeben.
-* Sobald alle Vorschläge umgesetzt wurden, erhält der ursprüngliche Reviewer automatisch eine Benachrichtigung und kann zur abschließenden Review zurückkehren.
+* Sobald alle Vorschläge umgesetzt wurden, kann der Autor über den ‚Review anfordern‘-Button eine abschließende Review beim ursprünglichen Reviewer manuell anfordern.
 
 === Erklärung Git
 
