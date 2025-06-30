@@ -35,10 +35,12 @@
 Start: 17.30 (verschlossene Tür)
 
 == Projektvision I
+[NOTE]
+README im Orga-Repo tendenziell zum Nachlesen der Vision da (gerne Feedback an die Master, falls Unvollständigkeiten auffallen)
 
 Dauer: 15min
 
-Schicksalsentscheidung: Matthes
+Wiedergabe der Projektvision von Matthes:
 
 * unsere Motivation: Sozialarbeiter sehen sich im rechtlichen Bereich mit Schwierigkeiten konfrontiert, weil keine Ausbildung (nicht ganz richtig: gibt seit ein paar Jahren Ausbildung, außerdem ist Zertifikat nötig für Beruf)
 * Idee des Sponsors: Hilfestellung durch KI
@@ -62,7 +64,7 @@ Ergänzung durch Master:
 === Was macht "HauKIvaluation"? (Beantwortung durch Wanda)
 
 * Fragen mit unterschiedlichen Antworten den Betreuern vorlegen und aus deren Bewertung die Qualität der KI beurteilen
-* Beispiel: wir haben der KI 5 verschiedene Dokumente gegeben und stellen fest, dass Dokument 2 immer sehr hilfreich für Antwortqualität ist, während Dokument 5 eher unnütz ist und ggf. ausgeschlossen werden kann
+* Beispiel: wir haben der KI fünf verschiedene Dokumente gegeben und stellen fest, dass Dokument zwei immer sehr hilfreich für Antwortqualität ist, während Dokument fünf eher unnütz ist und ggf. ausgeschlossen werden kann
 
 [NOTE]
 README im Orga-Repo tendenziell zum Nachlesen der Vision da (gerne Feedback an die Master, falls Unvollständigkeiten auffallen)
@@ -135,13 +137,13 @@ Dauer: 10min
 
 Dauer: 8min
 
-. Yannick: Lebenzeit Issue
+. Frage Yannick: Lebenszeit Issue
 * neue Issues sind noch im Refinement, aber Leute haben sich schon eingeschrieben -> soll es nicht erst im Backlog sein?
 * Antwort Daniel: ja, sollen eigentlich erst im Backlog sein, aber zur schnelleren Bearbeitung darf man sich schon eher eintragen, selbst wenn es noch nicht geschätzt ist 
 * aktuell betrifft es nur die Experimente/ Labor: ist noch alles sehr unklar, deswegen hat sich da gerade nur Flo eingeschrieben
 
 . Jonas: Zeitaufwand zum Schätzen
-* vorher Schätzen während des Meetings: wie wird es von zu Hause aus erfasst?
+* Wie wird die Zeit, die man Zuhause für das Schätzen von Issues aufwendet, erfasst?
 * Antwort Flo: wenn es länger dauert (5-10min), kann man sich direkt ans entsprechende Issue Zeit schreiben
 * evtl. zentrales "Zeitschätz-Issue" dafür einführen (Vorschlag: ins "Issue erstellen"-Issue der Master eintragen (link:{issues-base}205[#205]))
 
@@ -149,12 +151,13 @@ Dauer: 8min
 
 Dauer: 8min
 
-* Weight wird nur im Issue im Organisation-Repository angegeben
-* Statistik wird sonst verfälscht, weil es doppelt erfasst wird (deswegen nicht im "Klon" erfassen)
+* Weight wird nur im Issue im Organisation-Repository angegeben, nicht im zugehörigen Klon in anderen Repos.
+-> Grund: Statistik wird sonst verfälscht, weil Weight doppelt erfasst wird
+
 
 ==== neue Labels
 
-* Target: wo soll Issue umgesetzt werden? (Repo) -> bzw. in welchen Repo befindet sich Issue gerade (tendenziell soll das irgendwann automatisiert ablaufen)
+* Target-Label: zeigt auf einen Blick, in welchem Repo ein Issue umgesetzt werden soll, bzw. in welchen Repo befindet sich das Issue gerade (tendenziell soll das irgendwann automatisiert ablaufen)
 
 ==== Reviews
 
@@ -233,7 +236,7 @@ Dauer: 5min
 
 * bitte nach wie vor durchführen, aber müssen nicht so viele Reviewer sein wie im letzten Sprint
 * schlechtes Beispiel: Jakob musste für sein Issue dreimal nachfragen
-* nach wie vor soll Workflow mit 1 Bachelor + 1 Master eingehalten werden
+* nach wie vor soll Workflow mit einem Bachelor + einem Master eingehalten werden
 
 [WARNING]
 Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeitplan funktioniert nicht!
@@ -242,7 +245,7 @@ Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeit
 
 Dauer: 25min
 
-Schicksalsentscheidung: Jonas
+Wiedergabe der Projektvision von Jonas:
 
 * wir wollen Betreuern unter die Arme greifen durch KI, die präzise bei der Beantwortung von Fragen helfen kann
 * großer Fragenkatalog inkl. Antworten, die von Betreuern bewertet werden: daraus ergibt sich Katalog
