@@ -1,5 +1,6 @@
 :issues-base: ../../issues/
-:toc: 
+:toc:
+:toc-title:
 :toclevels: 2
 
 = Protokoll 2025-06-25: Sprint Planning und Issues schätzen
