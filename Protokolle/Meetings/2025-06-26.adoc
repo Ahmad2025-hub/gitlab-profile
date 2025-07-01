@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-06-26: Organisation & Issues schätzen
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
@@ -34,13 +37,15 @@
 
 Start: 17.30 (verschlossene Tür)
 
-== Projektvision I
+=== Wiedergabe der Projektvision
+
 [NOTE]
-README im Orga-Repo tendenziell zum Nachlesen der Vision da (gerne Feedback an die Master, falls Unvollständigkeiten auffallen)
+link:README.adoc[] im Orga-Repo soll die Vision aufzeigen. Falls hier fehlende Aspekte auffallen, gerne Rückmeldung geben.
 
-Dauer: 15min
+==== Ansatz Beginn des Meetings
 
-Wiedergabe der Projektvision von Matthes:
+Ansatz: @matthes.boettcher +
+Dauer: 15 Minuten
 
 * unsere Motivation: Sozialarbeiter sehen sich im rechtlichen Bereich mit Schwierigkeiten konfrontiert, weil keine Ausbildung (nicht ganz richtig: gibt seit ein paar Jahren Ausbildung, außerdem ist Zertifikat nötig für Beruf)
 * Idee des Sponsors: Hilfestellung durch KI
@@ -50,9 +55,9 @@ Wiedergabe der Projektvision von Matthes:
 Was ist die "Blackbox KI"? (Beantwortung durch Wanda)
 
 . Fragen generieren & beantworten (Fragenkatalog)
-. KI nicht selbst trainieren, sondern Prompt Engineering: besserer Kontext bei Prompts, damit möglichst beste Antwort kommt (Anmerkung: es gibt einen Unterschied zwischen Prompt Engineering und Kontext-Erweiterung, wir erweitern aber einfach die Anfragen)
+. Wir trainieren (zunächst) kein eigenes LLM, sondern versuchen die Anfragen zu verbessern: Kleine Verbesserung durch Prompt Engineering bzw. Anpassung der Instruktion möglich, aber wir konzentrieren uns auf die Verbesserung durch Kontext-Erweiterung. Da dies effektiver (wenn auch nicht effizienter) sein soll.
 
-=== Ziel MVP:
+=== Ziel MVP
 
 * lauffähige KI, die Antworten gibt (nicht korrekt)
 
@@ -70,7 +75,7 @@ Ergänzung durch Master:
 
 === Stand-up
 
-Dauer: 10min
+Dauer: 10 Minuten
 
 [cols="1,1,1"]
 |===
@@ -128,8 +133,6 @@ Dauer: 10min
 |Protokoll lesen, neue Issues angeschaut
 |neues Issue wählen und bearbeiten
 |===
-
-
 === Daily Scrum Diskussion
 
 Dauer: 8min
@@ -287,3 +290,4 @@ Dauer: 5min
 . Modul Evaluation
 . Besprechung Issue Schätzung
 . Wiedergabe Projektvision
+. Open Workspace
