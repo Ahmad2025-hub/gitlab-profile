@@ -1,0 +1,41 @@
+= Technikliste
+
+[cols="1,1,1,1"]
+|===
+|Produktname |Typ |Details |Besitzer*in
+
+|Sony Alpha 7 Mark 3
+|Kamera
+|
+|Matthes
+
+|Sony Alpha 6400
+|Kamera
+|
+|Matthes
+
+|???
+|Stativ
+|
+|Matthes
+
+|???
+|Ansteckmikro
+|Bluetooth
+|Wanda
+
+|Rode (?)
+|Podcast Mikrofon
+|
+|Wanda
+
+|Sennheiser (?)
+|Mikrofon
+|Niere, XLR-Anschluss
+|Wanda
+
+|Zoom H5
+|Aufnahmegerät
+|
+|Wanda
+|===
