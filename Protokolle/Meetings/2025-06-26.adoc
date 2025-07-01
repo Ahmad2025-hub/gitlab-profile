@@ -131,6 +131,7 @@ Dauer: 10 Minuten
 |Protokoll lesen, neue Issues angeschaut
 |neues Issue wählen und bearbeiten
 |===
+
 === Daily Scrum Diskussion
 
 Dauer: 8 Minuten
@@ -275,8 +276,6 @@ Dauer: 5 Minuten
 * Daniel will noch Due Dates ergänzen
 * trotzdem soll niemand sein Wochenende opfern!
 * auch blockierte Issues gerne schon anfangen, sofern ausreichend Kontext vorhanden ist (Erinnerung: man kann auch auf andere Branches außer main rebasen, wenn sie aufeinander aufbauen (so geht alles seinen richtigen Weg))
-
-=== ab 19:45 Uhr: Open Workspace
 
 == Agenda
 // Planung für das Meeting, wird normalerweise von den Mastern erstellt
