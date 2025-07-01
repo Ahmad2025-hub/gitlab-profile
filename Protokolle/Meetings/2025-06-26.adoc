@@ -133,7 +133,7 @@ Dauer: 10 Minuten
 |===
 === Daily Scrum Diskussion
 
-Dauer: 8min
+Dauer: 8 Minuten
 
 . Frage Yannick: Lebenszeit Issue
 * neue Issues sind noch im Refinement, aber Leute haben sich schon eingeschrieben -> soll es nicht erst im Backlog sein?
@@ -142,12 +142,12 @@ Dauer: 8min
 
 . Frage Jonas: Zeitaufwand zum Schätzen
 * Wie wird die Zeit, die man Zuhause für das Schätzen von Issues aufwendet, erfasst?
-* Antwort Flo: wenn es länger dauert (5-10min), kann man sich direkt ans entsprechende Issue Zeit schreiben
+* Antwort Flo: wenn es länger dauert (5-10 Minuten), kann man sich direkt ans entsprechende Issue Zeit schreiben
 * evtl. zentrales "Zeitschätz-Issue" dafür einführen (Vorschlag: ins "Issue erstellen"-Issue der Master eintragen (link:{issues-base}205[#205]))
 
 === Ergänzung Workflow 
 
-Dauer: 8min
+Dauer: 8 Minuten
 
 * Weight wird nur im Issue im Organisation-Repository angegeben, nicht im zugehörigen Klon in anderen Repos.
 -> Grund: Statistik wird sonst verfälscht, weil Weight doppelt erfasst wird
@@ -171,11 +171,11 @@ Dauer: 8min
 === Power (Half) Hour 
 
 [NOTE]
-Erinnerung: 10min für Modul Evaluation (falls es länger dauert: zu Hause machen)
+Erinnerung: 10 Minuten für Modul Evaluation (falls es länger dauert: zu Hause machen)
 
 === Besprechung Issue Schätzung 
 
-Dauer: 30min
+Dauer: 30 Minuten
 
 [cols="1,1,1,1"]
 |===
