@@ -238,11 +238,12 @@ Dauer: 5 Minuten
 [WARNING]
 Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeitplan funktioniert nicht!
 
-=== Produktvision II 
+=== Wiedergabe der Projektvision II
 
+==== Ansatz Ende des Meetings
+
+Ansatz: @jonas.schwabe +
 Dauer: 25 Minuten
-
-Wiedergabe der Projektvision von Jonas:
 
 * wir wollen Betreuern unter die Arme greifen durch KI, die präzise bei der Beantwortung von Fragen helfen kann
 * großer Fragenkatalog inkl. Antworten, die von Betreuern bewertet werden: daraus ergibt sich Katalog
