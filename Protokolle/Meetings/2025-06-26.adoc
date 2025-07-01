@@ -35,6 +35,8 @@
 . Yannick Poitzsch 
 ====
 
+== Ergebnisse
+
 === Wiedergabe der Projektvision
 
 [NOTE]
@@ -55,7 +57,7 @@ Was ist die "Blackbox KI"? (Beantwortung durch Wanda)
 . Fragen generieren & beantworten (Fragenkatalog)
 . Wir trainieren (zunächst) kein eigenes LLM, sondern versuchen die Anfragen zu verbessern: Kleine Verbesserung durch Prompt Engineering bzw. Anpassung der Instruktion möglich, aber wir konzentrieren uns auf die Verbesserung durch Kontext-Erweiterung. Da dies effektiver (wenn auch nicht effizienter) sein soll.
 
-=== Ziel MVP
+==== Ziel MVP
 
 * lauffähige KI, die Antworten gibt (nicht korrekt)
 
@@ -64,12 +66,10 @@ Ergänzung durch Master:
 * wichtigster Aspekt: nachweislich bessere Antworten als andere KIs auf dem Markt
 * nicht generell, sondern Spezialisierung auf sehr konkrete, begrenzte Fragen (keine Allgemeingültigkeit)
 
-=== Was macht "HauKIvaluation"? (Beantwortung durch Wanda)
+==== Was macht "HauKIvaluation"? (Beantwortung durch Wanda)
 
 * Fragen mit unterschiedlichen Antworten den Betreuern vorlegen und aus deren Bewertung die Qualität der KI beurteilen
 * Beispiel: wir haben der KI fünf verschiedene Dokumente gegeben und stellen fest, dass Dokument zwei immer sehr hilfreich für Antwortqualität ist, während Dokument fünf eher unnütz ist und ggf. ausgeschlossen werden kann
-
-== Ergebnisse
 
 === Stand-up
 
