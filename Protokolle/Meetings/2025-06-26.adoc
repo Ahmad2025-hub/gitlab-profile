@@ -12,7 +12,7 @@
 |Datum |Zeit |Ort |Protokollführer
 
 |2025-06-26
-|17:15 bis 20:30 Uhr
+|17:30 bis 19:45 Uhr
 |LI119-S
 |@judith.schmiedchen
 |===
@@ -34,8 +34,6 @@
 . Wanda Silberhorn
 . Yannick Poitzsch 
 ====
-
-Start: 17.30 (verschlossene Tür)
 
 === Wiedergabe der Projektvision
 
@@ -154,7 +152,6 @@ Dauer: 8min
 * Weight wird nur im Issue im Organisation-Repository angegeben, nicht im zugehörigen Klon in anderen Repos.
 -> Grund: Statistik wird sonst verfälscht, weil Weight doppelt erfasst wird
 
-
 ==== neue Labels
 
 * Target-Label: zeigt auf einen Blick, in welchem Repo ein Issue umgesetzt werden soll, bzw. in welchen Repo befindet sich das Issue gerade (tendenziell soll das irgendwann automatisiert ablaufen)
@@ -171,12 +168,12 @@ Dauer: 8min
 
 => _Fazit: da müssen wir einfach durch_
 
-== Power (Half) Hour 
+=== Power (Half) Hour 
 
 [NOTE]
 Erinnerung: 10min für Modul Evaluation (falls es länger dauert: zu Hause machen)
 
-== Besprechung Issue Schätzung 
+=== Besprechung Issue Schätzung 
 
 Dauer: 30min
 
@@ -230,9 +227,9 @@ a|
 ** handvoll Arbeitspakete festgelegt 
 |===
 
-== Erinnerung Reviews 
+=== Erinnerung Reviews 
 
-Dauer: 5min
+Dauer: 5 Minuten
 
 * bitte nach wie vor durchführen, aber müssen nicht so viele Reviewer sein wie im letzten Sprint
 * schlechtes Beispiel: Jakob musste für sein Issue dreimal nachfragen
@@ -241,9 +238,9 @@ Dauer: 5min
 [WARNING]
 Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeitplan funktioniert nicht!
 
-== Produktvision II 
+=== Produktvision II 
 
-Dauer: 25min
+Dauer: 25 Minuten
 
 Wiedergabe der Projektvision von Jonas:
 
@@ -254,7 +251,7 @@ Wiedergabe der Projektvision von Jonas:
 * spezifisch angepasst auf Betreuer -> Fokus auf Widerspruche im SGB
 * zum Katalog: Kontext anreichern, um bessere Antwortqualität zu verbessern
 
-=== Stichwort: Elevator Pitch
+==== Stichwort: Elevator Pitch
 
 => _Vision verkaufen_ ("für die Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
 
@@ -269,16 +266,16 @@ Wiedergabe der Projektvision von Jonas:
 
 => Gruppe hat sich mehrheitlich *dagegen* entschieden
 
-== letzter Appell 
+=== letzter Appell 
 
-Dauer: 5min
+Dauer: 5 Minuten
 
 * jeder soll bitte Issue haben, alles andere können wir uns nicht leisten
 * Daniel will noch Due Dates ergänzen
 * trotzdem soll niemand sein Wochenende opfern!
 * auch blockierte Issues gerne schon anfangen, sofern ausreichend Kontext vorhanden ist (Erinnerung: man kann auch auf andere Branches außer main rebasen, wenn sie aufeinander aufbauen (so geht alles seinen richtigen Weg))
 
-== ab 19:45 Uhr: Open Workspace
+=== ab 19:45 Uhr: Open Workspace
 
 == Agenda
 // Planung für das Meeting, wird normalerweise von den Mastern erstellt
