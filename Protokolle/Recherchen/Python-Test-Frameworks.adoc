@@ -219,23 +219,13 @@ Für unser Projekt empfehlen wir folgende Kombination von Test-Frameworks basier
 * `Playwright` für automatische UI-Tests der Weboberfläche, um typische Nutzerinteraktionen zuverlässig zu prüfen.
 
 Diese Auswahl ermöglicht ein effektives Test-Setup mit guter Abdeckung aller relevanten Systemebenen.
+
 == Optionale Frameworks
 
-=== 4. doctest
-
-Für einfache Funktionen und Dokus direkt im Kommentar.
-
-=== 5. hypothesis
-
-Hilft, viele Eingabefälle zu prüfen - ideal bei unerwartetem Verhalten.
-
-=== 6. behave
-
-Schreibt Tests in Alltagssprache - ideal für Sponsor-Abstimmung.
-
-=== 7. robot framework
-
-Gut für spätere Systemtests, z. B. Login und Gesamtabläufe.
+* `doctest` für einfache Funktionen und Dokus direkt im Kommentar.
+* `hypothesis` hilft, viele Eingabefälle zu prüfen - ideal bei unerwartetem Verhalten.
+* `behave` schreibt Tests in Alltagssprache - ideal für Sponsor-Abstimmung.
+* `robot framework` ist ideal für spätere Systemtests, z. B. Login und Gesamtabläufe.
 
 == Weiterführende Links
 
