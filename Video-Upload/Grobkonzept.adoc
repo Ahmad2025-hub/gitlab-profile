@@ -1,5 +1,4 @@
 = Grobkonzept: Video-Upload Gruppe Betreuungsintelligenz H
-
 :toc:
 :toc-title:
 :toclevels: 2
