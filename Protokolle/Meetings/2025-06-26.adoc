@@ -52,21 +52,17 @@ Dauer: 15 Minuten
 * übergeordnetes Ziel: KI-Anwendung, die Fragen zur rechtlichen Betreuung beantworten kann
 * Wie sollen gute Antworten geliefert werden? -> Daten aus Evaluation, die in Datenbank festgehalten werden, aus denen sich Tendenzen zum Trainieren der KI ergeben
 
-Was ist die "Blackbox KI"? (Beantwortung durch Wanda)
+Was ist die "Blackbox KI"?
 
 . Fragen generieren & beantworten (Fragenkatalog)
 . Wir trainieren (zunächst) kein eigenes LLM, sondern versuchen die Anfragen zu verbessern: Kleine Verbesserung durch Prompt Engineering bzw. Anpassung der Instruktion möglich, aber wir konzentrieren uns auf die Verbesserung durch Kontext-Erweiterung. Da dies effektiver (wenn auch nicht effizienter) sein soll.
 
 ==== Ziel MVP
 
-* lauffähige KI, die Antworten gibt (nicht korrekt)
-
-Ergänzung durch Master: 
-
 * wichtigster Aspekt: nachweislich bessere Antworten als andere KIs auf dem Markt
 * nicht generell, sondern Spezialisierung auf sehr konkrete, begrenzte Fragen (keine Allgemeingültigkeit)
 
-==== Was macht "HauKIvaluation"? (Beantwortung durch Wanda)
+==== Was macht "HauKIvaluation"? 
 
 * Fragen mit unterschiedlichen Antworten den Betreuern vorlegen und aus deren Bewertung die Qualität der KI beurteilen
 * Beispiel: wir haben der KI fünf verschiedene Dokumente gegeben und stellen fest, dass Dokument zwei immer sehr hilfreich für Antwortqualität ist, während Dokument fünf eher unnütz ist und ggf. ausgeschlossen werden kann
@@ -136,21 +132,19 @@ Dauer: 10 Minuten
 
 Dauer: 8 Minuten
 
-. Frage Yannick: Lebenszeit Issue
-* neue Issues sind noch im Refinement, aber Leute haben sich schon eingeschrieben -> soll es nicht erst im Backlog sein?
-* Antwort Daniel: ja, sollen eigentlich erst im Backlog sein, aber zur schnelleren Bearbeitung darf man sich schon eher eintragen, selbst wenn es noch nicht geschätzt ist 
-* aktuell betrifft es nur die Experimente/ Labor: ist noch alles sehr unklar, deswegen hat sich da gerade nur Flo eingeschrieben
+. Lebenszeit eines Issue
+* zu Beginn des Sprintes wurden Issues bearbeitet, die noch im Refinement/ Estimation waren, um zügig in den Sprint zu starten
+* prinzipiell sollen Issues aber nach wie vor erst im Backlog sein, bevor sie bearbeitet werden
 
-. Frage Jonas: Zeitaufwand zum Schätzen
-* Wie wird die Zeit, die man Zuhause für das Schätzen von Issues aufwendet, erfasst?
-* Antwort Flo: wenn es länger dauert (5-10 Minuten), kann man sich direkt ans entsprechende Issue Zeit schreiben
-* evtl. zentrales "Zeitschätz-Issue" dafür einführen (Vorschlag: ins "Issue erstellen"-Issue der Master eintragen (link:{issues-base}205[#205]))
+. Zeitaufwand zum Schätzen
+* Zeit, die zu Hause zum Schätzen von Issues angefallen ist, soll im Issue link:{issues-base}205[#205] erfasst werden
 
 === Ergänzung Workflow 
 
 Dauer: 8 Minuten
 
 * Weight wird nur im Issue im Organisation-Repository angegeben, nicht im zugehörigen Klon in anderen Repos.
+
 -> Grund: Statistik wird sonst verfälscht, weil Weight doppelt erfasst wird
 
 ==== neue Labels
@@ -169,8 +163,6 @@ Dauer: 8 Minuten
 
 => _Fazit: da müssen wir einfach durch_
 
-=== Power (Half) Hour 
-
 [NOTE]
 Erinnerung: 10 Minuten für Modul Evaluation (falls es länger dauert: zu Hause machen)
 
@@ -178,54 +170,37 @@ Erinnerung: 10 Minuten für Modul Evaluation (falls es länger dauert: zu Hause 
 
 Dauer: 30 Minuten
 
-[cols="1,1,1,1"]
+[cols="1,1,1"]
 |===
-|Nummer |Beschreibung |Gewicht |Anmerkungen
+|Nummer |Beschreibung |Gewicht 
 
 |link:{issues-base}266[#266]
 |Issues aus Maßnahmen aus letzter Retro erstellen
 |3
-|keine Neuschätzung nötig
 
 |link:{issues-base}267[#267]
 |HauKI Chat läuft auf HTWK Server
 |2
-a|
-* Neuschätzung nach kurzer Diskussion (Mehrheitsentscheid)
-* Hinweis: es müssen nur Variablen ausgetauscht werden
 
 |link:{issues-base}269[#269]
 |Docker setup für Supabase für produktivbetrieb erstellen
 |5
-|keine Neuschätzung nötig
 
 |link:{issues-base}270[#270]
 |ER Diagramm in Datenbank implementieren
 |5
-a|
-* Neuschätzung nach Diskussion 
-* ER-Diagramm ist mittlerweile vorhanden: "cuid" (Moses Wunsch) -> bei Implementierungsproblemen an Master richten
-* Idee Wanda: Person darf nur einen Eintrag haben -> kann man damit gleich realisieren, dass Personen Fragen nur einmal beantworten können? -> Kombination aus User, Frage und Antwort soll unique sein (*siehe Kommentar im Issue*) (in Abstimmung mit Mose Diagramm anpassen)
-* Kommentar Jakob: Tabellenstruktur aufzubauen ist schwierig, ansonsten viel copy-pasten; gute Tutorials vorhanden; Fleißarbeit, hoher Zeitaufwand
 
 |link:{issues-base}271[#271]
 |Deploymentpipeline für Supabase
 |5
-|keine Neuschätzung
 
 |link:{issues-base}274[#274]
 |Jeder User darf eine Frage/Antwort Kombination nur einmal bewerten
 |5
-|keine Neuschätzung
 
 |link:{issues-base}276[#276]
 |Grober Plan für die Umsetzung des Posters
 |5
-a|
-* keine Neuschätzung, aber Diskussion, wie detailliert das "grobe" Konzept sein soll:
-** ungefähre Struktur ist klar
-** detailliert genug, um daraus folgende Schritte abzuleiten
-** handvoll Arbeitspakete festgelegt 
 |===
 
 === Erinnerung Reviews 
@@ -233,7 +208,6 @@ a|
 Dauer: 5 Minuten
 
 * bitte nach wie vor durchführen, aber müssen nicht so viele Reviewer sein wie im letzten Sprint
-* schlechtes Beispiel: Jakob musste für sein Issue dreimal nachfragen
 * nach wie vor soll Workflow mit einem Bachelor + einem Master eingehalten werden
 
 [WARNING]
@@ -258,24 +232,10 @@ Dauer: 25 Minuten
 => _Vision verkaufen_ ("für die Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
 
 * beispielsweise fängt man dabei mit der Motivation/ Zielstellung an und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab
-* Daniel ist optimistisch, dass die Projektvisionen bald schon besser laufen werden :)
 
 === Diskussion: soll Vision immer mit ins Protokoll?
 
-* Daniel: für Protokollant gute Übung zum Merken und gut zum Nachlesen im Protokoll, allerdings ist das Ganze natürlich mühsam
-* Matthes: wäre in Ordnung, wenn es drin wäre
-* Yannick: mühselig, lieber Projektvision an einer Stelle, anstatt hektisch mitgeschrieben (Wanda schließt sich an)
-
 => Gruppe hat sich mehrheitlich *dagegen* entschieden
-
-=== letzter Appell 
-
-Dauer: 5 Minuten
-
-* jeder soll bitte Issue haben, alles andere können wir uns nicht leisten
-* Daniel will noch Due Dates ergänzen
-* trotzdem soll niemand sein Wochenende opfern!
-* auch blockierte Issues gerne schon anfangen, sofern ausreichend Kontext vorhanden ist (Erinnerung: man kann auch auf andere Branches außer main rebasen, wenn sie aufeinander aufbauen (so geht alles seinen richtigen Weg))
 
 == Agenda
 // Planung für das Meeting, wird normalerweise von den Mastern erstellt
