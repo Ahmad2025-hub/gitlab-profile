@@ -79,7 +79,7 @@ image::Design-Thinking/Papier-Prototypen/Ansichten/Finaler_Prototyp-View_2.jpg[F
 
 (Die Interviews "Open WebUI" und "Blackbox KI" müsste man ggf. tauschen)
 
-== Interview: Schaubild
+=== Interview: Schaubild
 
 Dauer: ca. 40 Sek.
 
@@ -95,7 +95,7 @@ Dauer: ca. 40 Sek.
 
 image::Assets/Bilder/Protokoll-Architektur.jpg[Schaubild]
 
-== Interview: Open WebUI 
+=== Interview: Open WebUI 
 
 Dauer: ca. 30 Sek.
 
@@ -108,7 +108,7 @@ Dauer: ca. 30 Sek.
 ** Wieso bietet sich der Einsatz für uns an?
 ** Welche Herausforderungen gibt/ gab es?
 
-== Interview: Blackbox KI
+=== Interview: Blackbox KI
 
 Dauer: ca. 40 Sek.
 
@@ -133,7 +133,7 @@ Dauer: ca. 40 Sek.
 * Unser *aktueller Stand* wird präsentiert.
 * Es wird ein Ausblick gegeben auf das, was in *Planung* ist.
 
-== Interview: MVP & HauKI
+=== Interview: MVP & HauKI
 
 Dauer: ca. 30 Sek.
 
@@ -147,7 +147,7 @@ Dauer: ca. 30 Sek.
 * *Einblendung:*
 ** Unterhaltung mit HauKI
 
-== Interview: HauKIvaluation
+=== Interview: HauKIvaluation
 
 Dauer: ca. 40 Sek.
 
@@ -156,12 +156,12 @@ Dauer: ca. 40 Sek.
 ** statische Halbtotale/ Totale auf Sprecher
 ** B-Rolls: Scrollen durch eine Datenbank
 * *Fragen:*
-* Was ist HauKIvaluation? Welchem Nutzen dient es?
-* Wie hilft HauKIvaluation uns, die Anfragen zu verbessern? (Stichwort: Datenbank/ Experimente)
+** Was ist HauKIvaluation? Welchem Nutzen dient es?
+** Wie hilft HauKIvaluation uns, die Anfragen zu verbessern? (Stichwort: Datenbank/ Experimente)
 * *Einblendung:*
 ** HauKIvaluation: Bewertung setzen und abschicken
 
-== Ausblick (Stimmen aus dem Team)
+=== Ausblick (Stimmen aus dem Team)
 
 Dauer: ca. 40 Sek.
 
