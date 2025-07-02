@@ -147,9 +147,12 @@ Dauer: 8 Minuten
 
 -> Grund: Statistik wird sonst verfälscht, weil Weight doppelt erfasst wird.
 
-==== neue Labels
+==== Neue Labels
 
-* Target-Label: zeigt auf einen Blick, in welchem Repo ein Issue umgesetzt werden soll, bzw. in welchen Repo befindet sich das Issue gerade (tendenziell soll das irgendwann automatisiert ablaufen)
+* Target-Label: zeigt auf einen Blick, in welchem Repo ein Issue umgesetzt werden soll
+* Repo-Label: gibt das Repo an in welchem sich das Issue befindet
++
+Soll in Zukunft automatisiert ablaufen
 
 ==== Reviews
 
@@ -162,9 +165,6 @@ Dauer: 8 Minuten
 * Zweite Variante: vor Rebase eigene Commits im Branch squashen, weil dann gibt es nur einen Merge Konflikt zu lösen (keine Lösung für uns, weil wir wollen ja die Historie)
 
 => _Fazit: da müssen wir einfach durch_
-
-[NOTE]
-Erinnerung: 10 Minuten für Modul Evaluation (falls es länger dauert: zu Hause machen)
 
 === Besprechung Issue Schätzung 
 
@@ -207,7 +207,7 @@ Dauer: 30 Minuten
 
 Dauer: 5 Minuten
 
-* Bitte nach wie vor durchführen, aber müssen nicht so viele Reviewer sein wie im letzten Sprint
+* Bitte nach wie vor durchführen, aber sollen pro Issue nicht so viele Reviewer sein wie im letzten Sprint
 * Nach wie vor soll Workflow mit einem Bachelor + einem Master eingehalten werden
 
 [WARNING]
