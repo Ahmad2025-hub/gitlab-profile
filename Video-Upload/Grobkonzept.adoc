@@ -88,9 +88,10 @@ Dauer: ca. 40 Sek.
 ** statische Halbnahe auf interviewte Person
 ** B-Rolls aus Meeting, z.B. alle kommen rein und setzen sich, Person an der Tafel, Diskussion
 * *Fragen:*
-** To Do wenn Schaubild auftaucht
+** Woher bekommt unser Chat Input? (Datenbank)
+** Woher bekommt die Datenbank Input? (Evaluation)
 * *Einblendung:*
-** entsprechendes Schaubild (digitalisiert), Zooms im Simple Club Stil
+** entsprechendes Schaubild (digitalisiert und vereinfacht), Zooms im Simple Club Stil
 
 image::Assets/Bilder/Protokoll-Architektur.jpg[Schaubild]
 
