@@ -47,9 +47,9 @@ link:README.adoc[] im Orga-Repo soll die Vision aufzeigen. Falls hier fehlende A
 Ansatz: @matthes.boettcher +
 Dauer: 15 Minuten
 
-* unsere Motivation: Sozialarbeiter sehen sich im rechtlichen Bereich mit Schwierigkeiten konfrontiert, weil keine Ausbildung (nicht ganz richtig: gibt seit ein paar Jahren Ausbildung, außerdem ist Zertifikat nötig für Beruf)
+* Unsere Motivation: Sozialarbeiter sehen sich im rechtlichen Bereich mit Schwierigkeiten konfrontiert, weil keine Ausbildung (nicht ganz richtig: gibt seit ein paar Jahren Ausbildung, außerdem ist Zertifikat nötig für Beruf)
 * Idee des Sponsors: Hilfestellung durch KI
-* übergeordnetes Ziel: KI-Anwendung, die Fragen zur rechtlichen Betreuung beantworten kann
+* Übergeordnetes Ziel: KI-Anwendung, die Fragen zur rechtlichen Betreuung beantworten kann
 * Wie sollen gute Antworten geliefert werden? -> Daten aus Evaluation, die in Datenbank festgehalten werden, aus denen sich Tendenzen zum Trainieren der KI ergeben
 
 Was ist die "Blackbox KI"?
@@ -59,8 +59,8 @@ Was ist die "Blackbox KI"?
 
 ==== Ziel MVP
 
-* wichtigster Aspekt: nachweislich bessere Antworten als andere KIs auf dem Markt
-* nicht generell, sondern Spezialisierung auf sehr konkrete, begrenzte Fragen (keine Allgemeingültigkeit)
+* Wichtigster Aspekt: nachweislich bessere Antworten als andere KIs auf dem Markt
+* Nicht generell, sondern Spezialisierung auf sehr konkrete, begrenzte Fragen (keine Allgemeingültigkeit)
 
 ==== Was macht "HauKIvaluation"? 
 
@@ -76,23 +76,23 @@ Dauer: 10 Minuten
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Daniel
-|einige Reviews gemacht, Vorbereitung Meeting, Master-Brainstorming: Gestaltung der Anfragen (Klassen, DB, Experimente), neue Labels erstellen
+|Einige Reviews gemacht, Vorbereitung Meeting, Master-Brainstorming: Gestaltung der Anfragen (Klassen, DB, Experimente), neue Labels erstellen
 |Protokolle reviewen
 
 |Yannick
-|neue Issues schätzen
-|neues Issue wählen und bearbeiten
+|Neue Issues schätzen
+|Neues Issue wählen und bearbeiten
 
 |Parni
 |Protokoll Nachbearbeitung (fertig zum Review)
-|neues Issue wählen und bearbeiten
+|Neues Issue wählen und bearbeiten
 
 |Jonas
-|neue Issues schätzen, hat sich in eins eingetragen
+|Neue Issues schätzen, hat sich in eins eingetragen
 |Issue bearbeiten
 
 |Benjamin
-|in ein Issue eingeschrieben: Recherche dazu
+|In ein Issue eingeschrieben: Recherche dazu
 |Issue bearbeiten
 
 |Flo
@@ -100,7 +100,7 @@ Dauer: 10 Minuten
 |Beschäftigung mit Supabase, weiter am Labor arbeiten
 
 |Matthes
-|neue Issues schätzen, Review von Parnis Protokoll, neues Issue bearbeiten
+|Neue Issues schätzen, Review von Parnis Protokoll, neues Issue bearbeiten
 |Issue bearbeiten, Gedanken zum Video
 
 |Jakob
@@ -112,20 +112,20 @@ Dauer: 10 Minuten
 |Abwarten wegen Pipeline, dann fertigstellen; Grundstruktur Poster (mit Julia), sonst neues Issue suchen
 
 |Judith
-|neue Issues schätzen, Formular bearbeiten, Protokoll vorbereiten
+|Neue Issues schätzen, Formular bearbeiten, Protokoll vorbereiten
 |Protokoll & Formular fertigstellen, Auseinandersetzung mit Video
 
 |Ramón
-|neue Issues schätzen
-|neues Issue wählen und bearbeiten
+|Neue Issues schätzen
+|Neues Issue wählen und bearbeiten
 
 |Máté
 |Recherche bearbeiten (Review bitte), in neues Issue eingetragen
-|neues Issue bearbeiten
+|Neues Issue bearbeiten
 
 |Mohammed
 |Protokoll lesen, neue Issues angeschaut
-|neues Issue wählen und bearbeiten
+|Neues Issue wählen und bearbeiten
 |===
 
 === Daily Scrum Diskussion
@@ -133,11 +133,11 @@ Dauer: 10 Minuten
 Dauer: 8 Minuten
 
 . Lebenszeit eines Issue
-* zu Beginn des Sprintes wurden Issues bearbeitet, die noch im Refinement/ Estimation waren, um zügig in den Sprint zu starten
-* prinzipiell sollen Issues aber nach wie vor erst im Backlog sein, bevor sie bearbeitet werden
+* Zu Beginn des Sprintes wurden Issues bearbeitet, die noch im Refinement/ Estimation waren, um zügig in den Sprint zu starten.
+* Prinzipiell sollen Issues aber nach wie vor erst im Backlog sein, bevor sie bearbeitet werden.
 
 . Zeitaufwand zum Schätzen
-* Zeit, die zu Hause zum Schätzen von Issues angefallen ist, soll im Issue link:{issues-base}205[#205] erfasst werden
+* Zeit, die zu Hause zum Schätzen von Issues angefallen ist, soll im Issue link:{issues-base}205[#205] erfasst werden.
 
 === Ergänzung Workflow 
 
@@ -145,7 +145,7 @@ Dauer: 8 Minuten
 
 * Weight wird nur im Issue im Organisation-Repository angegeben, nicht im zugehörigen Klon in anderen Repos.
 
--> Grund: Statistik wird sonst verfälscht, weil Weight doppelt erfasst wird
+-> Grund: Statistik wird sonst verfälscht, weil Weight doppelt erfasst wird.
 
 ==== neue Labels
 
@@ -153,13 +153,13 @@ Dauer: 8 Minuten
 
 ==== Reviews
 
-* bitte Vorschläge der Reviewer mit entsprechender Funktion direkt umsetzen, weil thread direkt automatisch geschlossen wird 
-* Commit Message kann man so belassen wie vorgeschlagen (wichtig: "co-authored" drin lassen) (nicht vom Ausgegrauten verunsichern lassen, das wird direkt so übernommen)
+* Bitte Vorschläge der Reviewer mit entsprechender Funktion direkt umsetzen, weil thread direkt automatisch geschlossen wird.
+* Commit Message kann man so belassen wie vorgeschlagen. (wichtig: "co-authored" drin lassen) (nicht vom Ausgegrauten verunsichern lassen, das wird direkt so übernommen)
 
 ==== Ergänzung Rebase
 
 * "rerere": bei mehrfachem Rebase Cache von Git benutzen
-* zweite Variante: vor Rebase eigene Commits im Branch squashen, weil dann gibt es nur einen Merge Konflikt zu lösen (keine Lösung für uns, weil wir wollen ja die Historie)
+* Zweite Variante: vor Rebase eigene Commits im Branch squashen, weil dann gibt es nur einen Merge Konflikt zu lösen (keine Lösung für uns, weil wir wollen ja die Historie)
 
 => _Fazit: da müssen wir einfach durch_
 
@@ -207,8 +207,8 @@ Dauer: 30 Minuten
 
 Dauer: 5 Minuten
 
-* bitte nach wie vor durchführen, aber müssen nicht so viele Reviewer sein wie im letzten Sprint
-* nach wie vor soll Workflow mit einem Bachelor + einem Master eingehalten werden
+* Bitte nach wie vor durchführen, aber müssen nicht so viele Reviewer sein wie im letzten Sprint
+* Nach wie vor soll Workflow mit einem Bachelor + einem Master eingehalten werden
 
 [WARNING]
 Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeitplan funktioniert nicht!
@@ -220,22 +220,22 @@ Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeit
 Ansatz: @jonas.schwabe +
 Dauer: 25 Minuten
 
-* wir wollen Betreuern unter die Arme greifen durch KI, die präzise bei der Beantwortung von Fragen helfen kann
-* großer Fragenkatalog inkl. Antworten, die von Betreuern bewertet werden: daraus ergibt sich Katalog
-* mit Katalog soll die KI ihre Antworten verbessern
-* unsere Antwort soll durch Katalog besser sein als die Antwort anderer LLMs
-* spezifisch angepasst auf Betreuer -> Fokus auf Widerspruche im SGB
-* zum Katalog: Kontext anreichern, um bessere Antwortqualität zu verbessern
+* Wir wollen Betreuern unter die Arme greifen durch KI, die präzise bei der Beantwortung von Fragen helfen kann
+* Großer Fragenkatalog inkl. Antworten, die von Betreuern bewertet werden: daraus ergibt sich Katalog
+* Mit Katalog soll die KI ihre Antworten verbessern
+* Unsere Antwort soll durch Katalog besser sein als die Antwort anderer LLMs
+* Spezifisch angepasst auf Betreuer -> Fokus auf Widerspruche im SGB
+* Zum Katalog: Kontext anreichern, um bessere Antwortqualität zu verbessern
 
 ==== Stichwort: Elevator Pitch
 
 => _Vision verkaufen_ ("für die Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
 
-* beispielsweise fängt man dabei mit der Motivation/ Zielstellung an und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab
+* Beispielsweise fängt man dabei mit der Motivation/ Zielstellung an und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab.
 
 === Diskussion: soll Vision immer mit ins Protokoll?
 
-=> Gruppe hat sich mehrheitlich *dagegen* entschieden
+=> Gruppe hat sich mehrheitlich *dagegen* entschieden.
 
 == Agenda
 // Planung für das Meeting, wird normalerweise von den Mastern erstellt
