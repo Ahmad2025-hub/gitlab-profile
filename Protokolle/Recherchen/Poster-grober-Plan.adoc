@@ -1,0 +1,56 @@
+= Grober Plan für die Posterumsetzung
+
+== Inhaltliche Punkte des Projekts
+
+=== Motivation und Zielstellung (Warum?): Produktvision, verständliche Beschreibung der Aufgabe, wichtigsten Anforderungen
+
+==== Projektgrundlage
+Ideengeber des Projekts ist das *Betreuungsbüro Rechtliche Betreuung Hauk*, in welchem Vater (Amtsgericht-bestellter Betreuer) und Sohn (Sozialpädagoge in Ausbildung) gemeinsam arbeiten. Sie betreuen aktuell ca. 85 Menschen. Sie sind in verschiedensten regionalen und überregionalen Netzwerken unterwegs. Die Arbeit hat sich in den letzten Jahren extrem verkompliziert durch steigende Anforderungen auf behördlicher, sozialer aber auch juristischer Ebene.
+
+Die rechtliche Betreuung unterstützt Erwachsene, die ihre Angelegenheiten krankheits- oder behinderungsbedingt nicht selbst regeln können. Es gibt Berufs- und ehrenamtliche Betreuer – Letztere brauchen keine Ausbildung. Erst seit 2023 ist für neue Berufsbetreuer eine Qualifizierung Pflicht. Dadurch unterscheidet sich das Wissensniveau stark, was die Betreuungsqualität erheblich beeinflusst.
+
+==== Beschreibung des Problems
+Rechtliche Betreuer stehen vor zwei großen Herausforderungen: mangelndem Zugang zu verlässlichem Fachwissen und einem niedrigen Digitalisierungsgrad. Ehrenamtliche Betreuer verfügen oft über kein strukturiertes Basiswissen, während selbst ausgebildete Berufsbetreuer im Alltag mit komplexen Fragen und unübersichtlichen Rechtslagen konfrontiert sind. Gleichzeitig sind bestehende Softwarelösungen unhandlich und bieten wenig Mehrwert gegenüber analogen Arbeitsweisen.
+
+==== Produktvision
+Wir entwickeln einen Chatbot, der in der Lage ist, auf soziale und rechtliche Fragen zu antworten. Um die Qualität der Beratung kontinuierlich zu verbessern, werden die generierten Antworten anschließend den Personen zur Verfügung gestellt, deren Bewertung für uns wichtig ist (z.B. rechtliche Betreuerinnen). Diese Personen können die Antworten dann als _hilfreich_ oder _unzureichend_ bewerten. Sowohl die gestellten Fragen als auch die Antworten und die jeweiligen Bewertungen werden in einer Datenbank gespeichert. Unser übergeordnetes Ziel ist es, die Qualität des Chatbots durch besseren Kontextbezug zu steigern, sodass er am Ende Antworten liefern kann, die für die jeweiligen Personas wirklich hilfreich sind.
+
+*Wichtigste Anforderungen an unsere Lösung:*
+
+* Zugriff auf geprüftes, verständlich aufbereitetes Fachwissen, auch für Laien
+* Fallbezogene Empfehlungen bei Unsicherheiten im Betreuungsalltag
+* Benutzerfreundliche, digitale Werkzeuge, die bestehende Prozesse unterstützen statt sie zu ersetzen
+* Erhöhung der Handlungssicherheit, besonders bei Zuständigkeiten und häufigen Betreuungsfragen
+* Niedrige Einstiegshürde für die Nutzung – auch ohne IT-Kenntnisse
+
+
+=== Vorgehen (Wie?): Hier wird der Ansatz und die Lösungsidee beschrieben. Wie (Entwicklungsmaßnahmen, Methoden, Technologien) wird etwas gelöst?
+
+* Tech Stack: 
+** Nginx
+** Python Fast API
+** SvelteKit
+** Docker
+** Playwright
+** Supabase PostgreSQL
+
+include::../Dokumentation/Architektur.adoc[Architektur]
+
+=== Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?): aktuelle Funktionalitäten (User Stories), Screenshots, geplante Schritte
+
+== Grobe Struktur
+
+. Titel, HauKi Logo?, Projektkennzeichen
+. Projektvorstellung, Anforderung und Vision
+. Technologien und Entwicklungsmaßnahmen
+. Team, QR-Code, Sponsoren und HTWK Logo
+
+== Anforderungen
+
+* Das Poster wird auf A0 im Hochformat gedruckt werden, Überschrift: ca. 80 pt, Zwischenüberschriften: ca. 40 pt
+* Projektkennzeichen (Buchstabe) muss am rechten oberen Rand mit Schriftgröße 80 pt vorhanden sein
+* Projektsponsoren (Unternehmensname) und Titel des Projektes muss genannt werden. 
+* Ein QR-Code muss angezeigt werden, der erlaubt, die Demo aufzurufen bzw. zu nutzen
+* Die Namen der Teammitglieder sollen angezeigt werden
+* Am unteren Rand des Posters muss folgende Zeile dargestellt sein: Softwareprojekt I + Projektmanagementpraktikum I – Sommersemester 2025 – Dozenten: Prof. Dr. Andreas Both, Tobias Höppner
+* Das Logo der HTWK Leipzig muss im Poster eingebettet werden
