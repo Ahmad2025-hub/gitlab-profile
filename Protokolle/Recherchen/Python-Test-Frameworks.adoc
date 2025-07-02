@@ -219,8 +219,6 @@ Für unser Projekt empfehlen wir folgende Kombination von Test-Frameworks basier
 * `Playwright` für automatische UI-Tests der Weboberfläche, um typische Nutzerinteraktionen zuverlässig zu prüfen.
 
 Diese Auswahl ermöglicht ein effektives Test-Setup mit guter Abdeckung aller relevanten Systemebenen.
-
-
 == Optionale Frameworks
 
 === 4. doctest
