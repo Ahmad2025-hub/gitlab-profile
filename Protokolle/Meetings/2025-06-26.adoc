@@ -67,6 +67,28 @@ Was ist die "Blackbox KI"?
 * Fragen mit unterschiedlichen Antworten den Betreuern vorlegen und aus deren Bewertung die Qualität der KI beurteilen
 * Beispiel: wir haben der KI fünf verschiedene Dokumente gegeben und stellen fest, dass Dokument zwei immer sehr hilfreich für Antwortqualität ist, während Dokument fünf eher unnütz ist und ggf. ausgeschlossen werden kann
 
+==== Ansatz Ende des Meetings
+
+Ansatz: @jonas.schwabe +
+Dauer: 25 Minuten
+
+* Wir wollen Betreuern unter die Arme greifen durch KI, die präzise bei der Beantwortung von Fragen helfen kann
+* Großer Fragenkatalog inkl. Antworten, die von Betreuern bewertet werden: daraus ergibt sich Katalog
+* Mit Katalog soll die KI ihre Antworten verbessern
+* Unsere Antwort soll durch Katalog besser sein als die Antwort anderer LLMs
+* Spezifisch angepasst auf Betreuer -> Fokus auf Widerspruche im SGB
+* Zum Katalog: Kontext anreichern, um bessere Antwortqualität zu verbessern
+
+==== Stichwort: Elevator Pitch
+
+=> _Vision verkaufen_ ("für die Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
+
+* Beispielsweise fängt man dabei mit der Motivation/ Zielstellung an und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab.
+
+=== Diskussion: soll Vision immer mit ins Protokoll?
+
+=> Gruppe hat sich mehrheitlich *dagegen* entschieden.
+
 === Stand-up
 
 Dauer: 10 Minuten
@@ -212,30 +234,6 @@ Dauer: 5 Minuten
 
 [WARNING]
 Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeitplan funktioniert nicht!
-
-=== Wiedergabe der Projektvision II
-
-==== Ansatz Ende des Meetings
-
-Ansatz: @jonas.schwabe +
-Dauer: 25 Minuten
-
-* Wir wollen Betreuern unter die Arme greifen durch KI, die präzise bei der Beantwortung von Fragen helfen kann
-* Großer Fragenkatalog inkl. Antworten, die von Betreuern bewertet werden: daraus ergibt sich Katalog
-* Mit Katalog soll die KI ihre Antworten verbessern
-* Unsere Antwort soll durch Katalog besser sein als die Antwort anderer LLMs
-* Spezifisch angepasst auf Betreuer -> Fokus auf Widerspruche im SGB
-* Zum Katalog: Kontext anreichern, um bessere Antwortqualität zu verbessern
-
-==== Stichwort: Elevator Pitch
-
-=> _Vision verkaufen_ ("für die Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
-
-* Beispielsweise fängt man dabei mit der Motivation/ Zielstellung an und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab.
-
-=== Diskussion: soll Vision immer mit ins Protokoll?
-
-=> Gruppe hat sich mehrheitlich *dagegen* entschieden.
 
 == Agenda
 // Planung für das Meeting, wird normalerweise von den Mastern erstellt
