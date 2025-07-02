@@ -45,8 +45,8 @@
 
 === Verschlossene Tür
 
-* Erinnerungsmail ~15 Minuten vor Beginn
-* Hackathon Raum über Raumbuchung aussuchen, dann per Mail Reservierung bei Hr. Höppner anfragen
+* Erinnerungsmail ~15 Minuten vor Beginn an Hr. Höppner
+* Raum für Hackathon über Raumbuchung aussuchen, dann per Mail Reservierung bei Hr. Höppner anfragen
 ** Workshopsraum in der Bibliothek reservieren
 
 == Agenda
