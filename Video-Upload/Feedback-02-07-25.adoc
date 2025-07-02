@@ -3,19 +3,13 @@
 == Geklärte Fragen
 
 * [x] wer kann sich vorstellen explizit im Video vorzukommen? +
-** ``im Video gezigt werden``
+** ``im Video gezeigt werden``/ ``als Voiceover``
 
 *** Julia
 *** Flo
 *** Ahmad
-*** (Matthes)
-
-** ``als Voiceover``
-
 *** Mose
-*** Julia
 *** Jakob
-*** Wanda
 *** Daniel
 *** (Matthes)
 
@@ -24,7 +18,7 @@
 
 * [x] wenn sich noch jemand der Planung o.ä. anschließen will, gerne bei Matthes oder Judith melden
 
-* [x] Planung wird hauptsächlich über Discord laufen (es würde auch Mattermost gehen).
+* [x] Planung wird hauptsächlich über Discord laufen (es würde auch Mattermost gehen). TO-DO: Mattermost Gruppe erstellen
 
 
 == genauerer Plan zum Video:
