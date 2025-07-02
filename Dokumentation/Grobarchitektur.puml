@@ -1,6 +1,7 @@
 @startuml Grobarchitektur
 
 left to right direction
+skinparam linetype ortho
 skinparam componentStyle uml2
 
 actor Samuel
@@ -12,7 +13,7 @@ package "User Interface" {
 }
 
 package "Server" {
-  [SvelteKit Frontend] as Frontend
+  [SvelteKit] as Frontend
   [Supabase DB] as Supabase
   [HauKI Core] as Core
   [OpenWebUI] as WebUI
@@ -50,7 +51,7 @@ Router --> Ollama
 
 Devs --> VSCode
 VSCode --> MakeExp
-MakeExp --> Supabase
+MakeExp <--> Supabase :   Datenaustausch 
 
 note right of MakeExp
   experiment_id
