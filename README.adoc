@@ -29,11 +29,19 @@ link:Protokolle[]
 
 https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki/[HauKI]: Zentrales Element von HauKI zur Verbesserung der Antwortqualität
 
-https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/haukibase/[HauKIbase]: Storagebackend von HauKI
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/haukibase/[HauKIbase]:
+Unsere zentrale Datenbank welche auf einer objektorientieren relationalen Datenbank basiert (PostgreSQL)
+
 
 https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/open-webui-fork/[HauKIchat]: Der Chat von HauKI, basierend auf dem Open-Source-Programm OpenWebUI
 
 https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/haukivaluation/[HauKIvaluation]: Frontend für die Evaluation von Antworten zur Verbesserung der Antwortqualität von HauKI
+
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-extractor/[GitLab-Extractor:]
+Skript zum Auslesen der in GitLab getrackten Zeitaufwände. Inklusive Aufarbeitung der Daten für die Nutzung innerhalb des Projekts
+
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/ticket-estimation/[Ticket-Estimation]
+Anwendung zur asynchronen Aufwandsschätzung von Tickets unter Einsatz von Svelte
 
 == Projektursprung
 
