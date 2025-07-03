@@ -42,52 +42,24 @@
 [NOTE]
 link:README.adoc[] im Orga-Repo soll die Vision aufzeigen. Falls hier fehlende Aspekte auffallen, gerne Rückmeldung geben.
 
+Stichwort Elevator Pitch: _Vision verkaufen_ ("während der Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
+
+Vorschlag für die Struktur der Projektvision wäre, dass man mit der Motivation / Zielstellung anfängt und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab.
+
+Für die Zukunft hat die Gruppe sich mehrheitlich *dagegen* entschieden diesen Abschnitt ins Protokoll aufzunehmen.
+
 ==== Ansatz Beginn des Meetings
 
 Ansatz: @matthes.boettcher +
 Dauer: 15 Minuten
 
-* Unsere Motivation: Sozialarbeiter sehen sich im rechtlichen Bereich mit Schwierigkeiten konfrontiert, weil keine Ausbildung (nicht ganz richtig: gibt seit ein paar Jahren Ausbildung, außerdem ist Zertifikat nötig für Beruf)
-* Idee des Sponsors: Hilfestellung durch KI
-* Übergeordnetes Ziel: KI-Anwendung, die Fragen zur rechtlichen Betreuung beantworten kann
-* Wie sollen gute Antworten geliefert werden? -> Daten aus Evaluation, die in Datenbank festgehalten werden, aus denen sich Tendenzen zum Trainieren der KI ergeben
-
-Was ist die "Blackbox KI"?
-
-. Fragen generieren & beantworten (Fragenkatalog)
-. Wir trainieren (zunächst) kein eigenes LLM, sondern versuchen die Anfragen zu verbessern: Kleine Verbesserung durch Prompt Engineering bzw. Anpassung der Instruktion möglich, aber wir konzentrieren uns auf die Verbesserung durch Kontext-Erweiterung. Da dies effektiver (wenn auch nicht effizienter) sein soll.
-
-==== Ziel MVP
-
-* Wichtigster Aspekt: nachweislich bessere Antworten als andere KIs auf dem Markt
-* Nicht generell, sondern Spezialisierung auf sehr konkrete, begrenzte Fragen (keine Allgemeingültigkeit)
-
-==== Was macht "HauKIvaluation"? 
-
-* Fragen mit unterschiedlichen Antworten den Betreuern vorlegen und aus deren Bewertung die Qualität der KI beurteilen
-* Beispiel: wir haben der KI fünf verschiedene Dokumente gegeben und stellen fest, dass Dokument zwei immer sehr hilfreich für Antwortqualität ist, während Dokument fünf eher unnütz ist und ggf. ausgeschlossen werden kann
 
 ==== Ansatz Ende des Meetings
 
 Ansatz: @jonas.schwabe +
 Dauer: 25 Minuten
 
-* Wir wollen Betreuern unter die Arme greifen durch KI, die präzise bei der Beantwortung von Fragen helfen kann
-* Großer Fragenkatalog inkl. Antworten, die von Betreuern bewertet werden: daraus ergibt sich Katalog
-* Mit Katalog soll die KI ihre Antworten verbessern
-* Unsere Antwort soll durch Katalog besser sein als die Antwort anderer LLMs
-* Spezifisch angepasst auf Betreuer -> Fokus auf Widerspruche im SGB
-* Zum Katalog: Kontext anreichern, um bessere Antwortqualität zu verbessern
 
-==== Stichwort: Elevator Pitch
-
-=> _Vision verkaufen_ ("für die Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
-
-* Beispielsweise fängt man dabei mit der Motivation/ Zielstellung an und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab.
-
-=== Diskussion: soll Vision immer mit ins Protokoll?
-
-=> Gruppe hat sich mehrheitlich *dagegen* entschieden.
 
 === Stand-up
 
