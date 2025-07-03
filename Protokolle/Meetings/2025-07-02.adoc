@@ -1,0 +1,188 @@
+:issues-base: ../../issues/
+:toc:
+:toc-title:
+:toclevels: 2
+
+= Protokoll 2025-06-25: Open Workspace und 
+
+== Formalia
+
+[cols="4*"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-02
+|13:45 bis 17:00 Uhr
+|LI119-S
+|@ramon.hinke
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mose Schmiedel
+. Parnian Hajian
+. Ramon Hinke
+. Ahmad Al Khatib
+. Wanda Silberhorn
+. Yannick Poitzsch
+. Kevin Viehweger
+. Julia Liese
+====
+
+== Ergebnisse
+
+=== Open Workspace/Konsultation mit Prof. Both
+
+Dauer: 75 Minuten
+
+=== Projektvision 
+
+Leitung: @daniel.kretschmer +
+Dauer: 15 Minuten
+
+Die Projektvision wurde von @jakob.glück und @ahmad.al.khatib vorgestellt.
+
+=== Stand-up
+
+Leitung: @daniel.kretschmer +
+Dauer: 15 Minuten
+
+[cols="3*"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Yannick
+|Issue angeschaut, sowie sich mit verwanden Issues beschäftigt
+|Issue beginnen, Diskussionspunkte klären
+
+|Parnian
+|Protokoll geschrieben, mit Klassendiagramm der Architektur beschäftigt und bearbeitet
+|Diese Aufgaben beenden
+
+|Judith
+|Protokoll geschrieben, Formular bearbeitet, Gedanken zum Video gemacht
+|Formular und Video-Issue weiter machen
+
+|Mate 
+|Issue beendet
+|Neues Issue nehmen
+
+|Ahmad
+|Issue bearbeitet, technische Probleme gelöst
+|Neues Issue nehmen
+
+|Ramón
+|Issue bearbeitet
+|Issue beenden, Protokoll schreiben
+
+|Mose
+|Reviews gemacht, mit Problemen des HTWK-Server auseinandergesetzt, Konsultation mit Both
+|Issues reviewen, Konsultation mit Both auswerten
+
+|Julia
+|Angefangen Plakat-Issue zu bearbeiten
+|Poster-Issue fertigstellen
+
+|Wanda
+|Angefangen Plakat-Issue zu bearbeiten, in SvelteKit weiter eingearbeitet
+|Plakat-Issue fertigstellen
+
+|Kevin
+|Protokolle gelesen, Issues angeschaut
+|Video-Issue bearbeiten
+
+|Daniel
+|Konsultation mit Both, Protokolle gereviewed, neue Repos bearbeitet, Orga-Sachen
+|Protokoll von Konsultation machen, Protokolle reviewen
+
+|Florian
+|Vorstellung von HauKILab für Konsultation mit Both vorbereitet
+|HauKILab weiter bearbeiten und verbessern, Aufgaben daraus erstellen
+
+|Jonas
+|Technische Probleme behoben, Docker, etc. neu aufgesetzt
+|Issue bearbeiten
+
+|Matthes
+|Video-Issue bearbeitet, Reviews gemacht, Issue genommen
+|weiter an Issues arbeitem
+
+|Jakob
+|Isseu weiter gemacht, weiter mit docker compose beschäftigt und bearbeitet
+|weiter mit docker compose und issue beschäftigen
+|===
+
+==== Ergebnisse
+
+. Konsultation mit Prof. Both, genaueres folgt demnächst
+. Wenig Fortschritt zu letzer Woche, obwohl es genug Aufgaben gibt, die gelöst werden können
+
+=== Fragen/Diskussion
+
+Dauer: 10 Minuten
+
+Auf die Frage, wie die Beantwortung der Fragen des Formulares, durch die Sozialarbeiter, technisch ablaufen soll, wurde sich darauf geeinigt, dass es am Ende des Fragebogens einen Submit-Button geben soll. Von der Datenbank seite her, muss nichts extra gemacht werden. Außerdem ist eine extreme Absicherung aller möglichen auftretenden Fehler unrelevant, da es zuwenig Nutzer gibt.  
+
+=== Anmerkungen zur Arbeitsweise
+
+Leitung: @daniel.kretschmer +
+Dauer: 20 Minuten
+
+* Allen Teammitgliedern sollte bewusst sein,dass alle im selben Boot sitzen und auch jeder jeden beeinflusst.
+
+* Der zurzeit unterschiedliche Anteil an Arbeitsaufwand, sollte verändert werden. 
+
+* Häufige Stagnation der Arbeit, durch großteils ungeklärte Fragen, sollte durch deutlich mehr Kommunikation über zB. mattermost gelöst werden. 
+
+* Nicht alle Fragen sind Teamrelevant und müssen in einem Meeting geklärt werden.
+
+==== Anmerkungen zu Reviews
+
+* Die Stagnation der Reviews, aus der unmittlebar eine Verlangsamung des Arbeitstempos folgt, sollte behoben werden. 
+
+* Teammitglieder, welche an wenigeren oder leichteren Issues sitzen, sollten vermehrt beginnen die Reviews zu machen.
+
+=== Organisatorisches
+
+Leitung: @daniel.kretschmer +
+Dauer: 10 Minuten
+
+* Die Meetings werden jetzt versucht kürzer zu halten, damit es mehr Zet zum arbeiten gibt.
+
+* Taget, parent, status und weight soll nur im Organisations-Issue vorhanden sein. Restlichen Methadaten sollen aber alle in den jeweilig dazugehörigen Issues gesetzt werden.
+
+=== Kurzbesprächung zum Video
+
+Leitung: @judith.schmiedchen +
+Dauer: 20 Minuten
+
+* Video beinhaltet dreiteilige Struktur:
+
+. Motivation und Zielstellung
+. Umsetzung
+. Erkenntnisse, Ergebnisse und nächste Schritte
+
+* Teamrelevante Umfragen wurden bei Mattermost gestellt.
+
+=== Open Workspace
+
+Dauer: 30 Minuten
+
+== Agenda
+. Open Workspace/Konsultation mit Prof. Both
+. Projektvision
+. Stand-up
+. Fragen/Diskussion
+. Anmerkungen zur Arbeitsweise
+..Anmerkungen zu Reviews
+. Organisatorisches
+. Kurzbesprechung zum Video
+. Open Workspace
