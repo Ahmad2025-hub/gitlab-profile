@@ -5,7 +5,7 @@
 
 == Motivation und Zielstellung (Warum?)
 
-* *Kurzbeschreibung*: Produktvision, verständliche Beschreibung der Aufgabe, wichtigste Anforderungen
+* *Kurzbeschreibung*: Produktvision, verständliche Beschreibung der Aufgabe, wichtigste Anforderungen und Ziele 
 * Es wird ein Einstieg ins Thema rechtliche Betreuung/ *"Betreuungsintelligenz"* geboten.
 * Es wird ein grundlegendes Verständnis aufgebaut, *woran* wir arbeiten und *warum* es diese Technologie braucht.
 
@@ -68,7 +68,7 @@ image::Design-Thinking/Papier-Prototypen/Ansichten/Finaler_Prototyp-View_2.jpg[F
 
 * Authentisch, nahbar, sympathisch
 * Fokus auf Antworten, ggf. unterlegt mit leiser Musik
-* gerne Bauchbinde bei Samuel, für Teammitglieder bietet es sich in diesem Abschnitt noch nicht an
+* gerne Bauchbinde bei Samuel, für Teammitglieder bietet es sich in diesem Abschnitt noch nicht an, höchstens bei dem Interview Papierprototyping
 
 == Umsetzung/ Methoden & Technologien (Wie?)
 
@@ -82,7 +82,7 @@ image::Design-Thinking/Papier-Prototypen/Ansichten/Finaler_Prototyp-View_2.jpg[F
 
 Dauer: ca. 40 Sek.
 
-* *Szene:* Eine Person des Entwicklungsteams setzt sich mit Laptop an Tisch (Ahmad oder Flo?)
+* *Szene:* Eine Person des Entwicklungsteams setzt sich mit Laptop an Tisch (Flo?)
 * *Kamera:* 
 ** statische Halbnahe auf interviewte Person
 ** B-Rolls aus Meeting, z.B. alle kommen rein und setzen sich, Person an der Tafel, Diskussion
@@ -124,7 +124,7 @@ Dauer: ca. 40 Sek.
 
 * Nüchtern, gefasst, strukturiert
 * merkbarer Wechsel in den Arbeitsbereich -> Ortswechsel in Seminarraum, möglicherweise andere Hintergrundmusik
-* gerne die einzelnen Sprecher taufen
+* Die einzelnen Sprecher mit Bauchbinde darstellen 
 
 == Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?)
 
@@ -150,7 +150,7 @@ Dauer: ca. 30 Sek.
 
 Dauer: ca. 40 Sek.
 
-* *Szene:* Diesselbe oder andere Person(en) aus vorherigem Interview, selbes oder ähnliches Setting
+* *Szene:* Diesselbe oder andere Person(en) aus vorherigem Interview, selbes Setting
 * *Kamera:*
 ** statische Halbtotale/ Totale auf Sprecher
 ** B-Rolls: Scrollen durch eine Datenbank
@@ -174,10 +174,14 @@ Dauer: ca. 40 Sek.
 === Visuelle Gestaltung & Stimmung
 
 * Optimistisch, verständlich
-* Setting ändert sich erneut: wir verlassen den Arbeitsbreich wieder und stehen jetzt bei der Präsentation
+* Setting ändert sich erneut: wir verlassen den Arbeitsbreich (von Methoden/ Technologien) und beenden das Video mit einem entspannten Setting im Ausblick, den Ergebnissen und Erkenntnissen  
 
 === Endfolie
 
 Dauer: 5 Sek.
 
 identisch mit Startfolie
+
+=== Bemerkung: 
+
+Zur Gesamtzeit von 5:55 min kommen noch ca. 20 Sek. dazu, weil B-Roll-Aufnahmen als Übergänge zwischen Interviews und thematischen Abschnitten verwendet werden. 
