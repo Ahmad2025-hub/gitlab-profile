@@ -14,10 +14,25 @@
 |
 |Matthes
 
+|Sony Alpha 6300
+|Kamera
+|3.5mm stereo input, micro USB, micro HDMI, 4K mit 24fps, S-Log2, 8-Bit-Farbtiefe 
+|Kevin
+
 |Rollei
 |Stativ
 |
 |Matthes
+
+|Togopod
+|Stativ
+|maximale Höhe: 1.70m, Dreibein 
+|Kevin
+
+|DJI Ronin Sc 
+|Gimbal
+|mechanischer 3-Achsen-Gimbal 
+|Kevin
 
 |???
 |Kameramikrofon
