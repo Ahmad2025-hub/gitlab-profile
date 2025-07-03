@@ -119,6 +119,7 @@ Dauer: ca. 40 Sek.
 ** Wie trainieren wir die LLM?
 ** Wieso spricht man von der "Blackbox KI"?
 ** Welche Vor- und Nachteile hat diese Herangehensweise?
+** Wie funktioniert Empirische Softwareentwicklung?
 
 === Visuelle Gestaltung & Stimmung
 
@@ -131,20 +132,6 @@ Dauer: ca. 40 Sek.
 * *Kurzbeschreibung*: aktuelle Funktionalitäten (User Stories), Screenshots, geplante Schritte
 * Unser *aktueller Stand* wird präsentiert.
 * Es wird ein Ausblick gegeben auf das, was in *Planung* ist.
-
-=== Interview: MVP & HauKI
-
-Dauer: ca. 30 Sek.
-
-* *Szene:* Eine oder zwei Personen des Entwicklungsteams nehmen Platz auf einem Sofa/ Sitzecke 
-* *Kamera:*
-** statische Halbtotale/ Totale auf Sprecher
-** B-Rolls: Standup während des Meetings
-* *Fragen:*
-** Was ist HauKI? Was kann es bisher? (Stichwort: Widersprüche im SGB)
-** Was macht HauKI besser als herkömmliche LLMs? (für unseren speziellen Fall)
-* *Einblendung:*
-** Unterhaltung mit HauKI
 
 === Interview: HauKIvaluation
 
@@ -160,6 +147,20 @@ Dauer: ca. 40 Sek.
 * *Einblendung:*
 ** HauKIvaluation: Bewertung setzen und abschicken
 
+=== Interview: MVP & HauKI
+
+Dauer: ca. 30 Sek.
+
+* *Szene:* Eine oder zwei Personen des Entwicklungsteams nehmen Platz auf einem Sofa/ Sitzecke 
+* *Kamera:*
+** statische Halbtotale/ Totale auf Sprecher
+** B-Rolls: Standup während des Meetings
+* *Fragen:*
+** Was ist HauKI? Was kann es bisher? (Stichwort: Widersprüche im SGB)
+** Was macht HauKI besser als herkömmliche LLMs? (für unseren speziellen Fall)
+* *Einblendung:*
+** Unterhaltung mit HauKI
+
 === Ausblick (Stimmen aus dem Team)
 
 Dauer: ca. 40 Sek.
@@ -169,7 +170,7 @@ Dauer: ca. 40 Sek.
 ** Statische Halbnahe auf die interviewten Personen, abschließen mit Aufnahme vom gesamten Team
 * *Fragen:*
 ** Welche Herausforderungen mussten bezwungen werden? (rechtliche Betreuung ist für uns alle Neuland, empirische Softwareentwicklung (LLM zuschneiden, vor allem in Nischendomäne), Communication is Key)
-** Wo soll es hingehen? (MVP erweitern? -> nochmal bei Mastern nachfragen)
+** Wo soll es hingehen? (MVP erweitern? -> nochmal bei Mastern nachfragen, evtl. Samu nochmal ins Endwort einbinden)
 
 === Visuelle Gestaltung & Stimmung
 
