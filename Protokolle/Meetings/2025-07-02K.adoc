@@ -25,13 +25,15 @@
 
 == Ergebnisse
 
-=== ER-Diagramm
+=== ER-Diagramm aus link:{issues-base}270[#270]
 
+* Kreisbeziehung entfernt
+* Übersetzung in Tabellenmodell besprochen
 * Kardinalitäten überarbeiten
 * Dummydatenbank anlegen
 ** SELECT Statements für bekannte Anwendungsfälle erarbeiten
 
-=== Klassendiagramm
+=== Klassendiagramm für HauKIlabs in HauKI
 
 * Datenbank möglichst viel übernehmen lassen
 ** Views oder Prepared-Statements
@@ -42,6 +44,10 @@
 === Rechtsausschluss
 
 * Justiziar fragen
+* Für Projekt nicht notwendig
+** Da wir im Rahmen von Lehre und Forschung sind
+** Das Produkt soll nicht im Rahmen des Moduls veröffentlicht werden
+** Wir arbeiten die ganze Zeit mit einem Prototypen in einer Testumgebung
 
 === Verschlossene Tür
 
