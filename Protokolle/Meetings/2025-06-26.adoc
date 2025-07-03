@@ -53,13 +53,10 @@ Für die Zukunft hat die Gruppe sich mehrheitlich *dagegen* entschieden diesen A
 Ansatz: @matthes.boettcher +
 Dauer: 15 Minuten
 
-
 ==== Ansatz Ende des Meetings
 
 Ansatz: @jonas.schwabe +
 Dauer: 25 Minuten
-
-
 
 === Stand-up
 
