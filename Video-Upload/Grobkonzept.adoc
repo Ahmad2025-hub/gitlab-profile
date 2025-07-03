@@ -50,7 +50,7 @@ Dauer: ca. 40 Sek.
 
 Dauer: ca. 40 Sek.
 
-* *Szene:* Eine der zuvor interviewten Teammitglieder erklärt den Prozess, wie wir zur Chatanwendung gekommen sind (Flo oder Daniel?)
+* *Szene:* Eine der zuvor interviewten Teammitglieder erklärt den Prozess, wie wir zur Chatanwendung gekommen sind
 * *Kamera:*
 ** Statische Halbnahe auf die interviewte Person
 * *Fragen:*
@@ -59,8 +59,8 @@ Dauer: ca. 40 Sek.
 ** Auf welche Probleme ist die Gruppe gestoßen? (z.B. abgelehnte Vorschläge)
 ** Wie sieht der finale Prototyp aus? Was soll er können?
 * *Einblendungen:* 
-** schnell, überblicksmäßig verschiedene Prototypen (gerne auch im Papierentwurf)
-** zum Schluss: Fokus auf finalen Prototypen (am besten digitalisiert)
+** Schnell, überblicksmäßig verschiedene Prototypen (gerne auch im Papierentwurf)
+** Zum Schluss: Fokus auf finalen Prototypen (am besten digitalisiert)
 
 image::Design-Thinking/Papier-Prototypen/Ansichten/Finaler_Prototyp-View_2.jpg[Finaler Prototyp – Ansicht 2]
 
@@ -68,29 +68,27 @@ image::Design-Thinking/Papier-Prototypen/Ansichten/Finaler_Prototyp-View_2.jpg[F
 
 * Authentisch, nahbar, sympathisch
 * Fokus auf Antworten, ggf. unterlegt mit leiser Musik
-* gerne Bauchbinde bei Samuel, für Teammitglieder bietet es sich in diesem Abschnitt noch nicht an, höchstens bei dem Interview Papierprototyping
+* Gerne Bauchbinde bei Samuel, für Teammitglieder bietet es sich in diesem Abschnitt noch nicht an, höchstens bei dem Interview Papierprototyping
 
 == Umsetzung/ Methoden & Technologien (Wie?)
 
 * *Kurzbeschreibung*: Hier wird der Lösungsansatz und die technische Lösungsidee beschrieben. Wie wird etwas gelöst? Welche Architektur wurde gewählt?
 * Es wird ein Überblick über die *eingesetzten Technologien* gegeben.
-* Unser Plan zum *Training* des LLM/ Verbesserung der Anfragen wird verständlich gemacht.
-
-(Die Interviews "Open WebUI" und "Blackbox KI" müsste man ggf. tauschen)
+* Unser Plan zur *empirischen Softwareentiwcklung*/Verbesserung der Antwortqualität wird verständlich gemacht.
 
 === Interview: Schaubild
 
 Dauer: ca. 40 Sek.
 
-* *Szene:* Eine Person des Entwicklungsteams setzt sich mit Laptop an Tisch (Flo?)
+* *Szene:* Eine Person des Entwicklungsteams setzt sich mit Laptop an Tisch, sehr grundlegender Entwurf
 * *Kamera:* 
-** statische Halbnahe auf interviewte Person
+** Statische Halbnahe auf interviewte Person
 ** B-Rolls aus Meeting, z.B. alle kommen rein und setzen sich, Person an der Tafel, Diskussion
 * *Fragen:*
-** Woher bekommt unser Chat Input? (Datenbank)
-** Woher bekommt die Datenbank Input? (Evaluation)
+** Wie setzen wir LLMs für unseren Chat ein?
+** Wofür brauchen wir Experimente?
 * *Einblendung:*
-** entsprechendes Schaubild (digitalisiert und vereinfacht), Zooms im Simple Club Stil
+** Entsprechendes Schaubild (digitalisiert und vereinfacht), Zooms im Simple Club Stil
 
 image::Assets/Bilder/Protokoll-Architektur.jpg[Schaubild]
 
@@ -98,33 +96,33 @@ image::Assets/Bilder/Protokoll-Architektur.jpg[Schaubild]
 
 Dauer: ca. 30 Sek.
 
-* *Szene:* Eine andere Person des Entwicklungsteams sitzt mit Laptop am Tisch (Mose oder Jakob?)
+* *Szene:* Eine andere Person des Entwicklungsteams sitzt mit Laptop am Tisch
 * *Kamera:*
-** statische Halbnahe auf interviewte Person
+** Statische Halbnahe auf interviewte Person
 ** B-Rolls, z.B. zwei Personen schauen auf selben Bildschirm, over-the-shoulder einer Unterhaltung mit Open WebUI
 * *Fragen:*
 ** Was ist Open WebUI?
 ** Wieso bietet sich der Einsatz für uns an?
 ** Welche Herausforderungen gibt/ gab es?
 
-=== Interview: Blackbox KI
+=== Interview: Blackbox KI/ empirische Softwareentwicklung
 
 Dauer: ca. 40 Sek.
 
-* *Szene:* Eine weitere Person des Entwicklungsteams sitzt mit Laptop am Tisch (Julia oder Daniel?)
+* *Szene:* Eine weitere Person des Entwicklungsteams sitzt mit Laptop am Tisch
 * *Kamera:*
-** statische Halbnahe auf interviewte Person
+** Statische Halbnahe auf interviewte Person
 ** B-Rolls, z.B. over-the-shoulder auf Code, noch mehr Meeting
 * *Fragen:*
-** Wie trainieren wir die LLM?
+** Wie funktioniert Kontexterweiterung bei LLMs?
 ** Wieso spricht man von der "Blackbox KI"?
 ** Welche Vor- und Nachteile hat diese Herangehensweise?
-** Wie funktioniert Empirische Softwareentwicklung?
+** Wie funktioniert empirische Softwareentwicklung?
 
 === Visuelle Gestaltung & Stimmung
 
 * Nüchtern, gefasst, strukturiert
-* merkbarer Wechsel in den Arbeitsbereich -> Ortswechsel in Seminarraum, möglicherweise andere Hintergrundmusik
+* Merkbarer Wechsel in den Arbeitsbereich -> Ortswechsel in Seminarraum, möglicherweise andere Hintergrundmusik
 * Die einzelnen Sprecher mit Bauchbinde darstellen 
 
 == Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?)
@@ -137,7 +135,7 @@ Dauer: ca. 40 Sek.
 
 Dauer: ca. 40 Sek.
 
-* *Szene:* Diesselbe oder andere Person(en) aus vorherigem Interview, selbes Setting
+* *Szene:* Eine oder zwei Personen des Entwicklungsteams nehmen Platz auf einem Sofa/ Sitzecke 
 * *Kamera:*
 ** statische Halbtotale/ Totale auf Sprecher
 ** B-Rolls: Scrollen durch eine Datenbank
@@ -151,9 +149,9 @@ Dauer: ca. 40 Sek.
 
 Dauer: ca. 30 Sek.
 
-* *Szene:* Eine oder zwei Personen des Entwicklungsteams nehmen Platz auf einem Sofa/ Sitzecke 
+* *Szene:* Diesselbe oder andere Person(en) aus vorherigem Interview, selbes Setting
 * *Kamera:*
-** statische Halbtotale/ Totale auf Sprecher
+** Statische Halbtotale/ Totale auf Sprecher
 ** B-Rolls: Standup während des Meetings
 * *Fragen:*
 ** Was ist HauKI? Was kann es bisher? (Stichwort: Widersprüche im SGB)
@@ -181,7 +179,7 @@ Dauer: ca. 40 Sek.
 
 Dauer: 5 Sek.
 
-identisch mit Startfolie
+Identisch mit Startfolie
 
 === Bemerkung 
 
