@@ -44,19 +44,19 @@
 |https://www.amazon.de/dp/B097PMXH57?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 |Matthes
 
-|???
+|Razer Siren BT
 |Ansteckmikro
 |Bluetooth
 |Wanda
 
-|Rode (?)
+|Rode 
 |Podcast Mikrofon
 |
 |Wanda
 
-|Sennheiser (?)
+|Sennheiser MD46
 |Mikrofon
-|Niere, XLR-Anschluss
+|Niere, XLR-Anschluss + Kabel
 |Wanda
 
 |Zoom H5
