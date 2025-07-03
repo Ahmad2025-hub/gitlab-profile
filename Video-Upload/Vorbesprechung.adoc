@@ -21,15 +21,20 @@ Protokollführerin: @judith.schmiedchen
 
 == Verantwortlichkeiten
 
-* Planung: Matthes, Ahmad, Judith
-* Dreh: 
-* Technik Organisation: 
+* Planung: Matthes, Kevin, Judith
+* Dreh: Matthes, Kevin, Judith, evtl. Wanda
+* Technik Organisation: Matthes, Kevin, evtl. Wanda
 * Voice-over/ vor Kamera:
 * Schnitt: Judith
+* Color Grading: Kevin
 
 == benötigte Technik
 
-noch offen
+* Kamera: 2 Stück 
+* Stativ: 2 Stück 
+* Licht: 2 Softboxen
+* Gimbal 
+* Audio: Lavalier, Richtmikrofon 
 
 == Themen für das Meeting am 02.07.
 
