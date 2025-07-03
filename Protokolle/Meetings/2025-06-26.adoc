@@ -44,9 +44,9 @@ link:README.adoc[] im Orga-Repo soll die Vision aufzeigen. Falls hier fehlende A
 
 Stichwort Elevator Pitch: _Vision verkaufen_ ("während der Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
 
-Vorschlag für die Struktur der Projektvision wäre, dass man mit der Motivation / Zielstellung anfängt und läuft dann das Schaubild im Mattermost ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab.
+Vorschlag für die Struktur der Projektvision wäre, dass man mit der Motivation / Zielstellung anfängt und läuft dann das link:Assets/Bilder/Protokoll-Architektur.jpg[Schaubild] ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab.
 
-Für die Zukunft hat die Gruppe sich mehrheitlich *dagegen* entschieden diesen Abschnitt ins Protokoll aufzunehmen.
+Für die Zukunft hat die Gruppe sich mehrheitlich *dagegen* entschieden eine Mitschrift der jeweiligen Wiedergabe der Projektvision ins Protokoll aufzunehmen.
 
 ==== Ansatz Beginn des Meetings
 
