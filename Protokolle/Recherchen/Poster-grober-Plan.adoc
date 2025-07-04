@@ -5,38 +5,51 @@
 === Motivation und Zielstellung (Warum?): Produktvision, verständliche Beschreibung der Aufgabe, wichtigsten Anforderungen
 
 ==== Projektgrundlage
-Ideengeber des Projekts ist das *Betreuungsbüro Rechtliche Betreuung Hauk*, in welchem Vater (Amtsgericht-bestellter Betreuer) und Sohn (Sozialpädagoge in Ausbildung) gemeinsam arbeiten. Sie betreuen aktuell ca. 85 Menschen. Sie sind in verschiedensten regionalen und überregionalen Netzwerken unterwegs. Die Arbeit hat sich in den letzten Jahren extrem verkompliziert durch steigende Anforderungen auf behördlicher, sozialer aber auch juristischer Ebene.
 
-Die rechtliche Betreuung unterstützt Erwachsene, die ihre Angelegenheiten krankheits- oder behinderungsbedingt nicht selbst regeln können. Es gibt Berufs- und ehrenamtliche Betreuer – Letztere brauchen keine Ausbildung. Erst seit 2023 ist für neue Berufsbetreuer eine Qualifizierung Pflicht. Dadurch unterscheidet sich das Wissensniveau stark, was die Betreuungsqualität erheblich beeinflusst.
-
-==== Beschreibung des Problems
-Rechtliche Betreuer stehen vor zwei großen Herausforderungen: mangelndem Zugang zu verlässlichem Fachwissen und einem niedrigen Digitalisierungsgrad. Ehrenamtliche Betreuer verfügen oft über kein strukturiertes Basiswissen, während selbst ausgebildete Berufsbetreuer im Alltag mit komplexen Fragen und unübersichtlichen Rechtslagen konfrontiert sind. Gleichzeitig sind bestehende Softwarelösungen unhandlich und bieten wenig Mehrwert gegenüber analogen Arbeitsweisen.
+Projektsponsor ist das *Betreuungsbüro Rechtliche Betreuung Hauk*, welches Menschen unterstützt, die ihre Angelegenheiten krankheits- oder behinderungsbedingt nicht selbst regeln können. Ehrenamtliche Betreuende verfügen oft über kein strukturiertes Basiswissen, während selbst ausgebildete Berufsbetreuende im Alltag mit komplexen Fragen und unübersichtlichen Rechtslagen konfrontiert sind. Dadurch unterscheidet sich das Wissensniveau stark, was die Betreuungsqualität erheblich beeinflusst und zeitaufwendig macht. Hier bedarf es einer niedrigschwelligen Informationsbeschaffung und größeren Handlungssicherheit.
 
 ==== Produktvision
-Wir entwickeln einen Chatbot, der in der Lage ist, auf soziale und rechtliche Fragen zu antworten. Um die Qualität der Beratung kontinuierlich zu verbessern, werden die generierten Antworten anschließend den Personen zur Verfügung gestellt, deren Bewertung für uns wichtig ist (z.B. rechtliche Betreuerinnen). Diese Personen können die Antworten dann als _hilfreich_ oder _unzureichend_ bewerten. Sowohl die gestellten Fragen als auch die Antworten und die jeweiligen Bewertungen werden in einer Datenbank gespeichert. Unser übergeordnetes Ziel ist es, die Qualität des Chatbots durch besseren Kontextbezug zu steigern, sodass er am Ende Antworten liefern kann, die für die jeweiligen Personas wirklich hilfreich sind.
+
+Ziel ist es, einen Chatbot zu entwickeln, der in der Lage ist, auf soziale und rechtliche Fragen zu antworten. Um die Qualität der Beratung kontinuierlich zu verbessern, werden die generierten Antworten anschließend rechtlichen Betreuenden für Evaluationszwecke zur Verfügung gestellt. Diese bewerten die Antworten dann als _hilfreich_ oder _unzureichend_. Sowohl die gestellten Fragen, die entsprechenden Antworten als auch die jeweiligen Bewertungen werden in einer Datenbank gespeichert. Unser übergeordnetes Ziel ist es, die Qualität des Chatbots durch besseren Kontextbezug zu steigern, sodass er am Ende Antworten liefern kann, die für die jeweiligen Personas wirklich hilfreich sind.
+
+==== MVP
+
+Für den MVP haben wir das Ziel bessere Antworten im Bereich *Widersprüche des Sozialgesetzbuchs* zu liefern als konventionelle LLMs es können. Zunächst erstellen wir kein eigenes Modell, sondern erweitern bestehende LLMs durch Useranfragen und Kontextanreicherung.
+
 
 *Wichtigste Anforderungen an unsere Lösung:*
 
+* Userfreundliche, digitale Werkzeuge, die bestehende Prozesse unterstützen statt sie zu ersetzen (Chatbot)
 * Zugriff auf geprüftes, verständlich aufbereitetes Fachwissen, auch für Laien
-* Fallbezogene Empfehlungen bei Unsicherheiten im Betreuungsalltag
-* Benutzerfreundliche, digitale Werkzeuge, die bestehende Prozesse unterstützen statt sie zu ersetzen
+* Fallbezogene Handlungsempfehlungen bei Unsicherheiten im Betreuungsalltag
 * Erhöhung der Handlungssicherheit, besonders bei Zuständigkeiten und häufigen Betreuungsfragen
-* Niedrige Einstiegshürde für die Nutzung – auch ohne IT-Kenntnisse
-
+* Alltag rechtlicher Betreuender erheblich erleichtern
 
 === Vorgehen (Wie?): Hier wird der Ansatz und die Lösungsidee beschrieben. Wie (Entwicklungsmaßnahmen, Methoden, Technologien) wird etwas gelöst?
 
-* Tech Stack: 
-** Nginx
-** Python Fast API
-** SvelteKit
-** Docker
-** Playwright
-** Supabase PostgreSQL
+. *hauKI Chat* als Interaktionsmöglichkeit/Chatbot
+. *hauKI* LLM welche wir für unsere Zwecke erweitern wollen
+. *hauKI Lab* um Qualität der Beratung kontinuierlich durch empirische Softwareentwicklung zu verbessern, durch interativen Prozess wachsender Fragenkatalog (wird an Expertinnen weitergeleitet um daraus später Metriken abzuleiten), Experimente mit unterschiedlichen Kontextanreicherungsstrategien 
+. *hauKIvaluation* bietet die Möglichkeit die Antwortqualität zu bewerten
+
+
+==== Tech Stack
+
+* Nginx
+* Python Fast API
+* SvelteKit
+* Docker
+* Playwright
+* Supabase PostgreSQL
 
 include::../Dokumentation/Architektur.adoc[Architektur]
 
 === Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?): aktuelle Funktionalitäten (User Stories), Screenshots, geplante Schritte
+
+==== Ausblick
+
+* Dokumenten-/Antragsverarbeitung und Erstellung
+* Handlungsempfehlungen für Betreuende weiter verbessern
 
 == Grobe Struktur
 
