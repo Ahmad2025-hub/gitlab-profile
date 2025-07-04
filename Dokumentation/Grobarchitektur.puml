@@ -1,67 +1,75 @@
-@startuml Grobarchitektur
+@startuml Architektur
 
 left to right direction
 skinparam linetype ortho
 skinparam componentStyle uml2
+skinparam {
+  nodesep 30
+  ranksep 40
+  defaultTextAlignment left
+  shadowing true
+}
 
-actor Samuel
-actor Devs
+actor "Rechtliche Betreuer" as LegalUsers
+actor "Fachliche Experten" as ExpertUsers
+actor "Entwicklungsteam" as Devs
 
-package "User Interface" {
-  [HauKI Chat UI] as ChatUI
-  [HauKI Evaluation UI] as EvalUI
+package "Benutzeroberfläche" {
+  [HauKI Chat] as ChatUI
+  [HauKI Evaluation] as EvalUI
 }
 
 package "Server" {
-  [SvelteKit] as Frontend
-  [Supabase DB] as Supabase
-  [HauKI Core] as Core
+  [HauKI Evaluation] as Evaluation
+  [Supabase] as Supabase
+  [HauKI] as Core
   [OpenWebUI] as WebUI
-  [Local LLM] as LocalLLM
+
 }
 
-package "Router & LLM" {
-  [OpenRouter] as Router
-  [OpenAI API] as OpenAI
-  [Ollama] as Ollama
+package "LLM" {
+  [Lokales LLM] as LocalLLM
+  [OpenRouter] as OpenRouter
+  () "Ollama" as Ollama
+  () "\nOpenAI\n" as OpenAI
 }
 
-package "Local Dev" {
-  [VS Code] as VSCode
-  [make_experiment()] as MakeExp
+package "Entwicklungsumgebung" {
+  [IDE] as Editor
+  [Experiment durchführen()] as MakeExp
 }
 
+LegalUsers --> ChatUI
+ExpertUsers --> EvalUI
 
-Samuel --> ChatUI
-Samuel --> EvalUI
 
-ChatUI --> Frontend
-EvalUI --> Frontend
+ChatUI --> WebUI
+WebUI --> Core
+EvalUI <--> Evaluation
 
-Frontend --> Supabase
-Supabase --> Core
-Supabase --> Frontend
-Core --> WebUI
-WebUI --> LocalLLM : uses
-LocalLLM --> Ollama
-WebUI --> Router
+Evaluation --> Supabase
+Supabase <--> Core
 
-Router --> OpenAI
-Router --> Ollama
+Core -right-> Ollama
+Core -down-> OpenAI
 
-Devs --> VSCode
-VSCode --> MakeExp
-MakeExp <--> Supabase :   Datenaustausch 
+Ollama -right-> LocalLLM
+OpenAI -right-> OpenRouter
+
+
+Devs --> Editor
+Editor --> MakeExp
+MakeExp <--> Supabase : Datenaustausch
 
 note right of MakeExp
   experiment_id
   prompt
-  context
-  model
-  answer
-  (metrics)
+  kontext
+  modell
+  antwort
+  (metriken)
   gold_standard
-  → score → decide → publish
+  → bewerten → entscheiden → veröffentlichen
 end note
 
 @enduml
