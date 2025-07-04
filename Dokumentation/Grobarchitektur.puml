@@ -23,7 +23,7 @@ package "Server" {
   [HauKIvaluation] as Evaluation
   [Supabase] as Supabase
   [HauKI] as Core
-  [OpenWebUI] as WebUI
+  [Open WebUI] as WebUI
 
 }
 
@@ -31,7 +31,7 @@ package "LLM" {
   [Lokales LLM] as LocalLLM
   [OpenRouter] as OpenRouter
   () "\nOllama" as Ollama
-  () "OpenAI" as OpenAI
+  () "OpenAI API standard" as OpenAI
 }
 
 package "Entwicklungsumgebung" {
@@ -55,8 +55,6 @@ Core -down-> OpenAI
 
 Ollama -right-> LocalLLM
 OpenAI -right-> OpenRouter
-
-
 Devs --> Editor
 Editor --> MakeExp
 MakeExp <--> Supabase : Datenaustausch
