@@ -30,8 +30,8 @@ package "Server" {
 package "LLM" {
   [Lokales LLM] as LocalLLM
   [OpenRouter] as OpenRouter
-  () "Ollama" as Ollama
-  () "\nOpenAI\n" as OpenAI
+  () "\nOllama" as Ollama
+  () "OpenAI" as OpenAI
 }
 
 package "Entwicklungsumgebung" {
