@@ -1,4 +1,4 @@
-@startuml Architektur
+@startuml Grobarchitektur
 
 left to right direction
 skinparam linetype ortho
@@ -16,11 +16,11 @@ actor "Entwicklungsteam" as Devs
 
 package "Benutzeroberfläche" {
   [HauKI Chat] as ChatUI
-  [HauKI Evaluation] as EvalUI
+  [HauKIvaluation] as EvalUI
 }
 
 package "Server" {
-  [HauKI Evaluation] as Evaluation
+  [HauKIvaluation] as Evaluation
   [Supabase] as Supabase
   [HauKI] as Core
   [OpenWebUI] as WebUI
