@@ -55,6 +55,7 @@ Core -down-> OpenAI
 
 Ollama -right-> LocalLLM
 OpenAI -right-> OpenRouter
+
 Devs --> Editor
 Editor --> MakeExp
 MakeExp <--> Supabase : Datenaustausch
