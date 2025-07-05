@@ -1,0 +1,217 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-06-26: Organisation & Issues schätzen
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-06-26
+|17:30 bis 19:45 Uhr
+|LI119-S
+|@judith.schmiedchen
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmad Ali Omar
+. Parnian Hajian
+. Ramón Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch 
+====
+
+== Ergebnisse
+
+=== Wiedergabe der Projektvision
+
+[NOTE]
+link:README.adoc[] im Orga-Repo soll die Vision aufzeigen. Falls hier fehlende Aspekte auffallen, gerne Rückmeldung geben.
+
+Stichwort Elevator Pitch: _Vision verkaufen_ ("während der Dauer einer Aufzugfahrt Projekt präsentieren und dafür begeistern")
+
+Vorschlag für die Struktur der Projektvision wäre, dass man mit der Motivation / Zielstellung anfängt und läuft dann das link:Assets/Bilder/Protokoll-Architektur.jpg[Schaubild] ab (Sponsor, KI, Chat, ...) -> damit deckt man das "Wie?" ab.
+
+Für die Zukunft hat die Gruppe sich mehrheitlich *dagegen* entschieden eine Mitschrift der jeweiligen Wiedergabe der Projektvision ins Protokoll aufzunehmen.
+
+==== Ansatz Beginn des Meetings
+
+Ansatz: @matthes.boettcher +
+Dauer: 15 Minuten
+
+==== Ansatz Ende des Meetings
+
+Ansatz: @jonas.schwabe +
+Dauer: 25 Minuten
+
+=== Stand-up
+
+Dauer: 10 Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Daniel
+|Einige Reviews gemacht, Vorbereitung Meeting, Master-Brainstorming: Gestaltung der Anfragen (Klassen, DB, Experimente), neue Labels erstellen
+|Protokolle reviewen
+
+|Yannick
+|Neue Issues schätzen
+|Neues Issue wählen und bearbeiten
+
+|Parni
+|Protokoll Nachbearbeitung (fertig zum Review)
+|Neues Issue wählen und bearbeiten
+
+|Jonas
+|Neue Issues schätzen, hat sich in eins eingetragen
+|Issue bearbeiten
+
+|Benjamin
+|In ein Issue eingeschrieben: Recherche dazu
+|Issue bearbeiten
+
+|Flo
+|Master-Brainstroming, Issue Refinement, HauKI-Labor einrichten
+|Beschäftigung mit Supabase, weiter am Labor arbeiten
+
+|Matthes
+|Neue Issues schätzen, Review von Parnis Protokoll, neues Issue bearbeiten
+|Issue bearbeiten, Gedanken zum Video
+
+|Jakob
+|Supabase aufsetzen (Recherche und lokale Experimente: funktionert?), in Issue zur DB eingeschreiben
+|Issue fertigstellen
+
+|Wanda
+|Deploymentpipeline (Problem: kein Zugriff auf Moses Server, ist in Arbeit)
+|Abwarten wegen Pipeline, dann fertigstellen; Grundstruktur Poster (mit Julia), sonst neues Issue suchen
+
+|Judith
+|Neue Issues schätzen, Formular bearbeiten, Protokoll vorbereiten
+|Protokoll & Formular fertigstellen, Auseinandersetzung mit Video
+
+|Ramón
+|Neue Issues schätzen
+|Neues Issue wählen und bearbeiten
+
+|Máté
+|Recherche bearbeiten (Review bitte), in neues Issue eingetragen
+|Neues Issue bearbeiten
+
+|Mohammed
+|Protokoll lesen, neue Issues angeschaut
+|Neues Issue wählen und bearbeiten
+|===
+
+=== Daily Scrum Diskussion
+
+Dauer: 8 Minuten
+
+. Lebenszeit eines Issue
+* Zu Beginn des Sprintes wurden Issues bearbeitet, die noch im Refinement/ Estimation waren, um zügig in den Sprint zu starten.
+* Prinzipiell sollen Issues aber nach wie vor erst im Backlog sein, bevor sie bearbeitet werden.
+
+. Zeitaufwand zum Schätzen
+* Zeit, die zu Hause zum Schätzen von Issues angefallen ist, soll im Issue link:{issues-base}205[#205] erfasst werden.
+
+=== Ergänzung Workflow 
+
+Dauer: 8 Minuten
+
+* Weight wird nur im Issue im Organisation-Repository angegeben, nicht im zugehörigen Klon in anderen Repos.
+
+-> Grund: Statistik wird sonst verfälscht, weil Weight doppelt erfasst wird.
+
+==== Neue Labels
+
+* Target-Label: zeigt auf einen Blick, in welchem Repo ein Issue umgesetzt werden soll
+* Repo-Label: gibt das Repo an in welchem sich das Issue befindet
++
+Soll in Zukunft automatisiert ablaufen
+
+==== Reviews
+
+* Bitte Vorschläge der Reviewer mit entsprechender Funktion direkt umsetzen, weil thread direkt automatisch geschlossen wird.
+* Commit Message kann man so belassen wie vorgeschlagen. (wichtig: "co-authored" drin lassen) (nicht vom Ausgegrauten verunsichern lassen, das wird direkt so übernommen)
+
+==== Ergänzung Rebase
+
+* "rerere": bei mehrfachem Rebase Cache von Git benutzen
+* Zweite Variante: vor Rebase eigene Commits im Branch squashen, weil dann gibt es nur einen Merge Konflikt zu lösen (keine Lösung für uns, weil wir wollen ja die Historie)
+
+=> _Fazit: da müssen wir einfach durch_
+
+=== Besprechung Issue Schätzung 
+
+Dauer: 30 Minuten
+
+[cols="1,1,1"]
+|===
+|Nummer |Beschreibung |Gewicht 
+
+|link:{issues-base}266[#266]
+|Issues aus Maßnahmen aus letzter Retro erstellen
+|3
+
+|link:{issues-base}267[#267]
+|HauKI Chat läuft auf HTWK Server
+|2
+
+|link:{issues-base}269[#269]
+|Docker setup für Supabase für produktivbetrieb erstellen
+|5
+
+|link:{issues-base}270[#270]
+|ER Diagramm in Datenbank implementieren
+|5
+
+|link:{issues-base}271[#271]
+|Deploymentpipeline für Supabase
+|5
+
+|link:{issues-base}274[#274]
+|Jeder User darf eine Frage/Antwort Kombination nur einmal bewerten
+|5
+
+|link:{issues-base}276[#276]
+|Grober Plan für die Umsetzung des Posters
+|5
+|===
+
+=== Erinnerung Reviews 
+
+Dauer: 5 Minuten
+
+* Bitte nach wie vor durchführen, aber sollen pro Issue nicht so viele Reviewer sein wie im letzten Sprint
+* Nach wie vor soll Workflow mit einem Bachelor + einem Master eingehalten werden
+
+[WARNING]
+Wenn keine Reviews erfolgen, machen die Master auch nichts: das heißt, der Zeitplan funktioniert nicht!
+
+== Agenda
+// Planung für das Meeting, wird normalerweise von den Mastern erstellt
+. Wiedergabe Projektvision
+. Stand-up
+. Daily Scrum Diskussion
+. Ergänzung Workflow
+. Ergänzung Git Rebase Merge Konflikte
+. Modul Evaluation
+. Besprechung Issue Schätzung
+. Wiedergabe Projektvision
+. Open Workspace
