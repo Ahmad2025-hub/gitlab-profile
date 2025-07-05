@@ -2,6 +2,8 @@
 
 Das Projekt verwendet folgende Labels
 
+== Projektweite
+
 [cols="1,3", options="header"]
 |===
 |Name |Beschreibung
@@ -23,21 +25,6 @@ Das Projekt verwendet folgende Labels
 
 |Feature
 |Neue Funktionalität.
-
-|GitLab-Extractor
-|
-
-|HauKI
-|
-
-|HauKIbase
-|
-
-|HauKIchat
-|
-
-|HauKIvaluation
-|
 
 |Meeting
 |Für Treffen relevant.
@@ -78,6 +65,25 @@ Das Projekt verwendet folgende Labels
 |Status::Review
 |Issue wurde fertig bearbeitet und kann gereviewed werden.
 
+|Warten::Anderes Issue
+|Die Weiterbearbeitung des Issues ist blockiert, da es auf ein anderes Issue warten muss.
+
+|Warten::Dozent
+|Feedback der Dozenten muss abgewartet werden.
+
+|Warten::Extern
+|Rückmeldung von Extern muss abgewartet werden.
+
+|Warten::Sponsor
+|Feedback des Sponsors muss abgewartet werden.
+|===
+
+== Organisation
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
 |Target::HauKI
 |
 
@@ -95,19 +101,64 @@ Das Projekt verwendet folgende Labels
 
 |Target::Ticket-Estimation
 |
+|===
+
+== GitLab-Extractor
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|GitLab-Extractor
+|
+|===
+
+== HauKI
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKI
+|
+|===
+
+== HauKIbase
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKIbase
+|
+|===
+
+== HauKIchat
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKIchat
+|
+|===
+
+== HauKIvaluation
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKIvaluation
+|
+|===
+
+== Ticket-Estimation
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
 
 |Ticket-Estimation
 |
-
-|Warten::Anderes Issue
-|Die Weiterbearbeitung des Issues ist blockiert, da es auf ein anderes Issue warten muss.
-
-|Warten::Dozent
-|Feedback der Dozenten muss abgewartet werden.
-
-|Warten::Extern
-|Rückmeldung von Extern muss abgewartet werden.
-
-|Warten::Sponsor
-|Feedback des Sponsors muss abgewartet werden.
 |===
