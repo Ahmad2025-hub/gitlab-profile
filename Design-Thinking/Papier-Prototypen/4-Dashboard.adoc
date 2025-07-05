@@ -31,7 +31,7 @@ image::Dashboard_1-View_2_Taskansicht.png[View 2]
 
 === Feedback
 
-* Tasks: 
+* Tasks:
 ** Mag er, dass Tasks markiert werden
 ** Mag die Übersicht der Tasks, dass auch visuell so übersichtlich ist
 ** Mag er, dass andere Tasks auch markiert werden
@@ -47,11 +47,11 @@ Forum:
 * Newsticker:
 ** macht keinen Sinn
 
-Look and Feel zu überwältigend, zu viele Dinge passieren.  
-Er will auf dem Dashboard eher eine Mischung aus Forum, Wiki und KI.  
-Es soll eher um Wissen gehen, weniger um die Klienten.  
+Look and Feel zu überwältigend, zu viele Dinge passieren.
+Er will auf dem Dashboard eher eine Mischung aus Forum, Wiki und KI.
+Es soll eher um Wissen gehen, weniger um die Klienten.
 
-Brauchen die schon bestehende Software für die Abrechnung.  
+Brauchen die schon bestehende Software für die Abrechnung.
 
 Tasks und Klientenverwaltung aber schön als optionaler Baustein, im Idealfall Anbindung der Klientendaten aus der alten Software.
 
@@ -107,7 +107,7 @@ image::Dashboard_1-View_7_Klientenansicht.jpg[View 7]
 
 * Simples Dashboard aus Variante 1 findet er gut
 * Aufgabenmanager mag er
-** Tasks aus Chats rausnehmen top 
+** Tasks aus Chats rausnehmen top
 ** Fristen einblenden beim Öffnen des Klienten -> wie Kalendererinnerungen als Popups
 * Wiki fliegt raus (wird zu groß)
 * Alle Chats sollen als riesiges Netzwerk fungieren -> Zugriff auf alle Chats von Überall im System

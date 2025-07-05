@@ -15,42 +15,42 @@ In diesem Text stellen wir die wichtigsten Kriterien vor, wie Genauigkeit, Leist
 |===
 a|*Genauigkeit und Leistung*
 
-- <<Perplexity,Perplexität>>: Genauigkeit bei der Vorhersage des nächsten Wortes  
-- <<Accuracy,Accuracy>>: Anteil korrekter Vorhersagen  
-- <<BLEU,BLEU>>: präzisionsbasierter Textvergleich  
+- <<Perplexity,Perplexität>>: Genauigkeit bei der Vorhersage des nächsten Wortes
+- <<Accuracy,Accuracy>>: Anteil korrekter Vorhersagen
+- <<BLEU,BLEU>>: präzisionsbasierter Textvergleich
 - <<ROUGE,ROUGE>>: Recall-orientierte Textauswertung
 
 a|*Voreingenommenheit und Fairness*
 
-- <<Demographic_Parity,Demografische Parität>>: Konsistenz über Gruppen hinweg  
-- <<Equal_Opportunity,Chancengleichheit>>: gleichmäßige Fehlerverteilung  
+- <<Demographic_Parity,Demografische Parität>>: Konsistenz über Gruppen hinweg
+- <<Equal_Opportunity,Chancengleichheit>>: gleichmäßige Fehlerverteilung
 - <<Counterfactual_fairness,Kontrafaktische Fairness>>: Sensitivität gegenüber Attributen
 
 a|*Sprachqualität*
 
-- <<Fluency,Flüssigkeit>>: Natürlichkeit und Grammatik 
+- <<Fluency,Flüssigkeit>>: Natürlichkeit und Grammatik
 - <<Coherence,Kohärenz>>: Logischer Fluss und Konsistenz
 
 a|*Inhaltsqualität*
 
-- Faktentreue: Genauigkeit der Informationen  
-- Relevanz: Angemessenheit für den Kontext  
+- Faktentreue: Genauigkeit der Informationen
+- Relevanz: Angemessenheit für den Kontext
 - Vielfalt: Vielfalt der generierten Inhalte
 |===
 
 
 == [[Perplexity]]Perplexität
 
-Die genaue Messung der Leistung ist ein wichtiger Schritt, um die Fähigkeiten eines LLMs besser zu verstehen. 
-Ein grundlegender Maßstab dafür ist die Komplexität, mit der gemessen wird, wie gut ein LLM das nächste Wort in einer Wortfolge vorhersagen kann. 
-Zuerst berechnet das Modell für jedes mögliche nächste Wort im Satz die Wahrscheinlichkeit, dass es tatsächlich folgt. 
-Danach betrachten wir die umgekehrte Wahrscheinlichkeit, wenn ein Wort eine hohe Wahrscheinlichkeit hat, ist seine umgekehrte Wahrscheinlichkeit entsprechend niedrig. 
+Die genaue Messung der Leistung ist ein wichtiger Schritt, um die Fähigkeiten eines LLMs besser zu verstehen.
+Ein grundlegender Maßstab dafür ist die Komplexität, mit der gemessen wird, wie gut ein LLM das nächste Wort in einer Wortfolge vorhersagen kann.
+Zuerst berechnet das Modell für jedes mögliche nächste Wort im Satz die Wahrscheinlichkeit, dass es tatsächlich folgt.
+Danach betrachten wir die umgekehrte Wahrscheinlichkeit, wenn ein Wort eine hohe Wahrscheinlichkeit hat, ist seine umgekehrte Wahrscheinlichkeit entsprechend niedrig.
 Zum Schluss normalisieren wir diese Werte, indem wir den Durchschnitt der umgekehrten Wahrscheinlichkeiten über alle Wörter in der Testmenge bilden.
 Niedrigere Perplexitätswerte zeigen, dass das Modell das nächste Wort genauer vorhersagen kann – das bedeutet eine bessere Leistung.
 
 == [[Accuracy]]Genauigkeit
 
-Die Genauigkeit ist eine häufig genutzte Metrik für Klassifizierungsaufgaben. Sie gibt den Anteil der richtigen Vorhersagen an, die das Modell trifft. 
+Die Genauigkeit ist eine häufig genutzte Metrik für Klassifizierungsaufgaben. Sie gibt den Anteil der richtigen Vorhersagen an, die das Modell trifft.
 Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Korrektheit“ der Ausgabe jedoch schwerer zu definieren als bei Aufgaben wie Stimmungsanalyse oder Themenklassifizierung.
 
 == Automatische vs. menschliche Bewertung
@@ -58,7 +58,7 @@ Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Ko
 [cols="3*"]
 |===
 |Typ |Vorteile |Beispiele
-|automatisch 
+|automatisch
 |schnell, konsistent, billig
 |link:https://huggingface.co/spaces/evaluate-metric/bleu[BLEU], link:https://aclanthology.org/W04-1013.pdf[ROUGE], link:https://huggingface.co/spaces/evaluate-metric/bertscore[BERTScore], link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/blob/177-recherche-llm-benchmarking/Recherche/LLM%20Benchmarking%20Uebersicht.adoc#user-content-truthfulqa-link-zum-paper[TruthfulQA]
 |menschlich
@@ -66,7 +66,7 @@ Bei der Erstellung von kreativen oder kontextuell komplexen Texten ist die „Ko
 |Likert-Skalen, Rankings, Kommentare
 |===
 
-== BLEU/ROUGE-Werte 
+== BLEU/ROUGE-Werte
 
 BLEU (Bilingual Evaluation Understudy) und ROUGE (Recall-Oriented Understudy for Gisting Evaluation) werden verwendet, um die Qualität des generierten Textes zu bewerten, indem er mit Referenztexten verglichen wird.
 
@@ -74,7 +74,7 @@ BLEU (Bilingual Evaluation Understudy) und ROUGE (Recall-Oriented Understudy for
 Wenn eine maschinelle Übersetzung die gleichen Wörter wie eine menschliche Referenz verwendet, erhält sie eine hohe BLEU-Punktzahl.
 Die zentrale Aufgabe bei der BLEU-Berechnung besteht darin, die n-Gramme der maschinellen Übersetzung mit denen der Referenzübersetzung zu vergleichen und die Anzahl der Übereinstimmungen zu zählen – unabhängig von der Position im Satz. Je mehr Übereinstimmungen es gibt, desto besser wird die Übersetzung bewertet.
 
-=== *Was sind n-Gramme?* 
+=== *Was sind n-Gramme?*
 
 Ein n-Gramm ist eine Folge von n aufeinanderfolgenden Wörtern in einem Text.
 
@@ -82,16 +82,16 @@ Ein n-Gramm ist eine Folge von n aufeinanderfolgenden Wörtern in einem Text.
 * Ein 2-Gramm (Bigramm) ist eine Folge von zwei Wörtern.
 * Ein 3-Gramm (Trigramm) ist eine Folge von drei Wörtern.
 
-*zum Beispiel:* 
+*zum Beispiel:*
 
 Der Satz „Das ist ein Test“ enthält die *Unigramme* „Das“, „ist“, „ein“, „Test“, die *Bigramme* „Das ist“, „ist ein“, „ein Test“ und die *Trigramme* „Das ist ein“, „ist ein Test“.
 
 Indem BLEU diese n-Gramme zwischen maschineller und Referenzübersetzung vergleicht, kann es nicht nur prüfen, ob die gleichen Wörter vorkommen, sondern auch, ob die Wortfolgen ähnlich sind, was ein besseres Maß für die Übersetzungsqualität darstellt.
 
 Ein wichtiges Detail dabei: Jedes Wort in der Referenz darf nur einmal als „getroffen“ gezählt werden – nachdem es mit einem passenden Wort im Kandidatentext übereinstimmt, gilt es als „verbraucht“. Diese Idee wird in der sogenannten _modifizierten Unigramm-Präzision_ umgesetzt. In der modifizierten Unigramm-Präzision zählt man nur so viele Treffer eines Wortes, wie es auch in der Referenz gibt. Das heißt:
-Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *einmal*, dann *zählt es auch nur einmal* als „getroffen“. Danach ist es „verbraucht“. 
+Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *einmal*, dann *zählt es auch nur einmal* als „getroffen“. Danach ist es „verbraucht“.
 
-*zum Beispiel:* 
+*zum Beispiel:*
 
 * _Referenz_: „die Katze sitzt auf der Matte“
 * _Kandidat_: „die die die Katze liegt auf der Matte“
@@ -102,20 +102,20 @@ Wenn ein Wort in der Referenz mehrfach vorkommt, aber im Kandidatentext nur *ein
 
 '''
 
-[[ROUGE]]_ROUGE_ konzentriert sich auf die Wiedererkennung relevanter Inhalte: 
+[[ROUGE]]_ROUGE_ konzentriert sich auf die Wiedererkennung relevanter Inhalte:
 Es prüft, ob der maschinell erzeugte Text die zentralen Ideen einer menschlichen Referenzzusammenfassung erfasst.
 Die Metrik wird eingesetzt, um automatisch die Qualität einer Zusammenfassung zu bewerten – durch den Vergleich mit idealen, von Menschen erstellten Referenzzusammenfassungen.
 ROUGE umfasst mehrere Varianten. Die vier wichtigsten sind:
 
 === ROUGE-N
 
-ROUGE-N ist eine auf link:https://www.python-kurs.eu/metriken.php#Pr%C3%A4zision[*Recall*] basierende Metrik, die die Überlappung von *n*-Grammen zwischen einer Kandidaten- und einer Referenzzusammenfassung misst.  
-Sie berechnet die maximale Anzahl überlappender *n*-Gramme und teilt diese durch die Gesamtzahl der *n*-Gramme in den Referenzen.  
+ROUGE-N ist eine auf link:https://www.python-kurs.eu/metriken.php#Pr%C3%A4zision[*Recall*] basierende Metrik, die die Überlappung von *n*-Grammen zwischen einer Kandidaten- und einer Referenzzusammenfassung misst.
+Sie berechnet die maximale Anzahl überlappender *n*-Gramme und teilt diese durch die Gesamtzahl der *n*-Gramme in den Referenzen.
 Je mehr Referenzzusammenfassungen vorhanden sind, desto größer ist der Nenner – was widerspiegelt, dass es mehrere gültige Referenzfassungen geben kann.
 
 === ROUGE-L
 
-ROUGE-L basiert auf der *Longest Common Subsequence* (LCS) zwischen Kandidat und Referenz.  
+ROUGE-L basiert auf der *Longest Common Subsequence* (LCS) zwischen Kandidat und Referenz.
 Sie kombiniert LCS-basierten *Recall* und link:https://www.python-kurs.eu/metriken.php#Recall[*Precision*] zu einem link:https://www.python-kurs.eu/metriken.php#F1-score[F-Maß]. In der Praxis (z. B. bei DUC) wird häufig nur der Recall (Rlcs) betrachtet, indem der β-Wert entsprechend hoch gesetzt wird.
 
 ==== ROUGE-L – Vorteile
@@ -127,17 +127,17 @@ ROUGE-L = 1 bedeutet identische Texte, ROUGE-L = 0 bedeutet keine Gemeinsamkeit 
 
 === ROUGE-W (Weighted LCS)
 
-ROUGE-W erweitert ROUGE-L durch Berücksichtigung der räumlichen Struktur der Übereinstimmungen.  
+ROUGE-W erweitert ROUGE-L durch Berücksichtigung der räumlichen Struktur der Übereinstimmungen.
 Der gewichtete LCS-Ansatz (WLCS) belohnt längere, zusammenhängende Übereinstimmungen stärker als verstreute.
 Dies wird erreicht, indem bei der dynamischen Programmierung die Länge der aktuellen aufeinanderfolgenden Übereinstimmung (k) zwischen den Positionen `x_i` und `y_j` berücksichtigt wird.
 Das Ergebnis ist eine nuanciertere Bewertung, die Kohärenz und sprachlichen Fluss besser abbildet als ROUGE-L.
 
 === ROUGE-S (Skip-Bigram)
 
-ROUGE-S basiert auf *Skip-Bigram-Co-Occurrence*-Statistiken.  
+ROUGE-S basiert auf *Skip-Bigram-Co-Occurrence*-Statistiken.
 Es misst die Überlappung von Wortpaaren (Bigrammen), die in derselben Reihenfolge auftreten, aber durch beliebige Lücken getrennt sein dürfen.
 
-Dies erlaubt die Erkennung flexibler Wortassoziationen – selbst wenn die Wörter nicht direkt nebeneinander stehen.  
+Dies erlaubt die Erkennung flexibler Wortassoziationen – selbst wenn die Wörter nicht direkt nebeneinander stehen.
 ROUGE-S ist damit besonders nützlich zur Bewertung semantischer Ähnlichkeit zwischen Kandidaten- und Referenzzusammenfassungen.
 
 link:https://aclanthology.org/W04-1013.pdf[Link zum Paper]
@@ -210,8 +210,8 @@ Die Bewertung einer „Betreuungsintelligenz“ erfordert eine durchdachte Kombi
 
 Diese Metriken helfen bei der objektiven Analyse sprachlicher Qualität und faktischer Korrektheit, insbesondere bei standardisierten Aufgaben wie Musterschreiben oder Erklärtexten:
 
-* *BLEU / ROUGE*, um Antworten mit Referenzantworten zu vergleichen; nützlich für standardisierte Aufgaben wie Musterschreiben oder Erklärtexte.  
-* *link:https://huggingface.co/spaces/evaluate-metric/bertscore[_BERTScore_]* für semantische Embeddings; geeignet für juristisch formulierte Texte.  
+* *BLEU / ROUGE*, um Antworten mit Referenzantworten zu vergleichen; nützlich für standardisierte Aufgaben wie Musterschreiben oder Erklärtexte.
+* *link:https://huggingface.co/spaces/evaluate-metric/bertscore[_BERTScore_]* für semantische Embeddings; geeignet für juristisch formulierte Texte.
 * *link:https://arxiv.org/pdf/2102.01454[_MAUVE_]*, um die Ähnlichkeit zur menschlichen Sprache zu messen; wichtig für natürlich klingende Kommunikation mit Klient:innen oder Behörden.
 * *link:https://arxiv.org/abs/2305.14251[_FactScore_]*, *link:https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/blob/177-recherche-llm-benchmarking/Recherche/LLM%20Benchmarking%20Uebersicht.adoc#user-content-truthfulqa-link-zum-paper[_TruthfulQA_]* zur Messung der faktischen Richtigkeit juristischer Aussagen, Definitionen oder Abläufe.
 

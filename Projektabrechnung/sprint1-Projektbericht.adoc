@@ -73,7 +73,7 @@ Erfasster Zeitaufwand: 48h 17m
 |2,9%
 
 |Papier-Prototypen
-|link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}98[#98], link:{issues-base}99[#99], link:{issues-base}103[#103], 
+|link:{issues-base}92[#92], link:{issues-base}93[#93], link:{issues-base}94[#94], link:{issues-base}95[#95], link:{issues-base}96[#96], link:{issues-base}97[#97], link:{issues-base}98[#98], link:{issues-base}99[#99], link:{issues-base}103[#103]
 |1,5%
 |===
 
@@ -314,15 +314,15 @@ Erfasster Zeitaufwand: 17h 15m
 |Thema |Issues |Prozentangabe
 
 |Meetings
-|link:{issues-base}6[#6], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}65[#65], link:{issues-base}10[#10] 
+|link:{issues-base}6[#6], link:{issues-base}12[#12], link:{issues-base}14[#14], link:{issues-base}65[#65], link:{issues-base}10[#10]
 |90,51%
 
 |Paper-Prototyps: Newsticker, Kontaktvermittlung
 |link:{issues-base}93[#93], link:{issues-base}92[#92], link:{issues-base}15[#15]
 |4,49%
 
-|Namen Eintragen 
-|link:{issues-base}19[#19] 
+|Namen Eintragen
+|link:{issues-base}19[#19]
 |5%
 |===
 

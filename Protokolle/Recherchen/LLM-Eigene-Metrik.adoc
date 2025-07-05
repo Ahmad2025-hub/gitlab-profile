@@ -4,9 +4,9 @@
 
 == Was ist eine Metrik?
 
-Ziel ist es, die **juristische Qualität, Sicherheit, Verständlichkeit und Nützlichkeit** der Modellantworten systematisch zu bewerten.  
-Eine Metrik ist ein Maßstab, der eine bestimmte Eigenschaft eines Modells misst. Es gibt uns eine Bewertung mit der wir beurteilen können, wie gut ein Modell eine Aufgabe erfüllt.  
-Eine Metrik kann automatisiert, halbautomatisiert oder manuell erfasst werden. 
+Ziel ist es, die **juristische Qualität, Sicherheit, Verständlichkeit und Nützlichkeit** der Modellantworten systematisch zu bewerten.
+Eine Metrik ist ein Maßstab, der eine bestimmte Eigenschaft eines Modells misst. Es gibt uns eine Bewertung mit der wir beurteilen können, wie gut ein Modell eine Aufgabe erfüllt.
+Eine Metrik kann automatisiert, halbautomatisiert oder manuell erfasst werden.
 
 Eine Benchmark ist ein Test-Set oder eine Aufgabensammlung, mit der man verschiedene Modelle standardisiert bewerten kann, häufig mit mehreren Metriken. Enthält vordefinierte Aufgaben oder Eingaben und erwartete Ausgaben.
 Wie sinnvoll die Modellantworten der Benchmarks (eigenen Testsätze) sind, wird über eine passende Metrik bewertet.
@@ -62,7 +62,7 @@ Damit andere (z.B. Juristinnen) die Metriken einheitlich anwenden, braucht es kl
 
 Beispielsweise:
 
-*  20 realistische Useranfragen 
+*  20 realistische Useranfragen
 * Modellantworten generieren lassen
 * Juristische Ground Truth (korrekte Antworten) erstellen lassen
 * Diese Antworten dann beispielsweise von Juristinnen mit den Metriken bewerten lassen
@@ -89,7 +89,7 @@ Analysieren:
 * Fehlende Infos: Ergänzung von Prompt-Design oder Retrieval (z.B. Fehlt ein relevanter Paragraph?)
 * Hallucination: Beispiele als Negativbeispiele in RLHF nutzen.
 * Verständlichkeit/Verwirrende Sprache: Kennzeichnung dieser Antworten für die Optimierung der Verständlichkeit.
-* Risikoreiche Empfehlungen: Markieren für Sicherheitsschranke/Filter.  
+* Risikoreiche Empfehlungen: Markieren für Sicherheitsschranke/Filter.
 -> **Contrastive Learning**: Modell lernt zu unterscheiden was richtig und was falsch ist.
 
 ==== Und dann?
@@ -128,9 +128,9 @@ Analysieren:
 ** für personenbezogene Daten: Einhaltung geltender ethischer und rechtlicher Standards
 ** Kennzeichnung urheberrechtlicher Inhalte
 
-nützliche Links: 
+nützliche Links:
 
-* https://lrz.legal/de/lrz/kuenstliche-intelligenz-und-large-language-models-in-der-rechtsprechung#h5-2-gefahren-herausforderungen-beim-einsatz-von-sprachmodellen-wie-chatgpt  
+* https://lrz.legal/de/lrz/kuenstliche-intelligenz-und-large-language-models-in-der-rechtsprechung#h5-2-gefahren-herausforderungen-beim-einsatz-von-sprachmodellen-wie-chatgpt
 * https://itmedialaw.com/rechtliche-aspekte-bei-selbst-gehosteten-llms-eigennutzung-vs-dienstleistungsangebot/
 
 === Wie viele und welche Metriken sollten wir erstellen?

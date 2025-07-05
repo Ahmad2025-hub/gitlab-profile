@@ -53,14 +53,14 @@ Das Issue sollte alle relevanten Informationen beinhalten, welche zum Reproduzie
 3. Bisheriges Verhalten
 4. Welche Systeme sind von den Änderungen betroffen?
 5. Definition of Done",59,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/59,Closed,Mose Schmiedel,mose.schmiedel,"Mose Schmiedel, Daniel Kretschmer, Florian Wolf","mose.schmiedel, daniel.kretschmer, florian.wolf.1",No,No,2025-05-28,2025-05-03 11:17:36,2025-06-04 18:55:00,2025-06-04 18:55:00,Sprint 2,,"Diskussion,Organisation",0,4500,,
-Konventionen im Projekt abrufbar machen,"Folgende Konventionen wurden zwar festgelegt und kommuniziert, sind allerdings nur im [Protokoll](../../wikis/Protokolle) nachlesbar 
+Konventionen im Projekt abrufbar machen,"Folgende Konventionen wurden zwar festgelegt und kommuniziert, sind allerdings nur im [Protokoll](../../wikis/Protokolle) nachlesbar
 - [x] Sprache im Projekt ist Deutsch, außer in Commit Messages hier ist es Englisch.
 - [ ] Basierend auf Anforderungen werden Epics und Issues erstellt.
   - [x] ~Bearbeitende Person sollte Issue in kleinerer Tasks aufteilen.~
   - [ ] Bei Übernahme eines Issues soll sichergestellt werden, dass alle benötigten Informationen vorhanden sind.
   - [ ]  Diskussionen zu Issues werden direkt in den Kommentaren geführt.
 - [x] Merge Requests werden inklusive zugehörigem Branch direkt aus Issues heraus erstellt.
-  - [x] Bilder aus Wiki zur Workflow-Veranschaulichung in `CONTRIBUTING.adoc` ergänzen 
+  - [x] Bilder aus Wiki zur Workflow-Veranschaulichung in `CONTRIBUTING.adoc` ergänzen
   - [x] Metadaten zum Merge Request werden bei Erstellung ergänzt.
   - [x] Merge Requests bleiben im 'Draft' Status bis bereit zur Überprüfung.
 - [x] Commit Messages richten sich nach dem hier beschriebenen Standard: https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
@@ -114,7 +114,7 @@ Vorerfahrung & Wünsche bzw. Vorstellungen,"Bei der Entscheidung welche Tech Sta
 Außerdem gibt es immer verschiedene Optionen und Vorstellungen wie etwas umgesetzt werden soll.
 
 Schreibt bitte daher einen Kommentar mit eurer bisherigen Erfahrung mit Programmiersprachen, gegebenenfalls auch mit Informationen zum Kontext bzw. eingesetzten Frameworks.
-Am besten als Liste mit absteigender Erfahrung. 
+Am besten als Liste mit absteigender Erfahrung.
 
 Falls Ihr Wünsche oder sogar schon Vorstellungen davon habt in welcher Sprache das Projekt oder Teile davon umgesetzt werden sollen, teilt das gerne mit.",150,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/150,Closed,Daniel Kretschmer,daniel.kretschmer,"Mohammed Ahmed Ali Omar, Jakob Glück, Florian Wolf, Matthes Böttcher, Parnian Hajian, Daniel Kretschmer, Benjamin Klopf, Jonas Schwabe, Moritz Schulz, Wanda Silberhorn, Ahmad Al Khatib, Ramón Hinke, Judith Schmiedchen, Kevin Viehweger, Máté Károly Váradi, Julia Liese, Mose Schmiedel, Yannick Poitzsch","mohammed_ahmed_ali.omar, jakob.glueck, florian.wolf.1, matthes.boettcher, parnian.hajian, daniel.kretschmer, benjamin.klopf, jonas.schwabe, moritz.schulz, wanda.silberhorn, ahmad.al_khatib, ramon.hinke, judith.schmiedchen, kevin.viehweger, mate_karoly.varadi, julia.liese, mose.schmiedel, yannick.poitzsch",No,No,2025-05-25,2025-05-19 21:03:14,2025-05-26 17:29:35,2025-05-26 17:29:35,Sprint 2,,Diskussion,0,9060,272,Tech Stack
 Möglichkeiten zur Überprüfung der Syntax von Asciidoc erklären,"'- [x] VSCode Extension
@@ -139,7 +139,7 @@ Abschnitt für 'Benjamin Klopf' in Projektabrechnung/sprint1-Projektbericht.adoc
 2. Issues (Formt: #..., sodass sie klickbar sind) Logischerweise können hier nur Issues genannt werden, die auch in der Issue-Tabelle (s. o.) genannt und dieser Person zugeordnet sind.
 3. Prozentangabe (prozentualer Anteil der abgerechneten Sprint-Stunden dieser Person, die für das Thema aufgewendet wurden)",162,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/162,Closed,Benjamin Klopf,benjamin.klopf,Benjamin Klopf,benjamin.klopf,No,No,2025-05-18,2025-05-24 11:25:38,2025-06-15 19:34:18,2025-06-12 22:17:07,Sprint 2,,Aufgabe,0,1500,,
 Epics und User Stories für Sprint 2 anlegen,Epics und User Stories anlegen als Vorbereitung für Sprint Planning 1,163,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/163,Closed,Florian Wolf,florian.wolf.1,"Florian Wolf, Mose Schmiedel","florian.wolf.1, mose.schmiedel",No,No,2025-05-07,2025-05-26 18:53:13,2025-06-18 19:11:23,2025-06-18 19:11:23,Sprint 2,,Aufgabe,0,9000,,
-Template für User Story anlegen,"Issue-Template für User Stories anlegen. Ziel ist es, ein einheitliches Format für User Story Issues zu erhalten. Eine User Story besteht dabei aus 
+Template für User Story anlegen,"Issue-Template für User Stories anlegen. Ziel ist es, ein einheitliches Format für User Story Issues zu erhalten. Eine User Story besteht dabei aus
 - einem Titel, der schnell den Kern der Aufgabe widerspiegelt
 - der User Story an sich
 - Definition of Ready
@@ -214,7 +214,7 @@ Recherche: Metriken zur LLM-Antwort-Bewertung,"## Beschreibung
 - [x] Recherchebericht:
   - [x] Wie werden domainspezifische LLM-Metriken erstellt?
   - [x] Welche Anforderungen ergeben sich, um unsere eigene LLM-Metrik zu erstellen?
-  - [x] Wie viele und welche Metriken sollten wir erstellen? 
+  - [x] Wie viele und welche Metriken sollten wir erstellen?
 
 ## Definition of Ready (DoR) – basierend auf INVEST
 
@@ -236,8 +236,8 @@ Anleitung zur lokalen Ausführung von Open WebUI erstellen,"# User Story
 
 ## Beschreibung
 
-**Als** Entwicklerteam  
-**muss ich** die Möglichkeit haben einen lokalen Entwicklungsstand auszuführen  
+**Als** Entwicklerteam
+**muss ich** die Möglichkeit haben einen lokalen Entwicklungsstand auszuführen
 **damit** ich diesen gezielt testen kann.
 
 ## Zusätzliche Informationen
@@ -305,8 +305,8 @@ Recherche: Python-Test-Frameworks,"# User Story
 
 ## Beschreibung
 
-**Als** Entwicklungsteam  
-**muss ich** wissen, welche Möglichkeiten (Frameworks) zum Testen zur Verfügung stehen  
+**Als** Entwicklungsteam
+**muss ich** wissen, welche Möglichkeiten (Frameworks) zum Testen zur Verfügung stehen
 **damit** entschieden werden kann, welche Optionen am besten für den Anwendungsfall geeignet ist.
 
 ## Zusätzliche Informationen
@@ -338,7 +338,7 @@ Recherche: Python-Test-Frameworks,"# User Story
 - [ ] Die Umsetzung wurde erfolgreich reviewed.
 - [x] Die relevante Dokumentation ist vorhanden.",182,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/182,Open,Florian Wolf,florian.wolf.1,"Ahmad Al Khatib, Máté Károly Váradi","ahmad.al_khatib, mate_karoly.varadi",No,No,2025-06-13,2025-05-28 14:16:37,2025-06-20 01:06:59,,Sprint 2,3,"Priority::Must,Status::In Progress",0,75780,282,Entwicklungs- und Testumgebung
 Recherche: LLMs mit Fokus auf deutsches Recht,"## Beschreibung
- 
+
 ## Zusätzliche Informationen
 
 - Ziel ist es, einen Überblick über verfügbare LLMs mit Spezialisierung auf deutsches Recht zu erhalten, um später bei der Auswahl eines LLMs auf diese Möglichkeiten zu berücksichtigen.
@@ -370,8 +370,8 @@ Chatanwendung basierend auf Open WebUI,"# User Story
 
 ## Beschreibung
 
-**Als** rechtlicher Betreuer  
-**muss ich** über das Internet auf die Anwendung zugreifen können und es müssen die Basis-Chatfunktionen verfügbar sein  
+**Als** rechtlicher Betreuer
+**muss ich** über das Internet auf die Anwendung zugreifen können und es müssen die Basis-Chatfunktionen verfügbar sein
 **damit** ich die Anwendung nutzen kann.
 
 ## Zusätzliche Informationen
@@ -386,7 +386,7 @@ Als Basis Chatfunktionen zählen:
 - [x] Die oben genannten Basis-Chatfunktionen wurden getestet mit Videobeweis.
   - [x] Schreiben einer Nachricht
   - [x] Erhalten einer Antwort
-  - [x] Sichtbarer Chatverlauf (mehrere Nachrichten und Antworten sichtbar) 
+  - [x] Sichtbarer Chatverlauf (mehrere Nachrichten und Antworten sichtbar)
 - [x] Die Anwendung ist über das Internet erreichbar.
 
 ## Definition of Ready (DoR) – basierend auf INVEST
@@ -409,19 +409,19 @@ Open WebUI automatisch auf Server deployen,"# User Story
 
 ## Beschreibung
 
-**Als** Entwicklungsteam  
-**muss ich** ein automatisches Deploymentskript haben  
+**Als** Entwicklungsteam
+**muss ich** ein automatisches Deploymentskript haben
 **damit** die repetitive Aufgabe des Deployens nicht Zeit verschwendet.
 
 ## Zusätzliche Informationen
 
-- Als Test ist hier (in diesem Issue) als Kommentar ein Link zur erfolgreich ausgeführten Pipeline zu hinterlegen! 
+- Als Test ist hier (in diesem Issue) als Kommentar ein Link zur erfolgreich ausgeführten Pipeline zu hinterlegen!
 - Informationen zum Serverzugang sind auf folgender Wiki-Seite hinterlegt: [HTWK Server](https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/wikis/Technisches-Wissen/HTWK-Server)
 
 ## Akzeptanzkriterien
 
 - [x] Es existiert ein Eintrag in der `gitlab-ci.yaml` welche den Dockercontainer aus #187 baut und mit `docker compose` (dafür ist die `docker-compose.yaml` Datei) auf dem bereitgestellten Server deployt.
-- [x] Die Pipeline wird bei jedem Commit in den `main` Branch ausgeführt. 
+- [x] Die Pipeline wird bei jedem Commit in den `main` Branch ausgeführt.
 
 ## Definition of Ready (DoR) – basierend auf INVEST
 
@@ -443,8 +443,8 @@ Pipeline für automatische Tests einrichten,"# User Story
 
 ## Beschreibung
 
-**Als** Entwicklungsteam  
-**muss ich** automatisch ausgeführte Tests einsehen können  
+**Als** Entwicklungsteam
+**muss ich** automatisch ausgeführte Tests einsehen können
 **damit** die Überprüfung von Änderungen nicht manuell durchgeführt werden muss.
 
 ## Zusätzliche Informationen
@@ -457,7 +457,7 @@ Pipeline für automatische Tests einrichten,"# User Story
 - [x] Die gesamte Pipeline schlägt fehl, wenn mindestens ein Test fehlschlägt.
 - [x] (Optional) Die Ergebnisse der einzelnen Tests werden im GitLab angezeigt.
   - Das kann zum Beispiel durch Bereitstellen einer JUnit XML Datei gelöst werden (https://docs.gitlab.com/ci/testing/unit_test_reports/).
-- [x] Um das Testen dieses Issues zu belegen, muss in diesem Issue als Kommentar ein Link zur erfolgreich ausgeführten Pipeline hinterlegt werden. 
+- [x] Um das Testen dieses Issues zu belegen, muss in diesem Issue als Kommentar ein Link zur erfolgreich ausgeführten Pipeline hinterlegt werden.
 
 ## Definition of Ready (DoR) – basierend auf INVEST
 
@@ -483,7 +483,7 @@ Dockerfile und docker compose für den Produktivbetrieb erstellen,"# User Story
 
 ## Beschreibung
 
-**Als** Mitglied des Entwicklungsteams 
+**Als** Mitglied des Entwicklungsteams
 **muss ich** die Anwendung für den Produktivbetrieb mit docker compose starten können
 **damit** ich die Anwendung effizient für produktiv laufen lassen kann
 
@@ -518,8 +518,8 @@ Dockerfile und docker compose für den Produktivbetrieb erstellen,"# User Story
 
 ## Beschreibung
 
-**Als** Entwicklungsteam  
-**muss** GitLab CI Pipelines erstellen können  
+**Als** Entwicklungsteam
+**muss** GitLab CI Pipelines erstellen können
 **damit** Skripte automatisch beim Pushen von Commits ausgeführt werden.
 
 ## Zusätzliche Informationen
@@ -568,7 +568,7 @@ README.adoc erweitern,"Im Root-Verzeichnis dieses Git-Repository muss eine Datei
 
 * [x] Erstellen oder Aktualisierungen Sie einen Abschnitt ""Architektur"". Ebendort muss eine Darstellung der Komponenten-Architektur (Grobarchitektur) erfolgen.
 Achten Sie auf die Abgrenzung der Kontexte und nachvollziehbare Schnittstellen für die relevanten Prozesse.
-Die Darstellung muss als PlantUML-Diagramm erfolgen. 
+Die Darstellung muss als PlantUML-Diagramm erfolgen.
 
 Hinweis: Achten Sie auf Konsistenz zu den durchgeführten Aufgaben.",196,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/196,Closed,Daniel Kretschmer,daniel.kretschmer,Mose Schmiedel,mose.schmiedel,No,No,2025-06-20,2025-06-06 17:07:05,2025-06-19 12:54:22,2025-06-19 12:37:13,Sprint 2,5,Abgabe,0,7200,310,Daten im Haupt-Repository
 Issues bereitstellen,"Bis zum o. g. Datum müssen alle aktuellen GitLab-Issues (also genau diejenigen, die im aktuellen Sprint bearbeitet wurde) hier abgelegt werden.
@@ -600,8 +600,8 @@ Pipeline für LLM Metrik/Benchmarks einrichten,"# User Story
 
 ## Beschreibung
 
-**Als** Entwicklungsteam  
-**muss ich** Metriken und Benchmarks zur Bewertung eines Large Language Model automatisch ausführen können  
+**Als** Entwicklungsteam
+**muss ich** Metriken und Benchmarks zur Bewertung eines Large Language Model automatisch ausführen können
 **damit** ich mich vor der Veröffentlichung des Model über dessen Qualität vergewissern kann.
 
 ## Zusätzliche Informationen
@@ -637,8 +637,8 @@ Entwicklungsumgebung lokal testen,"# User Story
 
 ## Beschreibung
 
-**Als** Mitglied des Entwicklerteams  
-**muss ich** eine lauffähige, lokale Entwicklungsumgebung für Open WebUI aus dem Repository [Open WebUI Fork](https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/open-webui-fork) haben,  
+**Als** Mitglied des Entwicklerteams
+**muss ich** eine lauffähige, lokale Entwicklungsumgebung für Open WebUI aus dem Repository [Open WebUI Fork](https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/open-webui-fork) haben,
 **damit** ich zu Entwicklungen beitragen kann.
 
 ## Zusätzliche Informationen
@@ -649,23 +649,23 @@ Entwicklungsumgebung lokal testen,"# User Story
 ## Akzeptanzkriterien
 - [x] Die Entwicklungsumgebung muss bei jedem Mitglied des Entwicklerteams funktionieren
   - [x] Ahmad Al Khatib
-  - [x] Benjamin Klopf 
+  - [x] Benjamin Klopf
   - [x] Daniel Kretschmer
-  - [x] Florian Wolf 
-  - [x] Jakob Glück 
+  - [x] Florian Wolf
+  - [x] Jakob Glück
   - [x] Jonas Schwabe
-  - [x] Judith Schmiedchen 
-  - [x] Julia Liese  
-  - [x] Kevin Viehweger 
+  - [x] Judith Schmiedchen
+  - [x] Julia Liese
+  - [x] Kevin Viehweger
   - [x] Máté Károly Váradi
   - [x] Matthes Böttcher
   - [x] Mohammed Ahmed Ali Omar
-  - [x] Moritz Schulz 
-  - [x] Mose Schmiedel  
+  - [x] Moritz Schulz
+  - [x] Mose Schmiedel
   - [x] Parnian Hajian
-  - [x] Ramón Hinke 
-  - [x] Wanda Silberhorn  
-  - [x] Yannick Poitzsch        
+  - [x] Ramón Hinke
+  - [x] Wanda Silberhorn
+  - [x] Yannick Poitzsch
 
 Als Nachweis für eine lauffähige Umgebung muss man einen Screenshot von der lokalen Anwendung machen, in dem die Oberfläche und eine Beispielkonversation zu sehen ist. Dieser Screenshot muss als Kommentar im Issue abgelegt werden.
 
@@ -689,8 +689,8 @@ Pipeline für end-to-end Tests,"# User Story
 
 ## Beschreibung
 
-**Als** Entwicklungsteam  
-**soll ich** end-to-end Tests automatisiert ausführen können  
+**Als** Entwicklungsteam
+**soll ich** end-to-end Tests automatisiert ausführen können
 **damit** die Funktionalität des Gesamtsystems für jeden Release garantiert ist.
 
 ## Zusätzliche Informationen
@@ -735,8 +735,8 @@ e2e-Test für Basischatfunktionen,"# User Story
 
 ## Beschreibung
 
-**Als** Entwicklungsteam  
-**soll ich** die Funktionalität von Kernfunktionen mit e2e-Tests abdecken  
+**Als** Entwicklungsteam
+**soll ich** die Funktionalität von Kernfunktionen mit e2e-Tests abdecken
 **damit** diese Funktionalität bei jedem Release garantiert werden kann.
 
 ## Zusätzliche Informationen
@@ -848,11 +848,11 @@ Zuarbeit des Projektsponsors aufbereiten und ins Repo übertragen,"Ziel dieses I
 Hallo alle zusammen,
 im Anhang findet ihr das gewünschte Dokument nebst Anlagen. Ich habe versucht, euch verschiedene Verfahren verständlich und nachvollziehbar aufzubereiten (natürlich anonymisiert). Dabei habe ich auch jeweils die aus unserer Sicht ""bestmögliche"" Antwort der Betreuungsintelligenz ergänzt.
 Im Verlauf der Recherche ist mir aufgefallen, dass wir im Betreuungsbüro erschreckend wenige Widersprüche tatsächlich gewinnen – und noch seltener mit fundierten Begründungen (z. B. unter Bezug auf Urteile). Entsprechend hat es etwas gedauert, geeignete Beispiele mit Urteilbezug zu finden, die einen echten Mehrwert für unser Projekt darstellen.
-Dennoch habe ich auch einige andere Widerspruchsbeispiele aufgenommen, etwa solche, die im Rahmen einer Bescheidprüfung entstanden sind. Denn nicht jeder erfolgreiche Widerspruch muss sich zwangsläufig auf ein Urteil stützen – manchmal reichen auch formale Fehler seitens der Behörde aus. Hier liegt vor allem die Schwierigkeit im Erkennen dieser Fehler. 
+Dennoch habe ich auch einige andere Widerspruchsbeispiele aufgenommen, etwa solche, die im Rahmen einer Bescheidprüfung entstanden sind. Denn nicht jeder erfolgreiche Widerspruch muss sich zwangsläufig auf ein Urteil stützen – manchmal reichen auch formale Fehler seitens der Behörde aus. Hier liegt vor allem die Schwierigkeit im Erkennen dieser Fehler.
 Lass uns das Ganze gerne am Donnerstag gemeinsam durchgehen und offene Fragen klären.
 Sollten euch die Beispiele nicht aussagekräftig genug erscheinen, gebt mir bitte ehrliches Feedback. Ich durchsuche dann gerne weiter die Unterlagen nach geeigneteren Praxisfällen.
 Wir sehen uns am Donnerstag um 17:30 Uhr.
-Achja, nicht wundern: Anhang 1 gibt es nicht. Ist nur ein Benennungsfehler. 
+Achja, nicht wundern: Anhang 1 gibt es nicht. Ist nur ein Benennungsfehler.
 Beste Grüße
 Samuel
 
@@ -865,15 +865,15 @@ Samuel
 
 ## Beschreibung
 
-**Als** Entwicklungsteam  
-**muss ich** Metriken und Benchmarks zur Bewertung eines Large Language Model automatisch ausführen können  
+**Als** Entwicklungsteam
+**muss ich** Metriken und Benchmarks zur Bewertung eines Large Language Model automatisch ausführen können
 **damit** ich mich vor der Veröffentlichung des Model über dessen Qualität vergewissern kann.
 
 ## Zusätzliche Informationen
 
 The following discussion from !109 should be addressed:
 
-- [ ] @mose.schmiedel started a [discussion](https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/merge_requests/109#note_181807): 
+- [ ] @mose.schmiedel started a [discussion](https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/merge_requests/109#note_181807):
 
     > Mir fällt gerade auf, dass wir das ja eigentlich gar nicht im Organisations-Repo brauchen, sondern eigentlich in einem separaten Repo. Das war aber so gar nicht im Originalissue spezifiziert, daher würde ich das jetzt erstmal hier lassen und dann in einem späteren Issue das Verschieben der Pipeline mit inkludieren.
 
@@ -952,7 +952,7 @@ Wenn ich einen MR von einem Branch nach Main stelle, möchte gitlab die zentral 
 
 ## Beispielprojekt
 
-- !93 
+- !93
 
 ## Wie äußert sich das aktuelle Fehlverhalten?
 
