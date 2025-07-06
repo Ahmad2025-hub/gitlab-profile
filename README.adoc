@@ -27,14 +27,17 @@ link:Protokolle[]
 
 === Repositories
 
-https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki/[HauKI]: Zentrales Element von HauKI zur Verbesserung der Antwortqualität.
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki/[HauKI]:
+Zentrales Element von HauKI zur Verbesserung der Antwortqualität.
 
 https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/haukibase/[HauKIbase]:
 Infrastruktur des Projekts. Konfigurationen für objektorientierte relationale Datenbank (PostgreSQL) und Reverse Proxy (NGINX).
 
-https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/open-webui-fork/[HauKIchat]: Der Chat von HauKI, basierend auf dem Open-Source-Programm OpenWebUI.
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/open-webui-fork/[HauKIchat]:
+Der Chat von HauKI, basierend auf dem Open-Source-Programm OpenWebUI.
 
-https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/haukivaluation/[HauKIvaluation]: Frontend für die Evaluation von Antworten zur Verbesserung der Antwortqualität von HauKI.
+https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/haukivaluation/[HauKIvaluation]:
+Frontend für die Evaluation von Antworten zur Verbesserung der Antwortqualität von HauKI.
 
 https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-extractor/[GitLab-Extractor]:
 Skript zum Auslesen der in GitLab getrackten Zeitaufwände. Inklusive Aufarbeitung der Daten für die Nutzung innerhalb des Projekts.
