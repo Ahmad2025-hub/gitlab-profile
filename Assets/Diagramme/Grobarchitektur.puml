@@ -34,7 +34,7 @@ package "LLM" {
   () "OpenAI API standard" as OpenAI
 }
 
-package "Entwicklungsumgebung" {
+package "HauKILabs" {
   [IDE] as Editor
   [Experiment durchführen()] as MakeExp
 }
