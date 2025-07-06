@@ -138,9 +138,9 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 * Es wird mit mindestens zwei Perspektiven pro Interview gearbeitet: 
 ** statische Halbtotale bzw. Halbnahe auf die sprechende Person 
 ** Totale oder Over-the-shoulder für B-Rolls und ergänzende Szenen
-* Die Interviews werden vorrang mit einer 2/3-Punkt-Belichtung geführt, je nach Setting
+* Die Interviews werden vorrangig mit einer 2/3-Punkt-Belichtung geführt, je nach Setting
 * Für statische Aufnahmen und Interviews wird ein Stativ verwendet 
-* Aufnahme Settings:  Video, 4K, Format 16:9, S-Log2, +1.5 EV, S-Gamut
+* Aufnahme Settings:  Video, 4K, 24fps, Format 16:9, S-Log2, +1.5 EV, S-Gamut
 * Auflösung/ Export: 1920x1200, Format 16:10, Codec MP4/H.264 laut Aufgabenstellung
 
 == Gesamtwirkung des Videos
