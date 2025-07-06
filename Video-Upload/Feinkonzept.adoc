@@ -202,7 +202,6 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |-
 |Endfolie
 |Identisch zur Startfolie; ruhige Musik;
-
 |===
 
 == Kameraeinstellungen & Technische Hinweise
