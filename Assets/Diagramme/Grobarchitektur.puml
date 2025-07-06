@@ -31,7 +31,7 @@ package "LLM" {
   [Lokales LLM] as LocalLLM
   [OpenRouter] as OpenRouter
   () "\nOllama" as Ollama
-  () "OpenAI API standard" as OpenAI
+  () "OpenAI API Standard" as OpenAI
 }
 
 package "HauKILabs" {
