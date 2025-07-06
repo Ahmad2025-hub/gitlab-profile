@@ -5,138 +5,210 @@
 
 == Ausführliches Treatment zur Umsetzung des Videos
 
-[cols="1,1,1,2,2,3,2,4", options="header"]
+[cols="10*", options="header"]
 |===
-|Nr. |Länge |Zeit |Inhalt (Bild) |Ziele / Aussagewunsch |Textinhalt (Ton) |B-Roll-Aufnahmen |Anmerkungen (alle Details inkl. Kamera & Stimmung)
+|Nr. |Länge |Zeit |Inhalt (Bild) |Ziele / Aussagewunsch |Textinhalt (Ton) |Kamera |B-Roll-Aufnahmen |Grafiken |Anmerkungen 
 
-|1 |10 Sek |0:00–0:10 |Startfolie: Projektdaten, QR, Logos |Überblick, professionelle Einführung
+|1 
+|10 Sek 
+|0:00–0:10 
+|Startfolie: Projektdaten, QR, Logos |Überblick, professionelle Einführung +
+*Stimmung:* seriös, informativer Einstieg
 |– 
 |– 
+|-
+|Startfolie
 |Enthält Projektnamen, Kürzel, Sponsor, Team, QR-Code; +
 HTWK-Logo, Modulreferenz; ruhige Musik; +
-*Hintergrund:* seriös, minimalistisch, modern; +
-*Stimmung:* seriös, informativer Einstieg
+*Hintergrund:* seriös, minimalistisch, modern +
 
-|2 |40 Sek |0:10–0:50 |Interview Projektsponsor |Motivation & Vision darstellen
+|2 
+|40 Sek 
+|0:10–0:50 
+|Interview Projektsponsor 
+|Motivation & Vision darstellen +
+*Stimmung:* authentisch, nahbar, sympathisch
 |Sponsor beantwortet: +
 „Womit beschäftigt sich rechtliche Betreuung?“, +
 „Wo liegen Probleme?“, +
 „Wie entstand die Idee?“
+|Statische Halbtotale/Totale + B-Rolls
 |Over-the-shoulder Laptop, Close-Ups Telefon
-|Bauchbinde mit Name/Rolle; +
-*Kamera:* statische Halbtotale/Totale + B-Rolls; +
-*Stimmung:* authentisch, nahbar, sympathisch
+|Bauchbinde 
+|Inhalt Bauchbinde: 
 
-|3 |40 Sek |0:50–1:30 |Stimmen aus dem Team |Persönliche Motivation zeigen
+|3 
+|40 Sek 
+|0:50–1:30 
+|Stimmen aus dem Team 
+|Persönliche Motivation zeigen +
+*Stimmung:* authentisch, nahbar, sympathisch
 |Teammitglieder beantworten: +
 „Was hat dich motiviert, am Projekt teilzunehmen?“
+|Statische Halbnahe
 |Team vor HTWK, Anfang Meetings, Weg ins Gebäude
-|Schnelle Schnitte; HTWK-Campus als Hintergrund; +
-*Kamera:* statische Halbnahe; +
-*Stimmung:* authentisch, nahbar, sympathisch
+|-
+|Schnelle Schnitte; HTWK-Campus als Hintergrund 
 
-|4 |10 Sek |1:30–1:40 |B-Roll Papierprototyp-Entwicklung |Übergang: Team → Prototyping
-|– 
-|Close-Ups Papierentwürfe, Teammeeting, Gruppenarbeit
-|Close-Ups, schnelle Schnitte; +
-*Kamera:* schnelle Schnitte, Details; +
+|4 
+|10 Sek 
+|1:30–1:40 
+|B-Roll Papierprototyp-Entwicklung 
+|Übergang: Team → Prototyping +
 *Stimmung:* authentisch, kreativ
+|– 
+|Details (B-Rolls)
+|Close-Ups Papierentwürfe, Teammeeting, Gruppenarbeit
+|-
+|Close-Ups, schnelle Schnitte
 
-|5 |40 Sek |1:40–2:20 |Interview Papierprototyping (Teammitglied) |Prozess der Ideenfindung & Konzeption darstellen
+|5 
+|40 Sek 
+|1:40–2:20 
+|Interview Papierprototyping (Teammitglied) 
+|Prozess der Ideenfindung & Konzeption darstellen +
+*Stimmung:* authentisch, erklärend
 |Antworten: +
 „Wie läuft erste Scrum-Phase?“, +
 „Wie wichtig ist Klientenrücksprache?“, +
 „Welche Herausforderungen/Learnings?“
+|Statische Halbnahe + B-Rolls
 |Prototypansichten, Close-Ups Papier, digitaler Prototyp
-|B-Rolls währenddessen; +
-*Kamera:* statische Halbnahe + B-Rolls; +
-*Stimmung:* authentisch, erklärend
+|Papier-Prototyp (digitalisiert), Bauchbinde
+|Inhalt Bauchbinde: 
 
-|6 |10 Sek |2:20–2:30 |B-Roll Architektur-Skizze/ Interview Schaubild |Übergang: Motivation → Umsetzung
-|– 
-|Schwenk über Architekturdiagramm; Zoom Simple-Club-Stil
-|Architekturdiagramm; +
-*Kamera:* Schwenk + Zoom; +
+|6 
+|10 Sek 
+|2:20–2:30 
+|B-Roll Architektur-Skizze/ Interview Schaubild 
+|Übergang: Motivation → Umsetzung +
 *Stimmung:* fokussiert, technisch
+|– 
+|Schwenk über Architekturdiagramm
+|-
+|-
+|-
 
-|7 |40 Sek |2:30–3:10 |Interview Schaubild (Teammitglied mit Laptop am Tisch) |Technische Lösungsidee und Architektur erklären
+|7 
+|40 Sek 
+|2:30–3:10 
+|Interview Schaubild (Teammitglied mit Laptop am Tisch) 
+|Technische Lösungsidee und Architektur erklären +
+*Stimmung:* nüchtern, strukturiert
 |Antworten: +
 „Wie funktioniert die Architektur auf grundlegender Ebene?“, +
 „Wie setzen wir LLMs ein?“, +
 „Warum Experimente?“
+|Statische Halbnahe + B-Rolls
 |Architekturdiagramm, Meeting, Diskussion an Tafel
-|B-Rolls währenddessen; +
-*Kamera:* statische Halbnahe + B-Rolls; +
-*Stimmung:* nüchtern, strukturiert
+|Architektur (digitalisiert), Bauchbinde
+|Inhalt Bauchbinde:
 
-|8 |30 Sek |3:10–3:40 |Interview Open WebUI (Teammitglied mit Laptop am Tisch) |Genutzte Tools & deren Nutzen erläutern
+|8 
+|30 Sek 
+|3:10–3:40 
+|Interview Open WebUI (Teammitglied mit Laptop am Tisch) 
+|Genutzte Tools & deren Nutzen erläutern +
+*Stimmung:* nüchtern, erklärend
 |Antworten: +
 „Was ist Open WebUI?“, +
 „Warum eignet es sich?“, +
 „Herausforderungen?“
+|Statische Halbnahe + B-Rolls
 |Zwei Personen vor Laptop, Over-the-shoulder, Screencasts
-|B-Rolls währenddessen; +
-*Kamera:* statische Halbnahe + B-Rolls; +
-*Stimmung:* nüchtern, erklärend
+|Bauchbinde
+|Inhalt Bauchbinde:
 
-|9 |40 Sek |3:40–4:20 |Interview Blackbox KI / empirische Softwareentwicklung |Herausforderungen & Blackbox-Konzept darstellen
+|9 
+|40 Sek 
+|3:40–4:20 
+|Interview Blackbox KI / empirische Softwareentwicklung 
+|Herausforderungen & Blackbox-Konzept darstellen +
+*Stimmung:* nüchtern, analytisch
 |Antworten: +
 „Wie funktioniert Kontexterweiterung?“, +
 „Warum ‚Blackbox KI‘?“, +
 „Vor-/Nachteile?“
+|Statische Halbnahe + B-Rolls
 |Over-the-shoulder Code, Meetings
-|B-Rolls währenddessen; Bauchbinden mit Name/Rolle; +
-*Kamera:* statische Halbnahe + B-Rolls; +
-*Stimmung:* nüchtern, analytisch
+|Bauchbinde
+|Inhalt Bauchbinde:
 
-|10 |10 Sek |4:20–4:30 |B-Roll Teammeeting 2 |Übergang: Umsetzung → Ergebnisse
-|– 
-|Team arbeitet am Laptop, Diskussion
-|*Kamera:* Totale + Details Team; +
+|10 
+|10 Sek 
+|4:20–4:30 
+|B-Roll Teammeeting 2 
+|Übergang: Umsetzung → Ergebnisse +
 *Stimmung:* arbeitsfokussiert
+|– 
+|Details (B-Rolls)
+|Team arbeitet am Laptop, Diskussion
+|-
+|-
 
-|11 |40 Sek |4:30–5:10 |Interview HauKIvaluation (zwei Teammitglieder auf Sofa/Sitzecke) |Ergebnisse: Qualitätssicherung & Bewertung zeigen
+|11 
+|40 Sek 
+|4:30–5:10 
+|Interview HauKIvaluation (zwei Teammitglieder auf Sofa/Sitzecke) 
+|Ergebnisse: Qualitätssicherung & Bewertung zeigen +
+*Stimmung:* optimistisch, erklärend
 |Antworten: +
 „Was ist HauKIvaluation?“, +
 „Wie hilft es uns?“
+|Statische Halbtotale + B-Rolls
 |Scrollen in Datenbank, Einblendung Bewertungsprozess
-|B-Rolls währenddessen; +
-*Kamera:* statische Halbtotale + B-Rolls; +
-*Stimmung:* optimistisch, erklärend
+|Bauchbinde
+|Inhalt Bauchbinde:
 
-|12 |30 Sek |5:10–5:40 |Interview MVP & HauKI |Stand und Funktionsumfang des Systems vorstellen
+|12 
+|30 Sek 
+|5:10–5:40 
+|Interview MVP & HauKI 
+|Stand und Funktionsumfang des Systems vorstellen +
+*Stimmung:* optimistisch, zukunftsorientiert
 |Antworten: +
 „Was ist HauKI?“, +
 „Was kann es bisher?“, +
 „Was macht es besser als andere LLMs?“, +
 „Was hat das mit Widersprüchen im SGB zu tun?“
+|Statische Halbtotale + B-Rolls
 |Demo HauKI, Standup-Meeting
-|B-Rolls währenddessen; +
-*Kamera:* statische Halbtotale + B-Rolls; +
-*Stimmung:* optimistisch, zukunftsorientiert
+|Bauchbinde
+|Inhalt Bauchbinde:
 
-|13 |40 Sek |5:40–6:20 |Interview: Ausblick Stimmen aus dem Team, Samu in Bezug auf Zukunft |Herausforderungen, Learnings, Zukunftsperspektiven
+|13 
+|40 Sek 
+|5:40–6:20 
+|Interview: Ausblick Stimmen aus dem Team, Samu in Bezug auf Zukunft 
+|Herausforderungen, Learnings, Zukunftsperspektiven +
+*Stimmung:* optimistisch, motivierend
 |Antworten: +
 „Welche Herausforderungen wurden bewältigt?“, +
 „Wie soll es weitergehen?“ / +
 „Was wäre der aktuelle Ausblick als Best-Case?“
+|Statische Halbnahe, abschließende Teamaufnahme
 |Gesamtes Team, HTWK-Campus
-|Abschlussaufnahme mit gesamtem Team; +
-*Kamera:* statische Halbnahe, abschließende Teamaufnahme; +
-*Stimmung:* optimistisch, motivierend
+|-
+|-
 
-|14 |5 Sek |6:20–6:25 |Endfolie: Projektdaten, QR, Logos |Offizieller Abschluss, Kontaktinformation
-|– 
-|– 
-|Identisch zur Startfolie; ruhige Musik; +
-*Kamera:* statisch; +
+|14 
+|5 Sek 
+|6:20–6:25 
+|Endfolie: Projektdaten, QR, Logos 
+|Offizieller Abschluss, Kontaktinformation +
 *Stimmung:* professionell, ruhig
+|– 
+|– 
+|-
+|Endfolie
+|Identisch zur Startfolie; ruhige Musik;
+
 |===
 
 == Kameraeinstellungen & Technische Hinweise
 
 * Es wird mit mindestens zwei Perspektiven pro Interview gearbeitet: 
-** statische Halbtotale bzw. Halbnahe auf die sprechende Person 
+** Statische Halbtotale bzw. Halbnahe auf die sprechende Person 
 ** Totale oder Over-the-shoulder für B-Rolls und ergänzende Szenen
 * Die Interviews werden vorrangig mit einer 2/3-Punkt-Belichtung geführt, je nach Setting
 * Für statische Aufnahmen und Interviews wird ein Stativ verwendet 
@@ -145,7 +217,7 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 
 == Gesamtwirkung des Videos
 
-* Das Video soll durch klare Struktur und visuelle Abwechslung (Interviews + B-Rolls) sowohl informativ als auch emotional wirken.
+* Das Video soll durch klare Struktur und visuelle Abwechslung (Interviews + B-Rolls) sowohl informativ als auch vermittelnd wirken.
 * Wechsel zwischen authentischen, sympathischen Einstellungen (Motivation & Zielstellung, Ausblick & Erkenntnisse) und nüchternen, strukturierten Szenen (technische Umsetzung) soll Rahmen im Video schaffen
 * Der Ausblick vermittelt Optimismus und Engagement des Teams und motiviert zukünftige Studierende oder Interessierte.
 * Durch HTWK-Corporate-Farben, konsistente Bauchbinden und ruhige bis dynamische Musik wird ein einheitliches, professionelles Gesamtbild erzeugt.
