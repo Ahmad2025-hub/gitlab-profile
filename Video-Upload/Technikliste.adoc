@@ -4,24 +4,24 @@
 |===
 |Produktname |Typ |Details |Besitzer*in
 
-|Sony Alpha 7 Mark 3
+|Sony Alpha 7 III
 |Kamera
-|3,5 mm Stereomikrofon-Klinke, USB-C, HDMI-Ausgang Micro, 4k mit 30 FPS, S-Log2, S-Log3, 24 Bit (8 Bit pro Farbkanal), 42 Bit (14 Bit pro Farbkanal)
+|3,5 mm Stereo-Klinke, USB-C, HDMI-Ausgang Micro, 4K mit 30 FPS, S-Log2, S-Log3, 24 Bit (8 Bit pro Farbkanal), 42 Bit (14 Bit pro Farbkanal)
 |Matthes
 
 |Sony Alpha 6400
 |Kamera
-|3,5 mm Stereo Klinke, Mikro USB, HDMI-Ausgang Micro, 4k mit 30 FPS, S-Log2, S-Log3, 24 Bit (8 Bit pro Farbkanal), 42 Bit (14 Bit pro Farbkanal)
+|3,5 mm Stereo-Klinke, Mikro USB, HDMI-Ausgang Micro, 4K mit 30 FPS, S-Log2, S-Log3, 24 Bit (8 Bit pro Farbkanal), 42 Bit (14 Bit pro Farbkanal)
 |Matthes
 
 |Sony Alpha 6300
 |Kamera
-|3.5mm stereo input, micro USB, micro HDMI, 4K mit 24fps, S-Log2, 8-Bit-Farbtiefe 
+|3,5 mm Stereo-Klinke, micro USB, micro HDMI, 4K mit 24fps, S-Log2, 8-Bit-Farbtiefe 
 |Kevin
 
 |Rollei
 |Stativ
-|
+|Details folgen
 |Matthes
 
 |Togopod
@@ -34,7 +34,7 @@
 |mechanischer 3-Achsen-Gimbal 
 |Kevin
 
-|???
+|Unbekannt
 |Kameramikrofon
 |Mikrofon ist an Kamera befestigt
 |Matthes
@@ -51,7 +51,7 @@
 
 |Rode 
 |Podcast Mikrofon
-|
+|Details folgen
 |Wanda
 
 |Sennheiser MD46
@@ -61,6 +61,6 @@
 
 |Zoom H5
 |Aufnahmegerät
-|
+|Details folgen
 |Wanda
 |===
