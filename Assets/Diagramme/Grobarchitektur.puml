@@ -60,15 +60,4 @@ Devs --> Editor
 Editor --> MakeExp
 MakeExp <--> Supabase : Datenaustausch
 
-note right of MakeExp
-  experiment_id
-  prompt
-  kontext
-  modell
-  antwort
-  (metriken)
-  gold_standard
-  → bewerten → entscheiden → veröffentlichen
-end note
-
 @enduml
