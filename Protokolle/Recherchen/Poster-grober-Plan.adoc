@@ -1,3 +1,6 @@
+:imagesdir-old: {imagesdir}
+:imagesdir: Assets/Bilder 
+
 = Grober Plan für die Posterumsetzung
 
 == Inhaltliche Punkte des Projekts
@@ -54,6 +57,13 @@ include::../Dokumentation/Architektur.adoc[Architektur]
 . Projektvorstellung, Anforderung und Vision
 . Technologien und Entwicklungsmaßnahmen
 . Team, QR-Code, Sponsoren und HTWK Logo
+
+== Entwürfe
+
+image::Plakatentwurf-Grobkonzept.png[Grobentwurf des Plakats]
+*View 1: Grobe Skizze des Plakats*
+image::Plakatentwurf-Grafik-Architektur.jpg[Entwurf der Architektur des MVPs]
+*View 2: Entwurf der Architektur des MVPs*
 
 == Anforderungen
 
