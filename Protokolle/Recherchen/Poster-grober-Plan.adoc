@@ -31,8 +31,6 @@ Für den MVP haben wir das Ziel bessere Antworten im Bereich *Widersprüche des 
 . *hauKI* LLM welche wir für unsere Zwecke erweitern wollen
 . *hauKI Lab* um Qualität der Beratung kontinuierlich durch empirische Softwareentwicklung zu verbessern, durch interativen Prozess wachsender Fragenkatalog (wird an Expertinnen weitergeleitet um daraus später Metriken abzuleiten), Experimente mit unterschiedlichen Kontextanreicherungsstrategien 
 . *hauKIvaluation* bietet die Möglichkeit die Antwortqualität zu bewerten
-
-
 ==== Tech Stack
 
 * Nginx
