@@ -9,11 +9,18 @@
 
 ==== Projektgrundlage
 
-Projektsponsor ist das *Betreuungsbüro Rechtliche Betreuung Hauk*, welches Menschen unterstützt, die ihre Angelegenheiten krankheits- oder behinderungsbedingt nicht selbst regeln können. Ehrenamtliche Betreuende verfügen oft über kein strukturiertes Basiswissen, während selbst ausgebildete Berufsbetreuende im Alltag mit komplexen Fragen und unübersichtlichen Rechtslagen konfrontiert sind. Dadurch unterscheidet sich das Wissensniveau stark, was die Betreuungsqualität erheblich beeinflusst und zeitaufwendig macht. Hier bedarf es einer niedrigschwelligen Informationsbeschaffung und größeren Handlungssicherheit.
+Projektsponsor ist das *Betreuungsbüro Rechtliche Betreuung Hauk*, das Menschen unterstützt, die krankheits- oder behinderungsbedingt ihre Angelegenheiten nicht selbst regeln können.
+Eine zentrale Herausforderung in diesem Berufsfeld ist der hohe Anspruch an fachliches Wissen. 
+Ehrenamtliche Betreuende verfügen häufig über kein strukturiertes Basiswissen, während selbst professionelle Berufsbetreuende im Alltag mit komplexen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. 
+Um die Betreuungsqualität zu sichern und Handlungssicherheit zu schaffen, braucht es daher einen niedrigschwelligen Zugang zu verlässlicher Information. 
+Daher entstand das Projekt *Chatbot “HauKI”*, der Handlungsempfehlungen und Hilfestellung geben kann und dauerhaft verlässlich zur Verfügung steht.
 
 ==== Produktvision
 
-Ziel ist es, einen Chatbot zu entwickeln, der in der Lage ist, auf soziale und rechtliche Fragen zu antworten. Um die Qualität der Beratung kontinuierlich zu verbessern, werden die generierten Antworten anschließend rechtlichen Betreuenden für Evaluationszwecke zur Verfügung gestellt. Diese bewerten die Antworten dann als _hilfreich_ oder _unzureichend_. Sowohl die gestellten Fragen, die entsprechenden Antworten als auch die jeweiligen Bewertungen werden in einer Datenbank gespeichert. Unser übergeordnetes Ziel ist es, die Qualität des Chatbots durch besseren Kontextbezug zu steigern, sodass er am Ende Antworten liefern kann, die für die jeweiligen Personas wirklich hilfreich sind.
+HauKI verfolgt das Ziel, rechtlich Betreuenden – unabhängig von Ausbildung oder Vorerfahrung – jederzeit einen zuverlässigen, niedrigschwelligen Zugang zu verständlichen Handlungsempfehlungen zu bieten.
+Mithilfe großer Sprachmodelle (LLMs), soll HauKi fundierte Unterstützung bieten bei soziale und rechtliche Fragen.
+Anstatt ein eigenes Modell zu trainieren, nutzt HauKI bestehende LLMs und erweitert deren Antworten gezielt um hilfreichen Kontext. 
+Mittels der Plattform HauKIvaluation bewerten Fachexpert:innen regelmäßig die Antworten. So entsteht schrittweise eine wachsende Datenbasis, auf deren Grundlage sowohl kurzfristige Verbesserungen als auch langfristige Metriken zur Qualitätssicherung entwickelt werden. 
 
 ==== MVP
 
@@ -26,7 +33,8 @@ Für den MVP haben wir das Ziel bessere Antworten im Bereich *Widersprüche des 
 * Erhöhung der Handlungssicherheit, besonders bei Zuständigkeiten und häufigen Betreuungsfragen
 * Alltag rechtlicher Betreuender erheblich erleichtern
 
-=== Vorgehen (Wie?): Hier wird der Ansatz und die Lösungsidee beschrieben. Wie (Entwicklungsmaßnahmen, Methoden, Technologien) wird etwas gelöst?
+=== Vorgehen (Wie?): 
+Hier wird der Ansatz und die Lösungsidee beschrieben. Wie (Entwicklungsmaßnahmen, Methoden, Technologien) wird etwas gelöst?
 
 . *hauKI Chat* als Interaktionsmöglichkeit/Chatbot
 . *hauKI* LLM welche wir für unsere Zwecke erweitern wollen
