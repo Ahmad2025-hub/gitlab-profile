@@ -1,0 +1,29 @@
+= Disposition 08.07.2025
+
+* *Ort:* HTWK Bibliothek | Gruppenarbeitsraum 3 (1. Etage)
+* *Zeitraum:* 08.07.2025 | 15:00 - 18:30
+* *Team:*
+** Kevin Viehweger
+** Matthes Böttcher
+** Wanda Silberhorn
+** Judith Schmiedchen
+* *Interviewgast:* Samuel Hauk
+
+== Technische Anforderungen
+
+[cols="2*"]
+|===
+|Gewerk |Technik
+
+|Audiotechnik
+|Razer Seiren BT (Wanda)
+
+|Kamera
+a|
+* Sony Alpha 7 III (Matthes) +
+Sony Alpha 6400 (Matthes)
+* Stative: Rollei (Matthes), Togopod (Kevin)
+
+|Licht
+|FGen Softbox Set (Matthes)
+|===
