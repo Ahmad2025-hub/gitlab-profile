@@ -15,7 +15,7 @@ Dauer: 10 Sek.
 
 Enthaltene Infos: 
 
-* Projektnamen + Kürzel 
+* Projektname + Kürzel 
 * Projektsponsor
 * Teammitglieder
 * HTWK-Logo 
@@ -30,7 +30,7 @@ Dauer: ca. 40 Sek.
 * *Szene:* Neutraler Raum (HTWK), zentraler Stuhl, Samuel betritt die Szene und setzt sich
 * *Kamera:* 
 ** Statische Halbtotale/ Totale auf Samuel
-** B-Rolls möglich, z.B. Over-the-shoulder von Laptop, Close-Up von Telefonanruf 
+** B-Rolls möglich, z. B. Over-the-shoulder von Laptop, Close-Up von Telefonanruf 
 * *Fragen:*
 ** Womit beschäftigt sich die rechtliche Betreuung?
 ** An welchen Stellen stößt man am häufigsten auf Probleme im Arbeitsalltag?
@@ -56,7 +56,7 @@ Dauer: ca. 40 Sek.
 * *Fragen:*
 ** Wie läuft die erste Phase des Scrum-Prozesses ab?
 ** Wie wichtig ist die Rücksprache mit dem Klienten?
-** Auf welche Probleme ist die Gruppe gestoßen? (z.B. abgelehnte Vorschläge)
+** Auf welche Probleme ist die Gruppe gestoßen? (z. B. abgelehnte Vorschläge)
 ** Wie sieht der finale Prototyp aus? Was soll er können?
 * *Einblendungen:* 
 ** Schnell, überblicksmäßig verschiedene Prototypen (gerne auch im Papierentwurf)
@@ -74,7 +74,7 @@ image::Design-Thinking/Papier-Prototypen/Ansichten/Finaler_Prototyp-View_2.jpg[F
 
 * *Kurzbeschreibung*: Hier wird der Lösungsansatz und die technische Lösungsidee beschrieben. Wie wird etwas gelöst? Welche Architektur wurde gewählt?
 * Es wird ein Überblick über die *eingesetzten Technologien* gegeben.
-* Unser Plan zur *empirischen Softwareentiwcklung*/Verbesserung der Antwortqualität wird verständlich gemacht.
+* Unser Plan zur *empirischen Softwareentwicklung*/Verbesserung der Antwortqualität wird verständlich gemacht.
 
 === Interview: Schaubild
 
@@ -83,7 +83,7 @@ Dauer: ca. 40 Sek.
 * *Szene:* Eine Person des Entwicklungsteams setzt sich mit Laptop an Tisch, sehr grundlegender Entwurf
 * *Kamera:* 
 ** Statische Halbnahe auf interviewte Person
-** B-Rolls aus Meeting, z.B. alle kommen rein und setzen sich, Person an der Tafel, Diskussion
+** B-Rolls aus Meeting, z. B. alle kommen rein und setzen sich, Person an der Tafel, Diskussion
 * *Fragen:*
 ** Wie setzen wir LLMs für unseren Chat ein?
 ** Wofür brauchen wir Experimente?
@@ -99,7 +99,7 @@ Dauer: ca. 30 Sek.
 * *Szene:* Eine andere Person des Entwicklungsteams sitzt mit Laptop am Tisch
 * *Kamera:*
 ** Statische Halbnahe auf interviewte Person
-** B-Rolls, z.B. zwei Personen schauen auf selben Bildschirm, over-the-shoulder einer Unterhaltung mit Open WebUI
+** B-Rolls, z. B. zwei Personen schauen auf selben Bildschirm, over-the-shoulder einer Unterhaltung mit Open WebUI
 * *Fragen:*
 ** Was ist Open WebUI?
 ** Wieso bietet sich der Einsatz für uns an?
@@ -112,7 +112,7 @@ Dauer: ca. 40 Sek.
 * *Szene:* Eine weitere Person des Entwicklungsteams sitzt mit Laptop am Tisch
 * *Kamera:*
 ** Statische Halbnahe auf interviewte Person
-** B-Rolls, z.B. over-the-shoulder auf Code, noch mehr Meeting
+** B-Rolls, z. B. over-the-shoulder auf Code, noch mehr Meeting
 * *Fragen:*
 ** Wie funktioniert Kontexterweiterung bei LLMs?
 ** Wieso spricht man von der "Blackbox KI"?
@@ -149,7 +149,7 @@ Dauer: ca. 40 Sek.
 
 Dauer: ca. 30 Sek.
 
-* *Szene:* Diesselbe oder andere Person(en) aus vorherigem Interview, selbes Setting
+* *Szene:* Dieselbe oder andere Person(en) aus vorherigem Interview, selbes Setting
 * *Kamera:*
 ** Statische Halbtotale/ Totale auf Sprecher
 ** B-Rolls: Standup während des Meetings
@@ -173,7 +173,7 @@ Dauer: ca. 40 Sek.
 === Visuelle Gestaltung & Stimmung
 
 * Optimistisch, verständlich
-* Setting ändert sich erneut: wir verlassen den Arbeitsbreich (von Methoden/ Technologien) und beenden das Video mit einem entspannten Setting im Ausblick, den Ergebnissen und Erkenntnissen  
+* Setting ändert sich erneut: wir verlassen den Arbeitsbereich (von Methoden/ Technologien) und beenden das Video mit einem entspannten Setting im Ausblick, den Ergebnissen und Erkenntnissen  
 
 === Endfolie
 
