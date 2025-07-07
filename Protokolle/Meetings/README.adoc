@@ -33,6 +33,7 @@ Die Kürzel für die Protokolle sind wie folgt aufgebaut
 
 * link:{meeting-protocol-base}2025-07-09K.adoc[2025-07-09K: Produktivität & Raumplanung]
 * link:{meeting-protocol-base}2025-07-09.adoc[2025-07-09: Vorstellung HauKIlabs]
+* link:{meeting-protocol-base}2025-07-03.adoc[2025-07-03: Fortschrittsanalyse und Schätzung neuer Issues]
 * link:{meeting-protocol-base}2025-07-02K.adoc[2025-07-02K: ER-Modell und Klassendiagramm]
 * link:{meeting-protocol-base}2025-06-26.adoc[2025-06-26: Organisation & Issues schätzen]
 * link:{meeting-protocol-base}2025-06-25.adoc[2025-06-25: Sprint Planning und Issues schätzen]

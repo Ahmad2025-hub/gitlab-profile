@@ -1,0 +1,202 @@
+:issues-base: ../../issues/
+:toc:
+:toc-title:
+:toclevels: 2
+
+= Protokoll 2025-07-03: Fortschrittsanalyse und Schätzung neuer Issues
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-03
+|17:15 bis 20:30 Uhr
+|LI119-S
+|@mate_karoly.varadi
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Mose Schmiedel
+. Parnian Hajian
+. Yannick Poitzsch
+====
+
+== Ergebnisse
+
+=== Stand-up
+
+Geleitet von: @daniel.kretschmer +
+Dauer: 20 Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Kev
+|Technikliste weitergeführt und am Grobkonzept für das Video gearbeitet
+|Feinkonzept, Merge-Request-Review
+
+|Ramón
+|Protokoll geschrieben, an einem Issue weitergearbeitet
+|Issue fertiggestellt, Review durchführen
+
+|Julia
+|Issue zusammen mit Wanda bearbeitet
+|Issue fertigstellen und Review
+
+|Mose
+|Issue geschätzt
+|Reviews durchführen
+
+|Benjamin
+|Issue eingelesen
+|Issue abschließen
+
+|Flo
+|Issues erstellt, Rückmeldungen übertragen, UML-Diagramme für Issues erstellt, E-Mail an Samuel geschrieben
+|Haukilab fertigstellen
+
+|Jonas
+|Issue bearbeitet, Supabase
+|Issue abschließen
+
+|Jakob
+2+|ER-Diagramm neu erstellt/geändert
+
+|Daniel
+|Neue Issues erstellt, Protokoll der Konsultation verfasst
+|Reviews durchführen
+
+|Matthes
+|Issues weiterbearbeitet, fertiggestellt und geschätzt
+|Wartet auf das Merge
+
+|Parni
+|In das neue Issue #262 eingearbeitet, Grobarchitektur für Sprint 3 fertiggestellt
+|Issue fertigzukriegen
+
+|Judith
+|Protokoll und Grundkonzept besprochen und aufgeschrieben, Nachricht an Samuel geschickt sowie mit Moritz gesprochen
+|Issues geschätzt, Protokoll noch fertigkriegen
+
+|Yannick
+2+|Issues geschätzt
+
+|Mohammed
+2+|Neue Issue annehmen, noch nicht geschätzt
+
+|Mate
+|Neue Issue angenommen, begonnen und weitere Issues geschätzt
+|Angefangene Issue fertigstellen und Protokoll schreiben
+|===
+
+==== Ergebnisse
+
+Im Meeting wurde eine Umfrage bezüglich des Videos im Mattermost erwähnt.
+
+Es wurde festgestellt, dass bisher nur die Arbeiten von Judith und Jakob als echter Fortschritt gewertet werden können. Daher wurde empfohlen, den Fokus klar auf das Minimum Viable Product (MVP) zu legen und mehr Reviews durchzuführen, um die Qualität und den Fortschritt zu sichern.
+
+Bei jedem Task gibt es ausreichend Punkte, die bearbeitet werden können. Abhängigkeiten zwischen den Aufgaben sind stets vorhanden, aber es gilt: Es gibt immer etwas zu tun, man kann nicht sagen, man könnte gar nichts machen.
+
+Das Block-Tool dient dazu, die Reihenfolge der Bearbeitung von Issues zu kommunizieren. Dies bedeutet jedoch nicht, dass frühere Bearbeitungen ausgeschlossen sind. Issues, die nicht dringend benötigt werden, können auch gegen Ende des Sprints fertiggestellt werden.
+
+Es wurde diskutiert, dass die Verwendung von zu vielen Labels eher zu Verwirrung führt. Fast jedes Issue trägt aktuell das Label „Must Have“. Dadurch stellt sich die Frage, ob dieses Label noch sinnvoll ist, wenn ohnehin alle Tasks als „Must“ eingestuft werden.
+
+Momentan bearbeiten wir hauptsächlich weniger bedeutende Aufgaben, die nicht unmittelbar kritisch für das Projekt sind.
+
+Als Verbesserungsvorschlag wurde angeregt, mögliche Fragen frühzeitig an Samuel weiterzugeben, damit er diese rechtzeitig vor dem Sprint Review durchdenken kann und nicht erst am letzten Tag darauf reagieren muss.
+
+=== Koordinationsbesprechung: Video-Gruppe +
+Dauer: 45 Minuten
+
+Das Grundkonzept wurde gemeinsam besprochen und analysiert. Zunächst wurde inhaltlich geklärt, was vermittelt werden soll, anschließend wurde diskutiert, wie dies visuell umgesetzt werden kann.
+
+Es wurde vorgeschlagen, die Interviews mit den Meetings zu verbinden, beispielsweise die Interviews vor oder nach den Meetings durchzuführen, da die Organisation beider Formate gleichzeitig in einem Raum als zu hektisch empfunden wird.
+
+Alle Beteiligten sollen sich in eine Liste eintragen, welches der sechs Interviewthemen sie übernehmen möchten, um eine klare Aufgabenverteilung zu gewährleisten.
+
+Die Rückmeldungen zu diesem Thema erfolgen weiterhin über Mattermost.
+
+=== Schätzung neuer Issues
+
+Dauer: 45 Minuten +
+Leitung: @florian.wolf.1
+
+[cols="1,1,1"]
+|===
+|Issue-ID |Titel |Aufwandsschätzung
+
+|link:{issues-base}268[#268]
+|Laden und Speichern von Daten aus und in der Datenbank
+|5
+
+|link:{issues-base}278[#278]
+|Rechercheprotokolle sind nicht optimal abgelegt
+|1
+
+|link:{issues-base}281[#281]
+|Technikliste für den Videodreh erstellen
+|2
+
+|link:{issues-base}282[#282]
+|Feinkonzept für Videodreh
+|5
+
+|link:{issues-base}283[#283]
+|Anwendungstest - Ausgehend von einer Frage das Experiment herausfinden
+|3
+
+|link:{issues-base}284[#284]
+|Anwendungstest - Alle Fragen ermitteln, die ein Nutzer noch nicht bewertet hat
+|3
+
+|link:{issues-base}285[#285]
+|Anwendungstest - Antworten abrufen, die einen gewissen Bewertungsscore haben
+|3
+
+|link:{issues-base}286[#286]
+|Fragen für Fall "kostenlose" Wertmarken
+|3
+
+|link:{issues-base}287[#287]
+|Fragen für Fall "Kautionszahlung als Einkommen"
+|3
+
+|link:{issues-base}288[#288]
+|Fragen für Fall "Umzugsaufforderung"
+|3
+
+|link:{issues-base}289[#289]
+|Fragen für Fall "Falsche Anrechnung Kindergeld"
+|3
+
+|link:{issues-base}290[#290]
+|Fragen für Fall "Bürgergeld eingestellt wegen bewilligter Erwerbsminderungsrente"
+|3
+|===
+
+== Agenda
+. Wiedergabe Projektvision
+. Stand-up
+. Daily Scrum Diskussion
+.. Wahrnehmung bzw. Messung Fortschritt
+. Vorstellung Video-Konzept
+. Besprechung Issue-Schätzungen
+. Power Hour
+. Wiedergabe Projektvision
+. Open Workspace
