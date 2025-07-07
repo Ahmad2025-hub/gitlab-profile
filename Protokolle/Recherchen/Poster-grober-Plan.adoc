@@ -62,6 +62,7 @@ include::../Dokumentation/Architektur.adoc[Architektur]
 
 image::Plakatentwurf-Grobkonzept.png[Grobentwurf des Plakats]
 *View 1: Grobe Skizze des Plakats*
+
 image::Plakatentwurf-Grafik-Architektur.jpg[Entwurf der Architektur des MVPs]
 *View 2: Entwurf der Architektur des MVPs*
 
