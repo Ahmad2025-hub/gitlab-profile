@@ -15,8 +15,6 @@ Ziel ist es, einen Chatbot zu entwickeln, der in der Lage ist, auf soziale und r
 ==== MVP
 
 Für den MVP haben wir das Ziel bessere Antworten im Bereich *Widersprüche des Sozialgesetzbuchs* zu liefern als konventionelle LLMs es können. Zunächst erstellen wir kein eigenes Modell, sondern erweitern bestehende LLMs durch Useranfragen und Kontextanreicherung.
-
-
 *Wichtigste Anforderungen an unsere Lösung:*
 
 * Userfreundliche, digitale Werkzeuge, die bestehende Prozesse unterstützen statt sie zu ersetzen (Chatbot)
