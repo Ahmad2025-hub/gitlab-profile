@@ -34,7 +34,7 @@ package "LLM" {
   () "OpenAI API Standard" as OpenAI
 }
 
-package "HauKILabs" {
+package "HauKIlabs" {
   [IDE] as Editor
   [Experiment durchführen()] as MakeExp
 }
@@ -58,6 +58,7 @@ OpenAI -right-> OpenRouter
 
 Devs --> Editor
 Editor --> MakeExp
+MakeExp --> OpenAI
 MakeExp <--> Supabase : Datenaustausch
 
 @enduml
