@@ -27,18 +27,6 @@
 .
 ====
 
-== Aufgaben
-
-[cols="1,1,1,1"]
-|===
-|Wer |Was |Wann |#
-
-|
-|
-|
-|
-|===
-
 == Ergebnisse
 
 === Stand-up
