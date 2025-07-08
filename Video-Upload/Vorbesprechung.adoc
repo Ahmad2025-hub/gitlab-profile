@@ -2,33 +2,33 @@
 
 Protokollführerin: @judith.schmiedchen
 
-== Anforderungen/ Was soll im Video sein?
+== Anforderungen / Was soll im Video sein?
 
-* dreiteilige Struktur:
+* Dreiteilige Struktur:
 . Motivation und Zielstellung
-. eingesetzte Methoden/Technologien
+. Eingesetzte Methoden / Technologien
 . Funktionalitäten vorstellen
 * Corporate Design ist empfehlenswert
-* nicht komplette Demo, sondern Fokus auf spezielle Funktionen
+* Nicht komplette Demo, sondern Fokus auf spezielle Funktionen
 * Untertitel müssen enthalten sein
-* technische Details: siehe Akzeptanzkriterien
+* Technische Details: siehe Akzeptanzkriterien
 
-== Brainstorming/ Offene Fragen
+== Brainstorming / Offene Fragen
 
-* wollen wir Samuel im Video haben? will er im Video sein? -> Kommentar in Issue hinterlegen, am besten mit Terminvorschlag (Judith)
-* wer/ wie viele Leute vom Team sollen im Video sein?
-* wer macht voice-overs/ ist bereit, sich vor die Kamera zu stellen? (schon mal ins Mattermost fragen)
+* Wollen wir Samuel im Video haben? Will er im Video sein? -> Kommentar in Issue hinterlegen, am besten mit Terminvorschlag (Judith)
+* Wer / Wie viele Leute vom Team sollen im Video sein?
+* Wer macht Voiceovers oder ist bereit, sich vor die Kamera zu stellen? (schon mal ins Mattermost fragen)
 
 == Verantwortlichkeiten
 
 * Planung: Matthes, Kevin, Judith
 * Dreh: Matthes, Kevin, Judith, evtl. Wanda
 * Technik Organisation: Matthes, Kevin, evtl. Wanda
-* Voice-over/ vor Kamera:
+* Voiceover / vor Kamera:
 * Schnitt: Judith
 * Color Grading: Kevin
 
-== benötigte Technik
+== Benötigte Technik
 
 * Kamera: 2 Stück 
 * Stativ: 2 Stück 
@@ -38,16 +38,16 @@ Protokollführerin: @judith.schmiedchen
 
 == Themen für das Meeting am 02.07.
 
-* wer will im Video sein?
+* Wer will im Video sein?
 * Abstimmung, ob Team als Gesamtes im Video sein soll
-* wenn sich noch jemand der Planung o.ä. anschließen will, gerne melden bei Matthes oder Judith
-* Planung wird hauptsächlich über Discord laufen (es würde auch mattermost gehen)
+* Wenn sich noch jemand der Planung o. Ä. anschließen will, gerne melden bei Matthes oder Judith
+* Planung wird hauptsächlich über Discord laufen (es würde auch Mattermost gehen)
 
-== vorläufiger Zeitplan
+== Vorläufiger Zeitplan
 
-* Mi., 02.07. - Meeting: Wer ist im Video (Team/ Samu)
+* Mi., 02.07. - Meeting: Wer ist im Video (Team/Samu)
 * Do., 03.07. - Meeting: Grobkonzept der Gruppe vorstellen
-* So., 06.07. - Feinkonzept finalisiert, d.h. alle Approvals aus Orga-Team
+* So., 06.07. - Feinkonzept finalisiert, d. h. alle Approvals aus Orga-Team
 * Mo., 07.07. - Beginn der Drehwoche
 * Fr., 11.07. - Ende der Drehwoche (allerspätestens am So., 13.07. Dreh beenden)
 * Mo., 14.07. - Rohschnitt fertig
