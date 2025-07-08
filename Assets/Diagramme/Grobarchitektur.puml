@@ -24,7 +24,6 @@ package "Server" {
   [Supabase] as Supabase
   [HauKI] as Core
   [Open WebUI] as WebUI
-
 }
 
 package "LLM" {
