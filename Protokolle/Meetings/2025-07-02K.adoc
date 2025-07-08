@@ -1,0 +1,62 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-02: Konsultation
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-02
+|13:45 bis 15:00 Uhr
+|ZU417
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Tobias Höppner (Dozent)
+. Daniel Kretschmer (Scrum Master)
+. Florian Wolf (Product Owner)
+. Mose Schmiedel (Technical Lead)
+====
+
+== Ergebnisse
+
+=== ER-Diagramm aus link:{issues-base}270[#270]
+
+* Kreisbeziehung entfernt
+* Übersetzung in Tabellenmodell besprochen
+* Kardinalitäten überarbeiten
+* Dummydatenbank anlegen
+** SELECT Statements für bekannte Anwendungsfälle erarbeiten
+
+=== Klassendiagramm für HauKIlabs in HauKI
+
+* Datenbank möglichst viel übernehmen lassen
+** Views oder Prepared-Statements
+* Deutlich vereinfachen, keine direkte Repräsentation der Datenbank, da nicht notwendig
+* Sequenzdiagramm für prototypischen Sequenzablauf
+* DataStore hat Methode um Experiment abzuspeichern
+
+=== Rechtsausschluss
+
+* Justiziar fragen
+* Für Projekt nicht notwendig
+** Da wir im Rahmen von Lehre und Forschung sind
+** Das Produkt soll nicht im Rahmen des Moduls veröffentlicht werden
+** Wir arbeiten die ganze Zeit mit einem Prototypen in einer Testumgebung
+
+=== Verschlossene Tür
+
+* Erinnerungsmail ~15 Minuten vor Beginn an Hr. Höppner
+* Raum für Hackathon über Raumbuchung aussuchen, dann per Mail Reservierung bei Hr. Höppner anfragen
+** Workshopsraum in der Bibliothek reservieren
+
+== Agenda
+
+. Klassendiagramm
+. Rechtsausschluss
+. Verschlossene Tür
