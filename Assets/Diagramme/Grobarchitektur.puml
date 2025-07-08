@@ -30,8 +30,8 @@ package "Server" {
 package "LLM" {
   [Lokales LLM] as LocalLLM
   [OpenRouter] as OpenRouter
-  () "\nOllama" as Ollama
-  () "OpenAI API Standard" as OpenAI
+  () "Ollama" as Ollama
+  () "\nOpenAI API Standard" as OpenAI
 }
 
 package "HauKIlabs" {
