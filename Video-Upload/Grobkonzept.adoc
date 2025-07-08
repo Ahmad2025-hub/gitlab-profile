@@ -54,7 +54,7 @@ Dauer: ca. 40 Sek.
 * *Kamera:*
 ** Statische Halbnahe auf die interviewte Person
 * *Fragen:*
-** Wie läuft die erste Phase des Scrum-Prozesses ab?
+** Wie lief der erste Scrum-Sprint des Projekts ab?
 ** Wie wichtig ist die Rücksprache mit dem Klienten?
 ** Auf welche Probleme ist die Gruppe gestoßen? (z. B. abgelehnte Vorschläge)
 ** Wie sieht der finale Prototyp aus? Was soll er können?
