@@ -1,9 +1,9 @@
 :issues-base: ../../issues/
+
+= Protokoll 2025-06-25: Sprint Planning und Issues schätzen
 :toc:
 :toc-title:
 :toclevels: 2
-
-= Protokoll 2025-06-25: Sprint Planning und Issues schätzen
 
 == Formalia
 

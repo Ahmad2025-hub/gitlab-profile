@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-05-28: Sprint Planning 1 & 2
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
