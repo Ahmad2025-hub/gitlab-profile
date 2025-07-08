@@ -1,0 +1,191 @@
+= Grobkonzept: Video-Upload Gruppe Betreuungsintelligenz H
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Motivation und Zielstellung (Warum?)
+
+* *Kurzbeschreibung*: Produktvision, verständliche Beschreibung der Aufgabe, wichtigste Anforderungen und Ziele 
+* Es wird ein Einstieg ins Thema rechtliche Betreuung bzw. *"Betreuungsintelligenz"* geboten.
+* Es wird ein grundlegendes Verständnis aufgebaut, *woran* wir arbeiten und *warum* es diese Technologie braucht.
+
+=== Startfolie 
+
+Dauer: 10 Sek.
+
+Enthaltene Infos: 
+
+* Projektname + Kürzel 
+* Projektsponsor
+* Teammitglieder
+* HTWK-Logo 
+* Modulreferenz	
+* QR-Code, um Demo aufzurufen
+* (falls vorhanden: Logo des Projektsponsors)
+
+=== Interview mit Projektsponsor
+
+Dauer: ca. 40 Sek.
+
+* *Szene:* Neutraler Raum (HTWK), zentraler Stuhl, Samuel betritt die Szene und setzt sich
+* *Kamera:* 
+** Statische Halbtotale / Totale auf Samuel
+** B-Rolls möglich, z. B. Over-the-shoulder von Laptop, Close-Up von Telefonanruf 
+* *Fragen:*
+** Womit beschäftigt sich die rechtliche Betreuung?
+** An welchen Stellen stößt man am häufigsten auf Probleme im Arbeitsalltag?
+** Wie bist du auf die Idee für die Betreuungsintelligenz gekommen und was erhoffst du dir davon?
+
+=== Stimmen aus dem Team
+
+Dauer: ca. 40 Sek.
+
+* *Szene:* HTWK-Campus (erkennbar), abwechselnd sieht man verschiedene Gesichter des Entwicklungsteams (stehend, Outdoor), die jeweils kurze Antworten geben, schnelle Schnitte
+* *Kamera:*
+** Statische Halbnahe auf die interviewten Personen
+* *Fragen:*
+** Was hat dich persönlich motiviert, an diesem Projekt teilzunehmen?
+
+=== Interview: Papierprototyping
+
+Dauer: ca. 40 Sek.
+
+* *Szene:* Eine der zuvor interviewten Teammitglieder erklärt den Prozess, wie wir zur Chatanwendung gekommen sind
+* *Kamera:*
+** Statische Halbnahe auf die interviewte Person
+* *Fragen:*
+** Wie lief der erste Scrum-Sprint des Projekts ab?
+** Wie wichtig ist die Rücksprache mit dem Klienten?
+** Auf welche Probleme ist die Gruppe gestoßen? (z. B. abgelehnte Vorschläge)
+** Wie sieht der finale Prototyp aus? Was soll er können?
+* *Einblendungen:* 
+** Schnell, überblicksmäßig verschiedene Prototypen (gerne auch im Papierentwurf)
+** Zum Schluss: Fokus auf finalen Prototypen (am besten digitalisiert)
+
+image::Design-Thinking/Papier-Prototypen/Ansichten/Finaler_Prototyp-View_2.jpg[Finaler Prototyp – Ansicht 2]
+
+=== Visuelle Gestaltung & Stimmung
+
+* Authentisch, nahbar, sympathisch
+* Fokus auf Antworten, ggf. unterlegt mit leiser Musik
+* Gerne Bauchbinde bei Samuel, für Teammitglieder bietet es sich in diesem Abschnitt noch nicht an, höchstens bei dem Interview Papierprototyping
+
+== Umsetzung/Methoden & Technologien (Wie?)
+
+* *Kurzbeschreibung*: Hier wird der Lösungsansatz und die technische Lösungsidee beschrieben. Wie wird etwas gelöst? Welche Architektur wurde gewählt?
+* Es wird ein Überblick über die *eingesetzten Technologien* gegeben.
+* Unser Plan zur *empirischen Softwareentwicklung* / Verbesserung der Antwortqualität wird verständlich gemacht.
+
+=== Interview: Schaubild
+
+Dauer: ca. 40 Sek.
+
+* *Szene:* Eine Person des Entwicklungsteams setzt sich mit einem Laptop an einen Tisch, sehr grundlegender Entwurf
+* *Kamera:* 
+** Statische Halbnahe auf interviewte Person
+** B-Rolls aus Meeting, z. B. alle kommen rein und setzen sich, Person an der Tafel, Diskussion
+* *Fragen:*
+** Wie setzen wir LLMs für unseren Chat ein?
+** Wofür brauchen wir Experimente?
+* *Einblendung:*
+** Entsprechendes Schaubild (digitalisiert und vereinfacht), Zooms im Simple Club Stil
+
+image::Assets/Bilder/Protokoll-Architektur.jpg[Schaubild]
+
+=== Interview: Open WebUI 
+
+Dauer: ca. 30 Sek.
+
+* *Szene:* Eine andere Person des Entwicklungsteams sitzt mit Laptop am Tisch
+* *Kamera:*
+** Statische Halbnahe auf interviewte Person
+** B-Rolls, z. B. zwei Personen schauen auf selben Bildschirm, over-the-shoulder einer Unterhaltung mit Open WebUI
+* *Fragen:*
+** Was ist Open WebUI?
+** Wieso bietet sich der Einsatz für uns an?
+** Welche Herausforderungen gibt/gab es?
+
+=== Interview: Blackbox KI / empirische Softwareentwicklung
+
+Dauer: ca. 40 Sek.
+
+* *Szene:* Eine weitere Person des Entwicklungsteams sitzt mit Laptop am Tisch
+* *Kamera:*
+** Statische Halbnahe auf interviewte Person
+** B-Rolls, z. B. over-the-shoulder auf Code, noch mehr Meeting
+* *Fragen:*
+** Wie funktioniert Kontextanreicherung bei LLMs?
+** Wieso spricht man von einer "Blackbox KI"?
+** Welche Vor- und Nachteile hat diese Herangehensweise?
+** Wie funktioniert empirische Softwareentwicklung?
+
+=== Visuelle Gestaltung & Stimmung
+
+* Nüchtern, gefasst, strukturiert
+* Merkbarer Wechsel in den Arbeitsbereich -> Ortswechsel in Seminarraum, möglicherweise andere Hintergrundmusik
+* Die einzelnen Sprecher mit Bauchbinde darstellen 
+
+== Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?)
+
+* *Kurzbeschreibung*: aktuelle Funktionalitäten (User Stories), Screenshots, geplante Schritte
+* Unser *aktueller Stand* wird präsentiert.
+* Es wird ein Ausblick gegeben auf das, was in *Planung* ist.
+
+=== Interview: HauKIvaluation
+
+Dauer: ca. 40 Sek.
+
+* *Szene:* Eine oder zwei Personen des Entwicklungsteams nehmen auf einem Sofa/Sitzecke Platz
+* *Kamera:*
+** Statische Halbtotale / Totale auf Sprecher
+** B-Rolls: Scrollen durch eine Datenbank
+* *Fragen:*
+** Was ist HauKIvaluation? Welchen Nutzen hat es?
+** Wie hilft HauKIvaluation uns, die Anfragen zu verbessern? (Stichwort: Datenbank/Experimente)
+* *Einblendung:*
+** HauKIvaluation: Bewertung setzen und abschicken
+
+=== Interview: MVP & HauKI
+
+Dauer: ca. 30 Sek.
+
+* *Szene:* Dieselbe oder andere Person(en) aus vorherigem Interview, selbes Setting
+* *Kamera:*
+** Statische Halbtotale/ Totale auf Sprecher
+** B-Rolls: Stand-up während des Meetings
+* *Fragen:*
+** Was ist HauKI? Was kann es bisher? (Stichwort: Widersprüche im SGB)
+** Was macht HauKI besser als herkömmliche LLMs? (für unseren speziellen Fall)
+* *Einblendung:*
+** Unterhaltung mit HauKI
+
+=== Ausblick (Stimmen aus dem Team)
+
+Dauer: ca. 40 Sek.
+
+* *Szene:* Wie zu Beginn: HTWK-Campus, Gesichter des Entwicklungsteams
+* *Kamera:* 
+** Statische Halbnahe auf die interviewten Personen, abschließen mit Aufnahme vom gesamten Team
+* *Fragen:*
+** Welche Herausforderungen mussten bezwungen werden?
+*** Rechtliche Betreuung ist für uns alle Neuland
+*** Empirische Softwareentwicklung (LLM zuschneiden, vor allem in Nischendomäne)
+*** Communication is Key
+** Wo soll es hingehen?
+*** MVP erweitern?
+*** -> nochmal bei Mastern nachfragen, evtl. Samu nochmal ins Endwort einbinden
+
+=== Visuelle Gestaltung & Stimmung
+
+* Optimistisch, verständlich
+* Setting ändert sich erneut: wir verlassen den Arbeitsbereich (von Methoden/Technologien) und beenden das Video mit einem entspannten Setting im Ausblick, den Ergebnissen und Erkenntnissen  
+
+=== Endfolie
+
+Dauer: 5 Sek.
+
+Identisch mit Startfolie
+
+=== Bemerkung 
+
+Zur Gesamtzeit von 5:55 min kommen noch ca. 20 Sek. dazu, weil B-Roll-Aufnahmen als Übergänge zwischen Interviews und thematischen Abschnitten verwendet werden.

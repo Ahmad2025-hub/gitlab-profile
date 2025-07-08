@@ -1,0 +1,55 @@
+= Video-Upload: Vorbesprechung
+
+Protokollführerin: @judith.schmiedchen
+
+== Anforderungen / Was soll im Video sein?
+
+* Dreiteilige Struktur:
+. Motivation und Zielstellung
+. Eingesetzte Methoden / Technologien
+. Funktionalitäten vorstellen
+* Corporate Design ist empfehlenswert
+* Nicht komplette Demo, sondern Fokus auf spezielle Funktionen
+* Untertitel müssen enthalten sein
+* Technische Details: siehe Akzeptanzkriterien
+
+== Brainstorming / Offene Fragen
+
+* Wollen wir Samuel im Video haben? Will er im Video sein? -> Kommentar in Issue hinterlegen, am besten mit Terminvorschlag (Judith)
+* Wer / Wie viele Leute vom Team sollen im Video sein?
+* Wer macht Voiceovers oder ist bereit, sich vor die Kamera zu stellen? (schon mal ins Mattermost fragen)
+
+== Verantwortlichkeiten
+
+* Planung: Matthes, Kevin, Judith
+* Dreh: Matthes, Kevin, Judith, evtl. Wanda
+* Technik Organisation: Matthes, Kevin, evtl. Wanda
+* Voiceover / vor Kamera:
+* Schnitt: Judith
+* Color Grading: Kevin
+
+== Benötigte Technik
+
+* Kamera: 2 Stück 
+* Stativ: 2 Stück 
+* Licht: 2 Softboxen
+* Gimbal 
+* Audio: Lavalier, Richtmikrofon 
+
+== Themen für das Meeting am 02.07.
+
+* Wer will im Video sein?
+* Abstimmung, ob Team als Gesamtes im Video sein soll
+* Wenn sich noch jemand der Planung o. Ä. anschließen will, gerne melden bei Matthes oder Judith
+* Planung wird hauptsächlich über Discord laufen (es würde auch Mattermost gehen)
+
+== Vorläufiger Zeitplan
+
+* Mi., 02.07. - Meeting: Wer ist im Video (Team/Samu)
+* Do., 03.07. - Meeting: Grobkonzept der Gruppe vorstellen
+* So., 06.07. - Feinkonzept finalisiert, d. h. alle Approvals aus Orga-Team
+* Mo., 07.07. - Beginn der Drehwoche
+* Fr., 11.07. - Ende der Drehwoche (allerspätestens am So., 13.07. Dreh beenden)
+* Mo., 14.07. - Rohschnitt fertig
+* Do., 17.07. - Meeting: finales Video der Gruppe präsentieren
+* Fr., 18.07. - Abgabe
