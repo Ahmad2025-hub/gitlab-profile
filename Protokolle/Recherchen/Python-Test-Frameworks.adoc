@@ -1,0 +1,252 @@
+= Python-Test-Frameworks
+:toc:
+:toc-title:
+:toclevels: 1
+
+== Was sind Frameworks?
+
+Ein Framework ist ein vorgefertigtes Gerüst aus Code und Funktionen, das dabei hilft, bestimmte Aufgaben schneller und strukturierter zu lösen, ohne alles selbst neu programmieren zu müssen.
+
+== Vorteile von Test-Frameworks
+
+Test-Frameworks bieten eine einheitliche Struktur und nehmen Entwicklern viel Routinearbeit ab. Sie erleichtern das Testen durch integrierte Funktionen und lassen sich problemlos in moderne Entwicklungsprozesse wie CI/CD-Pipelines einbinden. In der professionellen Softwareentwicklung sind sie deshalb heute Standard.
+
+== Was ist ein Unit-Test?
+
+Ein Unit-Test prüft einzelne, kleine Funktionen oder Methoden eines Projekts. Dabei wird getestet, ob diese Funktion, ganz unabhängig vom Rest des Programms, sich wie erwartet verhält.
+
+== Was ist ein Integrationstest?
+
+Ein Integrationstest prüft die Zusammenarbeit von Komponenten, ob diese richtig miteinander funktionieren. Zum Beispiel, ob eine Funktion Daten korrekt in die Datenbank schreibt oder eine API-Anfrage richtig verarbeitet wird.
+
+== Was ist ein End-to-End-Test-Framework?
+
+Ein End-to-End-Test-Framework wird verwendet um automatisch die Benutzeroberfläche einer Webanwendung zu testen. Dabei wird z.B. geprüft ob Buttons funktionieren, Eingabefelder korrekt reagieren, Seitenwechsel oder Formularübermittlung wie erwartet ablaufen.
+
+== Übersicht der Frameworks
+
+[cols="1,1,1"]
+|===
+|Framework |Kategorie |Einsatzbereich
+
+|Unittest
+|Unit-Test
+|Testet einzelne Funktionen und Klassen
+
+|Pytest
+|Unit- und Integrationstest
+|Testet alles - von kleinen Funktionen bis zu Systemtests
+
+|nose2
+|Unit-Test
+|Einfachere Alternative zu Unittest
+
+|Doctest
+|Mini-Unit-Test
+|Testet einfache Funktionen mit Beispielen im Kommentar
+
+|Hypothesis
+|Erweiterung für Unit-Tests
+|Testet automatisch viele Varianten eines Falls
+
+|Robot Framework
+|Integrationstest / UI-/API-Tests
+|Testet Web, Datenbank, Programme mit Schlüsselwörtern
+
+|Behave
+|Integrationstest / Behavior-Driven Development (BDD)
+|Testet Abläufe in Alltagssprache
+
+|Testcontainers
+|Integrationstest mit Containern
+|Testet mit echten Datenbanken, APIs, Webservern
+
+|Playwright
+|Web-UI / End-to-End-Test
+|Modern, schnell, testet echtes Nutzerverhalten im Browser
+
+|Selenium
+|Web-UI / End-to-End-Test
+|Klassiker, steuert Browser automatisch
+
+|Robot Framework (UI)
+|Web-UI / Keyword-Test
+|Zur Automatisierung von Web-Oberflächen- und API-Tests mithilfe einer leicht verständlichen Schlüsselwort-Syntax
+
+|Cypress
+|Web-UI / Frontend-Test
+|Schnell, beliebt im Webbereich, meist mit JavaScript
+|===
+
+== Vor- und Nachteile
+
+[cols="1,1,1"]
+|===
+|Framework |Vorteile |Nachteile
+
+|Unittest
+a|
+* In Python integriert
+* Gut dokumentiert
+* Stabil und zuverlässig
+a|
+* Etwas kompliziert
+* Mehr Code nötig
+* Nicht sehr modern
+
+|Pytest
+a|
+* Einfache Syntax
+* Automatische Testerkennung
+* Unterstützt viele Testarten
+* Gute Plugins
+a|
+* Muss installiert werden
+* Viele Plugins wirken anfangs komplex
+
+|Doctest
+a|
+* Sehr einfach
+* Im Kommentar testbar
+* Gut für kleine Funktionen
+a|
+* Nur für einfache Tests
+* Keine komplexen Abläufe
+
+|Hypothesis
+a|
+* Testet automatisch viele (auch ungewöhnliche) Eingabe
+* Spart viel Zeit beim Tests schreiben
+* Gut für Sicherheit und Fehlervermeidung
+a|
+* Höhere Einstiegshürde
+* Muss mit pytest kombiniert werden
+
+|Behave
+a|
+* Tests in Alltagssprache
+* Gut für Zusammenarbeit mit Nicht-Entwicklern
+a|
+* Muss manuell mit Logik verbunden werden
+* Komplexeres Setup
+
+|Robot Framework
+a|
+* Schritt-für-Schritt-Test mit Keywords
+* Gut für Web-, API-Tests
+* Kaum Programmierwissen nötig
+a|
+* Wenig flexibel
+* Eher für große Projekte
+
+|Testcontainers
+a|
+* Startet echte Umgebungen automatisch
+* Realistische Tests
+* Perfekt für Integration
+a|
+* Docker nötig
+* Technisch anspruchsvoll
+
+|Playwright
+a|
+* Schnell
+* Mehrere Browser
+* Gute Fehlermeldungen
+a|
+* Setup komplexer
+* Noch nicht so weit verbreitet
+
+|Selenium
+a|
+* Lange etabliert
+* Unterstützt echte Browser
+* Flexibel einsetzbar
+a|
+* Langsamer
+* Mehr Code nötig
+* UI-Fehler schwer zu finden
+
+|Cypress
+a|
+* Sehr schnell
+* Gute Fehler-Vorschau
+* Ideal fürs Web-Frontend
+a|
+* Nur für Chromium-Browser
+* Fokus auf JavaScript
+|===
+
+== Technische Abhängigkeiten & häufig verwendete Kombinationen
+
+=== unittest
+
+Ist ein integriertes Test-Framework in Python und orientiert sich am bekannten xUnit-Standard. Es hat den Vorteil das es ohne zusätzliche Installation sofort einsatzbereit ist, da es Teil der Standardbibliothek ist. Die Struktur basiert auf Testklassen mit Methoden, die bestimmte Testfälle abdecken. setUp() und tearDown() erleichtern die Vorbereitung und Nachbereitung von Tests. unittest eignet sich gut für klassische Unit-Tests und ist besonders gut, wenn Projekte möglichst wenige externe Abhängigkeiten haben sollen. Es lässt sich auch mit Tools wie coverage.py oder mock kombinieren.
+
+=== pytest
+
+pytest ist leichtgewichtig und benötigt keine besonderen Abhängigkeiten – es lässt sich einfach mit `pip install pytest` installieren. Besonders praktisch ist die gute Kombinierbarkeit mit Tools wie hypothesis oder testcontainers. Auch UI-Testtools wie selenium oder Playwright lassen sich gut mit pytest kombinieren.
+
+=== testcontainers
+
+Für testcontainers ist eine funktionierende Docker-Umgebung erforderlich, da es Container wie z.B. Datenbanken, Redis oder Kafka automatisch startet. Die Tests laufen lokal oder in CI/CD-Pipelines realitätsnah. Besonders gut funktioniert es in Kombination mit pytest, wo man mit wenig Code vollständige Testszenarien aufbauen kann.
+
+=== Playwright
+
+Playwright ist ein modernes UI-Testframework, das in der Regel über `npm` installiert wird. Es benötigt `Node.js` und lädt beim ersten Start die Browser automatisch herunter. Besonders gut passt es in Webprojekte mit Frontend-Komponenten, und lässt sich leicht in CI/CD integrieren (z. B. GitHub Actions). Auch Screenshots und Videoaufnahmen lassen sich automatisiert erzeugen.
+
+=== hypothesis
+
+hypothesis wird als Ergänzung zu pytest verwendet. Es generiert automatisch viele verschiedene Eingabewerte, um Funktionen auf unerwartetes Verhalten zu prüfen. Es eignet sich besonders für sicherheitskritische oder mathematisch komplexe Logik, bei der viele Kombinationen durchdacht sein müssen. Installation erfolgt über `pip install hypothesis`.
+
+=== robot framework
+
+Das Robot Framework lässt sich ebenfalls mit `pip` installieren und nutzt sogenannte Libraries (z.B. SeleniumLibrary oder BrowserLibrary), um z.B. Web-Oberflächen zu testen. Es ist besonders nützlich, wenn man Tests mit wenig Programmieraufwand, aber guter Lesbarkeit schreiben will.
+
+=== behave
+
+behave erlaubt das Schreiben von Tests in Alltagssprache. Für den Einsatz wird `pip install behave` benötigt. Die Verbindung zwischen den .feature-Dateien und dem Python-Code muss manuell erfolgen, was etwas mehr Setup benötigt. Es eignet sich vor allem, wenn man mit Auftraggebern oder Stakeholdern gemeinsame Testszenarien definieren will.
+
+=== doctest
+
+doctest ist bereits in der Standardbibliothek von Python enthalten und benötigt keine zusätzlichen Abhängigkeiten. Es eignet sich für einfache Funktionen, deren Verhalten direkt in der Funktionsdokumentation getestet werden kann. Für komplexere Tests sollte man jedoch auf pytest oder unittest zurückgreifen.
+
+== Empfehlung für das Projektteam
+
+Für unser Projekt empfehlen wir folgende Kombination von Test-Frameworks basierend auf den jeweiligen Einsatzzwecken:
+
+* `pytest` für Unit- und Integrationstests aufgrund der einfachen Syntax und breiten Erweiterbarkeit.
+* `testcontainers` zur Durchführung realistischer Integrationstests mit echten Diensten wie PostgreSQL oder Redis.
+* `Playwright` für automatische UI-Tests der Weboberfläche, um typische Nutzerinteraktionen zuverlässig zu prüfen.
+
+Diese Auswahl ermöglicht ein effektives Test-Setup mit guter Abdeckung aller relevanten Systemebenen.
+
+== Optionale Frameworks
+
+* `doctest` für einfache Funktionen und Dokus direkt im Kommentar.
+* `hypothesis` hilft, viele Eingabefälle zu prüfen - ideal bei unerwartetem Verhalten.
+* `behave` schreibt Tests in Alltagssprache - ideal für Sponsor-Abstimmung.
+* `robot framework` ist ideal für spätere Systemtests, z. B. Login und Gesamtabläufe.
+
+== Weiterführende Links
+
+=== Grundlagen & Konzepte
+
+* https://de.wikipedia.org/wiki/Framework[Was ist ein Framework?]
+* https://www.geeksforgeeks.org/best-python-testing-frameworks/[Was ist ein Test-Framework?]
+* https://de.wikipedia.org/wiki/Modultest[Was ist ein Unit-Test?]
+* https://de.wikipedia.org/wiki/Integrationstest[Was ist ein Integrationstest?]
+
+=== Dokumentation zu Frameworks
+
+* https://docs.python.org/3/library/unittest.html[unittest]
+* https://docs.pytest.org/en/latest/[pytest]
+* https://docs.nose2.io/en/latest/[nose2]
+* https://docs.python.org/3/library/doctest.html[doctest]
+* https://hypothesis.readthedocs.io/en/latest/[Hypothesis]
+* https://docs.robotframework.org/docs[Robot Framework]
+* https://behave.readthedocs.io/en/latest/[Behave]
+* https://testcontainers-python.readthedocs.io/en/latest/[Testcontainers]
+* https://playwright.dev/docs/intro[Playwright]
+* https://www.selenium.dev/documentation/[Selenium]
+* https://docs.cypress.io/app/get-started/why-cypress[Cypress]
