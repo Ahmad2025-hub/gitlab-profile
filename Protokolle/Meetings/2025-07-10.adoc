@@ -1,0 +1,196 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-10: Titel kommt hier
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-10
+|17:15 bis 20:30 Uhr
+|LI119-S
+|@ahmad.al_khatib
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmad Ali Omar
+. Parnian Hajian
+. Wanda Silberhorn
+. Yannick Poitzsch 
+====
+
+== Ergebnisse
+
+=== Wiedergabe der Projektvision
+
+
+==== Ansatz Beginn des Meetings
+
+Ansatz: @[name] +
+Dauer: [xx] Minuten
+
+
+
+==== Ansatz Ende des Meetings
+
+Ansatz: @[name] +
+Dauer: [xx] Minuten
+
+
+=== Stand-up
+
+Dauer: [xx] Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|[Name]
+|[Was wurde erledigt]
+|[Was wird als nächstes gemacht]
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+|
+|
+|
+|===
+
+=== Daily Scrum Diskussion
+
+Dauer: [xx] Minuten
+
+. [Thema 1]
+* [Inhaltliche Punkte dazu]
+
+. 
+*
+
+. 
+*
+
+. 
+*
+
+. 
+* 
+
+. 
+* 
+
+. 
+* 
+
+. 
+* 
+
+. 
+* 
+
+=== Nächste Punkt
+
+Dauer: [xx] Minuten
+
+* [Wichtige Hinweise oder Änderungen im Workflow]
+* [z. B. Labeling, Weights, Timetracking, Repos, Zuständigkeiten]
+
+==== Nächste Punkt
+Dauer: [xx] Minuten
+* beliebiger text
+
+==== Nächste Punkt
+Dauer: [xx] Minuten
+* beliebeiger text
+
+==== Nächste Punkt
+Dauer: [xx] Minuten
+* beliebiger text
+
+=== Nächste Punkt
+Dauer: [xx] Minuten
+* beliebiger text
+
+=== Nächste Punkt
+Dauer: [xx] Minuten
+* beliebiger text
+
+== Agenda
+
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. 
