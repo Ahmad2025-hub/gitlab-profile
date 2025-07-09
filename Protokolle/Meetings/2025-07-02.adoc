@@ -80,7 +80,7 @@ Dauer: 15 Minuten
 |Issue beenden, Protokoll schreiben
 
 |Mose
-|Reviews gemacht, mit Problemen des HTWK-Server auseinandergesetzt, Konsultation mit Hr. Höppners
+|Reviews gemacht, mit Problemen des HTWK-Server auseinandergesetzt, Konsultation mit Hr. Höppner
 |Issues reviewen, Konsultation mit Both auswerten
 
 |Julia
@@ -109,11 +109,11 @@ Dauer: 15 Minuten
 
 |Matthes
 |Video-Issue bearbeitet, Reviews gemacht, Issue genommen
-|weiter an Issues arbeitem
+|Weiter an Issues arbeitem
 
 |Jakob
-|Issue weiter gemacht, weiter mit Docker Compose und dem Issue beschäftigen
-|Weiter mit docker compose und issue beschäftigen
+|Issue weiter gemacht
+|Weiter mit Docker Compose und Issue beschäftigen
 |===
 
 ==== Ergebnisse
@@ -151,9 +151,9 @@ Dauer: 20 Minuten
 Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
-* Die Meetings werden jetzt versucht kürzer zu halten, damit es mehr Zet zum Arbeiten gibt.
+* Die Meetings werden jetzt versucht kürzer zu halten, damit es mehr Zeit zum Arbeiten gibt.
 
-* Target-Label, Parent, Status und Weight soll nur im Organisations-Issue vorhanden sein. Restlichen Metadaten sollen aber alle in den jeweilig dazugehörigen Issues gesetzt werden.
+* Target-Label, Parent, Status und Weight sollen nur im Organisations-Issue vorhanden sein. Restlichen Metadaten sollen aber alle in den jeweilig dazugehörigen Issues gesetzt werden.
 
 === Kurzbesprechung zum Video
 
