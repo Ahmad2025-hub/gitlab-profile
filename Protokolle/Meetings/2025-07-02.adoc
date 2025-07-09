@@ -3,7 +3,7 @@
 :toc-title:
 :toclevels: 2
 
-= Protokoll 2025-06-25: Open Workspace und 
+= Protokoll 2025-07-02: Open Workspace und Organisatorische Diskussionen
 
 == Formalia
 
@@ -12,7 +12,7 @@
 |Datum |Zeit |Ort |Protokollführer
 
 |2025-07-02
-|13:45 bis 17:00 Uhr
+|15:00 bis 17:00 Uhr
 |LI119-S
 |@ramon.hinke
 |===
@@ -39,10 +39,6 @@
 
 == Ergebnisse
 
-=== Open Workspace/Konsultation mit Prof. Both
-
-Dauer: 75 Minuten
-
 === Projektvision 
 
 Leitung: @daniel.kretschmer +
@@ -68,11 +64,11 @@ Dauer: 15 Minuten
 |Diese Aufgaben beenden
 
 |Judith
-|Protokoll geschrieben, Formular bearbeitet, Gedanken zum Video gemacht
+|Protokoll geschrieben, das Klassendiagramm der Grobarchitektur überarbeitet
 |Formular und Video-Issue weiter machen
 
 |Mate 
-|Issue beendet
+|Issue abgeschlossen
 |Neues Issue nehmen
 
 |Ahmad
@@ -84,7 +80,7 @@ Dauer: 15 Minuten
 |Issue beenden, Protokoll schreiben
 
 |Mose
-|Reviews gemacht, mit Problemen des HTWK-Server auseinandergesetzt, Konsultation mit Both
+|Reviews gemacht, mit Problemen des HTWK-Server auseinandergesetzt, Konsultation mit Hr. Höppners
 |Issues reviewen, Konsultation mit Both auswerten
 
 |Julia
@@ -100,11 +96,11 @@ Dauer: 15 Minuten
 |Video-Issue bearbeiten
 
 |Daniel
-|Konsultation mit Both, Protokolle gereviewed, neue Repos bearbeitet, Orga-Sachen
+|Konsultation mit Hr. Höppner, Protokolle gereviewed, neue Repos bearbeitet, Organisatorisches
 |Protokoll von Konsultation machen, Protokolle reviewen
 
 |Florian
-|Vorstellung von HauKILab für Konsultation mit Both vorbereitet
+|Vorstellung von HauKILab für Konsultation mit Hr. Höppner vorbereitet
 |HauKILab weiter bearbeiten und verbessern, Aufgaben daraus erstellen
 
 |Jonas
@@ -116,37 +112,37 @@ Dauer: 15 Minuten
 |weiter an Issues arbeitem
 
 |Jakob
-|Isseu weiter gemacht, weiter mit docker compose beschäftigt und bearbeitet
-|weiter mit docker compose und issue beschäftigen
+|Issue weiter gemacht, weiter mit Docker Compose und dem Issue beschäftigen
+|Weiter mit docker compose und issue beschäftigen
 |===
 
 ==== Ergebnisse
 
-. Konsultation mit Prof. Both, genaueres folgt demnächst
+. Ergebnisse der Konsultation mit Herrn Höppner werden in Informationen in Issues eingearbeitet
 . Wenig Fortschritt zu letzer Woche, obwohl es genug Aufgaben gibt, die gelöst werden können
 
 === Fragen/Diskussion
 
 Dauer: 10 Minuten
 
-Auf die Frage, wie die Beantwortung der Fragen des Formulares, durch die Sozialarbeiter, technisch ablaufen soll, wurde sich darauf geeinigt, dass es am Ende des Fragebogens einen Submit-Button geben soll. Von der Datenbank seite her, muss nichts extra gemacht werden. Außerdem ist eine extreme Absicherung aller möglichen auftretenden Fehler unrelevant, da es zuwenig Nutzer gibt.  
+Auf die Frage, wie die Beantwortung der Fragen des Formulares, durch die Betreuer, technisch ablaufen soll, wurde sich darauf geeinigt, dass es am Ende des Fragebogens einen Submit-Button geben soll. Von der Datenbankseite her, muss nichts extra gemacht werden. Außerdem ist eine extreme Absicherung aller möglichen auftretenden Fehler irrelevant, da es zu wenige Nutzer gibt.  
 
 === Anmerkungen zur Arbeitsweise
 
 Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
-* Allen Teammitgliedern sollte bewusst sein,dass alle im selben Boot sitzen und auch jeder jeden beeinflusst.
+* Allen Teammitgliedern sollte bewusst sein, dass alle im selben Boot sitzen und auch jeder jeden beeinflusst.
 
 * Der zurzeit unterschiedliche Anteil an Arbeitsaufwand, sollte verändert werden. 
 
-* Häufige Stagnation der Arbeit, durch großteils ungeklärte Fragen, sollte durch deutlich mehr Kommunikation über zB. mattermost gelöst werden. 
+* Häufige Stagnation der Arbeit, durch großteils ungeklärte Fragen, sollte durch deutlich mehr Kommunikation über z. B. Mattermost gelöst werden. 
 
 * Nicht alle Fragen sind Teamrelevant und müssen in einem Meeting geklärt werden.
 
 ==== Anmerkungen zu Reviews
 
-* Die Stagnation der Reviews, aus der unmittlebar eine Verlangsamung des Arbeitstempos folgt, sollte behoben werden. 
+* Die Stagnation der Reviews, aus der unmittelbar eine Verlangsamung des Arbeitstempos folgt, sollte behoben werden. 
 
 * Teammitglieder, welche an wenigeren oder leichteren Issues sitzen, sollten vermehrt beginnen die Reviews zu machen.
 
@@ -155,11 +151,11 @@ Dauer: 20 Minuten
 Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
-* Die Meetings werden jetzt versucht kürzer zu halten, damit es mehr Zet zum arbeiten gibt.
+* Die Meetings werden jetzt versucht kürzer zu halten, damit es mehr Zet zum Arbeiten gibt.
 
-* Taget, parent, status und weight soll nur im Organisations-Issue vorhanden sein. Restlichen Methadaten sollen aber alle in den jeweilig dazugehörigen Issues gesetzt werden.
+* Target-Label, Parent, Status und Weight soll nur im Organisations-Issue vorhanden sein. Restlichen Metadaten sollen aber alle in den jeweilig dazugehörigen Issues gesetzt werden.
 
-=== Kurzbesprächung zum Video
+=== Kurzbesprechung zum Video
 
 Leitung: @judith.schmiedchen +
 Dauer: 20 Minuten
@@ -177,12 +173,15 @@ Dauer: 20 Minuten
 Dauer: 30 Minuten
 
 == Agenda
-. Open Workspace/Konsultation mit Prof. Both
-. Projektvision
+
+. Wiedergabe Projektvision
 . Stand-up
-. Fragen/Diskussion
+. Daily Scrum Diskussion
+. Ergänzung Workflow
 . Anmerkungen zur Arbeitsweise
-..Anmerkungen zu Reviews
 . Organisatorisches
-. Kurzbesprechung zum Video
+. Planung Video
+. Power Hour
+. Wiedergabe Projektvision
 . Open Workspace
+
