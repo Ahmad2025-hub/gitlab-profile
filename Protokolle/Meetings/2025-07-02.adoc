@@ -3,7 +3,7 @@
 :toc-title:
 :toclevels: 2
 
-= Protokoll 2025-07-02: Open Workspace und Organisatorische Diskussionen
+= Protokoll 2025-07-02: Open Workspace und Organisatorisches
 
 == Formalia
 
