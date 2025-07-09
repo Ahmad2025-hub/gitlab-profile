@@ -39,7 +39,7 @@
 
 == Ergebnisse
 
-=== Projektvision 
+=== Projektvision
 
 Leitung: @daniel.kretschmer +
 Dauer: 15 Minuten
@@ -67,7 +67,7 @@ Dauer: 15 Minuten
 |Protokoll geschrieben, das Klassendiagramm der Grobarchitektur überarbeitet
 |Formular und Video-Issue weiter machen
 
-|Mate 
+|Mate
 |Issue abgeschlossen
 |Neues Issue nehmen
 
@@ -125,7 +125,7 @@ Dauer: 15 Minuten
 
 Dauer: 10 Minuten
 
-Auf die Frage, wie die Beantwortung der Fragen des Formulares, durch die Betreuer, technisch ablaufen soll, wurde sich darauf geeinigt, dass es am Ende des Fragebogens einen Submit-Button geben soll. Von der Datenbankseite her, muss nichts extra gemacht werden. Außerdem ist eine extreme Absicherung aller möglichen auftretenden Fehler irrelevant, da es zu wenige Nutzer gibt.  
+Auf die Frage, wie die Beantwortung der Fragen des Formulares, durch die Betreuer, technisch ablaufen soll, wurde sich darauf geeinigt, dass es am Ende des Fragebogens einen Submit-Button geben soll. Von der Datenbankseite her, muss nichts extra gemacht werden. Außerdem ist eine extreme Absicherung aller möglichen auftretenden Fehler irrelevant, da es zu wenige Nutzer gibt.
 
 === Anmerkungen zur Arbeitsweise
 
@@ -133,17 +133,13 @@ Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
 * Allen Teammitgliedern sollte bewusst sein, dass alle im selben Boot sitzen und auch jeder jeden beeinflusst.
-
-* Der zurzeit unterschiedliche Anteil an Arbeitsaufwand, sollte verändert werden. 
-
-* Häufige Stagnation der Arbeit, durch großteils ungeklärte Fragen, sollte durch deutlich mehr Kommunikation über z. B. Mattermost gelöst werden. 
-
+* Der zurzeit unterschiedliche Anteil an Arbeitsaufwand, sollte verändert werden.
+* Häufige Stagnation der Arbeit, durch großteils ungeklärte Fragen, sollte durch deutlich mehr Kommunikation über z. B. Mattermost gelöst werden.
 * Nicht alle Fragen sind Teamrelevant und müssen in einem Meeting geklärt werden.
 
 ==== Anmerkungen zu Reviews
 
-* Die Stagnation der Reviews, aus der unmittelbar eine Verlangsamung des Arbeitstempos folgt, sollte behoben werden. 
-
+* Die Stagnation der Reviews, aus der unmittelbar eine Verlangsamung des Arbeitstempos folgt, sollte behoben werden.
 * Teammitglieder, welche an wenigeren oder leichteren Issues sitzen, sollten vermehrt beginnen die Reviews zu machen.
 
 === Organisatorisches
@@ -152,7 +148,6 @@ Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
 * Die Meetings werden jetzt versucht kürzer zu halten, damit es mehr Zeit zum Arbeiten gibt.
-
 * Target-Label, Parent, Status und Weight sollen nur im Organisations-Issue vorhanden sein. Restlichen Metadaten sollen aber alle in den jeweilig dazugehörigen Issues gesetzt werden.
 
 === Kurzbesprechung zum Video
@@ -161,11 +156,9 @@ Leitung: @judith.schmiedchen +
 Dauer: 20 Minuten
 
 * Video beinhaltet dreiteilige Struktur:
-
 . Motivation und Zielstellung
 . Umsetzung
 . Erkenntnisse, Ergebnisse und nächste Schritte
-
 * Teamrelevante Umfragen wurden bei Mattermost gestellt.
 
 === Open Workspace
@@ -184,4 +177,3 @@ Dauer: 30 Minuten
 . Power Hour
 . Wiedergabe Projektvision
 . Open Workspace
-
