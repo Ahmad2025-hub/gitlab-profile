@@ -1,0 +1,241 @@
+:issues-base: ../../issues/
+:toc:
+:toc-title:
+:toclevels: 2
+
+= Protokoll 2025-07-09: Organisation / SCRUM Meeting / Fragen klären
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-09
+|13:45 bis 17:00 Uhr
+|LI119-S
+|@yannick.poitzsch
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mose Schmiedel
+. Ahmad Al Khatib
+. Wanda Silberhorn
+. Yannick Poitzsch
+. Julia Liese
+====
+
+== Ergebnisse
+
+=== Projektvisison
+
+Leitung: @daniel.kretschmer
+Dauer: 35 Minuten
+
+Die Projektvision wurde von zu Beginn von @julia.liese und am Ende von @mate_karoly.varadi vorgestellt.
+
+=== Stand-up
+
+Leitung: @daniel.kretschmer
+Dauer: 15 Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Mose
+|Reviews gemacht, Ticket Estimation verbessert
+|Weiter intensiv Reviews machen
+
+|Ahmad
+|2 Issues bearbeitet, 1 Issue Reviewed
+|weiter an Issues arbeiten und weiter reviewen
+
+|Florian
+|Fragen beantworte, Videodreh, Haukibase kommuniaktion verfeinert
+|Integration seiner Arbeit in das gesamtwerk
+
+|Jonas
+|Issue bearbeitet und in Review
+|neues Issue oder Reviewen
+
+|Mattes
+|Issues bearbeitet, gereviewed, Videodreh
+|Issue weiter bearbeiten
+
+|Jakob
+|Datenbank Issue bearbeitet
+|Datenbank Finalisieren weiter Tickets umsetzen
+
+|Daniel
+|Haukivaluation bearbeitet, Repos aufgeräumt, reviews, CI Jobs
+|Organisieren, und Plan schmieden
+
+|Judith
+|Formular HAukkivaluation, Feinkonzept vom Video, Videodreh, Video gesichtet
+|Dreh begleiten
+
+|Mate
+|mit Issues beschäftigt, Protokoll Finalisiert
+|weiter Issue und Protokoll Finalisieren
+
+|Julia
+|gereviewt, Issues bearbeitet, Poster Issue bearbeitet, mit Datenbank beschäftigt
+|anstehendes Issue bearbeiten
+
+|Yannick
+|Mit Haukivaluation Issue beschäftig, Fehler behoben, Typescript zum luafen gebracht, Datenbank versucht zum laufen zu bekommen
+|Protokoll Finalisieren, weiter an Issue arbeiten und Probleme beheben
+
+|Wanda
+|beim Videodreh dabei, Videomaterial geschnitten, Reviews getätigt, deployment Pipeline bearbeitet, Grafik für Grobarchitektur gezeichnet, am Plakat gearbeitet
+|weiter Reviewen, Plakat und Video zu ende bringen
+|===
+
+== Daylie Scrum Diskussion
+
+Leitung: @daniel.kretschmer
+
+Dauer: 25 Minuten
+
+Protokolle sollen auch unfertig direkt am Tag des Meetings gepusht werden, damit direkt Nachgelesen werden kann was grob behandelt wurde!
+
+=== Fragen und Vorstellung - Plakat
+
+Besprechung und Abklärug von Anordnungen von Infos auf dem Plakat. Zeichnung der Grobarchitektur Überarbeiten. Kontext wird in HauKI und nicht in der Anfrage (HaukiChat) gegeben. Verfeinerung der Zeichnung an der Tafel.
+
+Vorstellung einer groben Idee (Prototyp) des Plakates.
+
+=== Moritz Austritt aus Projekt
+
+Über Lösungen reden
+
+== Videodreh Nachbesprechung und Vorbesprechung für morgen
+
+Dauer: 20 minuten
+
+In der Bibliothek mit Samuel, Dauer ca. 1h 
+
+Drehmöglichkeiten besprochen, Räume besprochen wo gedreht werden kann
+
+Wann draußen Drehen, Alle die Morgen reden im Video sollen sich mit ihrem teil außeinander setzen! Damit pro Interview 15-20 Minuten reichen
+Weitere Diskussion über Inhalt des Videos speziell zur HauKI
+
+== Arbeit in kleinen Gruppen zum individuellen Problemlösen
+
+Dauer: 15 minuten
+
+== Vorstellung hauKIlab
+
+Leitung: @florian.wolf.1
+
+Dauer: 40 Minuten
+
+ist CLI Tool. am ende wird skript ausgeführt wo konfiguzrationen (fragen, experiemente) rein kommen
+
+besteht aus core komponente mit datastore komponente (verbindung zur db), 
+
+Zentral SUperbase Service (nutzt Superbase client)
+datenobjekte (Record) klasse mit Antributen mit infos fasst wie in DB
+
+Kern Base experiment: leiten daraus Experimente (klassen) ab, 
+
+OpenRouterservice (verbidung zu LLMs) in kombi mit base experiment können strategien entwickelt werden.
+
+main ist befehl der in der Pipeline ausgeführt wird.
+Superbase key soll nur in pipeline hinterlegt sein.
+
+In main wird definiert wie fragen rein kommen: jason oder service
+experiment wird geladen
+Run config in #load run
+Runner führt aus
+
+Experimenten diagramm zeigt ablauf
+
+Sollte jemanden was auffallen gerne mitteilen/ Issue machen
+
+Experiment:
+ist strategie, kann z.B. Dokument mit Infos drann hängen (Kontext)
+z.B. eine Vriable "docs", die unten im return als "context=docs" mitgegeben wird.
+
+Ausführung wird schematisch in sequenzdiagramm dargestellt.
+Pro Run nur ein LLM! Mehrere Runs für mehrere LLMs
+
+
+Am Anfang der Test erstmal mit schwächeren (günstigeren) Models abreiteren. Und dann Erkenntnisse auf große (Teuere) Modelle anwenden.
+
+**Alle** Frage Antwort kombinationen stammen aus einem test (experiment)!
+
+weitere infos in der Readme.
+
+Anfangen zu überlegen welche Strategien die Antworten verbessern könnten. Issues folgen
+
+Ausführung erfolgt beim Merge in den Main!
+
+== Schätzen neuer Issues
+
+Leitung: @florian.wolf.1 und @daniel.kretschmer
+
+Dauer: 10 Minuten
+
+[cols="1,1,1"]
+|===
+|Issue-ID |Titel |Schätzung
+
+|link:{issues-base}292[#292]
+|Schnitt für Video-Upload
+|8
+
+|link:{issues-base}293[#293]
+|Konventionen im Projekt forcieren bzw. kontrollieren
+|5
+
+|link:{issues-base}294[#294]
+|Pre-Commit Formatierung Jobs schlagen fehl
+|3
+
+|link:{issues-base}296[#296]
+|QR-Code für Video erstellen
+|0
+
+|link:{issues-base}297[#297]
+|Fehlendes Inhaltsverzeichnis bei Protokollen
+|1
+|===
+
+== Zeitrückmeldung
+
+Leitung: @daniel.kretschmer
+
+Dauer: 10 Minuten
+
+Aufgewendete Zeit ist bei vielen weit hinter den Modulvorraussetzungen.
+Aufforderung: jetzt viel Zeit aufwenden um Sprintziele zu erreichen, da noch Zeit "übrig" ist.
+
+Grafik?
+
+== Git? Pre Commit hooks
+
+Leitung: @daniel.kretschmer
+
+Dauer: 15 Minuten
+
+vorm ausführen eines commits werden skripte ausgeführt. unnötige tabs werden entfernt und zeilenumbrüche am Ende der Dokumente werden hinzugefügt.
+
+Freiwillige Einstellung der IDEs sodass diese Sachen automatisch ausgeführt werden.
+
+Bei Python Repos sehr Performante automatische Kontrolle mit Linter.
+
+== Agenda
+// Planung für das Meeting, wird normalerweise von den Mastern erstellt
+. Stand-up
+. Daily Scrum Diskussion
