@@ -136,8 +136,7 @@ Bearbeitung individueller Aufgaben und Probleme in kleinen Gruppen
 
 === Vorstellung „HauKIlab“
 
-Leitung: @florian.wolf.1
-
+Leitung: @florian.wolf.1 +
 Dauer: 40 Minuten
 
 Das „HauKIlab“ ist ein CLI-Tool. Am Ende wird ein Skript ausgeführt, das Konfigurationen (z.B. Fragen, Experimente) enthält.
