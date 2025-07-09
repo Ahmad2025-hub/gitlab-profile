@@ -38,14 +38,14 @@
 
 === Projektvisison
 
-Leitung: @daniel.kretschmer
+Leitung: @daniel.kretschmer +
 Dauer: 35 Minuten
 
 Die Projektvision wurde von zu Beginn von @julia.liese und am Ende von @mate_karoly.varadi vorgestellt.
 
 === Stand-up
 
-Leitung: @daniel.kretschmer
+Leitung: @daniel.kretschmer +
 Dauer: 15 Minuten
 
 [cols="1,1,1"]
@@ -53,138 +53,124 @@ Dauer: 15 Minuten
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Mose
-|Reviews gemacht, Ticket Estimation verbessert
-|Weiter intensiv Reviews machen
+|Reviews durchgeführt, Ticket Estimation verbessert
+|Weiter intensiv Reviews durchführen
 
 |Ahmad
-|2 Issues bearbeitet, 1 Issue Reviewed
-|weiter an Issues arbeiten und weiter reviewen
+|Zwei Issues bearbeitet, ein Issue reviewed
+|Weitere Issues bearbeiten und reviewen
 
 |Florian
-|Fragen beantworte, Videodreh, Haukibase kommuniaktion verfeinert
-|Integration seiner Arbeit in das gesamtwerk
+|Fragen beantwortet, war beim Videodreh dabei, Haukibase-Kommunikation verbessert
+|Integration seiner Arbeit in das Gesamtprojekt
 
 |Jonas
-|Issue bearbeitet und in Review
-|neues Issue oder Reviewen
+|Ein Issue bearbeitet und in Review gegeben
+|Neues Issue beginnen oder reviewen
 
 |Mattes
-|Issues bearbeitet, gereviewed, Videodreh
+|Issues bearbeitet und reviewed, Videodreh begleitet
 |Issue weiter bearbeiten
 
 |Jakob
-|Datenbank Issue bearbeitet
-|Datenbank Finalisieren weiter Tickets umsetzen
+|Datenbank-Issue bearbeitet
+|Datenbank finalisieren, weitere Issues umsetzen
 
 |Daniel
-|Haukivaluation bearbeitet, Repos aufgeräumt, reviews, CI Jobs
-|Organisieren, und Plan schmieden
+|Haukivaluation bearbeitet, Repositories aufgeräumt, Reviews und CI-Jobs durchgeführt
+|Organisation und Planung weiterer Schritte
 
 |Judith
-|Formular HAukkivaluation, Feinkonzept vom Video, Videodreh, Video gesichtet
+|Antwortormular in Haukivaluation verbessert, Feinkonzept für's Video, Videodreh begleitet und gesichtet
 |Dreh begleiten
 
 |Mate
-|mit Issues beschäftigt, Protokoll Finalisiert
-|weiter Issue und Protokoll Finalisieren
+|Mit Issues beschäftigt, Protokoll finalisiert
+|Weiter an Issues und Protokoll arbeiten
 
 |Julia
-|gereviewt, Issues bearbeitet, Poster Issue bearbeitet, mit Datenbank beschäftigt
-|anstehendes Issue bearbeiten
+|Reviews durchgeführt, Issues und Poster-Issue bearbeitet, mit Datenbank beschäftigt
+|Nächstes Issue bearbeiten
 
 |Yannick
-|Mit Haukivaluation Issue beschäftig, Fehler behoben, Typescript zum luafen gebracht, Datenbank versucht zum laufen zu bekommen
-|Protokoll Finalisieren, weiter an Issue arbeiten und Probleme beheben
+|An Haukivaluation-Issue gearbeitet, Fehler behoben, TypeScript und Datenbank zum Laufen gebracht
+|Protokoll finalisieren, weiter am Issue arbeiten und Probleme lösen
 
 |Wanda
-|beim Videodreh dabei, Videomaterial geschnitten, Reviews getätigt, deployment Pipeline bearbeitet, Grafik für Grobarchitektur gezeichnet, am Plakat gearbeitet
-|weiter Reviewen, Plakat und Video zu ende bringen
+|Videodreh begleitet, Schnitt durchgeführt, Reviews erledigt, Deployment-Pipeline bearbeitet, Grobarchitektur gezeichnet, am Plakat gearbeitet
+|eiter reviewen, Plakat und Video fertigstellen
 |===
 
-== Daylie Scrum Diskussion
+=== Daily Scrum - Diskussion
 
-Leitung: @daniel.kretschmer
-
+Leitung: @daniel.kretschmer +
 Dauer: 25 Minuten
 
-Protokolle sollen auch unfertig direkt am Tag des Meetings gepusht werden, damit direkt Nachgelesen werden kann was grob behandelt wurde!
+*Hinweis:* Protokolle sollen auch unvollständig noch am Tag des Meetings hochgeladen werden, um einen schnellen Überblick über die besprochenen Inhalte zu ermöglichen.
 
-=== Fragen und Vorstellung - Plakat
+==== Fragen und Vorstellung - Plakat
 
-Besprechung und Abklärug von Anordnungen von Infos auf dem Plakat. Zeichnung der Grobarchitektur Überarbeiten. Kontext wird in HauKI und nicht in der Anfrage (HaukiChat) gegeben. Verfeinerung der Zeichnung an der Tafel.
+* Besprechung der Informationsanordnung auf dem Plakat
+* Überarbeitung der Grobarchitektur-Zeichnung
+** Der Kontext wird über HauKI definiert, nicht über HaukiChat
+* Feinarbeit an der Tafel
+* Vorstellung eines ersten Plakat-Prototyps
 
-Vorstellung einer groben Idee (Prototyp) des Plakates.
+==== Austritt von Moritz aus dem Projekt
 
-=== Moritz Austritt aus Projekt
+Diskussion über mögliche Lösungswege
 
-Über Lösungen reden
-
-== Videodreh Nachbesprechung und Vorbesprechung für morgen
+=== Nachbesprechung des Videodrehs & Planung für den nächsten Drehtag (10.07.2025)
 
 Dauer: 20 minuten
 
-In der Bibliothek mit Samuel, Dauer ca. 1h 
+* Nachbesprechung des Drehs mit Samuel in der Bibliothek (Dauer ca. 1 Stunde)
+* Abstimmung über mögliche Drehorte und Drehzeitpunkte für den nächsten Drehtag
+* *Hinweis:* Alle Teilnehmenden, die morgen im Video sprechen, sollen sich vorab mit ihrem Text beschäftigen, damit pro Interview 15 - 20 Minuten Drehzeit genügen
+* Zusätzlich Diskussion zum Video-Inhalt, insbesondere zu HauKI
 
-Drehmöglichkeiten besprochen, Räume besprochen wo gedreht werden kann
+=== Arbeit in kleinen Gruppen zum individuellen Problemlösen
 
-Wann draußen Drehen, Alle die Morgen reden im Video sollen sich mit ihrem teil außeinander setzen! Damit pro Interview 15-20 Minuten reichen
-Weitere Diskussion über Inhalt des Videos speziell zur HauKI
+Dauer: 15 minuten +
+Bearbeitung individueller Aufgaben und Probleme in kleinen Gruppen
 
-== Arbeit in kleinen Gruppen zum individuellen Problemlösen
-
-Dauer: 15 minuten
-
-== Vorstellung hauKIlab
+=== Vorstellung „HauKIlab“
 
 Leitung: @florian.wolf.1
 
 Dauer: 40 Minuten
 
-ist CLI Tool. am ende wird skript ausgeführt wo konfiguzrationen (fragen, experiemente) rein kommen
+Das „HauKIlab“ ist ein CLI-Tool. Am Ende wird ein Skript ausgeführt, das Konfigurationen (z.B. Fragen, Experimente) enthält.
 
-besteht aus core komponente mit datastore komponente (verbindung zur db), 
+Es besteht aus einer Core-Komponente mit einer Datastore-Komponente (Datenbank-Anbindung).
+Ein zentraler `Supabase-Service` nutzt den Supabase-Client.
+Datenobjekte (Record-Klasse) enthalten Attribute mit DB-nahen Informationen. +
+Der zentrale Kern ist die Klasse `BaseExperiment`, von der Klassen (Experimente oder Strategien) abgeleitet werden. Über den OpenRouter-Service, welcher eine Verbindung zu zahlreichen LLMs ermöglicht, können in Kombination mit BaseExperiments Strategien für LLMs entwickelt werden.
 
-Zentral SUperbase Service (nutzt Superbase client)
-datenobjekte (Record) klasse mit Antributen mit infos fasst wie in DB
+Die `Main` wird in der Pipeline ausgeführt. Der Supabase-Key ist ausschließlich dort hinterlegt! +
+Die Ausführung erfolgt beim Merge in den Main Branch.
 
-Kern Base experiment: leiten daraus Experimente (klassen) ab, 
+Ablauf:
 
-OpenRouterservice (verbidung zu LLMs) in kombi mit base experiment können strategien entwickelt werden.
+* In der `Main` wird definiert, wie die Fragen geladen werden sollen (über JSON oder Services)
+* Das Experiment wird geladen
+* Konfiguration des Runs erfolgt im Abschnitt unter `#Load`
+* Ein `Runner` führt das Experiment aus
 
-main ist befehl der in der Pipeline ausgeführt wird.
-Superbase key soll nur in pipeline hinterlegt sein.
+Es existiert ein Diagramm, welches den Ablauf eines Experiments schematisch darstellt. +
+Außerdem ist der Ablauf der Ausführung in einem Sequenzdiagramm zu finden. +
+Ein Experiment beschreibt eine Strategie. +
+*Beispiel:* Eine Variable `docs` kann mitgegeben und im `Return` als `context = docs` eingebunden werden.
+Pro Run wird nur *ein* LLM verwendet. Dies bedeutet, dass mehrere Runs für mehrere LLMs benötigt werden.
 
-In main wird definiert wie fragen rein kommen: jason oder service
-experiment wird geladen
-Run config in #load run
-Runner führt aus
+Zunächst sollen günstige (schwächere) Modelle verwendet werden, Erkenntnisse daraus können dann auf leistungsstärkere, also teurere, Modelle übertragen werden. +
+*Wichtig:* Alle Frage-Antwort-Kombinationen stammen aus einem Experiment (Test)!
 
-Experimenten diagramm zeigt ablauf
+Weitere Details befinden sich in der Readme. Sollte jemanden etwas am „HauKIlab“ auffallen, gerne melden und/oder ein Issue dazu erstellen. Es sollte jetzt schon angefangen werden sich zu überlegen welche Strategien die Antworten verbessern könnten. Issues dazu sind schon geplant.
 
-Sollte jemanden was auffallen gerne mitteilen/ Issue machen
+=== Schätzen neuer Issues
 
-Experiment:
-ist strategie, kann z.B. Dokument mit Infos drann hängen (Kontext)
-z.B. eine Vriable "docs", die unten im return als "context=docs" mitgegeben wird.
-
-Ausführung wird schematisch in sequenzdiagramm dargestellt.
-Pro Run nur ein LLM! Mehrere Runs für mehrere LLMs
-
-
-Am Anfang der Test erstmal mit schwächeren (günstigeren) Models abreiteren. Und dann Erkenntnisse auf große (Teuere) Modelle anwenden.
-
-**Alle** Frage Antwort kombinationen stammen aus einem test (experiment)!
-
-weitere infos in der Readme.
-
-Anfangen zu überlegen welche Strategien die Antworten verbessern könnten. Issues folgen
-
-Ausführung erfolgt beim Merge in den Main!
-
-== Schätzen neuer Issues
-
-Leitung: @florian.wolf.1 und @daniel.kretschmer
-
+Leitung: @florian.wolf.1 und @daniel.kretschmer +
 Dauer: 10 Minuten
 
 [cols="1,1,1"]
@@ -212,28 +198,49 @@ Dauer: 10 Minuten
 |1
 |===
 
-== Zeitrückmeldung
+=== Zeitrückmeldung
 
-Leitung: @daniel.kretschmer
-
+Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
-Aufgewendete Zeit ist bei vielen weit hinter den Modulvorraussetzungen.
-Aufforderung: jetzt viel Zeit aufwenden um Sprintziele zu erreichen, da noch Zeit "übrig" ist.
+Die geleistete Zeit liegt bei vielen noch deutlich unter den Modulvorgaben!
 
-Grafik?
+*Aufforderung:* In den kommenden Tagen intensiv Zeit investieren, um die Sprintziele zu erreichen -> die verbleibende Zeit bietet die Möglichkeit dazu
 
-== Git? Pre Commit hooks
+image::Assets/Bilder/Protokoll-Diagramm-Zeitaufwand.png[Diagramm Zeitaufwand im Team]
 
-Leitung: @daniel.kretschmer
+=== Git & Pre-Commit-Hooks
 
+Leitung: @daniel.kretschmer +
 Dauer: 15 Minuten
 
-vorm ausführen eines commits werden skripte ausgeführt. unnötige tabs werden entfernt und zeilenumbrüche am Ende der Dokumente werden hinzugefügt.
+* Vor dem Commit werden Skripte automatisch ausgeführt
+** -> Diese entfernen überflüssige Tabs und fügen fehlende Zeilenumbrüche am Ende der Dateien hinzu
+* *Freiwillige Empfehlung:* IDEs so konfigurieren, dass diese Formatierungen automatisch erfolgen
+* Bei den Python-Repositories sorgt ein Linter für eine sehr performante automatische Kontrolle
 
-Freiwillige Einstellung der IDEs sodass diese Sachen automatisch ausgeführt werden.
+==== Beispiel für Visual Studio Code.
 
-Bei Python Repos sehr Performante automatische Kontrolle mit Linter.
+Die Einstellungen können innerhalb eines Projekts in `.vscode/settings.json` abgelegt werden, den allgemeinen Einstellungen hinzugefügt oder über das grafische Menü entsprechend vorgenommen werden.
+
+[source,json]
+----
+{
+    "files.trimTrailingWhitespace": true,
+    "editor.renderWhitespace": "all",
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+}
+----
+
+Zu beachten ist auch, dass, unter beispielsweise Markdown, Whitespace eine Funktion erfüllen kann (Zeilenumbruch), deshalb kann man entsprechende Dateien mit der folgenden Ergänzung gesondert behandeln oder bessere Lösung, man verwendet die alternative Schreibweise mit einem `\` am Zeilenende. 
+
+[source,json]
+----
+    "[markdown]": {
+        "files.trimTrailingWhitespace": false
+    },
+----
 
 == Agenda
 // Planung für das Meeting, wird normalerweise von den Mastern erstellt
