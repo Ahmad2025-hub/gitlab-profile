@@ -1,0 +1,33 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-09: Konsultation
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-09
+|16:30 bis 17:15 Uhr
+|LI112-S
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+.
+====
+
+== Ergebnisse
+
+*
+
+== Agenda
+// Planung für das Meeting, wird normalerweise von den Mastern erstellt
+. Raumplanung 2025-07-10
+. Ungleiche Verteilung der Produktivität im Team
+.. Maßnahmen zur Produktivitätssteigerung schlagen fehl
+.. Angespannte, teils schlechte Stimmung im Team
+. Abbruch von Teammitgliedern
