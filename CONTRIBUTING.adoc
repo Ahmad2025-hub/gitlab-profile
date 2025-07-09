@@ -137,7 +137,7 @@ Anmerkungen sollen freundlich formuliert und begründet sein.
 ** Branch-Namen
 ** Benenung von Merge Requests
 ** Kein unpassender Whitespace (doppelte Leerzeilen, doppelte Leerzeichen oder angehängte Leerzeichen ohne syntaktischen Grund)
-** Datei endet mit einer Leerzeile bzw. bei Templates sollte das Ergebnis nach dem ersten Speichern so aussehen
+** Datei endet mit einer Leerzeile
 * Wenn das Ergebnis eine Asciidoc-Datei ist, sollte diese in der gerenderten Form kontrolliert werden, sodass Fehler schneller auffallen.
 
 == Arbeiten mit Asciidoc
