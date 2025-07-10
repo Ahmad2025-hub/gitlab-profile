@@ -12,7 +12,7 @@
 |Datum |Zeit |Ort |Protokollführer
 
 |2025-07-03
-|17:15 bis 20:30 Uhr
+|17:15 bis 20:40 Uhr
 |LI119-S
 |@mate_karoly.varadi
 |===
@@ -76,7 +76,8 @@ Dauer: 20 Minuten
 |Issue abschließen
 
 |Jakob
-2+|ER-Diagramm neu erstellt/geändert
+|ER-Diagramm neu erstellt/geändert
+|Datenbank-Issue bearbeiten
 
 |Daniel
 |Neue Issues erstellt, Protokoll der Konsultation verfasst
@@ -95,10 +96,12 @@ Dauer: 20 Minuten
 |Issues geschätzt, Protokoll noch fertigkriegen
 
 |Yannick
-2+|Issues geschätzt
+|Issues geschätzt
+|An Haukivaluation-Issue arbeiten
 
 |Mohammed
-2+|Neue Issue annehmen, noch nicht geschätzt
+|Neue Issue annehmen, noch nicht geschätzt
+|Angenommene Issue bearbeiten
 
 |Mate
 |Neue Issue angenommen, begonnen und weitere Issues geschätzt
@@ -107,19 +110,14 @@ Dauer: 20 Minuten
 
 ==== Ergebnisse
 
-Im Meeting wurde eine Umfrage bezüglich des Videos im Mattermost erwähnt.
-
-Es wurde festgestellt, dass bisher nur die Arbeiten von Judith und Jakob als echter Fortschritt gewertet werden können. Daher wurde empfohlen, den Fokus klar auf das Minimum Viable Product (MVP) zu legen und mehr Reviews durchzuführen, um die Qualität und den Fortschritt zu sichern.
-
-Bei jedem Task gibt es ausreichend Punkte, die bearbeitet werden können. Abhängigkeiten zwischen den Aufgaben sind stets vorhanden, aber es gilt: Es gibt immer etwas zu tun, man kann nicht sagen, man könnte gar nichts machen.
-
-Das Block-Tool dient dazu, die Reihenfolge der Bearbeitung von Issues zu kommunizieren. Dies bedeutet jedoch nicht, dass frühere Bearbeitungen ausgeschlossen sind. Issues, die nicht dringend benötigt werden, können auch gegen Ende des Sprints fertiggestellt werden.
-
-Es wurde diskutiert, dass die Verwendung von zu vielen Labels eher zu Verwirrung führt. Fast jedes Issue trägt aktuell das Label „Must Have“. Dadurch stellt sich die Frage, ob dieses Label noch sinnvoll ist, wenn ohnehin alle Tasks als „Must“ eingestuft werden.
-
-Momentan bearbeiten wir hauptsächlich weniger bedeutende Aufgaben, die nicht unmittelbar kritisch für das Projekt sind.
-
-Als Verbesserungsvorschlag wurde angeregt, mögliche Fragen frühzeitig an Samuel weiterzugeben, damit er diese rechtzeitig vor dem Sprint Review durchdenken kann und nicht erst am letzten Tag darauf reagieren muss.
+* Umfrage zum Video wurde im Meeting erwähnt (Mattermost).
+* Nur Judiths und Jakobs Arbeiten gelten aktuell als echter Fortschritt.
+* Fokus auf MVP empfohlen, regelmäßige Reviews zur Qualitätssicherung.
+* Jeder Task bietet bearbeitbare Punkte, trotz Abhängigkeiten „es gibt immer etwas zu tun“.
+* Block-Tool zeigt Bearbeitungsreihenfolge, kein Ausschluss früherer Aufgaben.
+* „Must Have“-Label wird zu oft verwendet -> Verwirrung über Priorisierung.
+* Aktuell viele unwichtige Tasks in Bearbeitung, kritische Aufgaben vernachlässigt.
+* Fragen frühzeitig an Samuel weiterleiten, um Sprint Review besser vorzubereiten.
 
 === Koordinationsbesprechung: Video-Gruppe +
 Dauer: 45 Minuten
