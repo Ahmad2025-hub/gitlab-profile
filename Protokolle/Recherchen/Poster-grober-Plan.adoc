@@ -24,7 +24,8 @@ Mittels der Plattform HauKIvaluation bewerten Fachexpert:innen regelmäßig die 
 
 ==== MVP
 
-Für den MVP haben wir das Ziel bessere Antworten im Bereich *Widersprüche des Sozialgesetzbuchs* zu liefern, als es konventionelle LLMs können. Zunächst erstellen wir kein eigenes Modell, sondern erweitern bestehende LLMs durch Useranfragen und Kontextanreicherung.
+Wir streben an, dass unser MVP bessere Antworten im Bereich *Widersprüche des Sozialgesetzbuchs* liefert als es konventionelle LLMs
+können. Zunächst erstellen wir kein eigenes Modell, sondern erweitern bestehende LLMs durch Useranfragen und Kontextanreicherung.
 *Wichtigste Anforderungen an unsere Lösung:*
 
 * Userfreundliche, digitale Werkzeuge, die bestehende Prozesse unterstützen, statt sie zu ersetzen (Chatbot)
@@ -50,7 +51,7 @@ Hier wird der Ansatz und die Lösungsidee beschrieben. Wie (Entwicklungsmaßnahm
 * Playwright
 * Supabase PostgreSQL
 
-include::../Dokumentation/Architektur.adoc[Architektur]
+include::../../Dokumentation/Architektur.adoc[Architektur]
 
 === Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?): aktuelle Funktionalitäten (User Stories), Screenshots, geplante Schritte
 
