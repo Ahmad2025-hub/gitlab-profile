@@ -24,7 +24,7 @@ Mittels der Plattform HauKIvaluation bewerten Fachexpert:innen regelmäßig die 
 
 ==== MVP
 
-Für den MVP haben wir das Ziel bessere Antworten im Bereich *Widersprüche des Sozialgesetzbuchs* zu liefern als konventionelle LLMs es können. Zunächst erstellen wir kein eigenes Modell, sondern erweitern bestehende LLMs durch Useranfragen und Kontextanreicherung.
+Für den MVP haben wir das Ziel bessere Antworten im Bereich *Widersprüche des Sozialgesetzbuchs* zu liefern, als es konventionelle LLMs können. Zunächst erstellen wir kein eigenes Modell, sondern erweitern bestehende LLMs durch Useranfragen und Kontextanreicherung.
 *Wichtigste Anforderungen an unsere Lösung:*
 
 * Userfreundliche, digitale Werkzeuge, die bestehende Prozesse unterstützen statt sie zu ersetzen (Chatbot)
