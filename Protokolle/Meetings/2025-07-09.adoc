@@ -3,7 +3,7 @@
 :toc-title:
 :toclevels: 2
 
-= Protokoll 2025-07-09: Organisation / SCRUM Meeting / Fragen klären
+= Protokoll 2025-07-09: Organisation / SCRUM Meeting / Issues schätzen
 
 == Formalia
 
