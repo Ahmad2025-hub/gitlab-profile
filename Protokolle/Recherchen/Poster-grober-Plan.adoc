@@ -18,7 +18,7 @@ Daher entstand das Projekt *Chatbot “HauKI”*, der Handlungsempfehlungen und 
 ==== Produktvision
 
 HauKI verfolgt das Ziel, rechtlich Betreuenden – unabhängig von Ausbildung oder Vorerfahrung – jederzeit einen zuverlässigen, niedrigschwelligen Zugang zu verständlichen Handlungsempfehlungen zu bieten.
-Mithilfe großer Sprachmodelle (LLMs), soll HauKi fundierte Unterstützung bieten bei soziale und rechtliche Fragen.
+Mithilfe großer Sprachmodelle (LLMs) soll HauKi fundierte Unterstützung bei sozialen und rechtlichen Fragen bieten.
 Anstatt ein eigenes Modell zu trainieren, nutzt HauKI bestehende LLMs und erweitert deren Antworten gezielt um hilfreichen Kontext. 
 Mittels der Plattform HauKIvaluation bewerten Fachexpert:innen regelmäßig die Antworten. So entsteht schrittweise eine wachsende Datenbasis, auf deren Grundlage sowohl kurzfristige Verbesserungen als auch langfristige Metriken zur Qualitätssicherung entwickelt werden. 
 
