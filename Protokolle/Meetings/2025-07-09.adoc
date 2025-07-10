@@ -208,13 +208,13 @@ Die geleistete Zeit liegt bei vielen noch deutlich unter den Modulvorgaben!
 
 image::Assets/Bilder/Protokoll-Diagramm-Zeitaufwand.png[Diagramm Zeitaufwand im Team]
 
-=== Git & Pre-Commit-Hooks
+=== Pre-Commit-Hooks
 
 Leitung: @daniel.kretschmer +
 Dauer: 15 Minuten
 
-* Vor dem Commit werden Skripte automatisch ausgeführt
-** -> Diese entfernen überflüssige Tabs und fügen fehlende Zeilenumbrüche am Ende der Dateien hinzu
+* Vor jedem Commit werden Skripte automatisch ausgeführt um einfache Probleme vor dem Review zu identifizieren
+** -> diese weißen auf fehlende Leerzeilen oder überflüssige Tabs hin um diese Zeit im Code-Review zu sparen
 * *Freiwillige Empfehlung:* IDEs so konfigurieren, dass diese Formatierungen automatisch erfolgen
 * Bei den Python-Repositories sorgt ein Linter für eine sehr performante automatische Kontrolle
 
