@@ -216,7 +216,7 @@ Dauer: 15 Minuten
 * Vor jedem Commit werden Skripte automatisch ausgeführt um einfache Probleme vor dem Review zu identifizieren
 ** -> diese weißen auf fehlende Leerzeilen oder überflüssige Tabs hin um diese Zeit im Code-Review zu sparen
 * *Freiwillige Empfehlung:* IDEs so konfigurieren, dass diese Formatierungen automatisch erfolgen
-* Bei den Python-Repositories sorgt ein Linter für eine sehr performante automatische Kontrolle
+* Bei den Python-Repositories sorgt ein Ruff Linter für eine sehr performante automatische Kontrolle
 
 ==== Beispiel für Visual Studio Code.
 
