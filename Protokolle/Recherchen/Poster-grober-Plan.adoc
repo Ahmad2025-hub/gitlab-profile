@@ -16,8 +16,7 @@ Aus diesem Bedarf heraus ist die Idee für den Chatbot HauKI entstanden.
 ==== Produktvision
 
 HauKI verfolgt das Ziel, rechtlich Betreuenden — unabhängig von Ausbildung oder Vorerfahrung — jederzeit verständliche und kontextbezogene Handlungsempfehlungen bereitzustellen.
-Statt ein eigenes Modell zu entwickeln, greift HauKI auf bestehende große Sprachmodelle (LLMs) zurück und ergänzt deren Antworten gezielt um geprüften Kontext.
-Zur Qualitätssicherung werden die Antworten regelmäßig durch Fachexpertinnen auf der Plattform HauKIvaluation bewertet. So entsteht eine wachsende, qualitätsgesicherte Wissensbasis, die sowohl kurzfristige Verbesserungen als auch langfristige Metriken zur Weiterentwicklung ermöglicht.
+Statt ein eigenes Modell zu entwickeln, verfolgt HauKI die Strategie der Kontexterweiterung, bei der bestehende Sprachmodelle durch zusätzliche, domänenspezifische Informationen angereichert werden. Diese Kontextpakete werden in Experimenten in HauKI Lab erprobt. Um deren Erfolg zu messen, werden Antworten regelmäßig durch Fachexpertinnen auf der Plattform HauKIvaluation bewertet. Somit sollen durch einen empirischen Ansatz Erkenntnisse schrittweise durch praktische Erprobung und Analyse gewonnen werden.
 
 ==== MVP
 
@@ -82,6 +81,9 @@ image::Plakatentwurf-Grobkonzept.png[Grobentwurf des Plakats]
 
 image::Plakatentwurf-Grafik-Architektur.jpg[Entwurf der Architektur des MVPs]
 *View 2: Entwurf der Architektur des MVPs*
+
+image::Plakatentwurf-Grafik-Architektur_ueberarbeitet.png[Überarbeiteter Entwurf der Architektur des MVPs]
+*View 2: überarbeiteter Entwurf der Architektur des MVPs*
 
 == Anforderungen
 
