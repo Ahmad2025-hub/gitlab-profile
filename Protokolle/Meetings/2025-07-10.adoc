@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-07-10: Titel kommt hier
+= Protokoll 2025-07-10: Projektvision, Video & Stand der Umsetzung
 :toc:
 :toc-title:
 :toclevels: 2
@@ -20,177 +20,138 @@
 .Teilnehmer
 [%collapsible]
 ====
-. Benjamin Klopf
-. Daniel Kretschmer
-. Florian Wolf
-. Jakob Glück
-. Jonas Schwabe
-. Judith Schmiedchen
-. Máté Károly Váradi
-. Matthes Böttcher
-. Mohammed Ahmad Ali Omar
-. Parnian Hajian
-. Wanda Silberhorn
-. Yannick Poitzsch 
+. Ahmad Alkhatib  
+. Benjamin Klopf  
+. Daniel Kretschmer  
+. Florian Wolf  
+. Jakob Glück  
+. Jonas Schwabe  
+. Judith Schmiedchen  
+. Máté Károly Váradi  
+. Matthes Böttcher  
+. Mose Schmiedel  
+. Wanda Silberhorn  
+. Yannick Poitzsch  
 ====
 
 == Ergebnisse
 
 === Wiedergabe der Projektvision
 
+==== Ansatz zu Beginn des Meetings
 
-==== Ansatz Beginn des Meetings
+Ansatz: @benjamin.klopf +
+Dauer: 10 Minuten
 
-Ansatz: @[name] +
-Dauer: [xx] Minuten
+Wir entwickeln einen Chatbot, der in der Lage ist, soziale und rechtliche Fragen zu beantworten. Die Antworten werden von Betreuern bewertet, um die Qualität zu messen und die Weiterentwicklung gezielt voranzutreiben. Die Bewertungen werden gespeichert und genutzt, um den Kontext gezielt zu verbessern – **nicht durch ein eigenes LLM**, sondern durch **Kontextanreicherung** mithilfe vorhandener Sprachmodelle.
 
+**Wichtige Begriffe:** _empirische Softwareentwicklung_, _Kontextanreicherung_
 
-
-==== Ansatz Ende des Meetings
-
-Ansatz: @[name] +
-Dauer: [xx] Minuten
-
+**Ergänzung von Daniel:**  
+Es ist schade, dass Ergänzungen zur Vision meist von denselben Mitgliedern kommen. Eine breitere Beteiligung wäre wünschenswert, da alle am Projekt mitarbeiten und Zeit investieren.
 
 === Stand-up
 
-Dauer: [xx] Minuten
+Dauer: 20 Minuten
 
 [cols="1,1,1"]
 |===
 |Person |Erledigt (Done) |Geplant (To-Do)
 
-|[Name]
-|[Was wurde erledigt]
-|[Was wird als nächstes gemacht]
+|Julia
+|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet (2 Issues fertig)
+|Weitere Issues abschließen
+
+|Kevin
+|Feinkonzept für das Video erstellt, am Videodreh teilgenommen
+|Videoschnitt übernehmen
+
+|Máté
+|An seinen Issues gearbeitet
+|Weiterbearbeitung
+
+|Judith
+|Am Formular-Issue gearbeitet
+|Weiter an offenen Issues arbeiten
+
+|Matthes
+|Issues bearbeitet, eines in Review gestellt
+|Review durchführen, nächstes Issue angehen
+
+|Yannick
+|Protokoll erstellt, an Docker-Problemen gearbeitet
+|Docker-Issue abschließen, Datenbankanbindung ermöglichen
+
+|Mose
+|Pair Programming mit Yannick, Probleme gelöst, am Videodreh teilgenommen
+|HauKIvaluation bis nächste Woche deployen, Reviews übernehmen
+
+|Daniel
+|Konsultation mit Höppner, Reviews gemacht, Videodreh unterstützt
+|Mit Mose HauKIvaluation fertigstellen
+
+|Jakob
+|Docker für Deployment geschrieben, HauKIvaluation in Review gestellt, Videodreh
+|Weitere Umsetzung, Team unterstützen
+
+|Florian
+|Probleme mit HauKIvaluation, neue Issues erstellt, GitLab-Probleme bearbeitet
+|Ziel: offene Punkte abschließen und Issues veröffentlichen
+
+|Jonas
+|Ich habe an meinen Issues gearbeitet.
+|Ich werde meine Issues bis zur nächsten Woche abschließen.
+
+|Benjamin
+|An eigenen Issues gearbeitet
+|Weiterbearbeitung
 |===
 
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
-
-|
-|
-|
-|===
+**Wanda:**  
+Tonaufnahme für das Video gemacht, Plakat entworfen  
+→ Ton schneiden, Plakat fertigstellen, Reviews übernehmen
 
 === Daily Scrum Diskussion
 
-Dauer: [xx] Minuten
+Dauer: 20 Minuten
 
-. [Thema 1]
-* [Inhaltliche Punkte dazu]
+. **Video**  
+→ Das Team ist mit dem bisherigen Ergebnis zufrieden. Der Schnitt soll bis nächste Woche abgeschlossen sein. Am Donnerstag soll das Video vorgestellt werden. Verzögerung durch fehlende Kamera am Vortag.
 
-. 
-*
+. **Pair Programming**  
+→ Wird empfohlen zur Wissensverteilung und für produktiveres Arbeiten. Organisation über Mattermost wird angeregt.
 
-. 
-*
+. **Workflow-Tipps**  
+→ GitLab To-Do-Listen statt E-Mail zur besseren Organisation und Übersicht verwenden.
 
-. 
-*
+. **Pre-Commits**  
+→ Werden empfohlen für moderne Softwareentwicklung, bessere Codequalität und einheitliches Vorgehen.
 
-. 
-* 
+. **Diagramm von Wanda**  
+→ Visualisiert die Systemarchitektur: Fragefluss, Rollen (Betreuer, Experten, Entwickler), Datenbankstruktur und wie diese für Experimente genutzt wird.
 
-. 
-* 
+=== Weitere Themen
 
-. 
-* 
+==== Experiment-Issues
+Dauer: 10 Minuten  
+→ Es wurde daran erinnert, dass Experimente klar definiert sein und nachvollziehbare Ziele sowie dokumentierte Ergebnisse enthalten sollen.
 
-. 
-* 
+==== Open Points
+Dauer: 10 Minuten  
+→ Einzelne Issues bleiben noch offen. Es wird erwartet, dass diese zeitnah in Bearbeitung gehen.
 
-. 
-* 
+=== Offene Punkte / Ausblick
 
-=== Nächste Punkt
-
-Dauer: [xx] Minuten
-
-* [Wichtige Hinweise oder Änderungen im Workflow]
-* [z. B. Labeling, Weights, Timetracking, Repos, Zuständigkeiten]
-
-==== Nächste Punkt
-Dauer: [xx] Minuten
-* beliebiger text
-
-==== Nächste Punkt
-Dauer: [xx] Minuten
-* beliebeiger text
-
-==== Nächste Punkt
-Dauer: [xx] Minuten
-* beliebiger text
-
-=== Nächste Punkt
-Dauer: [xx] Minuten
-* beliebiger text
-
-=== Nächste Punkt
-Dauer: [xx] Minuten
-* beliebiger text
+* Fokus auf Abschluss von HauKIvaluation (Frontend, DB-Verbindung, Bewertungssystem)
+* Abschluss Video und Poster bis Donnerstag nächster Woche
+* Wiederholung der Projektvision durch mehr Teammitglieder im nächsten Termin erwünscht
+* Pair Programming und gemeinsame Reviews weiter fördern
 
 == Agenda
 
-. 
-. 
-. 
-. 
-. 
-. 
-. 
-. 
-. 
+. Wiedergabe Projektvision
+. Stand-up
+. Diskussion: Video, Pair Programming, GitLab-Tools
+. Kontextmodell & Systemdiagramm
+. Experiment-Logik & Bewertung
+. Offene Punkte & nächste Schritte
