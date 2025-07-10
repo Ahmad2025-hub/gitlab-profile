@@ -60,7 +60,7 @@ Dauer: 20 Minuten
 |Issue fertigstellen und Review
 
 |Mose
-|Issue geschätzt
+|Issues geschätzt
 |Reviews durchführen
 
 |Benjamin
@@ -69,7 +69,7 @@ Dauer: 20 Minuten
 
 |Flo
 |Issues erstellt, Rückmeldungen übertragen, UML-Diagramme für Issues erstellt, E-Mail an Samuel geschrieben
-|Haukilab fertigstellen
+|HauKIlabs fertigstellen
 
 |Jonas
 |Issue bearbeitet, Supabase
@@ -88,8 +88,8 @@ Dauer: 20 Minuten
 |Wartet auf das Merge
 
 |Parni
-|In das neue Issue #262 eingearbeitet, Grobarchitektur für Sprint 3 fertiggestellt
-|Issue fertigzukriegen
+|In das neue Issue link:{issues-base}262[#262] eingearbeitet, Grobarchitektur für Sprint 3 fertiggestellt
+|Issue fertigstellen
 
 |Judith
 |Protokoll und Grundkonzept besprochen und aufgeschrieben, Nachricht an Samuel geschickt sowie mit Moritz gesprochen
@@ -97,43 +97,45 @@ Dauer: 20 Minuten
 
 |Yannick
 |Issues geschätzt
-|An Haukivaluation-Issue arbeiten
+|An HauKIvaluation-Issue arbeiten
 
 |Mohammed
 |Neue Issue annehmen, noch nicht geschätzt
 |Angenommene Issue bearbeiten
 
 |Mate
-|Neue Issue angenommen, begonnen und weitere Issues geschätzt
-|Angefangene Issue fertigstellen und Protokoll schreiben
+|Neues Issue angenommen, begonnen und weitere Issues geschätzt
+|Angefangenes Issue fertigstellen und Protokoll schreiben
 |===
 
-==== Ergebnisse
+=== Daily Scrum Diskussion
 
 * Umfrage zum Video wurde im Meeting erwähnt (Mattermost).
 * Nur Judiths und Jakobs Arbeiten gelten aktuell als echter Fortschritt.
-* Fokus auf MVP empfohlen, regelmäßige Reviews zur Qualitätssicherung.
-* Jeder Task bietet bearbeitbare Punkte, trotz Abhängigkeiten „es gibt immer etwas zu tun“.
-* Block-Tool zeigt Bearbeitungsreihenfolge, kein Ausschluss früherer Aufgaben.
-* „Must Have“-Label wird zu oft verwendet -> Verwirrung über Priorisierung.
-* Aktuell viele unwichtige Tasks in Bearbeitung, kritische Aufgaben vernachlässigt.
-* Fragen frühzeitig an Samuel weiterleiten, um Sprint Review besser vorzubereiten.
+* Der Fokus sollte auf dem MVP liegen, zur Qualitätssicherung sollen regelmäßige Reviews durchgeführt werden.
+* Bearbeitungsreihenfolge:
+** Blocking/Blocked zeigt Bearbeitungsreihenfolge an, kein Ausschluss früherer Aufgaben.
+** Trotz Abhängigkeiten kann die Bearbeitung jedes Issues schon begonnen werden.
+* „Must“-Label wird zu oft verwendet -> Verwirrung über Priorisierung.
+* Aktuell bearbeiten wird noch viele Issues, die vor den eigentlichen, kritischen Experimenten stehen.
+* Zu bewertende Fragen sollen so bald wie möglich an Samuel weitergeleitet werden, um beim Sprint Review Ergebnisse vorzeigen zu können.
 
-=== Koordinationsbesprechung: Video-Gruppe +
+=== Koordinationsbesprechung: Video-Gruppe 
+
 Dauer: 45 Minuten
 
 Das Grundkonzept wurde gemeinsam besprochen und analysiert. Zunächst wurde inhaltlich geklärt, was vermittelt werden soll, anschließend wurde diskutiert, wie dies visuell umgesetzt werden kann.
 
-Es wurde vorgeschlagen, die Interviews mit den Meetings zu verbinden, beispielsweise die Interviews vor oder nach den Meetings durchzuführen, da die Organisation beider Formate gleichzeitig in einem Raum als zu hektisch empfunden wird.
+Es wurde vorgeschlagen, die Interviews vor oder nach den Meetings durchzuführen, um zusätzlichen Aufwand für die Beteiligten zu vermeiden.
 
-Alle Beteiligten sollen sich in eine Liste eintragen, welches der sechs Interviewthemen sie übernehmen möchten, um eine klare Aufgabenverteilung zu gewährleisten.
+Alle Beteiligten sollen einen Kommentar im Issue link:{issues-base}275[#275] hinterlegen, welches der sechs Interviewthemen sie übernehmen möchten, um eine klare Aufgabenverteilung zu gewährleisten.
 
 Die Rückmeldungen zu diesem Thema erfolgen weiterhin über Mattermost.
 
 === Schätzung neuer Issues
 
-Dauer: 45 Minuten +
-Leitung: @florian.wolf.1
+Geleitet von: @florian.wolf.1 +
+Dauer: 45 Minuten
 
 [cols="1,1,1"]
 |===
