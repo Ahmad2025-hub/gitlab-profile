@@ -5,42 +5,39 @@
 
 == Inhaltliche Punkte des Projekts
 
-=== Motivation und Zielstellung (Warum?): Produktvision, verständliche Beschreibung der Aufgabe, wichtigsten Anforderungen
+=== Motivation und Zielstellung
 
 ==== Projektgrundlage
 
-Projektsponsor ist das *Betreuungsbüro Rechtliche Betreuung Hauk*, das Menschen unterstützt, die krankheits- oder behinderungsbedingt ihre Angelegenheiten nicht selbst regeln können.
-Eine zentrale Herausforderung in diesem Berufsfeld ist der hohe Anspruch an fachliches Wissen. 
-Ehrenamtliche Betreuende verfügen häufig über kein strukturiertes Basiswissen, während selbst professionelle Berufsbetreuende im Alltag mit komplexen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. 
-Um die Betreuungsqualität zu sichern und Handlungssicherheit zu schaffen, braucht es daher einen niedrigschwelligen Zugang zu verlässlichen Informationen. 
-Daher entstand das Projekt *Chatbot “HauKI”*, der Handlungsempfehlungen und Hilfestellung geben kann und dauerhaft verlässlich zur Verfügung steht.
+Projektsponsor ist das Betreuungsbüro Rechtliche Betreuung Hauk, das Menschen unterstützt, die krankheits- oder behinderungsbedingt ihre Angelegenheiten nicht selbst regeln können. 
+Eine zentrale Herausforderung in diesem Berufsfeld ist der umfassende Bedarf an fachlichem Wissen. Ehrenamtliche Betreuer bringen oft kein systematisches Grundwissen mit, während selbst erfahrene Berufsbetreuerinnen im Alltag mit komplexen rechtlichen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. Um Handlungssicherheit zu stärken und eine verlässliche Betreuungsqualität zu gewährleisten, braucht es einen leicht zugänglichen, verständlich aufbereiteten Zugang zu aktuellem Fachwissen. 
+Aus diesem Bedarf heraus ist die Idee für den Chatbot HauKI entstanden.
 
 ==== Produktvision
 
-HauKI verfolgt das Ziel, rechtlich Betreuenden – unabhängig von Ausbildung oder Vorerfahrung – jederzeit einen zuverlässigen, niedrigschwelligen Zugang zu verständlichen Handlungsempfehlungen zu bieten.
-Mithilfe großer Sprachmodelle (LLMs) soll HauKi fundierte Unterstützung bei sozialen und rechtlichen Fragen bieten.
-Anstatt ein eigenes Modell zu trainieren, nutzt HauKI bestehende LLMs und erweitert deren Antworten gezielt um hilfreichen Kontext. 
-Mittels der Plattform HauKIvaluation bewerten Fachexpert:innen regelmäßig die Antworten. So entsteht schrittweise eine wachsende Datenbasis, auf deren Grundlage sowohl kurzfristige Verbesserungen als auch langfristige Metriken zur Qualitätssicherung entwickelt werden. 
+HauKI verfolgt das Ziel, rechtlich Betreuenden — unabhängig von Ausbildung oder Vorerfahrung — jederzeit verständliche und kontextbezogene Handlungsempfehlungen bereitzustellen.
+Statt ein eigenes Modell zu entwickeln, greift HauKI auf bestehende große Sprachmodelle (LLMs) zurück und ergänzt deren Antworten gezielt um geprüften Kontext.
+Zur Qualitätssicherung werden die Antworten regelmäßig durch Fachexpertinnen auf der Plattform HauKIvaluation bewertet. So entsteht eine wachsende, qualitätsgesicherte Wissensbasis, die sowohl kurzfristige Verbesserungen als auch langfristige Metriken zur Weiterentwicklung ermöglicht.
 
 ==== MVP
 
-Wir streben an, dass unser MVP bessere Antworten im Bereich *Widersprüche des Sozialgesetzbuchs* liefert als es konventionelle LLMs
-können. Zunächst erstellen wir kein eigenes Modell, sondern erweitern bestehende LLMs durch Useranfragen und Kontextanreicherung.
-*Wichtigste Anforderungen an unsere Lösung:*
+Unser Ziel ist es, mit dem MVP (Minimum Viable Product) im Bereich Widersprüche im Sozialgesetzbuch bessere Antworten zu liefern als herkömmliche LLMs. Dafür entwickeln wir kein eigenes Modell, sondern erweitern bestehende Sprachmodelle durch gezielte Kontextanreicherung und echte Nutzeranfragen.
 
-* Userfreundliche, digitale Werkzeuge, die bestehende Prozesse unterstützen, statt sie zu ersetzen (Chatbot)
-* Zugriff auf geprüftes, verständlich aufbereitetes Fachwissen, auch für Laien
-* Fallbezogene Handlungsempfehlungen bei Unsicherheiten im Betreuungsalltag
-* Erhöhung der Handlungssicherheit, besonders bei Zuständigkeiten und häufigen Betreuungsfragen
-* Alltag rechtlicher Betreuender erheblich erleichtern
+*Kernanforderungen an die Lösung:*
 
-=== Vorgehen (Wie?): 
-Hier wird der Ansatz und die Lösungsidee beschrieben. Wie (Entwicklungsmaßnahmen, Methoden, Technologien) wird etwas gelöst?
+* Intuitiver Chatbot, der bestehende Arbeitsprozesse unterstützt
+* Zugriff auf geprüftes, verständlich aufbereitetes Fachwissen – auch für Laien
+* Fallbezogene, situationsspezifische Handlungsempfehlungen
+* Mehr Handlungssicherheit, besonders bei unklaren Zuständigkeiten
+* Spürbare Entlastung im Betreuungsalltag
 
-. *hauKI Chat* als Interaktionsmöglichkeit/Chatbot
-. *hauKI* LLM, welche wir für unsere Zwecke erweitern wollen
-. *hauKI Lab* um Qualität der Beratung kontinuierlich durch empirische Softwareentwicklung zu verbessern, durch iterativen Prozess wachsender Fragenkatalog (wird an Expert:innen weitergeleitet, um daraus später Metriken abzuleiten), Experimente mit unterschiedlichen Kontextanreicherungsstrategien 
-. *hauKIvaluation* bietet die Möglichkeit die Antwortqualität zu bewerten
+=== Unser Ansatz: Wie wir vorgehen
+Wir entwickeln ein modulares System mit folgenden Komponenten:
+
+. *hauKI Chat* – nutzerfreundlicher Chatbot zur Fallunterstützung
+. *hauKI LLM* – bestehendes Sprachmodell, erweitert durch fallbezogenen Kontext
+. *hauKI Lab* – Experimentierumgebung zur kontinuierlichen Verbesserung (z.B. durch wachsenden Fragenkatalog, Expertenfeedback, Tests verschiedener Kontextstrategien)
+. *hauKIvaluation* – Plattform zur Bewertung von Antwortqualität durch Fachpersonen; Grundlage für Qualitätsmetriken und weitere Optimierungen
 
 ==== Tech Stack
 
@@ -53,12 +50,23 @@ Hier wird der Ansatz und die Lösungsidee beschrieben. Wie (Entwicklungsmaßnahm
 
 include::../../Dokumentation/Architektur.adoc[Architektur]
 
-=== Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?): aktuelle Funktionalitäten (User Stories), Screenshots, geplante Schritte
+=== Erkenntnisse und Ergebnisse
 
-==== Ausblick
+==== aktuelle Funktionalitäten (User Stories)
 
-* Dokumenten-/Antragsverarbeitung und Erstellung
-* Handlungsempfehlungen für Betreuende weiter verbessern
+* Als rechtlich Betreuende muss ich konkrete Handlungsempfehlungen bei Fragen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch erhalten, damit ich schneller und sicherer entscheiden kann.
+* Als ehrenamtlicher Betreuer muss ich einfache verständliche Erklärungen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch bekommen, um Unsicherheiten in der Betreuung zu vermeiden.
+* Als Fachperson muss ich durch Experimente erzeugte Antworten bewerten können, um die Antwortqualität des Chatbots systematisch zu verbessern.
+
+==== Geplante Schritte und Ausblick
+
+* Erweiterung des Fragenkatalogs zur Verbesserung der Handlungsempfehlungen
+* Entwicklung von Qualitätsmetriken auf Basis der HauKIvaluation
+* Bereitstellung der Anwendung für weitere Betreuerinnen
+* Gliederung der Chats nach Klienten
+* Dokumentenverarbeitung und -erstellung
+
+==== (Screenshots)
 
 == Grobe Struktur
 
