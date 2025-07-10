@@ -12,7 +12,7 @@
 Projektsponsor ist das *Betreuungsbüro Rechtliche Betreuung Hauk*, das Menschen unterstützt, die krankheits- oder behinderungsbedingt ihre Angelegenheiten nicht selbst regeln können.
 Eine zentrale Herausforderung in diesem Berufsfeld ist der hohe Anspruch an fachliches Wissen. 
 Ehrenamtliche Betreuende verfügen häufig über kein strukturiertes Basiswissen, während selbst professionelle Berufsbetreuende im Alltag mit komplexen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. 
-Um die Betreuungsqualität zu sichern und Handlungssicherheit zu schaffen, braucht es daher einen niedrigschwelligen Zugang zu verlässlicher Information. 
+Um die Betreuungsqualität zu sichern und Handlungssicherheit zu schaffen, braucht es daher einen niedrigschwelligen Zugang zu verlässlichen Informationen. 
 Daher entstand das Projekt *Chatbot “HauKI”*, der Handlungsempfehlungen und Hilfestellung geben kann und dauerhaft verlässlich zur Verfügung steht.
 
 ==== Produktvision
@@ -37,7 +37,7 @@ Für den MVP haben wir das Ziel bessere Antworten im Bereich *Widersprüche des 
 Hier wird der Ansatz und die Lösungsidee beschrieben. Wie (Entwicklungsmaßnahmen, Methoden, Technologien) wird etwas gelöst?
 
 . *hauKI Chat* als Interaktionsmöglichkeit/Chatbot
-. *hauKI* LLM welche wir für unsere Zwecke erweitern wollen
+. *hauKI* LLM, welche wir für unsere Zwecke erweitern wollen
 . *hauKI Lab* um Qualität der Beratung kontinuierlich durch empirische Softwareentwicklung zu verbessern, durch iterativen Prozess wachsender Fragenkatalog (wird an Expert:innen weitergeleitet, um daraus später Metriken abzuleiten), Experimente mit unterschiedlichen Kontextanreicherungsstrategien 
 . *hauKIvaluation* bietet die Möglichkeit die Antwortqualität zu bewerten
 
@@ -76,9 +76,9 @@ image::Plakatentwurf-Grafik-Architektur.jpg[Entwurf der Architektur des MVPs]
 
 == Anforderungen
 
-* Das Poster wird auf A0 im Hochformat gedruckt werden, Überschrift: ca. 80 pt, Zwischenüberschriften: ca. 40 pt
+* Das Poster wird auf A0 im Hochformat gedruckt, Überschrift: ca. 80 pt, Zwischenüberschriften: ca. 40 pt
 * Projektkennzeichen (Buchstabe) muss am rechten oberen Rand mit Schriftgröße 80 pt vorhanden sein
-* Projektsponsoren (Unternehmensname) und Titel des Projektes muss genannt werden. 
+* Projektsponsoren (Unternehmensname) und Titel des Projektes muss genannt werden
 * Ein QR-Code muss angezeigt werden, der erlaubt, die Demo aufzurufen bzw. zu nutzen
 * Die Namen der Teammitglieder sollen angezeigt werden
 * Am unteren Rand des Posters muss folgende Zeile dargestellt sein: Softwareprojekt I + Projektmanagementpraktikum I – Sommersemester 2025 – Dozenten: Prof. Dr. Andreas Both, Tobias Höppner
