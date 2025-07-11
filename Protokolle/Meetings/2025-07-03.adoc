@@ -120,7 +120,7 @@ Dauer: 20 Minuten
 * Aktuell bearbeiten wird noch viele Issues, die vor den eigentlichen, kritischen Experimenten stehen.
 * Zu bewertende Fragen sollen so bald wie möglich an Samuel weitergeleitet werden, um beim Sprint Review Ergebnisse vorzeigen zu können.
 
-=== Koordinationsbesprechung: Video-Gruppe 
+=== Koordinationsbesprechung: Video-Gruppe
 
 Dauer: 45 Minuten
 
@@ -190,34 +190,13 @@ Dauer: 45 Minuten
 |3
 |===
 
-=== Verschriftlichte Projektvision 
+=== Verschriftlichte Projektvision
 
-==== Motivation: Wieso sitzen wir hier?
-- viele rechtliche Betreuer brauchen eine verbesserte Handlungssicherheit
-
-- rechtliche Betreuer haben Probleme mit der Informationsbeschaffung und der rechtlichen Sicherheit
-- Sozialarbeiter kam auf uns zu und wollte einen Chatbot der ihm hilft
-
-- im MVP haben wir das Ziel bessere Antworten in Bezug auf Widersprüche im SGB zu liefern, als konventionelle LLMs es können 
-
-- via HauKIlab Antworten generieren, die wir an Experten weiterleiten, welche mithilfe der HauKIvaluation die Antworten im Detail bewerten können
-
-- Qualität der Beratung kontinuierlich durch empirische Softwareentwicklung verbessern
-
-- iterativer Prozess +
--> wachsender Fragenkatalog
-
-- Versuche mit unterschiedlichen Kontextanreicherungsstrategien
-
-==== Ziel
-
-- wir nutzen LLMs, aber zunächst kein eigenes Modell, sondern Nutzeranfragen durch passenden Kontext erweitern und an bestehende Modelle weiterleiten
-
-- Dokumente und Antragsbearbeitung bzw. Erstellung (durch LLM)
-
-- Handlungsempfehlung für Betreuende weiter verbessern
+Eine Ausarbeitung der Projektvision wurde im Meeting erarbeitet.
+Diese ist in der Datei link:../../Dokumentation/Projektvision.adoc[Projektvision] zu finden.
 
 == Agenda
+
 . Wiedergabe Projektvision
 . Stand-up
 . Daily Scrum Diskussion
