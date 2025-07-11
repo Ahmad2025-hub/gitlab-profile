@@ -24,7 +24,7 @@ frame "Server" {
 frame "OpenRouter" {
     [OpenRouter] as or
 
-    () "OpenAI\nAPI" as openai 
+    () "OpenAI\nAPI" as openai
     openai - or
     owui -r-> openai
 

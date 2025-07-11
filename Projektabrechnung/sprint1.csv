@@ -38,7 +38,7 @@ README.adoc anlegen,,34,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-be
 README.adoc ADOC-Überschriften zur Strukturierung nutzen,"",35,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/35,Closed,Daniel Kretschmer,daniel.kretschmer,Daniel Kretschmer,daniel.kretschmer,No,No,2025-05-23,2025-05-01 18:24:56,2025-05-09 11:14:39,2025-05-01 18:56:09,Sprint 1,,Abgabe,0,0,,
 README.adoc das TOC Macro nutzen,"",36,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/36,Closed,Daniel Kretschmer,daniel.kretschmer,Daniel Kretschmer,daniel.kretschmer,No,No,2025-05-23,2025-05-01 18:25:12,2025-05-09 11:14:35,2025-05-01 18:56:19,Sprint 1,,Abgabe,0,0,,
 README.adoc Name des Projektes hinzufügen,,37,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/37,Closed,Daniel Kretschmer,daniel.kretschmer,Daniel Kretschmer,daniel.kretschmer,No,No,2025-05-23,2025-05-01 18:26:55,2025-05-09 11:14:31,2025-05-01 18:56:25,Sprint 1,,Abgabe,0,0,,
-README.adoc Mitgliedertabelle hinzufügen,"Eine Tabelle mit 3 Spalten: 
+README.adoc Mitgliedertabelle hinzufügen,"Eine Tabelle mit 3 Spalten:
 1. [x] alle aktiven Teammitglieder mit vollständigem Namen
 2. [x] deren GitLab-ID als Listen-Aufzählung
 3. [x] Kontrolle, ob die Commits mit der korrekten Identität durchgeführt werden",38,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/38,Closed,Daniel Kretschmer,daniel.kretschmer,"Daniel Kretschmer, Florian Wolf, Mose Schmiedel","daniel.kretschmer, florian.wolf.1, mose.schmiedel",No,No,2025-05-23,2025-05-01 18:27:15,2025-05-23 21:46:33,2025-05-23 21:46:33,Sprint 1,,Abgabe,0,0,,
@@ -49,7 +49,7 @@ README.adoc eine Liste der wichtigsten funktionalen Anforderungen hinzufügen,Ei
 README.adoc eine Liste der wichtigsten nicht-funktionalen Anforderungen hinzufügen,Eine Liste der wichtigsten abgeleiteten nicht-funktionalen Anforderungen in Form von User Stories.,43,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/43,Closed,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:35:36,2025-05-23 21:46:02,2025-05-23 21:46:02,Sprint 1,,Abgabe,0,0,,
 README.adoc den aktuellen Stand Projektbeschreibung hinzufügen,"Der aktuelle Stand der Projektbeschreibung  (diese wird noch nicht zur Bewertung herangezogen, sondern kann am Ende des Semesters bzw. 3. Sprint aktualisiert werden). Hier ist ein nachvollziehbarer Text nötig.",44,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/44,Closed,Daniel Kretschmer,daniel.kretschmer,"","",No,No,2025-05-23,2025-05-01 18:37:08,2025-05-23 21:41:17,2025-05-23 21:41:17,Sprint 1,,Abgabe,0,0,,
 README.adoc einen Link zum Ordner Projektabrechnung hinzufügen,,45,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/45,Closed,Daniel Kretschmer,daniel.kretschmer,Daniel Kretschmer,daniel.kretschmer,No,No,2025-05-23,2025-05-01 18:37:59,2025-05-09 11:14:27,2025-05-01 18:56:57,Sprint 1,,Abgabe,0,0,,
-Projektbericht bereitstellen,"Legen Sie die Datei sprint1-Projektbericht.adoc im Ordner ""Projektabrechnung"" mit den folgenden Inhalten ab. 
+Projektbericht bereitstellen,"Legen Sie die Datei sprint1-Projektbericht.adoc im Ordner ""Projektabrechnung"" mit den folgenden Inhalten ab.
 
 - [x] Überschrift 1. Ordnung: ""Projektbericht: 1. Sprint""
 - [x] TOC-Makro (sodass alle nachfolgenden Namen automatisch im Inhaltsverzeichnis darstellt werden)
@@ -112,19 +112,19 @@ Abschnitt für 'Daniel Kretschmer' in Projektabrechnung/sprint1-Projektbericht.a
 1. Thema (Es ist gewünscht, die zusammenhängenden Aufgaben zu einem Thema zusammenzufassen und kompakt, aber verständlich dazustellen)
 2. Issues (Formt: #..., sodass sie klickbar sind) Logischerweise können hier nur Issues genannt werden, die auch in der Issue-Tabelle (s. o.) genannt und dieser Person zugeordnet sind.
 3. Prozentangabe (prozentualer Anteil der abgerechneten Sprint-Stunden dieser Person, die für das Thema aufgewendet wurden)",79,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/work_items/79,Closed,Daniel Kretschmer,daniel.kretschmer,Daniel Kretschmer,daniel.kretschmer,No,No,2025-05-18,2025-05-09 11:18:27,2025-05-23 18:30:14,2025-05-23 18:30:14,Sprint 1,,Aufgabe,0,1200,,
-Issues bereitstellen,"Issues Bis zum o. g. Datum müssen alle aktuellen GitLab-Issues (also genau diejenigen, die im aktuellen Sprint bearbeitet wurde) hier abgelegt werden. 
+Issues bereitstellen,"Issues Bis zum o. g. Datum müssen alle aktuellen GitLab-Issues (also genau diejenigen, die im aktuellen Sprint bearbeitet wurde) hier abgelegt werden.
 
 - [ ] Vorbedingungen: Alle Issues des Sprint 1 müssen dem GitLab-Milestone ""Sprint 1"" hinzugefügt werden (vgl. https://docs.gitlab.com/ee/user/project/milestones/). Dieser kann dann auch leicht zum Filtern der Issues genutzt werden kann.
-- [ ] Diese exportieren Sie auf Ihrer Issues-Seite (https://gitlab.imn.htwk-leipzig.de///-/issues, Export-Button). Starten Sie diesen Prozess nicht zu spät, da der Versand an Ihre E-Mail-Adresse erfolgt. 
+- [ ] Diese exportieren Sie auf Ihrer Issues-Seite (https://gitlab.imn.htwk-leipzig.de///-/issues, Export-Button). Starten Sie diesen Prozess nicht zu spät, da der Versand an Ihre E-Mail-Adresse erfolgt.
 - [ ] Legen Sie diese Datei mit dem Namen sprint1.csv im Ordner ""Projektabrechnung"" (in Ihrem Haupt-Repository) ab.",80,https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile/-/issues/80,Open,Daniel Kretschmer,daniel.kretschmer,Daniel Kretschmer,daniel.kretschmer,No,No,2025-05-23,2025-05-09 11:36:16,2025-05-19 08:45:10,,Sprint 1,,Abgabe,0,900,269,Abgabe: Sprint 1
-Konventionen im Projekt abrufbar machen,"Folgende Konventionen wurden zwar festgelegt und kommuniziert, sind allerdings nur im [Protokoll](../../wikis/Protokolle) nachlesbar 
+Konventionen im Projekt abrufbar machen,"Folgende Konventionen wurden zwar festgelegt und kommuniziert, sind allerdings nur im [Protokoll](../../wikis/Protokolle) nachlesbar
 - [x] Sprache im Projekt ist Deutsch, außer in Commit Messages hier ist es Englisch.
 - [ ] Basierend auf Anforderungen werden Epics und Issues erstellt.
   - [ ] Bearbeitende Person sollte Issue in kleinerer Tasks aufteilen.
   - [ ] Bei Übernahme eines Issues soll sichergestellt werden, dass alle benötigten Informationen vorhanden sind.
   - [ ]  Diskussionen zu Issues werden direkt in den Kommentaren geführt.
 - [x] Merge Requests werden inklusive zugehörigem Branch direkt aus Issues heraus erstellt.
-  - [ ] Bilder aus Wiki zur Workflow-Veranschaulichung in `CONTRIBUTING.adoc` ergänzen 
+  - [ ] Bilder aus Wiki zur Workflow-Veranschaulichung in `CONTRIBUTING.adoc` ergänzen
   - [x] Metadaten zum Merge Request werden bei Erstellung ergänzt.
   - [x] Merge Requests bleiben im 'Draft' Status bis bereit zur Überprüfung.
 - [x] Commit Messages richten sich nach dem hier beschriebenen Standard: https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/

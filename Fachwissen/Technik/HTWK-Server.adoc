@@ -24,13 +24,13 @@ Für den uns zur Verfügung gestellten Server ist auch schon ein Domain-Name ein
 a|
 * nur über eduroam oder VPN erreichbar
 * Verbindung per SSH möglich (Port 22 ist offen)
-* Login-Informationen auf Nachfrage bei @mose.schmiedel 
+* Login-Informationen auf Nachfrage bei @mose.schmiedel
 
 |Domain-Name
 |`sp23.imn.htwk-leipzig.de`
 a|
 * nur 3 offene Ports (`80`, `8081`, `8082`)
-* Falls mehr notwendig, Absprache mit @mose.schmiedel 
+* Falls mehr notwendig, Absprache mit @mose.schmiedel
 
 *Port-Mappings*
 
@@ -41,7 +41,7 @@ a|
 !`/*`
 !`80`
 
-!`/api/*` 
+!`/api/*`
 !`8081`
 
 !`/validation/*`

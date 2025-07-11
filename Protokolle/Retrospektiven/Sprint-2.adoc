@@ -11,8 +11,8 @@ https://my.echometerapp.com/r/77MmnP2Vtra
 10 Stimmen
 
 * Gute Laune und positive Atmosphäre im Team
-* Motivation 
-* tolle Leistung durch die Master 
+* Motivation
+* tolle Leistung durch die Master
 
 ==== Orga / Meetings
 
@@ -65,7 +65,7 @@ https://my.echometerapp.com/r/77MmnP2Vtra
 * mehr Arbeiten an der KI, dass wir ein Ergebnis haben
 * einen Namen für die KI festlegen
 
-==== Meeting an der frischen Luft 
+==== Meeting an der frischen Luft
 
 2 Stimmen
 
@@ -75,8 +75,8 @@ https://my.echometerapp.com/r/77MmnP2Vtra
 
 12 Stimmen
 
-* mehr Zeit für Open Workspace schaffen 
-* Einmal pro Woche bei einem Treffen genauso eine abgesprochene Arbeitszeit einräumen, damit man nicht nur allein an Issues arbeitet, sondern Merge Requests schneller durch bekommt 
+* mehr Zeit für Open Workspace schaffen
+* Einmal pro Woche bei einem Treffen genauso eine abgesprochene Arbeitszeit einräumen, damit man nicht nur allein an Issues arbeitet, sondern Merge Requests schneller durch bekommt
 * Meetings evtl. knapper gestalten und mehr Zeit für gemeinsame Arbeit bereitstellen
 * Teamwork
 * Mehr Zeit für gemeinsames Arbeiten, da mir, wenn ich allein arbeite, oft direktes Feedback fehlt
@@ -86,7 +86,7 @@ https://my.echometerapp.com/r/77MmnP2Vtra
 4 Stimmen
 
 * Issues zügiger abschließen
-* frühzeitig Aufgaben bearbeiten, damit genug Zeit für Review und Verbesserungsprozess ist 
+* frühzeitig Aufgaben bearbeiten, damit genug Zeit für Review und Verbesserungsprozess ist
 * (wichtige) Deadlines den Mitgliedern wirklich reinhämmern damit man diese nicht verschläft
 * Deadline für Issues pro Woche legen, also Issues die unbedingt diese Woche abgegeben werden sollen
 
@@ -110,7 +110,7 @@ https://my.echometerapp.com/r/77MmnP2Vtra
 * Anweisungen genau definieren
 * Kritisches Feedback in Reviews geben
 * Status Label an Merge Request einfügen
-* Klären wer Anmerkungen als gelöst markiert 
+* Klären wer Anmerkungen als gelöst markiert
 
 === Wovon sollten wir weniger machen?
 

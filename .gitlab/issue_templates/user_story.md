@@ -2,9 +2,9 @@
 
 ## Beschreibung
 
-**Als** [Rolle]  
-**[muss | soll | kann] ich** [Funktion/Wunsch]  
-**damit** [Nutzen/Ziel]
+**Als** [Rolle]\
+**[muss | soll | kann] ich** [Funktion/Wunsch]\
+**damit** [Nutzen/Ziel].
 
 ## Zusätzliche Informationen
 

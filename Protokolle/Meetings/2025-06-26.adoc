@@ -32,7 +32,7 @@
 . Parnian Hajian
 . Ramón Hinke
 . Wanda Silberhorn
-. Yannick Poitzsch 
+. Yannick Poitzsch
 ====
 
 == Ergebnisse
@@ -130,7 +130,7 @@ Dauer: 8 Minuten
 . Zeitaufwand zum Schätzen
 * Zeit, die zu Hause zum Schätzen von Issues angefallen ist, soll im Issue link:{issues-base}205[#205] erfasst werden.
 
-=== Ergänzung Workflow 
+=== Ergänzung Workflow
 
 Dauer: 8 Minuten
 
@@ -157,13 +157,13 @@ Soll in Zukunft automatisiert ablaufen
 
 => _Fazit: da müssen wir einfach durch_
 
-=== Besprechung Issue Schätzung 
+=== Besprechung Issue Schätzung
 
 Dauer: 30 Minuten
 
 [cols="1,1,1"]
 |===
-|Nummer |Beschreibung |Gewicht 
+|Nummer |Beschreibung |Gewicht
 
 |link:{issues-base}266[#266]
 |Issues aus Maßnahmen aus letzter Retro erstellen
@@ -194,7 +194,7 @@ Dauer: 30 Minuten
 |5
 |===
 
-=== Erinnerung Reviews 
+=== Erinnerung Reviews
 
 Dauer: 5 Minuten
 

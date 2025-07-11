@@ -35,7 +35,7 @@ image::Leitfaden_Tutorial_3-View_1_Allgemeine_Hilfestellung.png[View 3 – Allge
 
 === Beschreibung
 
-* Weiterentwicklung des Einstiegstutorials mit Fokus auf eine verbesserte Benutzererfahrung und ein minimalistisches Design.  
+* Weiterentwicklung des Einstiegstutorials mit Fokus auf eine verbesserte Benutzererfahrung und ein minimalistisches Design.
 * Die Formularausfüllung greift auf reale Kundendaten zu und fügt diese automatisch in das gewünschte PDF-Dokument ein. Das erzeugte PDF kann anschließend bei Bedarf nachbearbeitet werden – etwa, wenn Informationen fehlen oder sich geändert haben.
 
 === Ansichten
@@ -54,7 +54,7 @@ image::Leitfaden_Tutorial_3-View_2_Automatisches_Ausfuellen_von_Antraegen.png[Vi
 
 === Feedback
 
-* Das Einstiegstutorial wurde weiterhin sehr positiv aufgenommen. Das Icon sollte professionell, minimalistisch und interaktiv gestaltet sein.  
+* Das Einstiegstutorial wurde weiterhin sehr positiv aufgenommen. Das Icon sollte professionell, minimalistisch und interaktiv gestaltet sein.
 * Das automatische Ausfüllen von Formularen wurde ebenfalls weiterhin gut bewertet. Die bisherige Funktion zur „Klientenauswahl“ sollte jedoch durch alternative Methoden ersetzt werden – zum Beispiel durch eine chatbasierte Auswahl oder eine Kombination mit anderen Funktionen.
 
 IMPORTANT: Idee nach Runde 2 verworfen.

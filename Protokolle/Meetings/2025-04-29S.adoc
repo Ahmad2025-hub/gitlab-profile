@@ -34,7 +34,7 @@
 |
 |
 
-.2+|@florian.wolf.1 
+.2+|@florian.wolf.1
 |Projektsponsor in GitLab Gruppe einladen
 |
 |link:{issues-base}1[#1]

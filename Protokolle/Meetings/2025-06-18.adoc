@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-06-18: Open Workspace & Sprint-Retrospektive 
+= Protokoll 2025-06-18: Open Workspace & Sprint-Retrospektive
 
 == Formalia
 
@@ -40,7 +40,7 @@
 
 === Stand-up
 
-Leitung: @florian.wolf.1 
+Leitung: @florian.wolf.1
 
 Dauer: 10 Minuten
 
@@ -48,45 +48,45 @@ Dauer: 10 Minuten
 |===
 |Person |Erledigt (Done) |Geplant (To-Do)
 
-|Ahmad 
+|Ahmad
 |Reviews bearbeitet
-|Weiter Merge Requests reviewen 
+|Weiter Merge Requests reviewen
 
 |Benjamin
 |Reviews bearbeitet
-|Reviews beenden, Merge Request fertigstellen 
+|Reviews beenden, Merge Request fertigstellen
 
 |Daniel
 |Konsultation mit Prof. Both, Merge Requests fertiggestellt, Recherchen reviewed
-|Issues und Merge Requests beenden  
+|Issues und Merge Requests beenden
 
 |Florian
-|Reviews bearbeitet, Internas 
-|Fragen klären, für Sprint Planning Aufgaben vorbereiten 
+|Reviews bearbeitet, Internas
+|Fragen klären, für Sprint Planning Aufgaben vorbereiten
 
-|Jakob 
-|Protokoll angeschaut, Issue fertiggestellt, Issue für Docker Compose Review bereit gemacht, andere Issues reviewed 
+|Jakob
+|Protokoll angeschaut, Issue fertiggestellt, Issue für Docker Compose Review bereit gemacht, andere Issues reviewed
 |Merge Request fertigstellen, andere reviewen
 
 |Jonas
-|Reviews bearbeitet, Protokoll von Donnerstag bearbeitet, Lokalen Test probiert 
-|Projektbericht beenden  
+|Reviews bearbeitet, Protokoll von Donnerstag bearbeitet, Lokalen Test probiert
+|Projektbericht beenden
 
 |Judith
 |Issues weiter bearbeitet, Projektbericht angelegt
-|Reviews machen, Issue beenden 
+|Reviews machen, Issue beenden
 
 |Julia
-|Pipeline für Tests bearbeitet  
-|Reviews beenden 
+|Pipeline für Tests bearbeitet
+|Reviews beenden
 
 |Kevin
 |Reviews bearbeitet, Protokoll vorbereitet, Open Web UI getestet
-|Reviews beenden, Issue beenden, Projektbericht & Protokoll fertigstellen   
+|Reviews beenden, Issue beenden, Projektbericht & Protokoll fertigstellen
 
 |Mate
 |Reviews bearbeitet
-|auf Issue warten 
+|auf Issue warten
 
 |Matthes
 |Reviews und Issues bearbeitet
@@ -94,11 +94,11 @@ Dauer: 10 Minuten
 
 |Mose
 |Reviews, Dockerfile, Konsultation mit Prof. Both, Überlegungen für Sprint 3
-|Reviews und Issues beenden 
+|Reviews und Issues beenden
 
 |Ramon
-|Nicht viel, alles angeschaut 
-|Reviews beenden 
+|Nicht viel, alles angeschaut
+|Reviews beenden
 
 |Parni
 |Reviews bearbeitet, Pipeline angeschaut
@@ -106,33 +106,33 @@ Dauer: 10 Minuten
 
 |Wanda
 |Pipeline für Server weiter gemacht
-|Reviews beenden, Merge Request fertigstellen 
+|Reviews beenden, Merge Request fertigstellen
 
 |Yannick
 |Reviews bearbeitet und Open Web UI getestet
-|Reviews beenden, Merge Request fertigstellen 
+|Reviews beenden, Merge Request fertigstellen
 |===
 
 ==== Ergebnisse
 
-. Konsultation mit Prof. Both -> Infos am Donnerstag 
+. Konsultation mit Prof. Both -> Infos am Donnerstag
 . Zeiten protokollieren, insbesondere Wartezeit und Dauer von regelmäßigen Agendapunkten
 . Agiles Vorgehen aus Scrum Prozess noch nicht sehr effizient, weil nur ein Ticket auf Done ist. Deswegen Ziel: sinnvolle Reviews und Issues auf Zustand "Done" kriegen.
 
-=== Anmerkungen zu Reviews 
+=== Anmerkungen zu Reviews
 
-==== Beispiel gutes Review: 
+==== Beispiel gutes Review:
 
 „Open WebUI automatisch auf Server deployen" link:{issues-base}185[#185]
 
-==== Positiv: 
-. Konkrete und sehr spezifische Änderungsvorschläge 
-. Direkt auf den Punkt gebracht 
+==== Positiv:
+. Konkrete und sehr spezifische Änderungsvorschläge
+. Direkt auf den Punkt gebracht
 . Auch Fragen zur Vertiefung, nicht nur Änderungsvorschläge
 . Sehr gut, weil prägnant und präzise, nicht zu viel und auf das Sachliche konzentriert
 
 ==== Anmerkungen der Master
-. Konsistenz der Formatierung wahren, um Qualitätsstandard zu erhalten 
+. Konsistenz der Formatierung wahren, um Qualitätsstandard zu erhalten
 . DoDs beachten, diese gegebenenfalls als Reviewer abhaken
 . Nicht mehr als 3 Leute einen Merge Request reviewen, wenn noch andere ohne Review erledigt werden können
 
@@ -148,7 +148,7 @@ link:../Retrospektiven/Sprint-2.adoc[Feedback]
 
 ====== Teamgeist ausbauen
 
-Für den Teamgeist wurde vorgeschlagen, zum Abschluss des Semesters die Methode Warmer Rücken durchzuführen, um eine wertschätzende Atmosphäre zu fördern. 
+Für den Teamgeist wurde vorgeschlagen, zum Abschluss des Semesters die Methode Warmer Rücken durchzuführen, um eine wertschätzende Atmosphäre zu fördern.
 
 * Aktion "Warmer Rücken" zum Abschluss des Semesters
 +
@@ -156,41 +156,41 @@ Verantwortlich @Wanda
 
 * Gemeinsames Teamevent planen
 +
-Verantwortlich @Florian Wolf 
+Verantwortlich @Florian Wolf
 
-====== Wartezeiten 
+====== Wartezeiten
 
-Wartezeiten sollen weiter minimiert bzw. protokolliert werden 
+Wartezeiten sollen weiter minimiert bzw. protokolliert werden
 
 * Erneut Info an Prof. Both; Hr. Höppner
 
 * Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortlichen versäumt wurden
 +
-Verantwortlich @Florian Wolf 
+Verantwortlich @Florian Wolf
 
-====== Aufgaben / Effizienz 
+====== Aufgaben / Effizienz
 
-Idee: In den Mittwoch Meetings einen Open Workspace für gemeinsames Arbeiten einräumen 
+Idee: In den Mittwoch Meetings einen Open Workspace für gemeinsames Arbeiten einräumen
 
 * Power Hour
 +
-Verantwortlich @Florian Wolf 
+Verantwortlich @Florian Wolf
 
 ====== Besser Aufgaben kommunizieren
 
 Bekanntgabe, dass Issues geschätzt werden können über Mattermost, sodass diese vorher gesichtet werden können
 
-Verantwortlich 
+Verantwortlich
 
-====== Tool für Ticketestimation 
+====== Tool für Ticketestimation
 
 Tool zum geheime Schätze heben heraussuchen
 
-Verantwortlich @Mose Schmiedel 
+Verantwortlich @Mose Schmiedel
 
-===== Abgeschlossen 
+===== Abgeschlossen
 
-====== Protokollarbeit verteilen  
+====== Protokollarbeit verteilen
 
 Prozess etabliert, dass jedes Mal eine andere Person Protokoll schreibt.
 
@@ -211,4 +211,4 @@ Hat sich etabliert, dass Deadlines so gelegt werden, dass keine Arbeit am Wochen
 . Stand-up
 . Anmerkungen Reviews
 . Open Workspace
-. Sprint-Retrospektive 
+. Sprint-Retrospektive
