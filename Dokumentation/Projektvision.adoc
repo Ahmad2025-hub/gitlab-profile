@@ -1,0 +1,19 @@
+= Projektvision
+
+Die Idee für das Projekt kam dadurch, dass rechtliche Betreuer im Alltag oft eine geringe Handlungssicherheit haben.
+Das kommt daher, dass selbst die inzwischen verpflichtende Ausbildung einen nicht ausreichend genug auf die vielen Fragen und Probleme im Alltag vorbereitet.
+Daher entstand das Projekt, einen Chatbot “HauKI” anzubieten, der Handlungsempfehlungen und Hilfestellung geben kann, ähnlich wie ein Mentor, aber dauerhaft verfügbar ist.
+
+HauKI wird mit Hilfe der Technologie der Large Language Models (LLM) implementiert.
+Zunächst ist nicht geplant, ein eigenes Modell zu trainieren, stattdessen sollen Nutzeranfragen an bestehende Modelle durch passenden Kontext erweitert werden, sodass eine bessere Antwortqualität erreicht wird.
+Für den MVP ist das Ziel nachweislich bessere Antworten als marktübliche Teilnehmer bieten zu können.
+Hierbei soll auch die zunächst vorhandene Einschränkung der behandelten Themen helfen, welche nur “Widersprüche im SGB” vorsieht.
+
+Durch empirische Softwareentwicklung verbessern wir die Qualität der von HauKI produzierten Antworten in einem iterativen Prozess.
+Dabei wächst unsere Sammlung an Fragen mit zugehörigen Antworten stetig.
+Die Antworten resultieren aus vielen Versuchen mit unterschiedlichen Strategien zur Kontext-Anreicherung.
+
+Um die Qualität der Antworten zu bewerten und Verbesserungen an HauKI vorzunehmen, werden mittels einer Web-Applikation “HauKIvaluation” Antworten durch Fachexperten bewertet.
+Basierend auf dieser Bewertung entscheiden wir rückwirkend, welche Strategien zu Verbesserungen der Antwortqualität führen und leiten daraus konkrete Änderungsmaßnahmen für HauKI ab.
+Langfristig soll diese Bewertung in einer Metrik abgebildet werden, um automatische Angaben zur Antwortqualität machen und das in die Verarbeitung einfließen lassen zu können.
+All dies führt dazu, dass immer hilfreichere Antworten von HauKI produziert werden.
