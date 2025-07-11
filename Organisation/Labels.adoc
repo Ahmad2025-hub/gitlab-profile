@@ -86,6 +86,9 @@ Das Projekt verwendet folgende Labels
 |===
 |Name |Beschreibung
 
+|HauKIthon
+|Ziel des HauKIthons.
+
 |Target::HauKI
 |HauKI als Zielrepository kennzeichnen.
 
