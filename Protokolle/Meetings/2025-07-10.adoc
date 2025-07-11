@@ -144,8 +144,7 @@ Dauer: 10 Minuten
 
 * Fokus auf Abschluss von HauKIvaluation (Frontend, DB-Verbindung, Bewertungssystem)
 * Abschluss Video und Poster bis Donnerstag nächster Woche
-* Wiederholung der Projektvision durch mehr Teammitglieder im nächsten Termin erwünscht
-* Pair Programming und gemeinsame Reviews weiter fördern
+* Wiederholung der Projektvision durch mehr Teammitglieder im nächsten Termin erwünscht, und Bewertung von anderen Mitglieder
 
 == Agenda
 
