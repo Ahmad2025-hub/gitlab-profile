@@ -59,7 +59,7 @@ Dauer: 20 Minuten
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Julia
-|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet (2 Issues fertig)
+|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet und Fragen Issue sollen fertig sein
 |Weitere Issues abschließen
 
 |Kevin
@@ -68,19 +68,19 @@ Dauer: 20 Minuten
 
 |Máté
 |An seinen Issues gearbeitet
-|Weiterbearbeitung
+|Weiterbearbeitung, Issues abschließen 
 
 |Judith
-|Am Formular-Issue gearbeitet
+|Am Formular-Issue gearbeitet, am Videodreh mitgemacht 
 |Weiter an offenen Issues arbeiten
 
 |Matthes
-|Issues bearbeitet, eines in Review gestellt
+|Issues bearbeitet, eines in Review-Status gestellt
 |Review durchführen, nächstes Issue angehen
 
 |Yannick
 |Protokoll erstellt, an Docker-Problemen gearbeitet
-|Docker-Issue abschließen, Datenbankanbindung ermöglichen
+|Docker Problem abschließen, Datenbankanbindung ermöglichen
 
 |Mose
 |Pair Programming mit Yannick, Probleme gelöst, am Videodreh teilgenommen
