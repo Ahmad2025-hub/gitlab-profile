@@ -2,6 +2,8 @@
 
 Das Projekt verwendet folgende Labels
 
+== Projektweite
+
 [cols="1,3", options="header"]
 |===
 |Name |Beschreibung
@@ -11,9 +13,6 @@ Das Projekt verwendet folgende Labels
 
 |Aufgabe
 |Aufgabe des Teams.
-
-|Backend
-|Serverseitige Logik, Datenverarbeitung und Schnittstellen der Anwendung.
 
 |Bug
 |Bestehender Fehler.
@@ -26,9 +25,6 @@ Das Projekt verwendet folgende Labels
 
 |Feature
 |Neue Funktionalität.
-
-|Frontend
-|Benutzeroberfläche und die direkte Nutzerinteraktion der Anwendung.
 
 |Meeting
 |Für Treffen relevant.
@@ -48,14 +44,14 @@ Das Projekt verwendet folgende Labels
 |Protokoll
 |Protokoll zum Festhalten von Ergebnissen (eines Treffens).
 
+|Sponsor
+|Sponsor ist in irgendeiner Form beteiligt.
+
 |Status::Backlog
 |Issue befindet sich im Backlog. Die DoR ist erfüllt, es wurde ein Aufwand geschätzt und somit ist das Issue bereit, umgesetzt zu werden.
 
 |Status::Blocking
 |Issue kann nicht weiter bearbeitet werden, da es von anderen Arbeiten blockiert wird. Dieser Status soll immer mit einem Warten-Label kombiniert werden, damit der Grund der Behinderung ersichtlich ist.
-
-|Status::Done
-|Issue wurde bearbeitet, gereviewed und DoD ist vollständig.
 
 |Status::Estimation
 |Issue wurde klar ausformuliert, erfüllt die DoR und muss jetzt geschätzt werden.
@@ -80,4 +76,94 @@ Das Projekt verwendet folgende Labels
 
 |Warten::Sponsor
 |Feedback des Sponsors muss abgewartet werden.
+|===
+
+=== Repospezifische
+
+== Organisation
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKIthon
+|Ziel des HauKIthons.
+
+|Target::HauKI
+|HauKI als Zielrepository kennzeichnen.
+
+|Target::HauKIbase
+|HauKIbase als Zielrepository kennzeichnen.
+
+|Target::HauKIchat
+|HauKIchat als Zielrepository kennzeichnen.
+
+|Target::HauKIvaluation
+|HauKIvaluation als Zielrepository kennzeichnen.
+
+|Target::GitLab-Extractor
+|GitLab-Extractor als Zielrepository kennzeichnen.
+
+|Target::Ticket-Estimation
+|Ticket-Estimation als Zielrepository kennzeichnen.
+|===
+
+== GitLab-Extractor
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|GitLab-Extractor
+|GitLab-Extractor als Standort markieren.
+|===
+
+== HauKI
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKI
+|HauKI als Standort markieren.
+|===
+
+== HauKIbase
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKIbase
+|HauKIbase als Standort markieren.
+|===
+
+== HauKIchat
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKIchat
+|HauKIchat als Standort markieren.
+|===
+
+== HauKIvaluation
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|HauKIvaluation
+|HauKIvaluation als Standort markieren.
+|===
+
+== Ticket-Estimation
+
+[cols="1,3", options="header"]
+|===
+|Name |Beschreibung
+
+|Ticket-Estimation
+|Ticket-Estimation als Standort markieren.
 |===
