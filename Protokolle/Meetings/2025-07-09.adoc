@@ -98,7 +98,7 @@ Dauer: 15 Minuten
 
 |Wanda
 |Videodreh begleitet, Schnitt durchgeführt, Reviews erledigt, Deployment-Pipeline bearbeitet, Grobarchitektur gezeichnet, am Plakat gearbeitet
-|eiter reviewen, Plakat und Video fertigstellen
+|weiter reviewen, Plakat und Video fertigstellen
 |===
 
 === Daily Scrum - Diskussion
