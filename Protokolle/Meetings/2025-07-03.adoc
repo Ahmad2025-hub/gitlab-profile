@@ -100,7 +100,7 @@ Dauer: 20 Minuten
 |An HauKIvaluation-Issue arbeiten
 
 |Mohammed
-|Neue Issue annehmen, noch nicht geschätzt
+|Issue ausgesucht. Neue Issues noch nicht geschätzt.
 |Angenommene Issue bearbeiten
 
 |Mate
