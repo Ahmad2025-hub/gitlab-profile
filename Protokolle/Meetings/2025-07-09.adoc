@@ -112,9 +112,7 @@ Dauer: 25 Minuten
 
 * Besprechung der Informationsanordnung auf dem Plakat
 * Überarbeitung der Grobarchitektur-Zeichnung
-** Der Kontext wird über HauKI definiert, nicht über HaukiChat
 * Feinarbeit an der Tafel
-* Vorstellung eines ersten Plakat-Prototyps
 
 ==== Austritt von Moritz aus dem Projekt
 
