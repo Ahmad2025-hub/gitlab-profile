@@ -20,18 +20,18 @@
 .Teilnehmer
 [%collapsible]
 ====
+. Ahmad Al Khatib
 . Daniel Kretschmer
 . Florian Wolf
 . Jakob Glück
 . Jonas Schwabe
 . Judith Schmiedchen
+. Julia Liese
 . Máté Károly Váradi
 . Matthes Böttcher
 . Mose Schmiedel
-. Ahmad Al Khatib
 . Wanda Silberhorn
 . Yannick Poitzsch
-. Julia Liese
 ====
 
 == Ergebnisse
@@ -101,7 +101,7 @@ Dauer: 15 Minuten
 |Weitere Reviews, Plakat und Video fertigstellen
 |===
 
-=== Daily Scrum - Diskussion
+=== Daily Scrum Diskussion
 
 Leitung: @daniel.kretschmer +
 Dauer: 25 Minuten
@@ -204,7 +204,7 @@ Dauer: 10 Minuten
 Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
-Die geleistete Zeit liegt bei vielen noch deutlich unter den Modulvorgaben!
+Die geleistete Zeit liegt bei vielen noch deutlich unter den Modulerwartungen!
 Und ist insgesamt ziemlich ungleich im Team verteilt.
 
 *Aufforderung:* In den kommenden Tagen intensiv Zeit investieren, um die Sprintziele zu erreichen -> die verbleibende Zeit bietet die Möglichkeit dazu
@@ -245,7 +245,6 @@ Zu beachten ist auch, dass, unter beispielsweise Markdown, Whitespace eine Funkt
 ----
 
 == Agenda
-// Planung für das Meeting, wird normalerweise von den Mastern erstellt
 . Wiedergabe Projektvision
 . Stand-up
 . Daily Scrum Diskussion
