@@ -1,9 +1,9 @@
 :issues-base: ../../issues/
+
+= Protokoll 2025-07-03: Fortschrittsanalyse und Schätzung neuer Issues
 :toc:
 :toc-title:
 :toclevels: 2
-
-= Protokoll 2025-07-03: Fortschrittsanalyse und Schätzung neuer Issues
 
 == Formalia
 
@@ -40,7 +40,7 @@
 
 === Stand-up
 
-Geleitet von: @daniel.kretschmer +
+Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
 [cols="1,1,1"]
@@ -49,15 +49,15 @@ Dauer: 20 Minuten
 
 |Kev
 |Technikliste weitergeführt und am Grobkonzept für das Video gearbeitet
-|Feinkonzept, Merge-Request-Review
+|Feinkonzept für das Video, Merge-Request-Reviews
 
 |Ramón
 |Protokoll geschrieben, an einem Issue weitergearbeitet
-|Issue fertiggestellt, Review durchführen
+|Issue fertigstellen, Reviews durchführen
 
 |Julia
 |Issue zusammen mit Wanda bearbeitet
-|Issue fertigstellen und Review
+|Issue fertigstellen und Reviews
 
 |Mose
 |Issues geschätzt
@@ -85,26 +85,26 @@ Dauer: 20 Minuten
 
 |Matthes
 |Issues weiterbearbeitet, fertiggestellt und geschätzt
-|Wartet auf das Merge
+|Warten auf Merge Request Review
 
 |Parni
 |In das neue Issue link:{issues-base}262[#262] eingearbeitet, Grobarchitektur für Sprint 3 fertiggestellt
 |Issue fertigstellen
 
 |Judith
-|Protokoll und Grundkonzept besprochen und aufgeschrieben, Nachricht an Samuel geschickt sowie mit Moritz gesprochen
-|Issues geschätzt, Protokoll noch fertigkriegen
+|Protokoll und Grobkonzept des Videos besprochen und aufgeschrieben, Nachricht an Samuel geschickt, Moritz bezüglich Video gesprochen, Issues geschätzt
+|Protokoll abschließen
 
 |Yannick
 |Issues geschätzt
-|An HauKIvaluation-Issue arbeiten
+|HauKIvaluation-Issue bearbeiten
 
 |Mohammed
 |Issue ausgesucht. Neue Issues noch nicht geschätzt.
-|Angenommene Issue bearbeiten
+|Ausgesuchtes Issue bearbeiten
 
 |Mate
-|Neues Issue angenommen, begonnen und weitere Issues geschätzt
+|Neues Issue ausgesucht, begonnen. Neue Issues geschätzt
 |Angefangenes Issue fertigstellen und Protokoll schreiben
 |===
 
@@ -116,15 +116,17 @@ Dauer: 20 Minuten
 * Bearbeitungsreihenfolge:
 ** Blocking/Blocked zeigt Bearbeitungsreihenfolge an, kein Ausschluss früherer Aufgaben.
 ** Trotz Abhängigkeiten kann die Bearbeitung jedes Issues schon begonnen werden.
-* „Must“-Label wird zu oft verwendet -> Verwirrung über Priorisierung.
+* „Must“-Label betrifft fast alle Issues -> Unklarheiten bei der Priorisierung.
 * Aktuell bearbeiten wird noch viele Issues, die vor den eigentlichen, kritischen Experimenten stehen.
 * Zu bewertende Fragen sollen so bald wie möglich an Samuel weitergeleitet werden, um beim Sprint Review Ergebnisse vorzeigen zu können.
 
 === Koordinationsbesprechung: Video-Gruppe
 
+Leitung: @judith.schmiedchen +
 Dauer: 45 Minuten
 
-Das Grundkonzept wurde gemeinsam besprochen und analysiert. Zunächst wurde inhaltlich geklärt, was vermittelt werden soll, anschließend wurde diskutiert, wie dies visuell umgesetzt werden kann.
+Das Grundkonzept wurde gemeinsam besprochen und analysiert.
+Zunächst wurde inhaltlich geklärt, was vermittelt werden soll, anschließend wurde diskutiert, wie dies visuell umgesetzt werden kann.
 
 Es wurde vorgeschlagen, die Interviews vor oder nach den Meetings durchzuführen, um zusätzlichen Aufwand für die Beteiligten zu vermeiden.
 
@@ -134,7 +136,7 @@ Die Rückmeldungen zu diesem Thema erfolgen weiterhin über Mattermost.
 
 === Schätzung neuer Issues
 
-Geleitet von: @florian.wolf.1 +
+Leitung: @florian.wolf.1 +
 Dauer: 45 Minuten
 
 [cols="1,1,1"]
