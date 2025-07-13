@@ -136,8 +136,8 @@ Dauer: 40 Minuten
 Das „HauKIlab“ ist ein CLI-Tool. Am Ende wird ein Skript ausgeführt, das Konfigurationen (z.B. Fragen, Experimente) enthält.
 
 Dieser Abschnitt ist nur ein Mitschnitt aus der Vorstellung und dient nicht als vollständige Beschreibung! +
-Weitere Details befinden sich in der Readme im HauKI Repository: https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki. +
-Aktuell ist diese allerdings noch in einem nicht geschlossenen Merge Request zu finden: https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki/-/blob/2-verschiedene-modelle-automatisiert-testen-konnen/lab/README.adoc.
+Weitere Details befinden sich in der `README.adoc` im Unterordner `lab` im HauKI Repository: https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki. +
+Aktuell ist diese allerdings nur in einem noch nicht abgeschlossenem Merge Request zu finden: https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki/-/blob/2-verschiedene-modelle-automatisiert-testen-konnen/lab/README.adoc.
 
 Es besteht aus einer Core-Komponente mit einer Datastore-Komponente (Datenbank-Anbindung).
 Ein zentraler `Supabase-Service` nutzt den Supabase-Client.
