@@ -9,7 +9,7 @@
 == Fragen ans Team (Motivation):
 
 . Was hat dich persönlich zur Mitarbeit an dem Projekt bewegt?
-. Welche Möglichkeiten bietet dir das Projekt neue Sachen auszuprobieren/ neue Dinge zu lernen? (aus Studiensicht)
+. Welche Möglichkeiten bietet dir das Projekt, neue Sachen auszuprobieren/ neue Dinge zu lernen? (aus Studiensicht)
 
 == Julia (Prototyping):
 
@@ -19,7 +19,7 @@
 
 == Mose (Schaubild):
 
--> roter Faden: prinzipiell nur sehr grobe Sicht -> was wurde sich bei der Planung überlegt? (mehr das "warum" als das "was" -> kommt erst in Teil 3)
+-> Roter Faden: prinzipiell nur sehr grobe Sicht -> was wurde sich bei der Planung überlegt? (mehr das "warum" als das "was" -> kommt erst in Teil 3)
 
 . Wie sieht unsere grundlegende Struktur aus? 
 . Warum haben wir uns dafür entschieden? (Vor- und Nachteile)
@@ -28,7 +28,7 @@
 
 . Was ist Open WebUI?
 . Wieso bietet sich der Einsatz für uns an?
-. Welche Herausforderungen gibt/ gab es?
+. Welche Herausforderungen gibt oder gab es?
 
 == Flo (empirische Softwareentwicklung):
 
@@ -50,4 +50,4 @@
 
 . Welche Herausforderungen musste das Team bezwingen?
 . Was hast du gelernt? (individuell und im Team)
-. Wie soll es weiter gehen?
+. Wie soll es weitergehen?
