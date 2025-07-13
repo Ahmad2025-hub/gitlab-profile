@@ -3,6 +3,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-06-19: Sprint Review & Sprint 3 Ausblick
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 

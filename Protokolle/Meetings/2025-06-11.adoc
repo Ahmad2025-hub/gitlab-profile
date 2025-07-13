@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-06-11: Stand-up & organisatorische Diskussionen
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
