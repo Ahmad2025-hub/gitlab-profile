@@ -1,9 +1,9 @@
 :issues-base: ../../issues/
+
+= Protokoll 2025-07-09: Organisation / SCRUM Meeting / Issues schätzen
 :toc:
 :toc-title:
 :toclevels: 2
-
-= Protokoll 2025-07-09: Organisation / SCRUM Meeting / Issues schätzen
 
 == Formalia
 
@@ -12,7 +12,7 @@
 |Datum |Zeit |Ort |Protokollführer
 
 |2025-07-09
-|13:45 bis 17:00 Uhr
+|13:45 bis 16:30 Uhr
 |LI119-S
 |@yannick.poitzsch
 |===
@@ -61,15 +61,15 @@ Dauer: 15 Minuten
 |Weitere Issues bearbeiten und reviewen
 
 |Florian
-|Fragen beantwortet, war beim Videodreh dabei, Haukibase-Kommunikation verbessert
+|Fragen beantwortet, Videodreh begleitet, HauKIbase-Kommunikation verbessert
 |Integration seiner Arbeit in das Gesamtprojekt
 
 |Jonas
-|Ein Issue bearbeitet und in Review gegeben
-|Neues Issue beginnen oder reviewen
+|Issue bearbeitet und in Review gegeben
+|Neues Issue beginnen oder Reviews
 
 |Mattes
-|Issues bearbeitet und reviewed, Videodreh begleitet
+|Issues bearbeitet und reviewt, Videodreh begleitet
 |Issue weiter bearbeiten
 
 |Jakob
@@ -77,11 +77,11 @@ Dauer: 15 Minuten
 |Datenbank finalisieren, weitere Issues umsetzen
 
 |Daniel
-|Haukivaluation bearbeitet, Repositories aufgeräumt, Reviews und CI-Jobs durchgeführt
+|HauKIvaluation bearbeitet, Repositories aufgeräumt, Reviews und CI-Jobs implementiert
 |Organisation und Planung weiterer Schritte
 
 |Judith
-|Antwortormular in Haukivaluation verbessert, Feinkonzept für's Video, Videodreh begleitet und gesichtet
+|Antwortformular in HauKIvaluation verbessert, Feinkonzept fürs Video, Videodreh begleitet und gesichtet
 |Dreh begleiten
 
 |Mate
@@ -93,12 +93,12 @@ Dauer: 15 Minuten
 |Nächstes Issue bearbeiten
 
 |Yannick
-|An Haukivaluation-Issue gearbeitet, Fehler behoben, TypeScript und Datenbank zum Laufen gebracht
+|An HauKIvaluation-Issue gearbeitet, Fehler behoben, TypeScript und Datenbank zum Laufen gebracht
 |Protokoll finalisieren, weiter am Issue arbeiten und Probleme lösen
 
 |Wanda
 |Videodreh begleitet, Schnitt durchgeführt, Reviews erledigt, Deployment-Pipeline bearbeitet, Grobarchitektur gezeichnet, am Plakat gearbeitet
-|weiter reviewen, Plakat und Video fertigstellen
+|Weitere Reviews, Plakat und Video fertigstellen
 |===
 
 === Daily Scrum - Diskussion
@@ -106,29 +106,27 @@ Dauer: 15 Minuten
 Leitung: @daniel.kretschmer +
 Dauer: 25 Minuten
 
-*Hinweis:* Protokolle sollen auch unvollständig noch am Tag des Meetings hochgeladen werden, um einen schnellen Überblick über die besprochenen Inhalte zu ermöglichen.
+*Hinweis:* Protokolle sollen (wenn auch unvollständig) noch am Tag des Meetings als Merge Request bereitgestellt werden, um einen schnellen Überblick über die besprochenen Inhalte zu ermöglichen.
 
-==== Fragen und Vorstellung - Plakat
+=== Plakat - Fragen und Vorstellung
 
 * Besprechung der Informationsanordnung auf dem Plakat
 * Überarbeitung der Grobarchitektur-Zeichnung
 * Feinarbeit an der Tafel
 
-*Nachricht über Austritt von Ramon aus dem Projekt
+=== Nachricht über Austritt von Ramon aus dem Projekt
+
+* Team möchte ihm die Möglichkeit geben auch mit wenig Zusatzaufwand zumindest das aktuelle Semester abzuschließen
 
 === Nachbesprechung des Videodrehs & Planung für den nächsten Drehtag (10.07.2025)
 
+Leitung: @judith.schmiedchen 
 Dauer: 20 minuten
 
 * Nachbesprechung des Drehs mit Samuel in der Bibliothek (Dauer ca. 1 Stunde)
 * Abstimmung über mögliche Drehorte und Drehzeitpunkte für den nächsten Drehtag
 * *Hinweis:* Alle Teilnehmenden, die morgen im Video sprechen, sollen sich vorab mit ihrem Text beschäftigen, damit pro Interview 15 - 20 Minuten Drehzeit genügen
-* Zusätzlich Diskussion zum Video-Inhalt, insbesondere zu HauKI
-
-=== Arbeit in kleinen Gruppen zum individuellen Problemlösen
-
-Dauer: 15 minuten +
-Bearbeitung individueller Aufgaben und Probleme in kleinen Gruppen
+* Zusätzliche Diskussion zum Video-Inhalt, insbesondere zu HauKI
 
 === Vorstellung „HauKIlab“
 
@@ -139,13 +137,15 @@ Das „HauKIlab“ ist ein CLI-Tool. Am Ende wird ein Skript ausgeführt, das Ko
 
 Es besteht aus einer Core-Komponente mit einer Datastore-Komponente (Datenbank-Anbindung).
 Ein zentraler `Supabase-Service` nutzt den Supabase-Client.
-Datenobjekte (Record-Klasse) enthalten Attribute mit DB-nahen Informationen. +
-Der zentrale Kern ist die Klasse `BaseExperiment`, von der Klassen (Experimente oder Strategien) abgeleitet werden. Über den OpenRouter-Service, welcher eine Verbindung zu zahlreichen LLMs ermöglicht, können in Kombination mit BaseExperiments Strategien für LLMs entwickelt werden.
+Datenobjekte (Record-Klassen) enthalten Attribute mit DB-nahen Informationen. +
+Der zentrale Kern ist die Klasse `BaseExperiment`, von der Klassen (Experimente oder Strategien) abgeleitet werden.
+Über den OpenRouter-Service, welcher eine Verbindung zu zahlreichen LLMs ermöglicht, können in Kombination mit BaseExperiments Strategien für LLMs entwickelt werden.
 
-Die `Main` wird in der Pipeline ausgeführt. Der Supabase-Key ist ausschließlich dort hinterlegt! +
+Die `Main` wird in der Pipeline ausgeführt.
+Der Supabase-Key ist ausschließlich dort hinterlegt! +
 Die Ausführung erfolgt beim Merge in den Main Branch.
 
-Ablauf:
+==== Ablauf
 
 * In der `Main` wird definiert, wie die Fragen geladen werden sollen (über JSON oder Services)
 * Das Experiment wird geladen
@@ -159,11 +159,11 @@ Ein Experiment beschreibt eine Strategie. +
 Pro Run wird nur *ein* LLM verwendet. Dies bedeutet, dass mehrere Runs für mehrere LLMs benötigt werden.
 
 Zunächst sollen günstige (schwächere) Modelle verwendet werden, Erkenntnisse daraus können dann auf leistungsstärkere, also teurere, Modelle übertragen werden. +
-*Wichtig:* Alle Frage-Antwort-Kombinationen stammen aus einem Experiment (Test)!
+*Wichtig:* Alle Frage-Antwort-Kombinationen stammen aus Experimenten!
 
 Weitere Details befinden sich in der Readme. Sollte jemanden etwas am „HauKIlab“ auffallen, gerne melden und/oder ein Issue dazu erstellen. Es sollte jetzt schon angefangen werden sich zu überlegen welche Strategien die Antworten verbessern könnten. Issues dazu sind schon geplant.
 
-=== Schätzen neuer Issues
+=== Besprechung Issue-Schätzungen
 
 Leitung: @florian.wolf.1 und @daniel.kretschmer +
 Dauer: 10 Minuten
@@ -199,20 +199,21 @@ Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
 Die geleistete Zeit liegt bei vielen noch deutlich unter den Modulvorgaben!
+Und ist insgesamt ziemlich ungleich im Team verteilt.
 
 *Aufforderung:* In den kommenden Tagen intensiv Zeit investieren, um die Sprintziele zu erreichen -> die verbleibende Zeit bietet die Möglichkeit dazu
 
 image::Assets/Bilder/Protokoll-Diagramm-Zeitaufwand.png[Diagramm Zeitaufwand im Team]
 
-=== Pre-Commit-Hooks
+=== Git Hooks & link:https://pre-commit.com/[Pre-Commit]
 
 Leitung: @daniel.kretschmer +
 Dauer: 15 Minuten
 
-* Vor jedem Commit werden Skripte automatisch ausgeführt um einfache Probleme vor dem Review zu identifizieren
-** -> diese weißen auf fehlende Leerzeilen oder überflüssige Tabs hin um diese Zeit im Code-Review zu sparen
+* Vor jedem Commit können Skripte automatisch ausgeführt werden, um einfache Probleme vor dem Review zu identifizieren
+** Diese weißen beispielsweise auf fehlende Leerzeilen oder überflüssige Tabs hin um diese Zeit im Code-Review zu sparen
 * *Freiwillige Empfehlung:* IDEs so konfigurieren, dass diese Formatierungen automatisch erfolgen
-* Bei den Python-Repositories sorgt ein Ruff Linter für eine sehr performante automatische Kontrolle
+* Bei den Python-Repositories ist zusätzlich Ruff, ein Linter und Formatter, konfiguriert, für eine sehr performante automatische Kontrolle
 
 ==== Beispiel für Visual Studio Code.
 
@@ -239,5 +240,16 @@ Zu beachten ist auch, dass, unter beispielsweise Markdown, Whitespace eine Funkt
 
 == Agenda
 // Planung für das Meeting, wird normalerweise von den Mastern erstellt
+. Wiedergabe Projektvision
 . Stand-up
 . Daily Scrum Diskussion
+. Abbruch Ramon
+. Feedback Videodreh mit Samuel
+. Entwurf Postergrafik
+. Vorstellung HauKIlabs
+. Ergebnis Issues-Schätzung
+. Aufgewendete Zeiten
+. Erklärung Pre-Commit
+.. Hinweise Editor-Einstellungen
+. Ablauf morgen (Video Dispo)
+. Wiedergabe Projektvision
