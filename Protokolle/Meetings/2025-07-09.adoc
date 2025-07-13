@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-07-09: Organisation / SCRUM Meeting / Issues schätzen
+= Protokoll 2025-07-09: Vorstellung HauKIlabs
 :toc:
 :toc-title:
 :toclevels: 2
