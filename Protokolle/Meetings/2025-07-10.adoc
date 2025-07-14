@@ -90,7 +90,7 @@ Dauer: 20 Minuten
 
 |Jonas
 |Ich habe an meinen Issues gearbeitet.
-|Ich werde meine Issues bis zur nächsten Woche abschließen.
+|Issues abschließen.
 
 |Benjamin
 |An eigenen Issues gearbeitet
