@@ -46,6 +46,7 @@ Auf die Vorstellung am Ende wurde ausnahmsweise verzichtet.
 
 === Stand-up
 
+Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
 [cols="1,1,1"]
@@ -53,7 +54,7 @@ Dauer: 20 Minuten
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Julia
-|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet und Fragen Issue sollen fertig sein
+|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet und Fragen Issue wurden ins Review gebracht
 |Weitere Issues abschließen
 
 |Kevin
@@ -74,7 +75,7 @@ Dauer: 20 Minuten
 
 |Yannick
 |Protokoll erstellt, an Docker-Problemen gearbeitet
-|Docker Problem abschließen, Datenbankanbindung ermöglichen
+|Docker Probleme abschließen, Datenbankanbindung ermöglichen
 
 |Mose
 |Pair Programming mit Yannick, Probleme gelöst, am Videodreh teilgenommen
