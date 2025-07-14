@@ -90,17 +90,17 @@ Dauer: 20 Minuten
 
 |Florian
 |Probleme mit HauKIvaluation, neue Issues erstellt, GitLab-Probleme bearbeitet
-|Ziel: offene Punkte abschließen und Issues veröffentlichen
+|Offene Punkte abschließen und Issues veröffentlichen
 
 |Jonas
-|Ich habe an meinen Issues gearbeitet.
+|Issues bearbeitet
 |Issues abschließen.
 
 |Benjamin
-|An eigenen Issues gearbeitet
-|Weiterbearbeitung
+|Issues bearbeitet
+|Issues weiter bearbeiten
 
-|Wanda:  
+|Wanda  
 |Am Videodreh teilgenommen, Grafik fürs Plakat erstellt  
 |Ton schneiden, Plakat fertigstellen, Reviews übernehmen
 |===
