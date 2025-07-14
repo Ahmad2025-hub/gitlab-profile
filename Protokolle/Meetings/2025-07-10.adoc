@@ -78,7 +78,7 @@ Dauer: 20 Minuten
 
 |Daniel
 |Konsultation mit Höppner, Reviews gemacht, am Videodreh teilgenommen
-|Mit Mose HauKIvaluation fertigstellen
+|HauKIvaluation Samu bereitstellen
 
 |Jakob
 |Docker für Deployment geschrieben, HauKIvaluation in Review gestellt, am Videodreh teilgenommen
