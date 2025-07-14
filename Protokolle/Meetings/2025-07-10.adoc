@@ -117,15 +117,15 @@ Dauer: 20 Minuten
 * Visualisierung der Systemarchitektur kann in link:{issues-base}276[#276] eingesehen werden.
 
 
-=== Offene Punkte / Ausblick
+=== Planung Sprintabschluss
 
+Leitung: @daniel.kretschmer 
 Dauer: 10 Minuten  
 
-* Einzelne Issues bleiben noch offen. Es wird erwartet, dass diese zeitnah in Bearbeitung gehen.
+* Einzelne Issues sind noch offen, es wird erwartet, dass diese zeitnah in Bearbeitung gehen
 * Fokus auf Abschluss von HauKIvaluation (Frontend, DB-Verbindung, Bewertungssystem)
 * Abschluss Video und Poster bis Donnerstag nächster Woche
-* Wiederholung der Projektvision durch mehr Teammitglieder im nächsten Termin erwünscht
-* Pair Programming und gemeinsame Reviews weiter fördern
+* Pair Programming kann gerne genutzt werden
 
 == Agenda
 
