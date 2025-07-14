@@ -59,3 +59,4 @@ Die Kürzel für die Protokolle sind wie folgt aufgebaut
 * link:{meeting-protocol-base}2025-05-07V.adoc[2025-05-07V: Vorbesprechung]
 * link:{meeting-protocol-base}2025-04-30.adoc[2025-04-30: Kennenlernen]
 * link:{meeting-protocol-base}2025-04-29S.adoc[2025-04-29S: Sponsorvorstellung]
+)
