@@ -127,6 +127,7 @@ Dauer: 10 Minuten
 → Es wurde daran erinnert, dass Experimente klar definiert sein und nachvollziehbare Ziele sowie dokumentierte Ergebnisse enthalten sollen.
 
 === Offene Punkte / Ausblick
+
 Dauer: 10 Minuten  
 
 * Einzelne Issues bleiben noch offen. Es wird erwartet, dass diese zeitnah in Bearbeitung gehen.
