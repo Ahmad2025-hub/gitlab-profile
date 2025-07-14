@@ -123,6 +123,7 @@ Dauer: 20 Minuten
 === Weitere Themen
 
 ==== Issues für die Experimente in HauKI Lab
+
 Dauer: 10 Minuten  
 → Es wurde daran erinnert, dass Experimente klar definiert sein und nachvollziehbare Ziele sowie dokumentierte Ergebnisse enthalten sollen.
 
