@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-05-22: Sprint Review & Retrospective
+= Protokoll 2025-05-22K: Sprint Review & Retrospective
 :toc:
 :toc-title:
 :toclevels: 2
