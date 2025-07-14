@@ -37,8 +37,12 @@
 == Ergebnisse
 
 === Wiedergabe der Projektvision
-Ansatz: @benjamin.klopf
+
+Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
+
+Die Projektvision wurde zu Beginn von @benjamin.klopf vorgestellt.
+Auf die Vorstellung am Ende wurde ausnahmsweise verzichtet.
 
 === Stand-up
 
