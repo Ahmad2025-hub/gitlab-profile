@@ -109,27 +109,13 @@ Dauer: 20 Minuten
 
 Dauer: 20 Minuten
 
-. **Video**  
-→ Das Team ist mit dem bisherigen Ergebnis zufrieden. Der Schnitt soll bis nächste Woche abgeschlossen sein. Am Donnerstag soll das Video vorgestellt werden.
+* Das Video-Team ist mit dem bisherigen Ergebnis zufrieden. 
+** Der Schnitt soll bis nächste Woche abgeschlossen sein und am Donnerstag das fertige Video gezeigt werden.
+* Pair Programming kann zur Wissensverteilung und für produktiveres Arbeiten genutzt werden.
+** Organisation kann beispielsweise über Mattermost erfolgen.
+* Nutzung der GitLab To-Do-Liste kann zur besseren Organisation und Übersicht beitragen.
+* Visualisierung der Systemarchitektur kann in link:{issues-base}276[#276] eingesehen werden.
 
-. **Pair Programming**  
-→ Wird empfohlen zur Wissensverteilung und für produktiveres Arbeiten. Organisation über Mattermost wird angeregt.
-
-. **Workflow-Tipps**  
-→ GitLab To-Do-Listen statt E-Mail zur besseren Organisation und Übersicht verwenden.
-
-. **Pre-Commits**  
-→ Werden empfohlen für moderne Softwareentwicklung, bessere Codequalität und einheitliches Vorgehen.
-
-. **Diagramm von Wanda**  
-→ Visualisiert die Systemarchitektur: Fragefluss, Rollen (Betreuer, Experten, Entwickler), Datenbankstruktur und wie diese für Experimente genutzt wird. Zu finden hier: projekt2025-h-hauk-betreuungsintelligenz/gitlab-profile#276
-
-=== Weitere Themen
-
-==== Issues für die Experimente in HauKI Lab
-
-Dauer: 10 Minuten  
-→ Es wurde daran erinnert, dass Experimente klar definiert sein und nachvollziehbare Ziele sowie dokumentierte Ergebnisse enthalten sollen.
 
 === Offene Punkte / Ausblick
 
