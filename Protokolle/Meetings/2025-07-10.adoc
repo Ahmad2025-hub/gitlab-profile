@@ -131,7 +131,5 @@ Dauer: 10 Minuten
 
 . Wiedergabe Projektvision
 . Stand-up
-. Diskussion: Video, Pair Programming, GitLab-Tools
-. Kontextmodell & Systemdiagramm
-. Experiment-Logik & Bewertung
-. Offene Punkte & nächste Schritte
+. Daily Scrum Diskussion
+
