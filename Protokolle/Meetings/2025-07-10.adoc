@@ -107,6 +107,7 @@ Dauer: 20 Minuten
 
 === Daily Scrum Diskussion
 
+Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
 * Das Video-Team ist mit dem bisherigen Ergebnis zufrieden. 
