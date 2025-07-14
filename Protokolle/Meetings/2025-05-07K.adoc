@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-05-07: Zeitkonflikt Teammitglied
+= Protokoll 2025-05-07K: Zeitkonflikt Teammitglied
 :toc:
 :toc-title:
 :toclevels: 2
