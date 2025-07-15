@@ -37,7 +37,7 @@ Nach meinem Empfinden benötigt es vor allem
 
 10
 00:00:31,810 --> 00:00:33,210
-eine Handlungssicherheit in der
+einer Handlungssicherheit in der
 
 11
 00:00:33,210 --> 00:00:35,810
@@ -119,7 +119,7 @@ weil ich gerne soziale Verantwortung
 
 30
 00:01:02,700 --> 00:01:05,520
-Flo: Mich hat das Projekt
+Florian: Mich hat das Projekt
 motiviert, mehr über
 
 31
@@ -333,7 +333,7 @@ Arbeit abnimmt im Design
 
 78
 00:03:06,930 --> 00:03:09,130
-eines modernen Chatbottes.
+eines modernen Chatbotes.
 
 79
 00:03:09,430 --> 00:03:12,050
@@ -375,7 +375,7 @@ an die Wünsche des Sponsors anpassen.
 
 88
 00:03:41,200 --> 00:03:43,000
-Flo: Wir sprechen in
+Florian: Wir sprechen in
 unserem Projekt von einer
 
 89
@@ -394,7 +394,7 @@ KI zu trainieren, diesen
 
 92
 00:03:55,000 --> 00:03:58,700
-sehr rechenaufwendigen und zentensiven
+sehr rechenaufwendigen und zeitintensiven
 Schritt, dass wir den halt umgehen können.
 
 93
@@ -408,11 +408,11 @@ KI arbeiten können.
 
 95
 00:04:04,800 --> 00:04:06,380
-Hat auch den Vorteil, dass wir natürlich
+Hat aber den Vorteil, dass wir natürlich
 
 96
 00:04:06,380 --> 00:04:08,720
-recht schnell an Ergebnisse rankommen.
+recht schnell an überhaupt Ergebnisse rankommen.
 
 97
 00:04:12,910 --> 00:04:15,530
@@ -441,7 +441,7 @@ zur Bewertung freigegeben.
 
 103
 00:04:25,970 --> 00:04:28,630
-Flo: HauKIlabs ist unser
+Florian: HauKIlabs ist unser
 Labor, in dem wir die
 
 104
@@ -515,7 +515,7 @@ Sozialgesetzbuch.
 
 121
 00:05:03,760 --> 00:05:06,320
-Julia: HauKI Chat ähnelt
+Julia: HauKIchat ähnelt
 gängigen Chatbots, die
 
 122
@@ -577,7 +577,7 @@ Bedürfnisse der Nutzer angepasst werden,
 136
 00:05:28,180 --> 00:05:30,580
 sodass sich Chats nach
-Klienten kopieren lassen.
+Klienten gruppieren lassen.
 
 137
 00:05:33,870 --> 00:05:35,890
@@ -663,7 +663,7 @@ Modernisierung von Betreuung, aber auch
 
 157
 00:06:07,150 --> 00:06:09,090
-für die Ersetzung eines Qualitätsstandards
+für die Setzung eines Qualitätsstandards
 
 158
 00:06:09,090 --> 00:06:09,770
