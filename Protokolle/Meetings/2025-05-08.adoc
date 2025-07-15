@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-05-08: GitLab Konventionen
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
@@ -34,7 +37,7 @@
 . Judith Schmiedchen
 . Moritz Schulz
 . Yannick Poitzsch
-. Máté Károly Váradi 
+. Máté Károly Váradi
 ====
 
 == Aufgaben

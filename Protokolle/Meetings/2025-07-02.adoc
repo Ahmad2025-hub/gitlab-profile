@@ -1,0 +1,182 @@
+:issues-base: ../../issues/
+:toc:
+:toc-title:
+:toclevels: 2
+
+= Protokoll 2025-07-02: Open Workspace und Organisatorisches
+
+== Formalia
+
+[cols="4*"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-02
+|15:00 bis 17:00 Uhr
+|LI119-S
+|@ramon.hinke
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mose Schmiedel
+. Parnian Hajian
+. Ramon Hinke
+. Ahmad Al Khatib
+. Wanda Silberhorn
+. Yannick Poitzsch
+. Kevin Viehweger
+. Julia Liese
+====
+
+== Ergebnisse
+
+=== Projektvision
+
+Leitung: @daniel.kretschmer +
+Dauer: 15 Minuten
+
+Die Projektvision wurde von @jakob.glück und @ahmad.al.khatib vorgestellt.
+
+=== Stand-up
+
+Leitung: @daniel.kretschmer +
+Dauer: 15 Minuten
+
+[cols="3*"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Yannick
+|Issue angeschaut sowie sich mit verwandten Issues beschäftigt
+|Issue beginnen, Diskussionspunkte klären
+
+|Parnian
+|Protokoll geschrieben, das Klassendiagramm der Grobarchitektur überarbeitet
+|Diese Aufgaben beenden
+
+|Judith
+|Protokoll geschrieben, Formular bearbeitet, Gedanken zum Video gemacht
+|Formular und Video-Issue weiter machen
+
+|Mate
+|Issue abgeschlossen
+|Neues Issue nehmen
+
+|Ahmad
+|Issue bearbeitet, technische Probleme gelöst
+|Neues Issue nehmen
+
+|Ramón
+|Issue bearbeitet
+|Issue beenden, Protokoll schreiben
+
+|Mose
+|Reviews gemacht, mit Problemen des HTWK-Server auseinandergesetzt, Konsultation mit Hr. Höppner
+|Issues reviewen, Konsultation mit Hr. Höppner auswerten
+
+|Julia
+|Angefangen Plakat-Issue zu bearbeiten
+|Poster-Issue fertigstellen
+
+|Wanda
+|Angefangen Plakat-Issue zu bearbeiten, in SvelteKit weiter eingearbeitet
+|Poster-Issue fertigstellen
+
+|Kevin
+|Protokolle gelesen, Issues angeschaut
+|Video-Issue bearbeiten
+
+|Daniel
+|Konsultation mit Hr. Höppner, Protokolle gereviewed, neue Repos bearbeitet, Organisatorisches
+|Protokoll der Konsultation schreiben, Protokolle reviewen
+
+|Florian
+|Vorstellung von HauKILab für Konsultation mit Hr. Höppner vorbereitet
+|HauKILab weiter bearbeiten und verbessern, Aufgaben daraus erstellen
+
+|Jonas
+|Technische Probleme behoben, Docker, etc. neu aufgesetzt
+|Issue bearbeiten
+
+|Matthes
+|Video-Issue bearbeitet, Reviews gemacht, Issue genommen
+|Weiter an Issues arbeiten
+
+|Jakob
+|Issue weiter gemacht
+|Weiter mit Docker Compose und Issue beschäftigen
+|===
+
+==== Ergebnisse
+
+. Ergebnisse der Konsultation mit Herrn Höppner werden in Informationen in Issues eingearbeitet
+. Wenig Fortschritt zu letzer Woche, obwohl es genug Aufgaben gibt, die gelöst werden können
+
+=== Fragen/Diskussion
+
+Dauer: 10 Minuten
+
+Auf die Frage, wie die Beantwortung der Fragen des Formulares, durch die Betreuer, technisch ablaufen soll, wurde sich darauf geeinigt, dass es am Ende des Fragebogens einen Submit-Button geben soll.
+Von der Datenbankseite muss nichts extra gemacht werden.
+Außerdem ist eine extreme Absicherung aller möglichen auftretenden Fehler irrelevant, da es zu wenige Nutzer gibt.
+
+=== Anmerkungen zur Arbeitsweise
+
+Leitung: @daniel.kretschmer +
+Dauer: 20 Minuten
+
+* Allen Teammitgliedern sollte bewusst sein, dass alle im selben Boot sitzen und auch jeder jeden beeinflusst.
+* Der zurzeit unterschiedliche Anteil an Arbeitsaufwand, sollte verändert werden.
+* Häufige Stagnation der Arbeit, durch großteils ungeklärte Fragen, sollte durch deutlich mehr Kommunikation über z. B. Mattermost gelöst werden.
+* Nicht alle Fragen sind Teamrelevant und müssen in einem Meeting geklärt werden.
+
+==== Anmerkungen zu Reviews
+
+* Die Stagnation der Reviews, aus der unmittelbar eine Verlangsamung des Arbeitstempos folgt, sollte behoben werden.
+* Teammitglieder, welche an wenigeren oder leichteren Issues arbeiten, sollten vermehrt beginnen die Reviews zu machen.
+
+=== Organisatorisches
+
+Leitung: @daniel.kretschmer +
+Dauer: 10 Minuten
+
+* Die Meetings werden jetzt versucht kürzer zu halten, damit es mehr Zeit zum Arbeiten gibt.
+* Target-Label, Parent, Status und Weight sollen nur im Organisations-Issue vorhanden sein.
+Restlichen Metadaten sollen aber alle in den jeweilig dazugehörigen Issues gesetzt werden.
+
+=== Kurzbesprechung zum Video
+
+Leitung: @judith.schmiedchen +
+Dauer: 20 Minuten
+
+* Video beinhaltet dreiteilige Struktur
+. Motivation und Zielstellung
+. Umsetzung
+. Erkenntnisse, Ergebnisse und nächste Schritte
+* Teamrelevante Umfragen wurden bei Mattermost gestellt.
+
+=== Open Workspace
+
+Dauer: 30 Minuten
+
+== Agenda
+
+. Wiedergabe Projektvision
+. Stand-up
+. Daily Scrum Diskussion
+. Ergänzung Workflow
+. Anmerkungen zur Arbeitsweise
+. Organisatorisches
+. Planung Video
+. Power Hour
+. Wiedergabe Projektvision
+. Open Workspace

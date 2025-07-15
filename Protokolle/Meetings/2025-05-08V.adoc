@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-05-08: Vorbesprechung
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 

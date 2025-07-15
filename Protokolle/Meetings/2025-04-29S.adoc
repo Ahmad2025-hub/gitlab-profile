@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-04-29: Sponsorvorstellung
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
@@ -34,7 +37,7 @@
 |
 |
 
-.2+|@florian.wolf.1 
+.2+|@florian.wolf.1
 |Projektsponsor in GitLab Gruppe einladen
 |
 |link:{issues-base}1[#1]

@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-06-10: Abstimmung Sponsor MVP
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
@@ -11,7 +14,7 @@
 |2025-06-10
 |13:00 bis 14:00 Uhr
 |Hochschulbibliothek Gruppenarbeitsraum 3
-|@mose.schmiedel und @florian.wolf.1 
+|@mose.schmiedel und @florian.wolf.1
 |===
 
 .Teilnehmer
@@ -69,5 +72,5 @@
 
 . Fehlender Zugang zu Hochschulsystemen
 . Besprechung Ergebnisse der Konsultation mit Professor Both und Ableitungen daraus
-. Eingrenzung MVP 
+. Eingrenzung MVP
 . Termin für Review

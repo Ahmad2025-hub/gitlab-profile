@@ -16,7 +16,7 @@ Ziel dieser Recherche ist es, Verfahren und Werkzeuge zu identifizieren, mit den
 
 === DeepEval
 
-Open-Source; geeignet für generative Aufgaben; flexibel konfigurierbar.  
+Open-Source; geeignet für generative Aufgaben; flexibel konfigurierbar.
 Stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort.
 
 .Positive Aspekte
@@ -56,7 +56,7 @@ Umfassendes Benchmark-Framework für Sprachmodelle.
 
 === G-Eval
 
-Nutzt LLMs selbst zur qualitativen Bewertung („LLM as a Judge“).  
+Nutzt LLMs selbst zur qualitativen Bewertung („LLM as a Judge“).
 Man sagt GPT-4: „Bewerte diese Antwort auf Verständlichkeit und Wahrheit.“ GPT-4 gibt dann eine Note.
 
 .Positive Aspekte
@@ -69,7 +69,7 @@ Man sagt GPT-4: „Bewerte diese Antwort auf Verständlichkeit und Wahrheit.“ 
 
 === DAG
 
-Regelbasierte, deterministische Metriken, gut für reproduzierbare Auswertungen.  
+Regelbasierte, deterministische Metriken, gut für reproduzierbare Auswertungen.
 Ein Tool, das Regeln verwendet, um Antworten automatisch zu prüfen. Zum Beispiel: „Wenn das Wort *falsch* drin ist → Fehler“.
 
 .Positive Aspekte
@@ -81,7 +81,7 @@ Ein Tool, das Regeln verwendet, um Antworten automatisch zu prüfen. Zum Beispie
 
 === QAG
 
-Speziell für die Bewertung von Question-Answer- und RAG-Systemen.  
+Speziell für die Bewertung von Question-Answer- und RAG-Systemen.
 Ein Tool zur Bewertung von Frage-Antwort-Systemen (z.B. Chatbots oder Suchassistenten).
 
 .Positive Aspekte
@@ -94,7 +94,7 @@ Ein Tool zur Bewertung von Frage-Antwort-Systemen (z.B. Chatbots oder Suchassist
 
 === RAGAs
 
-Fokus auf Metriken für Retrieval-Augmented Generation, inkl. Halluzinationsprüfung.  
+Fokus auf Metriken für Retrieval-Augmented Generation, inkl. Halluzinationsprüfung.
 Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z.B. Suchsysteme oder Chatbots mit Datenbankzugriff.
 
 .Positive Aspekte
@@ -107,7 +107,7 @@ Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z.B. Suchsyste
 
 === Langfuse
 
-Monitoring, Tracing und Analyse von LLM-Outputs im Produktionsumfeld.  
+Monitoring, Tracing und Analyse von LLM-Outputs im Produktionsumfeld.
 Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein LLM Fehler macht – mit Logs und Statistiken.
 
 .Positive Aspekte
@@ -120,7 +120,7 @@ Ein Tool, das nicht bewertet, sondern überwacht: Es zeigt, wann, wo und wie ein
 
 === MLflow Evaluate
 
-Integration von Evaluationsmetriken in ML-Pipelines und MLOps.  
+Integration von Evaluationsmetriken in ML-Pipelines und MLOps.
 Ein Tool aus dem Machine-Learning-Bereich. Es kann LLMs mit Standard-Metriken wie BLEU oder ROUGE bewerten.
 
 .Positive Aspekte
@@ -133,7 +133,7 @@ Ein Tool aus dem Machine-Learning-Bereich. Es kann LLMs mit Standard-Metriken wi
 
 === HELM
 
-Forschungstool für systematische, vergleichende Evaluierung von LLMs (z.B. Fairness, Robustheit, Effizienz).  
+Forschungstool für systematische, vergleichende Evaluierung von LLMs (z.B. Fairness, Robustheit, Effizienz).
 Ein sehr großes Forschungstool, das viele LLMs systematisch miteinander vergleicht.
 
 .Positive Aspekte
@@ -150,7 +150,7 @@ Ein sehr großes Forschungstool, das viele LLMs systematisch miteinander verglei
 
 Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort. Es kann auch mit GPT-4 prüfen, ob die Antwort Sinn ergibt. Es ist wie ein Lehrer, der eine Antwort anschaut und Noten vergibt. Ein Schnelltest für LLMs – wie ein Quiz. Der Fokus liegt auf kontextbasierten, semantischen und benutzerdefinierten Tests
 
-* Hört sich gut an. Es ist open source und hat ein gutes Tutorial dahinter. Man kann sich relativ leicht einarbeiten und sehen, wie man mit einfachen Python-Skripten die Antwort einer LLM testen kann. 
+* Hört sich gut an. Es ist open source und hat ein gutes Tutorial dahinter. Man kann sich relativ leicht einarbeiten und sehen, wie man mit einfachen Python-Skripten die Antwort einer LLM testen kann.
 
 * Bietet verschiedene Metriken zur Evaluierung an
 
@@ -169,7 +169,7 @@ Es stellt Testfragen und vergleicht die Antwort mit einer idealen Antwort. Es ka
 ** Json Correctness
 ** insg. 30+
 
-* Meiner Meinung nach auf den ersten Blick eine sehr gute Wahl. Einfach aber vollständig bzw. weitreichend. Man müsste in Tests sehen wie es sich schlägt; vor Allem in Bezug auf die Richtigkeit (Answer Relevancy, Contextual Relevancy) der rechtlichen Beratung. 
+* Meiner Meinung nach auf den ersten Blick eine sehr gute Wahl. Einfach aber vollständig bzw. weitreichend. Man müsste in Tests sehen wie es sich schlägt; vor Allem in Bezug auf die Richtigkeit (Answer Relevancy, Contextual Relevancy) der rechtlichen Beratung.
 
 * Ich habe bereits einige Zeit damit verbracht eine lokale Version von DeepEval zum laufen zu bringen (https://deepeval.com/docs/getting-started#create-your-first-test-run[Quick-Start-Guide]). Bisher klappt das aber nicht. Es sieht so aus als wäre der API-Key aktuell das Problem, da man einen gänzlich kostenlosen braucht, da ansonsten die Meldung ``You exceeded your current quota, please check your plan and billing details`` auftaucht.
 
@@ -181,7 +181,7 @@ Ein Tool speziell für LLMs, die mit externem Wissen arbeiten – z. B. Suchsy
 
 *  Metriken: es gibt anscheinend weniger als mit DeepEval. Auf https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/[dieser Seite,role=external,window=_blank] sieht man die Verfügbaren; jedoch sind diese eher auf die Performance bezogen.
 
-* In Bezug auf den primären Nutzen unserer Software scheint es die bessere Wahl als DeepEval zu sein, da RAGA auf: „Suchsysteme oder Chatbots mit Datenbankzugriff“ abgeschnitten ist. Jedoch: ein vertrauenswürdiger Post auf https://www.reddit.com/r/LangChain/comments/1bijg75/why_is_everyone_using_ragas_for_rag_evaluation/?show=original[Reddit,role=external,window=_blank] beschreibt Probleme beim Nutzen, da RAGA auf keiner wissenschaftlichen Basis fundierte Thesen liefert, sprich die genutzte Metrik nur mit Skepsis genutzt werden sollte. Das könnte ein Problem mit den Ergebnissen der Auswertung zur Folge haben – die Maßstäbe für die geplante Bewertung der Ergebnisse also zunichtemachen. 
+* In Bezug auf den primären Nutzen unserer Software scheint es die bessere Wahl als DeepEval zu sein, da RAGA auf: „Suchsysteme oder Chatbots mit Datenbankzugriff“ abgeschnitten ist. Jedoch: ein vertrauenswürdiger Post auf https://www.reddit.com/r/LangChain/comments/1bijg75/why_is_everyone_using_ragas_for_rag_evaluation/?show=original[Reddit,role=external,window=_blank] beschreibt Probleme beim Nutzen, da RAGA auf keiner wissenschaftlichen Basis fundierte Thesen liefert, sprich die genutzte Metrik nur mit Skepsis genutzt werden sollte. Das könnte ein Problem mit den Ergebnissen der Auswertung zur Folge haben – die Maßstäbe für die geplante Bewertung der Ergebnisse also zunichtemachen.
 
 === Langfuse
 

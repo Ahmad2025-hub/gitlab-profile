@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-06-05: Projektstatus
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
@@ -57,7 +60,7 @@ Leitung: @daniel.kretschmer
 
 |Jakob
 |Protokoll vom Meeting fertig gestellt, lokale Docker Anwendung zum laufen bekommen
-|Code Cleanup und Doku 
+|Code Cleanup und Doku
 
 |Julia
 |Research zu Metriken fertig gestellt
@@ -76,7 +79,7 @@ Leitung: @daniel.kretschmer
 |Reviews
 
 |Parni
-|Research Metriken fertig gestellt, Hello World Gitlab CI 
+|Research Metriken fertig gestellt, Hello World Gitlab CI
 |Reviews und Pipeline
 
 |Judith

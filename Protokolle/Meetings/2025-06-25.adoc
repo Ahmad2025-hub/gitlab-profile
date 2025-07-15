@@ -1,9 +1,9 @@
 :issues-base: ../../issues/
+
+= Protokoll 2025-06-25: Sprint Planning und Issues schätzen
 :toc:
 :toc-title:
 :toclevels: 2
-
-= Protokoll 2025-06-25: Sprint Planning und Issues schätzen
 
 == Formalia
 
@@ -40,7 +40,7 @@
 
 == Ergebnisse
 
-=== Projektvision 
+=== Projektvision
 
 Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
@@ -75,7 +75,7 @@ Dauer: 20 Minuten
 |Wird sich ein neues Issue eintragen und je nach heutigem Meeting weitere Aufgaben übernehmen
 
 |Mohammed
-2+| War bei Stand-up nicht anwesend 
+2+| War bei Stand-up nicht anwesend
 
 |Mose
 |Reviews vom letzten Sprint, mit Streamlit gearbeitet, Tool zur Ticket-Schätzung auf SvelteKit umgebaut, sich mit Klassendiagramm und Umsetzung beschäftigt sowie das Issue von Wanda reviewed
@@ -134,14 +134,14 @@ Dauer: 30 Minuten
 
 * Das Klassendiagramm dient aktuell dem Verständnis der Projektstruktur und Abläufe, soll später aber als vollständiges UML-Diagramm umgesetzt werden.
 * Änderungen müssen nachvollziehbar mit den jeweiligen Bewertungen durch Samuel verknüpft sein.
-* Wir arbeiten momentan auf Basis einer theoretischen Annahme. Erst nach Samuels Rückmeldung können wir die Antworten bewerten und ggf. anpassen. 
+* Wir arbeiten momentan auf Basis einer theoretischen Annahme. Erst nach Samuels Rückmeldung können wir die Antworten bewerten und ggf. anpassen.
 * Die Antworten werden mit -1 "_unzureichend_" oder 11 "_hilfreich_" bewertet; die Werte für eine Skala von 0–10 bleiben vorerst offen, um später eine feinere Skala entwickeln zu können.
 
 Das Diagramm wird in verschiedene Teile unterteilt:
 
 . Question: Eine Frage aus unserem erarbeiteten Fragenkatalog.
 . Experiment: Eine Hypothese oder Annahme, entspricht einem Issue.
-. Run: Führt ein Experiment aus und erzeugt Antworten unter Verwendung eines bestimmten Modells. 
+. Run: Führt ein Experiment aus und erzeugt Antworten unter Verwendung eines bestimmten Modells.
 . Datenbank (append-only): Fragen und Antworten werden gespeichert, aber weder gelöscht noch überschrieben. Gleiches gilt für zusätzliche Ressourcen zum Anreichern des Kontexts.
 
 Generell sollen alle generierten Daten gespeichert werden, sodass Experimente nachvollziehbar und reproduzierbar sind. Auch nicht erfolgreiche Experimente können Erkenntnisse bringen, um die Antwortqualität zu verbessern.
@@ -149,7 +149,7 @@ Generell sollen alle generierten Daten gespeichert werden, sodass Experimente na
 === Schätzen neuer Issues
 
 Dauer: 45 Minuten +
-Leitung: @florian.wolf.1 
+Leitung: @florian.wolf.1
 
 [cols="3*"]
 |===
@@ -169,11 +169,11 @@ Leitung: @florian.wolf.1
 
 |link:{issues-base}175[#175]
 |Promptkatalog entwerfen
-|verschoben 
+|verschoben
 
 |link:{issues-base}176[#176]
 |Verschiedene Modelle automatisiert testen können
-|Zurückgestellt 
+|Zurückgestellt
 
 |link:{issues-base}231[#231]
 |Grobarchitektur für Sprint 3 erweitern
@@ -184,7 +184,7 @@ Leitung: @florian.wolf.1
 |5
 
 |link:{issues-base}236[#236]
-|Deployment-Pipeline für SvelteKit 
+|Deployment-Pipeline für SvelteKit
 |3
 
 |link:{issues-base}237[#237]
@@ -274,7 +274,7 @@ Leitung: @daniel.kretschmer
 * Dabei entstehen Review-Threads. Diese sollen als *"gelöst"* markiert werden – nicht von der Person, die am Issue arbeitet, sondern idealerweise vom Reviewer bzw. einer anderen Review-Person
 * Nachbesserung erfolgt → Reviewer wird erneut zur Prüfung angefragt
 
-=== Review: Suggested Changes Funktion 
+=== Review: Suggested Changes Funktion
 
 * Mit einem aktuellen GitLab-Update steht im Merge-Request-Review nun die sogenannte _„Suggested Changes“_-Funktion zur Verfügung.
 * Reviewer können damit direkt Änderungsvorschläge im gesamten Review-Inhalt einreichen. Diese Vorschläge lassen sich vom Autor einzeln oder gesammelt als Batch über _„Apply suggestion“_ bzw. _„Add suggestion to batch“_ übernehmen, wodurch mehrere Änderungen effizient in einem Schritt umgesetzt werden können.

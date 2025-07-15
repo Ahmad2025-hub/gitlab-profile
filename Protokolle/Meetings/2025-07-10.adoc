@@ -12,7 +12,7 @@
 |Datum |Zeit |Ort |Protokollführer
 
 |2025-07-10
-|17:15 bis 20:30 Uhr
+|18:00 bis 19:30 Uhr
 |LI119-S
 |@ahmad.al_khatib
 |===
@@ -26,7 +26,9 @@
 . Florian Wolf  
 . Jakob Glück  
 . Jonas Schwabe  
-. Judith Schmiedchen  
+. Judith Schmiedchen
+. Julia Liese 
+. Kevin Viehweger
 . Máté Károly Váradi  
 . Matthes Böttcher  
 . Mose Schmiedel  
@@ -38,20 +40,15 @@
 
 === Wiedergabe der Projektvision
 
-==== Ansatz zu Beginn des Meetings
-
-Ansatz: @benjamin.klopf +
+Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
-Wir entwickeln einen Chatbot, der in der Lage ist, soziale und rechtliche Fragen zu beantworten. Die Antworten werden von Betreuern bewertet, um die Qualität zu messen und die Weiterentwicklung gezielt voranzutreiben. Die Bewertungen werden gespeichert und genutzt, um den Kontext gezielt zu verbessern – **nicht durch ein eigenes LLM**, sondern durch **Kontextanreicherung** mithilfe vorhandener Sprachmodelle.
-
-**Wichtige Begriffe:** _empirische Softwareentwicklung_, _Kontextanreicherung_
-
-**Ergänzung von Daniel:**  
-Es ist schade, dass Ergänzungen zur Vision meist von denselben Mitgliedern kommen. Eine breitere Beteiligung wäre wünschenswert, da alle am Projekt mitarbeiten und Zeit investieren.
+Die Projektvision wurde zu Beginn von @benjamin.klopf vorgestellt.
+Auf die Vorstellung am Ende wurde ausnahmsweise verzichtet.
 
 === Stand-up
 
+Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
 [cols="1,1,1"]
@@ -59,7 +56,7 @@ Dauer: 20 Minuten
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Julia
-|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet und Fragen Issue sollen fertig sein
+|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet und Fragen Issue wurde ins Review gebracht
 |Weitere Issues abschließen
 
 |Kevin
@@ -71,7 +68,7 @@ Dauer: 20 Minuten
 |Weiterbearbeitung, Issues abschließen 
 
 |Judith
-|Am Formular-Issue gearbeitet, am Videodreh mitgemacht 
+|Am Formular-Issue gearbeitet, am Videodreh teilgenommen 
 |Weiter an offenen Issues arbeiten
 
 |Matthes
@@ -80,77 +77,61 @@ Dauer: 20 Minuten
 
 |Yannick
 |Protokoll erstellt, an Docker-Problemen gearbeitet
-|Docker Problem abschließen, Datenbankanbindung ermöglichen
+|Docker Probleme abschließen, Datenbankanbindung ermöglichen
 
 |Mose
 |Pair Programming mit Yannick, Probleme gelöst, am Videodreh teilgenommen
 |HauKIvaluation bis nächste Woche deployen, Reviews übernehmen
 
 |Daniel
-|Konsultation mit Höppner, Reviews gemacht, Videodreh unterstützt
-|Mit Mose HauKIvaluation fertigstellen
+|Konsultation mit Höppner, Reviews gemacht, am Videodreh teilgenommen
+|HauKIvaluation Samu bereitstellen
 
 |Jakob
-|Docker für Deployment geschrieben, HauKIvaluation in Review gestellt, Videodreh
+|Docker für Deployment geschrieben, HauKIvaluation in Review gestellt, am Videodreh teilgenommen
 |Weitere Umsetzung, Team unterstützen
 
 |Florian
 |Probleme mit HauKIvaluation, neue Issues erstellt, GitLab-Probleme bearbeitet
-|Ziel: offene Punkte abschließen und Issues veröffentlichen
+|Offene Punkte abschließen und Issues veröffentlichen
 
 |Jonas
-|Ich habe an meinen Issues gearbeitet.
-|Ich werde meine Issues bis zur nächsten Woche abschließen.
+|Issues bearbeitet
+|Issues abschließen
 
 |Benjamin
-|An eigenen Issues gearbeitet
-|Weiterbearbeitung
-|===
+|Issues bearbeitet
+|Issues weiter bearbeiten
 
-**Wanda:**  
-Tonaufnahme für das Video gemacht, Plakat entworfen  
-→ Ton schneiden, Plakat fertigstellen, Reviews übernehmen
+|Wanda  
+|Am Videodreh teilgenommen, Grafik fürs Plakat erstellt  
+|Ton schneiden, Plakat fertigstellen, Reviews übernehmen
+|===
 
 === Daily Scrum Diskussion
 
+Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
-. **Video**  
-→ Das Team ist mit dem bisherigen Ergebnis zufrieden. Der Schnitt soll bis nächste Woche abgeschlossen sein. Am Donnerstag soll das Video vorgestellt werden. Verzögerung durch fehlende Kamera am Vortag.
+* Das Video-Team ist mit dem bisherigen Ergebnis zufrieden. 
+** Der Schnitt soll bis nächste Woche abgeschlossen sein und am Donnerstag das fertige Video gezeigt werden.
+* Pair Programming kann zur Wissensverteilung und für produktiveres Arbeiten genutzt werden.
+** Organisation kann beispielsweise über Mattermost erfolgen.
+* Nutzung der GitLab To-Do-Liste kann zur besseren Organisation und Übersicht beitragen.
+* Visualisierung der Systemarchitektur kann in link:{issues-base}276[#276] eingesehen werden.
 
-. **Pair Programming**  
-→ Wird empfohlen zur Wissensverteilung und für produktiveres Arbeiten. Organisation über Mattermost wird angeregt.
+=== Planung Sprintabschluss
 
-. **Workflow-Tipps**  
-→ GitLab To-Do-Listen statt E-Mail zur besseren Organisation und Übersicht verwenden.
-
-. **Pre-Commits**  
-→ Werden empfohlen für moderne Softwareentwicklung, bessere Codequalität und einheitliches Vorgehen.
-
-. **Diagramm von Wanda**  
-→ Visualisiert die Systemarchitektur: Fragefluss, Rollen (Betreuer, Experten, Entwickler), Datenbankstruktur und wie diese für Experimente genutzt wird.
-
-=== Weitere Themen
-
-==== Experiment-Issues
+Leitung: @daniel.kretschmer 
 Dauer: 10 Minuten  
-→ Es wurde daran erinnert, dass Experimente klar definiert sein und nachvollziehbare Ziele sowie dokumentierte Ergebnisse enthalten sollen.
 
-==== Open Points
-Dauer: 10 Minuten  
-→ Einzelne Issues bleiben noch offen. Es wird erwartet, dass diese zeitnah in Bearbeitung gehen.
-
-=== Offene Punkte / Ausblick
-
+* Einzelne Issues sind noch offen, es wird erwartet, dass diese zeitnah in Bearbeitung gehen
 * Fokus auf Abschluss von HauKIvaluation (Frontend, DB-Verbindung, Bewertungssystem)
 * Abschluss Video und Poster bis Donnerstag nächster Woche
-* Wiederholung der Projektvision durch mehr Teammitglieder im nächsten Termin erwünscht, und Bewertung von anderen Mitglieder
+* Pair Programming kann gerne genutzt werden
 
 == Agenda
 
 . Wiedergabe Projektvision
 . Stand-up
-. Diskussion: Video, Pair Programming, GitLab-Tools
-. Kontextmodell & Systemdiagramm
-. Experiment-Logik & Bewertung
-. Offene Punkte & nächste Schritte
+. Daily Scrum Diskussion

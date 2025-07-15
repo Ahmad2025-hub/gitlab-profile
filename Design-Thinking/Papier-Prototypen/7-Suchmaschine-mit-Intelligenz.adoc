@@ -16,13 +16,13 @@
 
 image::Suchmaschine-mit-Intelligenz_1-View_1_Suchseite.png[View 1]
 
-==== View 2 - Ergebnisseite 
+==== View 2 - Ergebnisseite
 
 image::Suchmaschine-mit-Intelligenz_1-View_2_Ergebnisseite.png[View 2]
 
 === Feedback
 
-* Sorge: konkrete Eingabe in die Suchleiste, aber Ergebnis ist nur zum Download verfügbar -> keine sonstigen Erklärungen aus Prozentzahl 
+* Sorge: konkrete Eingabe in die Suchleiste, aber Ergebnis ist nur zum Download verfügbar -> keine sonstigen Erklärungen aus Prozentzahl
 * Frage, wie kriege ich erklärt was ich brauche, warum und in wie fern
 * Schnittstelle zu Anträgen (Digitales Handbuch)
 * Schnittstelle zu bestehenden Software
@@ -42,7 +42,7 @@ image::Suchmaschine-mit-Intelligenz_1-View_2_Ergebnisseite.png[View 2]
 
 image::Suchmaschine-mit-Intelligenz_2-View_2_Ergebnisseite_mit_LLM_Vortext.png[View 1]
 
-==== View 2 -  
+==== View 2 -
 
 image::Suchmaschine-mit-Intelligenz_2-View_2_Ergebnisseite_mit_Drop_Down_Infos.png[View 2]
 
@@ -50,7 +50,7 @@ image::Suchmaschine-mit-Intelligenz_2-View_2_Ergebnisseite_mit_Drop_Down_Infos.p
 
 * Punkt rechts fällt raus, weil linke Historie und Angaben sind kundenspezifisch
 * Filter entfallen durch Nachfrage an den Chatbot
-* Anmerkungen: Zahlenangaben zu Wahrscheinlichkeiten immer noch sehr interessiert. 
+* Anmerkungen: Zahlenangaben zu Wahrscheinlichkeiten immer noch sehr interessiert.
 * Gefällt W-Fragen zum aufklappen und Ordnerstruktur in der linken Sidebar
 
 IMPORTANT: Idee in finalen Prototypen integriert.

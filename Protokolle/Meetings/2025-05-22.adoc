@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-05-22: Sprint Review & Retrospective
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
@@ -38,7 +41,7 @@
 |===
 |Wer |Was |Wann |#
 
-|@daniel.kretschmer 
+|@daniel.kretschmer
 a|Schreiben an Team:
 
 * Danke für die Retro, Hoffnung die angemerkten Punkte durch Maßnahmen zu verbessern
@@ -115,7 +118,7 @@ Impuls:
 
 - Konkrete Aufgaben für Qualitätsaspekte definieren
 - Schnittstellen zwischen Modellen anpassen
-- Prompts können gefährlich sein -> Gefahr auf Sperre 
+- Prompts können gefährlich sein -> Gefahr auf Sperre
 	- Moderations-API
 	- Es braucht Monitoring Service
 	- Bevor Prompts rausgeschickt werden, müssen diese überprüft werden

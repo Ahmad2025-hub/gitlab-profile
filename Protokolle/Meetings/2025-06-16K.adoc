@@ -3,6 +3,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-06-16K Antwortqualität
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 

@@ -1,6 +1,9 @@
 :issues-base: ../../issues/
 
 = Protokoll 2025-05-28: Sprint Planning 1 & 2
+:toc:
+:toc-title:
+:toclevels: 2
 
 == Formalia
 
@@ -11,7 +14,7 @@
 |2025-05-28
 |13:45 bis 17:30 Uhr
 |LI119-S
-|@wanda.silberhorn 
+|@wanda.silberhorn
 |===
 
 .Teilnehmer
@@ -42,7 +45,7 @@
 |===
 |Wer |Was |Wann |#
 
-|@florian.wolf.1 
+|@florian.wolf.1
 |Epics/User-Stories aus Anforderungen erstellen
 |bis 2025-05-28
 |
@@ -52,7 +55,7 @@
 |bis 2025-05-28
 |
 
-|Alle 
+|Alle
 |Sich den ersten Aufgaben zuteilen und bearbeiten
 |bis 2025-06-04
 |link:{issues-base}1777[#177]
