@@ -324,7 +324,7 @@ und auch verbessern können.
 76
 00:03:01,570 --> 00:03:03,890
 Jakob: Wir benutzen
-Open Web UI vor allem,
+Open WebUI vor allem,
 
 77
 00:03:03,890 --> 00:03:06,930
@@ -357,7 +357,7 @@ ganz normales Nutzermanagement.
 
 84
 00:03:21,210 --> 00:03:25,050
-Die Integration von Open Web UI verlief
+Die Integration von Open WebUI verlief
 erfolgreich.
 
 85
