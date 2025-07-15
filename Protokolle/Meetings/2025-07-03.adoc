@@ -125,7 +125,7 @@ Dauer: 20 Minuten
 Leitung: @judith.schmiedchen +
 Dauer: 45 Minuten
 
-Das Grundkonzept wurde gemeinsam besprochen und analysiert.
+Das Grobkonzept wurde gemeinsam besprochen und analysiert.
 Zunächst wurde inhaltlich geklärt, was vermittelt werden soll, anschließend wurde diskutiert, wie dies visuell umgesetzt werden kann.
 
 Es wurde vorgeschlagen, die Interviews vor oder nach den Meetings durchzuführen, um zusätzlichen Aufwand für die Beteiligten zu vermeiden.
