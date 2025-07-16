@@ -1,0 +1,53 @@
+= Interviewfragen
+
+== Samu (Motivation/ Projektsponsor):
+
+. Stell dich bitte kurz vor und erzähle, was die rechtliche Betreuung macht.
+. Welche Hürden müssen rechtliche Betreuer überwinden und wo liegen die Ursachen dafür?
+. Was hat dich auf die Idee einer Betreuungsintelligenz gebracht und was erhoffst du dir davon?
+
+== Fragen ans Team (Motivation):
+
+. Was hat dich persönlich zur Mitarbeit an dem Projekt bewegt?
+. Welche Möglichkeiten bietet dir das Projekt, neue Sachen auszuprobieren/ neue Dinge zu lernen? (aus Studiensicht)
+
+== Julia (Prototyping):
+
+. Was ist "Design Thinking" und wie hilft es uns bei der Erstellung des MVPs? Welche Bedeutung hat das Vorgehen aus Sicht des Sponsors?
+. Auf welche Probleme ist die Gruppe gestoßen? (z. B. abgelehnte Vorschläge)
+. Beschreibe kurz den finalen Prototypen. Was soll er können?
+
+== Mose (Schaubild):
+
+-> Roter Faden: prinzipiell nur sehr grobe Sicht -> was wurde sich bei der Planung überlegt? (mehr das "warum" als das "was" -> kommt erst in Teil 3)
+
+. Wie sieht unsere grundlegende Struktur aus? 
+. Warum haben wir uns dafür entschieden? (Vor- und Nachteile)
+
+== Jakob (Open WebUI):
+
+. Was ist Open WebUI?
+. Wieso bietet sich der Einsatz für uns an?
+. Welche Herausforderungen gibt oder gab es?
+
+== Flo (empirische Softwareentwicklung):
+
+. Erkläre kurz, was man unter empirischer Softwareentwicklung versteht.
+. Warum spricht man von der "Blackbox KI"? Wie setzen wir das Prinzip ein?
+. Welche Vor- und Nachteile gibt es (auch im Vergleich zu anderen Vorgehensmethoden, z.B. Prompt Engineering)?
+
+== Jakob & Flo (HauKIvaluation):
+
+. Was ist HauKIvaluation? Wozu nutzen wir es?
+. Wie werden die Ergebnisse im HauKIlab weiter genutzt?
+
+== Julia & Daniel (HauKI):
+
+. Was ist HauKI? Was kann es (bisher)?
+. Wie soll HauKI (im kommenden Semester) erweitert werden?
+
+== Fragen ans Team (Ausblick):
+
+. Welche Herausforderungen musste das Team bezwingen?
+. Was hast du gelernt? (individuell und im Team)
+. Wie soll es weitergehen?

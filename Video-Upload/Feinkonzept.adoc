@@ -1,0 +1,235 @@
+= Feinkonzept: Video-Upload Gruppe Betreuungsintelligenz H
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Ausführliches Treatment zur Umsetzung des Videos
+
+[cols="10*", options="header"]
+|===
+|Nr. |Länge |Zeit |Inhalt (Bild) |Ziele / Aussagewunsch |Textinhalt (Ton) |Kamera |B-Roll-Aufnahmen |Grafiken |Anmerkungen 
+
+|1 
+|10 Sek 
+|0:00–0:10 
+|Startfolie: Projektdaten, QR, Logos |Überblick, professionelle Einführung +
+*Stimmung:* seriös, informativer Einstieg
+|– 
+|– 
+|-
+|Startfolie
+|Enthält Projektnamen, Kürzel, Sponsor, Team, QR-Code; +
+HTWK-Logo, Modulreferenz; ruhige Musik; +
+*Hintergrund:* seriös, minimalistisch, modern +
+
+|2 
+|40 Sek 
+|0:10–0:50 
+|Interview Projektsponsor 
+|Motivation & Vision darstellen +
+*Stimmung:* authentisch, nahbar, sympathisch
+|Sponsor beantwortet: +
+„Womit beschäftigt sich rechtliche Betreuung?“, +
+„Wo liegen Probleme?“, +
+„Wie entstand die Idee?“
+|Statische Halbtotale/Totale + B-Rolls
+|Over-the-shoulder Laptop, Close-Ups Telefon
+|Bauchbinde 
+|Inhalt Bauchbinde: Name und Rolle 
+
+|3 
+|40 Sek 
+|0:50–1:30 
+|Stimmen aus dem Team (Daniel, Flo, Julia, Mose, Jakob)
+|Persönliche Motivation zeigen +
+*Stimmung:* authentisch, nahbar, sympathisch
+|Teammitglieder beantworten: +
+„Was hat dich motiviert, am Projekt teilzunehmen?“
+|Statische Halbnahe
+|Team vor HTWK, Anfang Meetings, Weg ins Gebäude
+|-
+|Schnelle Schnitte; HTWK-Campus als Hintergrund 
+
+|4 
+|10 Sek 
+|1:30–1:40 
+|B-Roll Papierprototyp-Entwicklung 
+|Übergang: Team → Prototyping +
+*Stimmung:* authentisch, kreativ
+|– 
+|Details (B-Rolls)
+|Close-Ups Papierentwürfe, Teammeeting, Gruppenarbeit
+|-
+|Close-Ups, schnelle Schnitte
+
+|5 
+|40 Sek 
+|1:40–2:20 
+|Interview Papierprototyping (Julia) 
+|Prozess der Ideenfindung & Konzeption darstellen +
+*Stimmung:* authentisch, erklärend
+|Antworten: +
+„Wie läuft erste Scrum-Phase?“, +
+„Wie wichtig ist Klientenrücksprache?“, +
+„Welche Herausforderungen/Learnings?“
+|Statische Halbnahe + B-Rolls
+|Prototypansichten, Close-Ups Papier, digitaler Prototyp
+|Papier-Prototyp (digitalisiert), Bauchbinde
+|Inhalt Bauchbinde: Name und Rolle 
+
+|6 
+|10 Sek 
+|2:20–2:30 
+|B-Roll Architektur-Skizze/ Interview Schaubild 
+|Übergang: Motivation → Umsetzung +
+*Stimmung:* fokussiert, technisch
+|– 
+|Schwenk über Architekturdiagramm
+|-
+|-
+|-
+
+|7 
+|40 Sek 
+|2:30–3:10 
+|Interview Schaubild (Mose) 
+|Technische Lösungsidee und Architektur erklären +
+*Stimmung:* nüchtern, strukturiert
+|Antworten: +
+„Wie funktioniert die Architektur auf grundlegender Ebene?“, +
+„Wie setzen wir LLMs ein?“, +
+„Warum Experimente?“
+|Statische Halbnahe + B-Rolls
+|Architekturdiagramm, Meeting, Diskussion an Tafel
+|Architektur (digitalisiert), Bauchbinde
+|Inhalt Bauchbinde: Name und Rolle
+
+|8 
+|30 Sek 
+|3:10–3:40 
+|Interview Open WebUI (Jakob) 
+|Genutzte Tools & deren Nutzen erläutern +
+*Stimmung:* nüchtern, erklärend
+|Antworten: +
+„Was ist Open WebUI?“, +
+„Warum eignet es sich?“, +
+„Herausforderungen?“
+|Statische Halbnahe + B-Rolls
+|Zwei Personen vor Laptop, Over-the-shoulder, Screencasts
+|Bauchbinde
+|Inhalt Bauchbinde: Name und Rolle
+
+|9 
+|40 Sek 
+|3:40–4:20 
+|Interview Blackbox KI / empirische Softwareentwicklung (Flo)
+|Herausforderungen & Blackbox-Konzept darstellen +
+*Stimmung:* nüchtern, analytisch
+|Antworten: +
+„Wie funktioniert Kontexterweiterung?“, +
+„Warum ‚Blackbox KI‘?“, +
+„Vor-/Nachteile?“
+|Statische Halbnahe + B-Rolls
+|Over-the-shoulder Code, Meetings
+|Bauchbinde
+|Inhalt Bauchbinde: Name und Rolle
+
+|10 
+|10 Sek 
+|4:20–4:30 
+|B-Roll Teammeeting 2 
+|Übergang: Umsetzung → Ergebnisse +
+*Stimmung:* arbeitsfokussiert
+|– 
+|Details (B-Rolls)
+|Team arbeitet am Laptop, Diskussion
+|-
+|-
+
+|11 
+|40 Sek 
+|4:30–5:10 
+|Interview HauKIvaluation (Flo und Jakob auf Sofa/Sitzecke) 
+|Ergebnisse: Qualitätssicherung & Bewertung zeigen +
+*Stimmung:* optimistisch, erklärend
+|Antworten: +
+„Was ist HauKIvaluation?“, +
+„Wie hilft es uns?“
+|Statische Halbtotale + B-Rolls
+|Scrollen in Datenbank, Einblendung Bewertungsprozess
+|Bauchbinde
+|Inhalt Bauchbinde: Name und Rolle
+
+|12 
+|30 Sek 
+|5:10–5:40 
+|Interview MVP & HauKI (Julia und Daniel) 
+|Stand und Funktionsumfang des Systems vorstellen +
+*Stimmung:* optimistisch, zukunftsorientiert
+|Antworten: +
+„Was ist HauKI?“, +
+„Was kann es bisher?“, +
+„Was macht es besser als andere LLMs?“, +
+„Was hat das mit Widersprüchen im SGB zu tun?“
+|Statische Halbtotale + B-Rolls
+|Demo HauKI, Standup-Meeting
+|Bauchbinde
+|Inhalt Bauchbinde: Name und Rolle
+
+|13 
+|40 Sek 
+|5:40–6:20 
+|Interview: Ausblick Stimmen aus dem Team, Samu in Bezug auf Zukunft 
+|Herausforderungen, Learnings, Zukunftsperspektiven +
+*Stimmung:* optimistisch, motivierend
+|Antworten: +
+„Welche Herausforderungen wurden bewältigt?“, +
+„Wie soll es weitergehen?“ / +
+„Was wäre der aktuelle Ausblick als Best-Case?“
+|Statische Halbnahe, abschließende Teamaufnahme
+|Gesamtes Team, HTWK-Campus
+|-
+|-
+
+|14 
+|5 Sek 
+|6:20–6:25 
+|Endfolie: Projektdaten, QR, Logos 
+|Offizieller Abschluss, Kontaktinformation +
+*Stimmung:* professionell, ruhig
+|– 
+|– 
+|-
+|Endfolie
+|Identisch zur Startfolie; ruhige Musik;
+|===
+
+== Kameraeinstellungen & Technische Hinweise
+
+* Es wird mit mindestens zwei Perspektiven pro Interview gearbeitet: 
+** Statische Halbtotale bzw. Halbnahe auf die sprechende Person 
+** Totale oder Over-the-shoulder für B-Rolls und ergänzende Szenen
+* Die Interviews werden vorrangig mit einer 2/3-Punkt-Belichtung geführt, je nach Setting
+* Für statische Aufnahmen und Interviews wird ein Stativ verwendet 
+* Aufnahme Settings:  Video, 4K, 24fps, Format 16:9, S-Log2, +1.5 EV, S-Gamut
+* Auflösung/ Export: 1920x1200, Format 16:10, Codec MP4/H.264 laut Aufgabenstellung
+
+== Gesamtwirkung des Videos
+
+* Das Video soll durch klare Struktur und visuelle Abwechslung (Interviews + B-Rolls) sowohl informativ als auch vermittelnd wirken.
+* Wechsel zwischen authentischen, sympathischen Einstellungen (Motivation & Zielstellung, Ausblick & Erkenntnisse) und nüchternen, strukturierten Szenen (technische Umsetzung) soll Rahmen im Video schaffen
+* Der Ausblick vermittelt Optimismus und Engagement des Teams und motiviert zukünftige Studierende oder Interessierte.
+* Durch HTWK-Corporate-Farben, konsistente Bauchbinden und ruhige bis dynamische Musik wird ein einheitliches, professionelles Gesamtbild erzeugt.
+
+== Relevante allgemeine Anmerkungen
+
+* Die Starteinstellung (Startfolie) und Enddarstellung müssen exakt die geforderten Angaben der Aufgabenstellung beinhalten (Projektnamen, Sponsor, Team, QR-Code, HTWK-Logo, Modulreferenz).
+* Untertitel müssen dauerhaft eingebettet werden (VLC-Anleitung beachten).
+* Upload erfolgt über das bereitgestellte Formular der Hochschule, Dateiname: `Projektvideo_X.mp4` (X = Projektkürzel).
+
+==== Hinweis zur Flexibilität des Treatments
+
+* Dieses Treatment dient als detaillierte Planungsgrundlage für die Videoproduktion, stellt jedoch keine starre Vorgabe dar.
+* Während der Umsetzung von Dreh und Schnitt kann es, abhängig von Look, Stimmung und spontanem kreativen Input, zu Anpassungen kommen.
+* Kleine Änderungen, die zur besseren Wirkung oder Verständlichkeit des Videos beitragen, sind erwünscht. 
+* Das finale Video kann daher in Schnittfolge und visuellem Stil geringfügig von den hier beschriebenen Abschnitten abweichen.
