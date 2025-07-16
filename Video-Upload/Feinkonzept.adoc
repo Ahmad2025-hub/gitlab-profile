@@ -35,12 +35,12 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |Statische Halbtotale/Totale + B-Rolls
 |Over-the-shoulder Laptop, Close-Ups Telefon
 |Bauchbinde 
-|Inhalt Bauchbinde: 
+|Inhalt Bauchbinde: Name und Rolle 
 
 |3 
 |40 Sek 
 |0:50–1:30 
-|Stimmen aus dem Team 
+|Stimmen aus dem Team (Daniel, Flo, Julia, Mose, Jakob)
 |Persönliche Motivation zeigen +
 *Stimmung:* authentisch, nahbar, sympathisch
 |Teammitglieder beantworten: +
@@ -65,7 +65,7 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |5 
 |40 Sek 
 |1:40–2:20 
-|Interview Papierprototyping (Teammitglied) 
+|Interview Papierprototyping (Julia) 
 |Prozess der Ideenfindung & Konzeption darstellen +
 *Stimmung:* authentisch, erklärend
 |Antworten: +
@@ -75,7 +75,7 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |Statische Halbnahe + B-Rolls
 |Prototypansichten, Close-Ups Papier, digitaler Prototyp
 |Papier-Prototyp (digitalisiert), Bauchbinde
-|Inhalt Bauchbinde: 
+|Inhalt Bauchbinde: Name und Rolle 
 
 |6 
 |10 Sek 
@@ -92,7 +92,7 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |7 
 |40 Sek 
 |2:30–3:10 
-|Interview Schaubild (Teammitglied mit Laptop am Tisch) 
+|Interview Schaubild (Mose) 
 |Technische Lösungsidee und Architektur erklären +
 *Stimmung:* nüchtern, strukturiert
 |Antworten: +
@@ -102,12 +102,12 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |Statische Halbnahe + B-Rolls
 |Architekturdiagramm, Meeting, Diskussion an Tafel
 |Architektur (digitalisiert), Bauchbinde
-|Inhalt Bauchbinde:
+|Inhalt Bauchbinde: Name und Rolle
 
 |8 
 |30 Sek 
 |3:10–3:40 
-|Interview Open WebUI (Teammitglied mit Laptop am Tisch) 
+|Interview Open WebUI (Jakob) 
 |Genutzte Tools & deren Nutzen erläutern +
 *Stimmung:* nüchtern, erklärend
 |Antworten: +
@@ -117,12 +117,12 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |Statische Halbnahe + B-Rolls
 |Zwei Personen vor Laptop, Over-the-shoulder, Screencasts
 |Bauchbinde
-|Inhalt Bauchbinde:
+|Inhalt Bauchbinde: Name und Rolle
 
 |9 
 |40 Sek 
 |3:40–4:20 
-|Interview Blackbox KI / empirische Softwareentwicklung 
+|Interview Blackbox KI / empirische Softwareentwicklung (Flo)
 |Herausforderungen & Blackbox-Konzept darstellen +
 *Stimmung:* nüchtern, analytisch
 |Antworten: +
@@ -132,7 +132,7 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |Statische Halbnahe + B-Rolls
 |Over-the-shoulder Code, Meetings
 |Bauchbinde
-|Inhalt Bauchbinde:
+|Inhalt Bauchbinde: Name und Rolle
 
 |10 
 |10 Sek 
@@ -149,7 +149,7 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |11 
 |40 Sek 
 |4:30–5:10 
-|Interview HauKIvaluation (zwei Teammitglieder auf Sofa/Sitzecke) 
+|Interview HauKIvaluation (Flo und Jakob auf Sofa/Sitzecke) 
 |Ergebnisse: Qualitätssicherung & Bewertung zeigen +
 *Stimmung:* optimistisch, erklärend
 |Antworten: +
@@ -158,12 +158,12 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |Statische Halbtotale + B-Rolls
 |Scrollen in Datenbank, Einblendung Bewertungsprozess
 |Bauchbinde
-|Inhalt Bauchbinde:
+|Inhalt Bauchbinde: Name und Rolle
 
 |12 
 |30 Sek 
 |5:10–5:40 
-|Interview MVP & HauKI 
+|Interview MVP & HauKI (Julia und Daniel) 
 |Stand und Funktionsumfang des Systems vorstellen +
 *Stimmung:* optimistisch, zukunftsorientiert
 |Antworten: +
@@ -174,7 +174,7 @@ HTWK-Logo, Modulreferenz; ruhige Musik; +
 |Statische Halbtotale + B-Rolls
 |Demo HauKI, Standup-Meeting
 |Bauchbinde
-|Inhalt Bauchbinde:
+|Inhalt Bauchbinde: Name und Rolle
 
 |13 
 |40 Sek 
