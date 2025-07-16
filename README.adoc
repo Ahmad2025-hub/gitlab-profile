@@ -25,6 +25,8 @@ link:Fachwissen[]
 
 link:Protokolle[]
 
+link:./Projektsteckbrief/projektsteckbrief.md[Projektsteckbrief]
+
 === Repositories
 
 https://gitlab.dit.htwk-leipzig.de/projekt2025-h-hauk-betreuungsintelligenz/hauki/[HauKI]:
