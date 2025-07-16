@@ -21,7 +21,7 @@
 
 -> Roter Faden: prinzipiell nur sehr grobe Sicht -> was wurde sich bei der Planung überlegt? (mehr das "warum" als das "was" -> kommt erst in Teil 3)
 
-. Wie sieht unsere grundlegende Struktur aus? 
+. Wie sieht unsere grundlegende Struktur aus?
 . Warum haben wir uns dafür entschieden? (Vor- und Nachteile)
 
 == Jakob (Open WebUI):

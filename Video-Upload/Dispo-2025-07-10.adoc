@@ -7,7 +7,7 @@
 ** Matthes Böttcher
 ** Wanda Silberhorn
 ** Judith Schmiedchen
-* *Interviewgäste:* 
+* *Interviewgäste:*
 ** Julia Liese
 ** Mose Schmiedel
 ** Jakob Glück
@@ -44,7 +44,7 @@ Gimbal: DJI Ronin Sc (Kevin)
 |===
 |Zeit |Ort |Aktion |Beteiligte
 
-|bis 14 Uhr 
+|bis 14 Uhr
 |Sitzecke hinter Gutenberg-Bau
 |Eintreffen am Drehort
 |Alle
