@@ -44,7 +44,13 @@ Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Ko
 3. **hauKIvaluation** – Eine Bewertungsplattform, auf der Fachpersonen die Qualität der Antworten einschätzen. Diese Rückmeldungen dienen der Entwicklung von Qualitätsmetriken und kontinuierlichen Verbesserungen.
 4. **hauKIlab** – Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden u. a. ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
 
+### Entity-Relationship-Modell
+![ER-Diagramm](./Assets/Supabase-Schema.png)
+
+### Architektur
 ![Architektur](./Assets/Architektur-HauKI.png)
+
+### Webanwendung HauKIvaluation und HauKIchat
 ![Webansicht](./Assets/Mockup-HauKI.png)
 
 ### Tech Stack
