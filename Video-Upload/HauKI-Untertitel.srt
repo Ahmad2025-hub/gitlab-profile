@@ -206,7 +206,7 @@ und wie können wir es verbessern?
 
 49
 00:01:47,570 --> 00:01:49,310
-Julia: Aus den Erkenntnissen, die wir beim
+Aus den Erkenntnissen, die wir beim
 
 50
 00:01:49,310 --> 00:01:51,750
@@ -229,7 +229,7 @@ haben und versucht haben, umzusetzen.
 
 54
 00:02:00,460 --> 00:02:02,380
-Julia: Wir sind dann in
+Wir sind dann in
 einen Feedback-Loop mit
 
 55
@@ -285,7 +285,7 @@ Chatbot verbessern können.
 
 67
 00:02:35,900 --> 00:02:37,540
-Mose: Deshalb führen wir Experimente mit
+Deshalb führen wir Experimente mit
 
 68
 00:02:37,540 --> 00:02:40,260
@@ -515,7 +515,7 @@ Sozialgesetzbuch.
 
 121
 00:05:03,760 --> 00:05:06,320
-Julia: HauKIchat ähnelt
+HauKIchat ähnelt
 gängigen Chatbots, die
 
 122
