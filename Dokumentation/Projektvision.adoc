@@ -8,7 +8,7 @@ HauKI wird mit Hilfe der Technologie der Large Language Models (LLM) implementie
 Zunächst ist nicht geplant, ein eigenes Modell zu trainieren. 
 Stattdessen sollen Nutzeranfragen an bestehende Modelle durch passenden Kontext erweitert werden, sodass eine bessere Antwortqualität erreicht wird.
 Für das MVP ist das Ziel, nachweislich bessere Antworten als marktübliche Teilnehmer bieten zu können.
-Hierbei soll auch die zunächst vorhandene Einschränkung der behandelten Themen helfen, welche nur “Widersprüche zu Leistungen im Sozialgesetzbuch” vorsieht.
+Hierbei soll auch die zunächst vorhandene Einschränkung der behandelten Themen helfen, welche nur “Widersprüche zu Leistungen nach dem Sozialgesetzbuch” vorsieht.
 
 Durch empirische Softwareentwicklung verbessern wir die Qualität der von HauKI produzierten Antworten in einem iterativen Prozess.
 Dabei wächst unsere Sammlung an Fragen mit zugehörigen Antworten stetig.
