@@ -2,7 +2,7 @@
 
 ## Motivation
 
-Projektsponsor ist das Betreuungsbüro Rechtliche Betreuung Hauk, das Menschen unterstützt, die krankheits- oder behinderungsbedingt ihre Angelegenheiten nicht selbst regeln können.  
+Projektsponsor ist das Betreuungsbüro Rechtliche Betreuung Hauk, das Menschen unterstützt, die aufgrund von Krankheit oder Behinderung ihre Angelegenheiten nicht selbst regeln können.  
 
 Eine zentrale Herausforderung in diesem Berufsfeld ist der umfassende Bedarf an fachlichem Wissen. Ehrenamtliche Betreuer bringen oft kein systematisches Grundwissen mit, während selbst erfahrene Berufsbetreuerinnen im Alltag mit komplexen rechtlichen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. Um Handlungssicherheit zu stärken und eine verlässliche Betreuungsqualität zu gewährleisten, braucht es einen leicht zugänglichen, verständlich aufbereiteten Zugang zu aktuellem Fachwissen. 
 Aus diesem Bedarf heraus ist die Idee für einen Chatbot entstanden.  
@@ -67,7 +67,7 @@ Für die Umsetzung des Projekts kommen folgende Technologien zum Einsatz:
 ## Projektsponsor und Team
 
 - **Sponsor:** Rechtliche Betreuung Hauk
-- **Master:** Daniel Kretschmer, Mose Schmiedel, Florian Wolf
-- **Bachelor:** Ahmad Alkhatib, Matthes Böttcher, Jakob Glück, Parnian Hajian, Ramón Hinke, Julia Liese, Benjamin Klopf, Mohammed Ahmed Ali Omar, Yannick Poitzsch, Judith Schmiedchen, Moritz Schulz, Jonas Schwabe, Wanda Silberhorn, Máté Károly Váradi, Kevin Viehweger
+- **Master-Studierende:** Daniel Kretschmer, Mose Schmiedel, Florian Wolf
+- **Bachelor-Studierende:** Ahmad Alkhatib, Matthes Böttcher, Jakob Glück, Parnian Hajian, Ramón Hinke, Julia Liese, Benjamin Klopf, Mohammed Ahmed Ali Omar, Yannick Poitzsch, Judith Schmiedchen, Moritz Schulz, Jonas Schwabe, Wanda Silberhorn, Máté Károly Váradi, Kevin Viehweger
 
 ![Team](./Assets/Team.jpg)
