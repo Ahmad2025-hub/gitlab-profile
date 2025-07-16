@@ -16,7 +16,7 @@
 
 |Sony Alpha 6300
 |Kamera
-|3,5 mm Stereo-Klinke, micro USB, micro HDMI, 4K mit 24fps, S-Log2, 8-Bit-Farbtiefe 
+|3,5 mm Stereo-Klinke, micro USB, micro HDMI, 4K mit 24fps, S-Log2, 8-Bit-Farbtiefe
 |Kevin
 
 |Rollei
@@ -26,12 +26,12 @@
 
 |Togopod
 |Stativ
-|maximale Höhe: 1.70m, Dreibein 
+|maximale Höhe: 1.70m, Dreibein
 |Kevin
 
-|DJI Ronin Sc 
+|DJI Ronin Sc
 |Gimbal
-|mechanischer 3-Achsen-Gimbal 
+|mechanischer 3-Achsen-Gimbal
 |Kevin
 
 |Unbekannt
@@ -49,7 +49,7 @@
 |Bluetooth
 |Wanda
 
-|Rode 
+|Rode
 |Podcast Mikrofon
 |Details folgen
 |Wanda

@@ -5,21 +5,21 @@
 
 == Motivation und Zielstellung (Warum?)
 
-* *Kurzbeschreibung*: Produktvision, verständliche Beschreibung der Aufgabe, wichtigste Anforderungen und Ziele 
+* *Kurzbeschreibung*: Produktvision, verständliche Beschreibung der Aufgabe, wichtigste Anforderungen und Ziele
 * Es wird ein Einstieg ins Thema rechtliche Betreuung bzw. *"Betreuungsintelligenz"* geboten.
 * Es wird ein grundlegendes Verständnis aufgebaut, *woran* wir arbeiten und *warum* es diese Technologie braucht.
 
-=== Startfolie 
+=== Startfolie
 
 Dauer: 10 Sek.
 
-Enthaltene Infos: 
+Enthaltene Infos:
 
-* Projektname + Kürzel 
+* Projektname + Kürzel
 * Projektsponsor
 * Teammitglieder
-* HTWK-Logo 
-* Modulreferenz	
+* HTWK-Logo
+* Modulreferenz
 * QR-Code, um Demo aufzurufen
 * (falls vorhanden: Logo des Projektsponsors)
 
@@ -28,9 +28,9 @@ Enthaltene Infos:
 Dauer: ca. 40 Sek.
 
 * *Szene:* Neutraler Raum (HTWK), zentraler Stuhl, Samuel betritt die Szene und setzt sich
-* *Kamera:* 
+* *Kamera:*
 ** Statische Halbtotale / Totale auf Samuel
-** B-Rolls möglich, z. B. Over-the-shoulder von Laptop, Close-Up von Telefonanruf 
+** B-Rolls möglich, z. B. Over-the-shoulder von Laptop, Close-Up von Telefonanruf
 * *Fragen:*
 ** Womit beschäftigt sich die rechtliche Betreuung?
 ** An welchen Stellen stößt man am häufigsten auf Probleme im Arbeitsalltag?
@@ -58,7 +58,7 @@ Dauer: ca. 40 Sek.
 ** Wie wichtig ist die Rücksprache mit dem Klienten?
 ** Auf welche Probleme ist die Gruppe gestoßen? (z. B. abgelehnte Vorschläge)
 ** Wie sieht der finale Prototyp aus? Was soll er können?
-* *Einblendungen:* 
+* *Einblendungen:*
 ** Schnell, überblicksmäßig verschiedene Prototypen (gerne auch im Papierentwurf)
 ** Zum Schluss: Fokus auf finalen Prototypen (am besten digitalisiert)
 
@@ -81,7 +81,7 @@ image::Design-Thinking/Papier-Prototypen/Ansichten/Finaler_Prototyp-View_2.jpg[F
 Dauer: ca. 40 Sek.
 
 * *Szene:* Eine Person des Entwicklungsteams setzt sich mit einem Laptop an einen Tisch, sehr grundlegender Entwurf
-* *Kamera:* 
+* *Kamera:*
 ** Statische Halbnahe auf interviewte Person
 ** B-Rolls aus Meeting, z. B. alle kommen rein und setzen sich, Person an der Tafel, Diskussion
 * *Fragen:*
@@ -92,7 +92,7 @@ Dauer: ca. 40 Sek.
 
 image::Assets/Bilder/Protokoll-Architektur.jpg[Schaubild]
 
-=== Interview: Open WebUI 
+=== Interview: Open WebUI
 
 Dauer: ca. 30 Sek.
 
@@ -123,7 +123,7 @@ Dauer: ca. 40 Sek.
 
 * Nüchtern, gefasst, strukturiert
 * Merkbarer Wechsel in den Arbeitsbereich -> Ortswechsel in Seminarraum, möglicherweise andere Hintergrundmusik
-* Die einzelnen Sprecher mit Bauchbinde darstellen 
+* Die einzelnen Sprecher mit Bauchbinde darstellen
 
 == Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?)
 
@@ -164,7 +164,7 @@ Dauer: ca. 30 Sek.
 Dauer: ca. 40 Sek.
 
 * *Szene:* Wie zu Beginn: HTWK-Campus, Gesichter des Entwicklungsteams
-* *Kamera:* 
+* *Kamera:*
 ** Statische Halbnahe auf die interviewten Personen, abschließen mit Aufnahme vom gesamten Team
 * *Fragen:*
 ** Welche Herausforderungen mussten bezwungen werden?
@@ -178,7 +178,7 @@ Dauer: ca. 40 Sek.
 === Visuelle Gestaltung & Stimmung
 
 * Optimistisch, verständlich
-* Setting ändert sich erneut: wir verlassen den Arbeitsbereich (von Methoden/Technologien) und beenden das Video mit einem entspannten Setting im Ausblick, den Ergebnissen und Erkenntnissen  
+* Setting ändert sich erneut: wir verlassen den Arbeitsbereich (von Methoden/Technologien) und beenden das Video mit einem entspannten Setting im Ausblick, den Ergebnissen und Erkenntnissen
 
 === Endfolie
 
@@ -186,6 +186,6 @@ Dauer: 5 Sek.
 
 Identisch mit Startfolie
 
-=== Bemerkung 
+=== Bemerkung
 
 Zur Gesamtzeit von 5:55 min kommen noch ca. 20 Sek. dazu, weil B-Roll-Aufnahmen als Übergänge zwischen Interviews und thematischen Abschnitten verwendet werden.
