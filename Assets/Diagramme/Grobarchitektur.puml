@@ -1,7 +1,7 @@
 @startuml Grobarchitektur
 
 left to right direction
-skinparam linetype ortho
+skinparam linetype ortho 
 skinparam componentStyle uml2
 skinparam {
   nodesep 30
@@ -29,8 +29,8 @@ package "Server" {
 package "LLM" {
   [Lokales LLM] as LocalLLM
   [OpenRouter] as OpenRouter
-  () "Ollama" as Ollama
-  () "\nOpenAI API Standard" as OpenAI
+  () "\nOllama" as Ollama
+  () "OpenAI API Standard" as OpenAI
 }
 
 package "HauKIlab" {
@@ -43,7 +43,7 @@ ExpertUsers --> EvalUI
 
 
 ChatUI --> WebUI
-WebUI --> Core
+WebUI -left-> Core
 EvalUI <--> Evaluation
 
 Evaluation --> Supabase
@@ -58,6 +58,6 @@ OpenAI -right-> OpenRouter
 Devs --> Editor
 Editor --> MakeExp
 MakeExp --> OpenAI
-MakeExp <--> Supabase : Datenaustausch
+MakeExp <-right-> Supabase : Datenaustausch
 
 @enduml
