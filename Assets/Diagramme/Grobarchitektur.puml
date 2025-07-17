@@ -33,7 +33,7 @@ package "LLM" {
   () "\nOpenAI API Standard" as OpenAI
 }
 
-package "HauKIlabs" {
+package "HauKIlab" {
   [IDE] as Editor
   [Experiment durchführen()] as MakeExp
 }
