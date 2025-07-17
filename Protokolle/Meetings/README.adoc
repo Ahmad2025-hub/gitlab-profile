@@ -30,7 +30,6 @@ Die Kürzel für die Protokolle sind wie folgt aufgebaut
 . V für Vorbesprechungen
 
 == Archiv
-== Archiv
 
 * link:{meeting-protocol-base}2025-07-10.adoc[2025-07-10: Video & Architektur, Fortschritt HauKIvaluation]
 * link:{meeting-protocol-base}2025-07-09K.adoc[2025-07-09K: Produktivität & Raumplanung]
@@ -59,4 +58,3 @@ Die Kürzel für die Protokolle sind wie folgt aufgebaut
 * link:{meeting-protocol-base}2025-05-07V.adoc[2025-05-07V: Vorbesprechung]
 * link:{meeting-protocol-base}2025-04-30.adoc[2025-04-30: Kennenlernen]
 * link:{meeting-protocol-base}2025-04-29S.adoc[2025-04-29S: Sponsorvorstellung]
-)
