@@ -1,4 +1,5 @@
-:imagesdir: Assets/Bilder 
+:imagesdir-old: {imagesdir}
+:imagesdir: Assets/Bilder
 
 = Grober Plan für die Posterumsetzung
 
@@ -8,8 +9,8 @@
 
 ==== Projektgrundlage
 
-Projektsponsor ist das Betreuungsbüro Rechtliche Betreuung Hauk, das Menschen unterstützt, die krankheits- oder behinderungsbedingt ihre Angelegenheiten nicht selbst regeln können. 
-Eine zentrale Herausforderung in diesem Berufsfeld ist der umfassende Bedarf an fachlichem Wissen. Ehrenamtliche Betreuer bringen oft kein systematisches Grundwissen mit, während selbst erfahrene Berufsbetreuerinnen im Alltag mit komplexen rechtlichen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. Um Handlungssicherheit zu stärken und eine verlässliche Betreuungsqualität zu gewährleisten, braucht es einen leicht zugänglichen, verständlich aufbereiteten Zugang zu aktuellem Fachwissen. 
+Projektsponsor ist das Betreuungsbüro Rechtliche Betreuung Hauk, das Menschen unterstützt, die krankheits- oder behinderungsbedingt ihre Angelegenheiten nicht selbst regeln können.
+Eine zentrale Herausforderung in diesem Berufsfeld ist der umfassende Bedarf an fachlichem Wissen. Ehrenamtliche Betreuer bringen oft kein systematisches Grundwissen mit, während selbst erfahrene Berufsbetreuerinnen im Alltag mit komplexen rechtlichen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. Um Handlungssicherheit zu stärken und eine verlässliche Betreuungsqualität zu gewährleisten, braucht es einen leicht zugänglichen, verständlich aufbereiteten Zugang zu aktuellem Fachwissen.
 Aus diesem Bedarf heraus ist die Idee für den Chatbot HauKI entstanden.
 
 ==== Produktvision
@@ -77,10 +78,10 @@ include::../Dokumentation/Architektur.adoc[Architektur]
 image::Plakatentwurf-Grobkonzept.png[Grobentwurf des Plakats]
 *View 1: Grobe Skizze des Plakats*
 
-image::Plakatentwurf-Grafik-Architektur.jpg[Entwurf der Architektur des MVPs]
+image::Plakatentwurf-Grafik-Architektur-Skizze.jpg[Entwurf der Architektur des MVPs]
 *View 2: Entwurf der Architektur des MVPs*
 
-image::Plakatentwurf-Grafik-Architektur_ueberarbeitet.png[Überarbeiteter Entwurf der Architektur des MVPs]
+image::Plakatentwurf-Grafik-Architektur.png[Überarbeiteter Entwurf der Architektur des MVPs]
 *View 2: überarbeiteter Entwurf der Architektur des MVPs*
 
 == Anforderungen
