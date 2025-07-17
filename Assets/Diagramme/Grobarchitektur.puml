@@ -47,7 +47,7 @@ WebUI --> Core
 EvalUI <--> Evaluation
 
 Evaluation --> Supabase
-Supabase <--> Core
+Supabase --> Core
 
 Core -right-> Ollama
 Core -down-> OpenAI
