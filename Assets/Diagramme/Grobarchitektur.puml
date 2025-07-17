@@ -1,7 +1,7 @@
 @startuml Grobarchitektur
 
 left to right direction
-skinparam linetype ortho 
+skinparam linetype ortho
 skinparam componentStyle uml2
 skinparam {
   nodesep 30
