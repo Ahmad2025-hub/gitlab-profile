@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-07-10: Projektvision, Video & Stand der Umsetzung
+= Protokoll 2025-07-10: Video & Architektur, Fortschritt HauKIvaluation
 :toc:
 :toc-title:
 :toclevels: 2
