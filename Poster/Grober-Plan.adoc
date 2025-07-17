@@ -103,3 +103,5 @@ Typischerweise beinhaltet ein wissenschaftliches Poster mindestens die folgenden
 * Erkenntnisse, Ergebnisse und nächste Schritte (Was wurde erreicht?): aktuelle Funktionalitäten (User Stories), Screenshots, geplante Schritte
 
 Grundsätzlich gilt: Überlegen Sie sich, was eine Person im Allgemeinen über das Projekt wissen sollte (vgl. Elevator Pitch) und die wichtigsten/herausragenden Aspekte Ihres Projektes. Für beides sollte Ihr Poster als Unterstützung bzw. Grundlage für eine Erklärung dienen, wenn Sie es mündlich vorstellen. Gleichzeitig muss ein Poster aber in sich abgeschlossen sein und sollte idealerweise auch einige Fragen für die Gäste provozieren bzw. dazu inspirieren.
+
+:imagesdir: {imagesdir-old}
