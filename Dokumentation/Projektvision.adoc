@@ -5,7 +5,7 @@ Das kommt daher, dass man selbst durch die inzwischen verpflichtende Ausbildung 
 Daher entstand das Projekt, einen Chatbot “HauKI” anzubieten, der - ähnlich wie ein Mentor - Handlungsempfehlungen und Hilfestellung geben kann und dauerhaft verfügbar ist.
 
 HauKI wird mit Hilfe der Technologie der Large Language Models (LLM) implementiert.
-Zunächst ist nicht geplant, ein eigenes Modell zu trainieren. 
+Zunächst ist nicht geplant, ein eigenes Modell zu trainieren.
 Stattdessen sollen Nutzeranfragen an bestehende Modelle durch passenden Kontext erweitert werden, sodass eine bessere Antwortqualität erreicht wird.
 Für das MVP ist das Ziel, nachweislich bessere Antworten als marktübliche Teilnehmer bieten zu können.
 Hierbei soll auch die zunächst vorhandene Einschränkung der behandelten Themen helfen, welche nur “Widersprüche zu Leistungen nach dem Sozialgesetzbuch” vorsieht.
