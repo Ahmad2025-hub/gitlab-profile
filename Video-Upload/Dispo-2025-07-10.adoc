@@ -1,0 +1,151 @@
+= Disposition 10.07.2025
+
+* *Ort:* HTWK Campus
+* *Zeitraum:* 10.07.2025 | 14:00 - 20:30
+* *Team:*
+** Kevin Viehweger
+** Matthes Böttcher
+** Wanda Silberhorn
+** Judith Schmiedchen
+* *Interviewgäste:*
+** Julia Liese
+** Mose Schmiedel
+** Jakob Glück
+** Florian Wolf
+** Daniel Kretschmer
+
+== Technische Anforderungen
+
+[cols="2*"]
+|===
+|Gewerk |Technik
+
+|Audiotechnik
+a|
+* Razer Seiren BT (Wanda), Einzelinterviews
+* Sennheiser MD46 +
+Zoom H5 (Wanda), Gruppeninterviews
+
+|Kamera
+a|
+* Sony Alpha 7 III (Matthes) +
+Sony Alpha 6400 (Matthes)
+* Stative: Rollei (Matthes), Togopod (Kevin)
+* Sony Alpha 6300 +
+Gimbal: DJI Ronin Sc (Kevin)
+
+|Licht
+|FGen Softbox Set (Matthes)
+|===
+
+== Ablauf
+
+[cols="4*"]
+|===
+|Zeit |Ort |Aktion |Beteiligte
+
+|bis 14 Uhr
+|Sitzecke hinter Gutenberg-Bau
+|Eintreffen am Drehort
+|Alle
+
+|14:00 - 14:10
+|"
+|Briefing
+|Alle
+
+|14:10 - 14:25
+|"
+|Aufzeichnung: Stimmen aus dem Team – Teil I (Motivation)
+|Alle
+
+|14:25 - 14:40
+|"
+|Aufzeichnung: Stimmen aus dem Team – Teil II (Ausblick)
+|Alle
+
+|14:40 - 14:45
+|"
+|Verkabelung + Toncheck Julia
+|Julia, Wanda
+
+|14:45 - 14:55
+|"
+|Aufzeichnung: Papierprototyping
+|Julia, Produktionsteam
+
+|14:55 - 15:25
+|Nieperbau oder Lipsius Architektur
+|Ortswechsel, Technikaufbau
+|Produktionsteam
+
+|15:25 - 15:30
+|"
+|Einrichtung Jakob + Flo
+|Jakob, Flo, Produktionsteam
+
+|15:30 - 15:40
+|"
+|Aufzeichnung: HauKIvaluation
+|Jakob, Flo, Produktionsteam
+
+|15:40 - 15:45
+|"
+|Einrichtung Julia + Daniel
+|Julia, Daniel, Produktionsteam
+
+|15:45 - 15:55
+|"
+|Aufzeichnung: HauKI
+|Julia, Daniel, Produktionsteam
+
+|15:55 - 16:25
+|Li119
+|Ortswechsel in Seminarraum, Technikaufbau
+|Produktionsteam
+
+|16:25 - 16:30
+|"
+|Einleuchten + Toncheck Mose
+|Mose, Produktionsteam
+
+|16:30 - 16:40
+|"
+|Aufzeichnung: Schaubild
+|Mose, Produktionsteam
+
+|16:40 - 16:45
+|"
+|Einleuchten + Toncheck Jakob
+|Jakob, Produktionsteam
+
+|16:45 - 16:55
+|"
+|Aufzeichnung: Open WebUI
+|Jakob, Produktionsteam
+
+|16:55 - 17:00
+|"
+|Einleuchten + Verkabeln Flo
+|Flo, Produktionsteam
+
+|17:00 - 17:10
+|"
+|Aufzeichnung: Blackbox KI
+|Flo, Produktionsteam
+
+|ab 17:10
+|"
+|Rückbau
+|Alle
+
+|14:40 - 17:15
+|Li119
+|Hackathon/Pause für Interviewgäste
+|Interviewgäste, die gerade nicht am Dreh beteiligt sind
+
+|ab 17:15
+|"
+|B-Rolls während des Meetings
+|Produktionsteam
+|===

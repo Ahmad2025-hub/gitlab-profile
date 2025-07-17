@@ -120,7 +120,7 @@ Dauer: 25 Minuten
 
 === Nachbesprechung des Videodrehs & Planung für den nächsten Drehtag (10.07.2025)
 
-Leitung: @judith.schmiedchen 
+Leitung: @judith.schmiedchen
 Dauer: 20 minuten
 
 * Nachbesprechung des Drehs mit Samuel in der Bibliothek (Dauer ca. 1 Stunde)
@@ -235,7 +235,7 @@ Die Einstellungen können innerhalb eines Projekts in `.vscode/settings.json` ab
 }
 ----
 
-Zu beachten ist auch, dass, unter beispielsweise Markdown, Whitespace eine Funktion erfüllen kann (Zeilenumbruch), deshalb kann man entsprechende Dateien mit der folgenden Ergänzung gesondert behandeln oder bessere Lösung, man verwendet die alternative Schreibweise mit einem `\` am Zeilenende. 
+Zu beachten ist auch, dass, unter beispielsweise Markdown, Whitespace eine Funktion erfüllen kann (Zeilenumbruch), deshalb kann man entsprechende Dateien mit der folgenden Ergänzung gesondert behandeln oder bessere Lösung, man verwendet die alternative Schreibweise mit einem `\` am Zeilenende.
 
 [source,json]
 ----

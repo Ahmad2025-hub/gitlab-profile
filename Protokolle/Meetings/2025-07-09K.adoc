@@ -1,0 +1,54 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-09K: Produktivität
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-09
+|16:30 bis 17:15 Uhr
+|LI112-S
+|@daniel.kretschmer
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Tobias Höppner (Dozent)
+. Daniel Kretschmer (Scrum Master)
+. Florian Wolf (Product Owner)
+. Mose Schmiedel (Technical Lead)
+====
+
+== Ergebnisse
+
+=== Raumplanung 2025-07-10
+
+* 11:15 bis 15:15: LI106
+* 15:15 bis 17:15: LI125
+* 15:15 bis 20:30: LI125 & LI119
+
+=== Ungleiche Verteilung der Produktivität im Team
+
+* Keine harten Maßnahmen möglich
+** Auch Professor und Betreuer haben keine direkte Handhabe
+* Negatives Verhalten kann im Projektbericht angesprochen werden
+* Sozialer Druck einziges mögliches Druckmittel
+* Ziele und Ambitionen abstimmen und in der Aufgabenverteilung berücksichtigen
+
+=== Abbruch von Teammitgliedern
+
+* Abmeldung ist nicht möglich
+** Zählt als Fehlversuch
+* Abschluss von nur der ersten Hälfte des Moduls ist möglich
+
+== Agenda
+
+. Raumplanung 2025-07-10
+. Ungleiche Verteilung der Produktivität im Team
+.. Maßnahmen zur Produktivitätssteigerung schlagen fehl
+.. Angespannte, teils schlechte Stimmung im Team
+. Abbruch von Teammitgliedern

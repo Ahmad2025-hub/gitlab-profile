@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-07-10: Projektvision, Video & Stand der Umsetzung
+= Protokoll 2025-07-10: Video & Architektur, Fortschritt HauKIvaluation
 :toc:
 :toc-title:
 :toclevels: 2
@@ -12,7 +12,7 @@
 |Datum |Zeit |Ort |Protokollführer
 
 |2025-07-10
-|18:00 bis 19:30 Uhr
+|17:15 bis 19:30 Uhr
 |LI119-S
 |@ahmad.al_khatib
 |===
@@ -26,14 +26,14 @@
 . Florian Wolf  
 . Jakob Glück  
 . Jonas Schwabe  
-. Judith Schmiedchen
-. Julia Liese 
-. Kevin Viehweger
+. Judith Schmiedchen  
 . Máté Károly Váradi  
 . Matthes Böttcher  
 . Mose Schmiedel  
 . Wanda Silberhorn  
 . Yannick Poitzsch  
+. Kevin Viehweger
+. Julia Liese
 ====
 
 == Ergebnisse
@@ -56,7 +56,7 @@ Dauer: 20 Minuten
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Julia
-|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet und Fragen Issue wurde ins Review gebracht
+|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet und Fragen Issue wurden ins Review gebracht
 |Weitere Issues abschließen
 
 |Kevin
