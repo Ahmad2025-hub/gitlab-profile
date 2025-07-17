@@ -20,18 +20,18 @@
 .Teilnehmer
 [%collapsible]
 ====
-. Ahmad Alkhatib  
-. Benjamin Klopf  
-. Daniel Kretschmer  
-. Florian Wolf  
-. Jakob Glück  
-. Jonas Schwabe  
-. Judith Schmiedchen  
-. Máté Károly Váradi  
-. Matthes Böttcher  
-. Mose Schmiedel  
-. Wanda Silberhorn  
-. Yannick Poitzsch  
+. Ahmad Alkhatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mose Schmiedel
+. Wanda Silberhorn
+. Yannick Poitzsch
 . Kevin Viehweger
 . Julia Liese
 ====
@@ -65,10 +65,10 @@ Dauer: 20 Minuten
 
 |Máté
 |An seinen Issues gearbeitet
-|Weiterbearbeitung, Issues abschließen 
+|Weiterbearbeitung, Issues abschließen
 
 |Judith
-|Am Formular-Issue gearbeitet, am Videodreh teilgenommen 
+|Am Formular-Issue gearbeitet, am Videodreh teilgenommen
 |Weiter an offenen Issues arbeiten
 
 |Matthes
@@ -103,8 +103,8 @@ Dauer: 20 Minuten
 |Issues bearbeitet
 |Issues weiter bearbeiten
 
-|Wanda  
-|Am Videodreh teilgenommen, Grafik fürs Plakat erstellt  
+|Wanda
+|Am Videodreh teilgenommen, Grafik fürs Plakat erstellt
 |Ton schneiden, Plakat fertigstellen, Reviews übernehmen
 |===
 
@@ -113,7 +113,7 @@ Dauer: 20 Minuten
 Leitung: @daniel.kretschmer +
 Dauer: 20 Minuten
 
-* Das Video-Team ist mit dem bisherigen Ergebnis zufrieden. 
+* Das Video-Team ist mit dem bisherigen Ergebnis zufrieden.
 ** Der Schnitt soll bis nächste Woche abgeschlossen sein und am Donnerstag das fertige Video gezeigt werden.
 * Pair Programming kann zur Wissensverteilung und für produktiveres Arbeiten genutzt werden.
 ** Organisation kann beispielsweise über Mattermost erfolgen.
@@ -122,8 +122,8 @@ Dauer: 20 Minuten
 
 === Planung Sprintabschluss
 
-Leitung: @daniel.kretschmer 
-Dauer: 10 Minuten  
+Leitung: @daniel.kretschmer
+Dauer: 10 Minuten
 
 * Einzelne Issues sind noch offen, es wird erwartet, dass diese zeitnah in Bearbeitung gehen
 * Fokus auf Abschluss von HauKIvaluation (Frontend, DB-Verbindung, Bewertungssystem)
