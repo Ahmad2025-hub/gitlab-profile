@@ -46,7 +46,7 @@ ChatUI --> WebUI
 WebUI -left-> Core
 EvalUI <--> Evaluation
 
-Evaluation --> Supabase
+Evaluation <--> Supabase
 Supabase --> Core
 
 Core -right-> Ollama
