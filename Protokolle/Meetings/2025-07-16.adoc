@@ -34,6 +34,7 @@
 . Yannick Poitzsch  
 . Benjmain Klopf
 . Kevin Viehweger
+. Parnian Hajian
 ====
 
 == Ergebnisse
@@ -122,10 +123,11 @@ Dauer: 25 Minuten
 
 *Hinweis:* Protokolle sollen – auch wenn sie unvollständig sind – noch am Tag des Meetings als Merge Request bereitgestellt werden, um einen schnellen Überblick über die besprochenen Inhalte zu ermöglichen.
 
-=== Fragen zu Merge Requests
+=== Fragen zu Merge Requests (im Zusammenhang mit Rebase)
 
-* Merge Requests sollen immer in den `main`-Branch erfolgen.
-* Merge Requests müssen in den entsprechenden Dependencies verlinkt werden.
+* Merge Requests sollen in der Regel gegen den `main`-Branch erstellt werden.
+* Wenn ein Merge Request auf einem anderen Merge Request basiert (z. B. durch einen Rebase), muss der übergeordnete Merge Request in der *Dependencies* referenziert werden.
+* So bleibt nachvollziehbar, in welcher Reihenfolge Merge Requests abgearbeitet werden müssen.
 
 === Noch offene Aufgaben
 
