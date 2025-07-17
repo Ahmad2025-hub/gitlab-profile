@@ -31,6 +31,7 @@ Unser Ziel ist es, mit dem MVP (Minimum Viable Product) im Bereich Widersprüche
 * Spürbare Entlastung im Betreuungsalltag
 
 === Unser Ansatz: Wie wir vorgehen
+
 Wir entwickeln ein modulares System mit folgenden Komponenten:
 
 . *hauKI Chat* – nutzerfreundlicher Chatbot zur Fallunterstützung
@@ -48,9 +49,10 @@ Wir entwickeln ein modulares System mit folgenden Komponenten:
 * Supabase PostgreSQL
 
 include::../Dokumentation/Architektur.adoc[Architektur]
+
 === Erkenntnisse und Ergebnisse
 
-==== aktuelle Funktionalitäten (User Stories)
+==== Aktuelle Funktionalitäten (User Stories)
 
 * Als rechtlich Betreuende muss ich konkrete Handlungsempfehlungen bei Fragen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch erhalten, damit ich schneller und sicherer entscheiden kann.
 * Als ehrenamtlicher Betreuer muss ich einfache verständliche Erklärungen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch bekommen, um Unsicherheiten in der Betreuung zu vermeiden.
