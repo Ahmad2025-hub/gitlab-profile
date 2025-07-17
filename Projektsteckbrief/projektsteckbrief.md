@@ -2,18 +2,18 @@
 
 ## Motivation
 
-Projektsponsor ist das Betreuungsbüro Rechtliche Betreuung Hauk, das Menschen unterstützt, die aufgrund von Krankheit oder Behinderung ihre Angelegenheiten nicht selbst regeln können.  
+Projektsponsor ist das Betreuungsbüro Rechtliche Betreuung Hauk, das Menschen unterstützt, die aufgrund von Krankheit oder Behinderung ihre Angelegenheiten nicht selbst regeln können.
 
-Eine zentrale Herausforderung in diesem Berufsfeld ist der umfassende Bedarf an fachlichem Wissen. Ehrenamtliche Betreuer bringen oft kein systematisches Grundwissen mit, während selbst erfahrene Berufsbetreuerinnen im Alltag mit komplexen rechtlichen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. Um Handlungssicherheit zu stärken und eine verlässliche Betreuungsqualität zu gewährleisten, braucht es einen leicht zugänglichen, verständlich aufbereiteten Zugang zu aktuellem Fachwissen. 
-Aus diesem Bedarf heraus ist die Idee für einen Chatbot entstanden.  
+Eine zentrale Herausforderung in diesem Berufsfeld ist der umfassende Bedarf an fachlichem Wissen. Ehrenamtliche Betreuer bringen oft kein systematisches Grundwissen mit, während selbst erfahrene Berufsbetreuerinnen im Alltag mit komplexen rechtlichen Fragestellungen und unübersichtlichen Rechtslagen konfrontiert sind. Um Handlungssicherheit zu stärken und eine verlässliche Betreuungsqualität zu gewährleisten, braucht es einen leicht zugänglichen, verständlich aufbereiteten Zugang zu aktuellem Fachwissen.
+Aus diesem Bedarf heraus ist die Idee für einen Chatbot entstanden.
 
 ## Ziele und Vorgehen
 
-HauKIchat verfolgt das Ziel, rechtlich Betreuenden — unabhängig von Ausbildung oder Vorerfahrung — jederzeit verständliche und kontextbezogene Handlungsempfehlungen bereitzustellen, insbesondere um im Bereich 
-Widersprüche im Sozialgesetzbuch fundiertere Antworten zu liefern als herkömmliche LLMs.  
+HauKIchat verfolgt das Ziel, rechtlich Betreuenden — unabhängig von Ausbildung oder Vorerfahrung — jederzeit verständliche und kontextbezogene Handlungsempfehlungen bereitzustellen, insbesondere um im Bereich
+Widersprüche im Sozialgesetzbuch fundiertere Antworten zu liefern als herkömmliche LLMs.
 Statt ein eigenes Sprachmodell zu entwickeln, setzen wir auf die Strategie der Kontexterweiterung, bei der bestehende LLMs in HauKI durch relevante, domänenspezifische Informationen angereichert werden. Diese Kontextpakete werden in Experimenten in HauKIlab erprobt. Um deren Erfolg zu messen, werden Antworten regelmäßig auf der Plattform HauKIvaluation durch Fachexpertinnen bewertet. So sollen durch einen empirischen Ansatz Erkenntnisse schrittweise durch praktische Erprobung und Analyse gewonnen werden.
 
-Ziel unseres MVPs (Minimum Viable Product) ist es, im Themenbereich Widersprüche im Sozialgesetzbuch präzisere und hilfreichere Antworten zu liefern als herkömmliche große Sprachmodelle (LLMs). 
+Ziel unseres MVPs (Minimum Viable Product) ist es, im Themenbereich Widersprüche im Sozialgesetzbuch präzisere und hilfreichere Antworten zu liefern als herkömmliche große Sprachmodelle (LLMs).
 
 Unsere Lösung soll dabei mehrere zentrale Anforderungen erfüllen:
 Sie bietet einen intuitiv bedienbaren Chatbot, der bestehende Arbeitsabläufe nicht ersetzt, sondern sinnvoll ergänzt. Gleichzeitig ermöglicht sie den Zugriff auf geprüftes, verständlich aufbereitetes Fachwissen – auch für Personen ohne juristische Vorkenntnisse.
