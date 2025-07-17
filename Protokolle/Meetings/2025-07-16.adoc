@@ -1,0 +1,141 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-09: Vorstellung HauKIlabs
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-16
+|13:45 bis 17:15 Uhr
+|LI119-S
+|Benjamin Klopf
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Al Khatib  
+. Daniel Kretschmer  
+. Florian Wolf  
+. Jakob Glück  
+. Jonas Schwabe  
+. Judith Schmiedchen  
+. Julia Liese  
+. Máté Károly Váradi  
+. Matthes Böttcher  
+. Mose Schmiedel  
+. Wanda Silberhorn  
+. Yannick Poitzsch  
+. Benjmain Klopf
+====
+
+== Ergebnisse
+
+=== Projektvision
+
+Leitung: Daniel Kretschmer +
+Dauer: 30 Minuten
+
+Die Projektvision wurde zu Beginn von Kevin Viehweger und am Ende von Yannick Poitzsch vorgestellt.
+
+=== Stand-up
+
+Leitung: Daniel Kretschmer +
+Dauer: 15 Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Wanda Silberhorn
+|Plakat, Reviews, Experiment, Deployment-Datei
+|Offene Issue abschließen, Reviews durchführen
+
+|Benjamin Klopf 
+|Issues bearbeitet
+|Offene Issues abschließen
+
+|Daniel Kretschmer
+|Organisatorische Aufgaben
+|Reviews durchführen
+
+|Florian Wolf
+|Anmerkungen zu HauKIlabs bearbeitet, Reviews durchgeführt
+|Fragen an Samu senden, weitere Reviews durchführen
+
+|Mose Schmiedel
+|Haukivaluation bearbeitet, Arbeit an der Datenbank
+|Reviews durchführen
+
+|Ahmad Al Khatib
+|Issues bearbeitet
+|Reviews durchführen
+
+|Jonas Schwabe
+|Issues bearbeitet
+|Offene Issues fertigstellen
+
+|Jakob Glück
+|Issue bearbeitet, Experiment durchgeführt
+|Offene Issue fertigstellen
+
+|Matthes Böttcher
+|Issue bearbeitet
+|Reviews durchführen, weitere Issue bearbeiten
+
+|Pani (vermutlich Paniz)
+|Issue bearbeitet, Untertitel für Video erstellt
+|Review durchführen und Merge vorbereiten
+
+|Judith Schmiedchen
+|Video bearbeitet und geschnitten, Feedback eingearbeitet
+|Video finalisieren
+
+|Yannick Poitzsch
+|Issue bearbeitet
+|Offene Issue fertigstellen
+
+|Máté Károly Váradi
+|Issue fertiggestellt
+|Reviews durchführen
+
+|Kevin Viehweger
+|Video mitbearbeitet, QR-Code erstellt
+|Offene Issues abschließen
+
+|Julia Liese
+|Poster überarbeitet, Reviews durchgeführt, Issue überarbeitet
+|Weitere Reviews durchführen
+|===
+
+=== Daily Scrum Diskussion
+
+Leitung: Mose Schmiedel +
+Dauer: 25 Minuten
+
+*Hinweis:* Protokolle sollen – auch wenn sie unvollständig sind – noch am Tag des Meetings als Merge Request bereitgestellt werden, um einen schnellen Überblick über die besprochenen Inhalte zu ermöglichen.
+
+=== Fragen zu Merge Requests
+
+* Merge Requests sollen immer in den `main`-Branch erfolgen.
+* Merge Requests müssen in den entsprechenden Dependencies verlinkt werden.
+
+=== Noch offene Aufgaben
+
+* Haukivaluation: Verbindung zur Datenbank herstellen sowie Daten laden und speichern.
+
+=== Abschluss des Meetings
+
+* Der aktuelle Stand von HauKibase und der Evaluation wurde besprochen.
+
+== Agenda
+
+. Vorstellung der Projektvision
+. Stand-up
+. Daily Scrum Diskussion
