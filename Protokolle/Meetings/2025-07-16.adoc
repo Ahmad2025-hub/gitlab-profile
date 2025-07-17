@@ -54,65 +54,6 @@ Dauer: 15 Minuten
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Wanda Silberhorn
-<<<<<<< HEAD
-|Plakat, Reviews, Experiment, Deployment-Datei
-|Offene Issue abschließen, Reviews durchführen
-
-|Benjamin Klopf 
-|Issues bearbeitet
-|Offene Issues abschließen
-
-|Daniel Kretschmer
-|Organisatorische Aufgaben
-|Reviews durchführen
-
-|Florian Wolf
-|Anmerkungen zu HauKIlabs bearbeitet, Reviews durchgeführt
-|Fragen an Samu senden, weitere Reviews durchführen
-
-|Mose Schmiedel
-|Haukivaluation bearbeitet, Arbeit an der Datenbank
-|Reviews durchführen
-
-|Ahmad Al Khatib
-|Issues bearbeitet
-|Reviews durchführen
-
-|Jonas Schwabe
-|Issues bearbeitet
-|Offene Issues fertigstellen
-
-|Jakob Glück
-|Issue bearbeitet, Experiment durchgeführt
-|Offene Issue fertigstellen
-
-|Matthes Böttcher
-|Issue bearbeitet
-|Reviews durchführen, weitere Issue bearbeiten
-
-|Pani (vermutlich Paniz)
-|Issue bearbeitet, Untertitel für Video erstellt
-|Review durchführen und Merge vorbereiten
-
-|Judith Schmiedchen
-|Video bearbeitet und geschnitten, Feedback eingearbeitet
-|Video finalisieren
-
-|Yannick Poitzsch
-|Issue bearbeitet
-|Offene Issue fertigstellen
-
-|Máté Károly Váradi
-|Issue fertiggestellt
-|Reviews durchführen
-
-|Kevin Viehweger
-|Video mitbearbeitet, QR-Code erstellt
-|Offene Issues abschließen
-
-|Julia Liese
-|Poster überarbeitet, Reviews durchgeführt, Issue überarbeitet
-=======
 |Plakat überarbeitet, an einem Experiment gearbeitet und Reviews durchgeführt
 |Noch offene Issue abschließen, zusätzliches Review durchführen.
 
@@ -170,7 +111,6 @@ Dauer: 15 Minuten
 
 |Julia Liese
 |Poster überarbeitet, Reviews durchgeführt und Issue überarbeitet.
->>>>>>> 2a0890b (Feat: new protocol)
 |Weitere Reviews durchführen
 |===
 
