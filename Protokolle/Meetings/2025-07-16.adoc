@@ -141,6 +141,9 @@ Dauer: 25 Minuten
 
 == Agenda
 
-. Vorstellung der Projektvision
+. Wiedergabe Projektvision
 . Stand-up
 . Daily Scrum Diskussion
+. Präsentation Entwicklungsstand
+. Power Hour
+. Wiedergabe Projektvision
