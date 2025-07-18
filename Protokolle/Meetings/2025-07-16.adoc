@@ -104,7 +104,7 @@ Dauer: 15 Minuten
 |Offene Issue fertigstellen.
 
 |Máté Károly Váradi
-|Issue fertiggestellt.
+|Zugewiesenes Issue fertiggestellt.
 |Reviews durchführen.
 
 |Kevin Viehweger
