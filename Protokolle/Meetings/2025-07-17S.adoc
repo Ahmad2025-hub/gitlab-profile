@@ -43,7 +43,7 @@
 
 === Stand-up
 
-Leitung: @florian.wolf.1
+Leitung: @daniel.kretschmer
 
 Dauer: 10 Minuten
 
@@ -108,7 +108,7 @@ Dauer: 10 Minuten
 |Alles was noch gemacht werden kann
 |===
 
-= Anmerkungen von Mastern
+== Anmerkungen von Mastern
 
 Dauer: 15 Minuten
 
@@ -124,7 +124,7 @@ Dauer: 15 Minuten
 - In HauKIvaluation stehen bereits Fragen und Antworten aus den Experimentideen zur Verfügung
 - Fragen ohne zusätzlichen Kontext werden noch an die Modelle geschickt, um deren Antworten zu evaluieren
 
-= Retrospektive Sprint 3 Ergebnis
+== Retrospektive Sprint 3 Ergebnis
 
 17.07.2025 – Dauer: 01:02:25 – 15 Teilnehmende – 40 Antworten – 1 Whiteboard – Maßnahmen (5 Neu, 8 Abgeschlossen)
 
@@ -163,7 +163,7 @@ link:../Retrospektiven/Sprint-3.adoc[Feedback]
 * Bekanntgabe, dass Issues geschätzt werden können über Mattermost
 * Tool zum Ticket-Estimation heraussuchen
 
-= Sprint 3 Review
+== Sprint 3 Review
 
 Dauer: 60 Minuten
 
