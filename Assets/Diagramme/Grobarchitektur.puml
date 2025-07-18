@@ -1,0 +1,63 @@
+@startuml Grobarchitektur
+
+left to right direction
+skinparam linetype ortho
+skinparam componentStyle uml2
+skinparam {
+  nodesep 30
+  ranksep 40
+  defaultTextAlignment left
+  shadowing true
+}
+
+actor "Rechtliche Betreuer" as LegalUsers
+actor "Fachliche Experten" as ExpertUsers
+actor "Entwicklungsteam" as Devs
+
+package "Benutzeroberfläche" {
+  [HauKI Chat] as ChatUI
+  [HauKIvaluation] as EvalUI
+}
+
+package "Server" {
+  [HauKIvaluation] as Evaluation
+  [Supabase] as Supabase
+  [HauKI] as Core
+  [Open WebUI] as WebUI
+}
+
+package "LLM" {
+  [Lokales LLM] as LocalLLM
+  [OpenRouter] as OpenRouter
+  () "\nOllama" as Ollama
+  () "OpenAI API Standard" as OpenAI
+}
+
+package "HauKIlab" {
+  [IDE] as Editor
+  [Experiment durchführen()] as MakeExp
+}
+
+LegalUsers --> ChatUI
+ExpertUsers --> EvalUI
+
+
+ChatUI <--> WebUI
+WebUI -left-> Core
+EvalUI <--> Evaluation
+
+Evaluation <--> Supabase
+Supabase --> Core
+
+Core <-right-> Ollama
+Core <-down-> OpenAI
+
+Ollama -right-> LocalLLM
+OpenAI -right-> OpenRouter
+
+Devs --> Editor
+Editor --> MakeExp
+MakeExp --> OpenAI
+MakeExp <-right-> Supabase : Datenaustausch
+
+@enduml

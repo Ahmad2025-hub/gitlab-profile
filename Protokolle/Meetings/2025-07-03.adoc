@@ -1,0 +1,211 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-03: Fortschrittsanalyse und Schätzung neuer Issues
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-03
+|17:15 bis 20:40 Uhr
+|LI119-S
+|@mate_karoly.varadi
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Mose Schmiedel
+. Parnian Hajian
+. Ramón Hinke
+. Yannick Poitzsch
+====
+
+== Ergebnisse
+
+=== Stand-up
+
+Leitung: @daniel.kretschmer +
+Dauer: 20 Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Kev
+|Technikliste weitergeführt und am Grobkonzept für das Video gearbeitet
+|Feinkonzept für das Video, Merge-Request-Reviews
+
+|Ramón
+|Protokoll geschrieben, an einem Issue weitergearbeitet
+|Issue fertigstellen, Reviews durchführen
+
+|Julia
+|Issue zusammen mit Wanda bearbeitet
+|Issue fertigstellen und Reviews
+
+|Mose
+|Issues geschätzt
+|Reviews durchführen
+
+|Benjamin
+|Issue eingelesen
+|Issue abschließen
+
+|Flo
+|Issues erstellt, Rückmeldungen übertragen, UML-Diagramme für Issues erstellt, E-Mail an Samuel geschrieben
+|HauKIlabs fertigstellen
+
+|Jonas
+|Issue bearbeitet, Supabase
+|Issue abschließen
+
+|Jakob
+|ER-Diagramm neu erstellt/geändert
+|Datenbank-Issue bearbeiten
+
+|Daniel
+|Neue Issues erstellt, Protokoll der Konsultation verfasst
+|Reviews durchführen
+
+|Matthes
+|Issues weiterbearbeitet, fertiggestellt und geschätzt
+|Warten auf Merge Request Review
+
+|Parni
+|In das neue Issue link:{issues-base}262[#262] eingearbeitet, Grobarchitektur für Sprint 3 fertiggestellt
+|Issue fertigstellen
+
+|Judith
+|Protokoll und Grobkonzept des Videos besprochen und aufgeschrieben, Nachricht an Samuel geschickt, Moritz bezüglich Video gesprochen, Issues geschätzt
+|Protokoll abschließen
+
+|Yannick
+|Issues geschätzt
+|HauKIvaluation-Issue bearbeiten
+
+|Mohammed
+|Issue ausgesucht. Neue Issues noch nicht geschätzt.
+|Ausgesuchtes Issue bearbeiten
+
+|Mate
+|Neues Issue ausgesucht, begonnen. Neue Issues geschätzt
+|Angefangenes Issue fertigstellen und Protokoll schreiben
+|===
+
+=== Daily Scrum Diskussion
+
+* Umfrage zum Video wurde im Meeting erwähnt (Mattermost).
+* Nur Judiths und Jakobs Arbeiten gelten aktuell als echter Fortschritt.
+* Der Fokus sollte auf dem MVP liegen, zur Qualitätssicherung sollen regelmäßige Reviews durchgeführt werden.
+* Bearbeitungsreihenfolge:
+** Blocking/Blocked zeigt Bearbeitungsreihenfolge an, kein Ausschluss früherer Aufgaben.
+** Trotz Abhängigkeiten kann die Bearbeitung jedes Issues schon begonnen werden.
+* „Must“-Label betrifft fast alle Issues -> Unklarheiten bei der Priorisierung.
+* Aktuell bearbeiten wird noch viele Issues, die vor den eigentlichen, kritischen Experimenten stehen.
+* Zu bewertende Fragen sollen so bald wie möglich an Samuel weitergeleitet werden, um beim Sprint Review Ergebnisse vorzeigen zu können.
+
+=== Koordinationsbesprechung: Video-Gruppe
+
+Leitung: @judith.schmiedchen +
+Dauer: 45 Minuten
+
+Das Grobkonzept wurde gemeinsam besprochen und analysiert.
+Zunächst wurde inhaltlich geklärt, was vermittelt werden soll, anschließend wurde diskutiert, wie dies visuell umgesetzt werden kann.
+
+Es wurde vorgeschlagen, die Interviews vor oder nach den Meetings durchzuführen, um zusätzlichen Aufwand für die Beteiligten zu vermeiden.
+
+Alle Beteiligten sollen einen Kommentar im Issue link:{issues-base}275[#275] hinterlegen, welches der sechs Interviewthemen sie übernehmen möchten, um eine klare Aufgabenverteilung zu gewährleisten.
+
+Die Rückmeldungen zu diesem Thema erfolgen weiterhin über Mattermost.
+
+=== Schätzung neuer Issues
+
+Leitung: @florian.wolf.1 +
+Dauer: 45 Minuten
+
+[cols="1,1,1"]
+|===
+|Issue-ID |Titel |Aufwandsschätzung
+
+|link:{issues-base}268[#268]
+|Laden und Speichern von Daten aus und in der Datenbank
+|5
+
+|link:{issues-base}278[#278]
+|Rechercheprotokolle sind nicht optimal abgelegt
+|1
+
+|link:{issues-base}281[#281]
+|Technikliste für den Videodreh erstellen
+|2
+
+|link:{issues-base}282[#282]
+|Feinkonzept für Videodreh
+|5
+
+|link:{issues-base}283[#283]
+|Anwendungstest - Ausgehend von einer Frage das Experiment herausfinden
+|3
+
+|link:{issues-base}284[#284]
+|Anwendungstest - Alle Fragen ermitteln, die ein Nutzer noch nicht bewertet hat
+|3
+
+|link:{issues-base}285[#285]
+|Anwendungstest - Antworten abrufen, die einen gewissen Bewertungsscore haben
+|3
+
+|link:{issues-base}286[#286]
+|Fragen für Fall "kostenlose" Wertmarken
+|3
+
+|link:{issues-base}287[#287]
+|Fragen für Fall "Kautionszahlung als Einkommen"
+|3
+
+|link:{issues-base}288[#288]
+|Fragen für Fall "Umzugsaufforderung"
+|3
+
+|link:{issues-base}289[#289]
+|Fragen für Fall "Falsche Anrechnung Kindergeld"
+|3
+
+|link:{issues-base}290[#290]
+|Fragen für Fall "Bürgergeld eingestellt wegen bewilligter Erwerbsminderungsrente"
+|3
+|===
+
+=== Verschriftlichte Projektvision
+
+Eine Ausarbeitung der Projektvision wurde im Meeting erarbeitet.
+Diese ist in der Datei link:../../Dokumentation/Projektvision.adoc[Projektvision] zu finden.
+
+== Agenda
+
+. Wiedergabe Projektvision
+. Stand-up
+. Daily Scrum Diskussion
+.. Wahrnehmung bzw. Messung Fortschritt
+. Vorstellung Video-Konzept
+. Besprechung Issue-Schätzungen
+. Power Hour
+. Wiedergabe Projektvision
+. Open Workspace

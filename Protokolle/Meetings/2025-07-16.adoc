@@ -1,0 +1,145 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-16: Projektstatus vor dem Abschluss
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-16
+|13:45 bis 17:15 Uhr
+|LI119-S
+|@benjamin.klopf
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mose Schmiedel
+. Parnian Hajian
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Ergebnisse
+
+=== Projektvision
+
+Leitung: Daniel Kretschmer +
+Dauer: 30 Minuten
+
+Die Projektvision wurde zu Beginn von @kevin.viehweger und am Ende von @yannick.poitzsch vorgestellt.
+
+=== Stand-up
+
+Leitung: @daniel.kretschmer +
+Dauer: 15 Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Wanda Silberhorn
+|Plakat überarbeitet, an einem Experiment gearbeitet und Reviews durchgeführt.
+|Noch offene Issues abschließen, zusätzliche Reviews durchführen.
+
+|Benjamin Klopf
+|An zugewiesenem Issue gearbeitet.
+|Offenes Issue abschließen.
+
+|Daniel Kretschmer
+|Organisatorische Aufgaben übernommen.
+|Reviews durchführen.
+
+|Florian Wolf
+|Anmerkungen zu HauKIlab bearbeitet und Reviews durchgeführt.
+|Fragen an Samu senden und weitere Reviews bearbeiten.
+
+|Mose Schmiedel
+|HauKIvaluation bearbeitet und die Datenbank bearbeitet.
+|Reviews durchführen.
+
+|Ahmad Al Khatib
+|An zugewiesenem Issue gearbeitet.
+|Offenes Issue abschließen.
+
+|Jonas Schwabe
+|An zugewiesenem Issue gearbeitet.
+|Offenes Issue abschließen.
+
+|Jakob Glück
+|An zugewiesenem Issue gearbeitet und Experiment durchgeführt.
+|Offene Issues fertigstellen.
+
+|Matthes Böttcher
+|An zugewiesenem Issue gearbeitet.
+|Reviews durchführen und weitere Issues bearbeiten.
+
+|Parni Hajian
+|An zugewiesenem Issue gearbeitet und Untertitel für das Video erstellt.
+|Reviews durchführen und Merge vorbereiten.
+
+|Judith Schmiedchen
+|Video bearbeitet und geschnitten, Feedback eingearbeitet.
+|Video finalisieren.
+
+|Yannick Poitzsch
+|An zugewiesenem Issue gearbeitet.
+|Offene Issues fertigstellen.
+
+|Máté Károly Váradi
+|Zugewiesenes Issue fertiggestellt.
+|Reviews durchführen.
+
+|Kevin Viehweger
+|Video mitbearbeitet und QR-Code erstellt.
+|Offene Issues abschließen.
+
+|Julia Liese
+|Poster überarbeitet, Reviews durchgeführt und zugewiesenes Issue überarbeitet.
+|Weitere Reviews durchführen.
+|===
+
+=== Daily Scrum Diskussion
+
+Leitung: @mose.schmiedel +
+Dauer: 25 Minuten
+
+==== Hinweise zu Merge Requests & Rebase
+
+* Merge Requests sollen grundsätzlich gegen den `main`-Branch erstellt werden.
+* Wenn ein Merge Request auf einem anderen basiert (z. B. durch Rebase), soll der übergeordnete MR in der *Dependencies*-Sektion referenziert werden.
+* Dadurch bleibt die Abarbeitungsreihenfolge der Merge Requests nachvollziehbar.
+
+=== Noch offene Aufgaben
+
+* HauKIvaluation: Verbindung zur Datenbank herstellen sowie Daten laden und speichern.
+
+=== Abschluss des Meetings
+
+* Der aktuelle Stand von HauKIbase und der Evaluation wurde besprochen.
+
+== Agenda
+
+. Wiedergabe Projektvision
+. Stand-up
+. Daily Scrum Diskussion
+. Präsentation Entwicklungsstand
+. Power Hour
+. Wiedergabe Projektvision
