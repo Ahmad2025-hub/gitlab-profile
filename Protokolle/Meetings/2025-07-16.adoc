@@ -122,7 +122,8 @@ Dauer: 15 Minuten
 Leitung: Mose Schmiedel +
 Dauer: 25 Minuten
 
-*Hinweis:* Protokolle sollen – auch wenn sie unvollständig sind – noch am Tag des Meetings als Merge Request bereitgestellt werden, um einen schnellen Überblick über die besprochenen Inhalte zu ermöglichen.
+* Protokolle sollen – auch wenn sie unvollständig sind – noch am Tag des Meetings als Merge Request bereitgestellt werden.
+** Ziel ist es, dem Team möglichst schnell einen Überblick über den Stand und die Inhalte des Treffens zu geben.
 
 === Fragen zu Merge Requests (im Zusammenhang mit Rebase)
 
