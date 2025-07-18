@@ -112,7 +112,7 @@ Dauer: 15 Minuten
 |Offene Issues abschließen.
 
 |Julia Liese
-|Poster überarbeitet, Reviews durchgeführt und Issue überarbeitet.
+|Poster überarbeitet, Reviews durchgeführt und zugewiesenes Issue überarbeitet.
 |Weitere Reviews durchführen
 |===
 
