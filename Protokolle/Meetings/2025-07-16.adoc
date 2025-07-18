@@ -84,7 +84,7 @@ Dauer: 15 Minuten
 |Offenes Issue abschließen.
 
 |Jakob Glück
-|Issue bearbeitet und Experiment durchgeführt.
+|An zugewiesenem Issue gearbeitet und Experiment durchgeführt.
 |Offene Issue fertigstellen.
 
 |Matthes Böttcher
