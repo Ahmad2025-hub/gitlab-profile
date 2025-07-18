@@ -60,7 +60,7 @@ Dauer: 15 Minuten
 |Noch offene Issue abschließen, zusätzliches Review durchführen.
 
 |Benjamin Klopf 
-|An dem Issue gearbeitet.
+|An zugewiesenem Issue gearbeitet.
 |Offenes Issue abschließen.
 
 |Daniel Kretschmer
