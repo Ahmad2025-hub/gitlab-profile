@@ -80,7 +80,7 @@ Dauer: 15 Minuten
 |Offenes Issue abschließen.
 
 |Jonas Schwabe
-|An dem Issue gearbeitet.
+|An zugewiesenem Issue gearbeitet.
 |Offenes Issue abschließen.
 
 |Jakob Glück
