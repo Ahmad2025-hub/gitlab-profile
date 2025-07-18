@@ -11,14 +11,13 @@ Aus diesem Bedarf heraus ist die Idee für einen Chatbot entstanden.
 
 ## Ziele und Vorgehen
 
-HauKIchat verfolgt das Ziel, rechtlich Betreuenden — unabhängig von Ausbildung oder Vorerfahrung — jederzeit verständliche und kontextbezogene Handlungsempfehlungen bereitzustellen, insbesondere um im Bereich
-Widersprüche im Sozialgesetzbuch fundiertere Antworten zu liefern als herkömmliche LLMs.
+HauKIchat verfolgt das Ziel, rechtlich Betreuenden — unabhängig von Ausbildung oder Vorerfahrung — jederzeit verständliche und kontextbezogene Handlungsempfehlungen bereitzustellen, insbesondere um im Bereich Widersprüche zu Leistungen nach dem Sozialgesetzbuch hilfreichere Antworten zu liefern als herkömmliche LLMs.
 Statt ein eigenes Sprachmodell zu entwickeln, setzen wir auf die Strategie der Kontexterweiterung, bei der bestehende LLMs in HauKI durch relevante, domänenspezifische Informationen angereichert werden.
 Diese Kontextpakete werden in Experimenten in HauKIlab erprobt.
 Um deren Erfolg zu messen, werden Antworten regelmäßig auf der Plattform HauKIvaluation durch Fachexpertinnen bewertet.
 So sollen durch einen empirischen Ansatz Erkenntnisse schrittweise durch praktische Erprobung und Analyse gewonnen werden.
 
-Ziel unseres MVPs (Minimum Viable Product) ist es, im Themenbereich Widersprüche zu Leistungen nach dem Sozialgesetzbuch präzisere und hilfreichere Antworten zu liefern als herkömmliche große Sprachmodelle (LLMs).
+Ziel unseres MVPs (Minimum Viable Product) ist es, im Themenbereich Widersprüche zu Leistungen nach dem Sozialgesetzbuch nachweislich präzisere und hilfreichere Antworten zu liefern als herkömmliche große Sprachmodelle (LLMs).
 
 Unsere Lösung soll dabei mehrere zentrale Anforderungen erfüllen:
 Sie bietet einen intuitiv bedienbaren Chatbot, der bestehende Arbeitsabläufe nicht ersetzt, sondern sinnvoll ergänzt.
@@ -28,8 +27,8 @@ Insgesamt soll die Anwendung den Betreuungsalltag spürbar erleichtern und so ei
 
 ### User Stories
 
-- Als rechtlich Betreuende muss ich konkrete Handlungsempfehlungen bei Fragen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch erhalten, damit ich schneller und sicherer entscheiden kann.
-- Als ehrenamtlicher Betreuer muss ich einfache verständliche Erklärungen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch bekommen, um Unsicherheiten in der Betreuung zu vermeiden.
+- Als rechtlich Betreuende muss ich konkrete Handlungsempfehlungen bei Fragen zu Widersprüchen zu Leistungen nach SGB erhalten, damit ich schneller und sicherer entscheiden kann.
+- Als ehrenamtlicher Betreuer muss ich einfache verständliche Erklärungen zu Widersprüchen zu Leistungen nach dem Sozialgesetzbuch bekommen, um Unsicherheiten in der Betreuung zu vermeiden.
 - Als Fachperson muss ich durch Experimente erzeugte Antworten bewerten können, um die Antwortqualität des Chatbots systematisch zu verbessern.
 
 ### Ausblick
@@ -46,32 +45,33 @@ Um die Praxistauglichkeit und Qualität von HauKI weiter zu verbessern, sind fü
 
 Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Komponenten:
 
-1. **HauKIchat** – Ein nutzerfreundlicher Chatbot, der rechtlich Betreuende im konkreten Fallkontext unterstützt.
+1. **HauKIchat** – Ein nutzungsfreundlicher Chatbot, der rechtlich Betreuende im konkreten Fallkontext unterstützt.
 2. **HauKI** – Eine auf bestehenden Sprachmodellen basierende Komponente, die durch gezielte Kontextanreicherung domänenspezifisches Wissen einbindet.
 3. **HauKIvaluation** – Eine Bewertungsplattform, auf der Fachpersonen die Qualität der Antworten einschätzen. Diese Rückmeldungen dienen der Entwicklung von Qualitätsmetriken und kontinuierlichen Verbesserungen.
-4. **HauKIlab** – Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden u a. ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
+4. **HauKIlab** – Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden unter anderem ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
 
 ### Datenbankschema
 
-![Datenbankschema](./Assets/Supabase-Schema.png)
+![Datenbankschema](Assets/Supabase-Schema.png)
 
 ### Architektur
 
-![Architektur](./Assets/Architektur-HauKI.png)
+![Architektur](Assets/Architektur-HauKI.png)
 
 ### Webanwendung HauKIvaluation und HauKIchat
 
-![Webansicht](./Assets/Mockup-HauKI.png)
+![Webansicht](Assets/Mockup-HauKI.png)
 
 ### Tech Stack
 
 Für die Umsetzung des Projekts kommen folgende Technologien zum Einsatz:
 
 - **Open WebUI** – als Webserver und Reverse Proxy
-- **SvelteKit** – für die moderne, performante Web-Frontend-Entwicklung
-- **Python FastAPI** – für die Entwicklung der serverseitigen APIs
+- **Svelte(Kit)** – für die moderne, performante Web-Frontend-Entwicklung
+- **Python**
+- **FastAPI** – für die Entwicklung der serverseitigen APIs
 - **Docker** – zur Containerisierung der Anwendungskomponenten
-- **Supabase (PostgreSQL)** – als Datenbanklösung und Authentifizierungs-Backend
+- **Supabase** – als Datenbanklösung und Authentifizierungs-Backend
 - **Playwright** – für automatisierte End-to-End-Tests
 
 ## Projektsponsor und Team
