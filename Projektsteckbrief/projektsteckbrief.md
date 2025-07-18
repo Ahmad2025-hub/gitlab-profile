@@ -80,4 +80,4 @@ Für die Umsetzung des Projekts kommen folgende Technologien zum Einsatz:
 - **Master-Studierende:** Daniel Kretschmer, Mose Schmiedel, Florian Wolf
 - **Bachelor-Studierende:** Ahmad Alkhatib, Matthes Böttcher, Jakob Glück, Parnian Hajian, Ramón Hinke, Julia Liese, Benjamin Klopf, Mohammed Ahmed Ali Omar, Yannick Poitzsch, Judith Schmiedchen, Moritz Schulz, Jonas Schwabe, Wanda Silberhorn, Máté Károly Váradi, Kevin Viehweger
 
-![Team](./Assets/Team.jpg)
+![Team](Assets/Team.jpg)
