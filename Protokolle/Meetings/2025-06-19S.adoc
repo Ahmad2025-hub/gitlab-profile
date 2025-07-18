@@ -44,8 +44,7 @@
 
 === Stand-up
 
-Leitung: @daniel.kretschmer
-
+Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
 [cols="1,1,1"]
@@ -113,7 +112,7 @@ Dauer: 10 Minuten
 |Auf Issues warten
 |===
 
-=== Sprint Review
+=== Sprint 2 Review
 
 Dauer: 55 Minuten
 

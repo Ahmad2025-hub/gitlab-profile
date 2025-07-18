@@ -1,0 +1,153 @@
+= Retrospektive Sprint 3 Ergebnis
+
+https://my.echometerapp.com/r/lz2ibMILG52
+
+== Feedback
+
+=== Was sollten wir beibehalten?
+
+==== Teamgeist
+
+6 Stimmen
+
+* Den Spaß im Team
+* Offener Umgang bei Fragen und Problemen
+
+==== Issues vorab schätzen
+
+3 Stimmen
+
+* Issues vorab schätzen und dann nur Einzelfälle besprechen
+
+==== Snacks
+
+2 Stimmen
+
+* Snacks
+* Snacksssss
+
+==== Ownership
+
+2 Stimmen
+
+* Ownership übernehmen
+
+=== Womit sollten wir aufhören?
+
+==== Kommunikation Issue-Fortschritt
+
+8 Stimmen
+
+* Issues zum Review freigeben, die noch nicht ausprobiert oder fertig sind
+* Bei unfertigen Issues klar kommunizieren: „Hier brauche ich Hilfe“
+* Beim StandUp genau sagen, woran man arbeitet, damit Ansprechpartner klar sind
+* Nicht über eine Woche Issues angucken ohne anzufangen
+
+==== Arbeitsaufwand
+
+3 Stimmen
+
+* Gestauchte Erledigung von Aufgaben gegen Ende
+* Überstunden
+
+==== Stress
+
+2 Stimmen
+
+* So viel Stress zur Abarbeitung von Aufgaben machen
+
+==== Doppel-Repo
+
+1 Stimme
+
+* Issues in 2 Repos führen
+
+=== Womit sollten wir anfangen?
+
+==== Taskforce / Projektgruppen
+
+8 Stimmen
+
+* Arbeiten in kleineren Projektgruppen
+* Sich helfen lassen, wenn man in einer Sackgasse ist oder keine Zeit hat
+
+==== Issue-Größe realistisch schätzen
+
+6 Stimmen
+
+* Issues so gestalten, dass sie nicht einen ganzen Sprint blockieren
+* Aufwand für Issue-Größe und Umsetzung besser schätzen
+
+==== Abgabe-Datum definieren
+
+4 Stimmen
+
+* Klare Due Dates, wann ein Issue zu 90 % fertig sein soll
+* Bei Übernahme Schätzung abgeben, wann es in Review geht
+* Issues schneller schätzen, vor allem Sprint-Ende
+
+==== Arbeitsweise
+
+3 Stimmen
+
+* Selbstständig an Lösungen arbeiten
+* Issues kontinuierlich und frühzeitig bearbeiten
+
+==== Mehr Verantwortung im Team
+
+2 Stimmen
+
+* Verantwortung weg von den Mastern, mehr ins Team
+
+==== Sonstiges
+
+1 Stimme
+
+* Tests
+
+=== Wovon sollten wir mehr machen?
+
+==== Klare Meeting-Ziele
+
+11 Stimmen
+
+* Am Anfang eines Meetings klar machen:
+** Wo stehen wir gerade?
+** Wo wollen wir nächste Woche hin?
+** Welche Issues haben Priorität?
+
+==== Teamwork
+
+7 Stimmen
+
+* Teamevents
+* PairProgramming
+* Open Workspace
+
+==== Issues kleiner teilen
+
+2 Stimmen
+
+* Issues kleiner teilen, früher mergen
+
+==== Issue-Struktur beachten
+
+1 Stimme
+
+* Nachrichten und Issues wirklich lesen
+* Nachfragen, wenn etwas unklar ist
+* DoDs & Akzeptanzkriterien bei Reviews abhaken
+
+==== Humor
+
+* Bananen essen
+* Zeit für Memes
+* Schlafen
+
+=== Wovon sollten wir weniger machen?
+
+==== Mobbing-Kultur
+
+3 Stimmen
+
+* Uns von HTWK-Organisation/Infrastruktur mobben lassen
