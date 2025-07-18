@@ -141,9 +141,9 @@ Dauer: 10 Minuten
 
 === Retrospektive
 
-18.06.2025 - Dauer: 01:34:37 - 17 Teilnehmende - 49 Antworten - 1 Whiteboard - Maßnahmen (9 Neu, 4 Abgeschlossen)
+Zusammenfassung: 49 Antworten - Maßnahmen (9 Neu, 4 Abgeschlossen)
 
-link:../Retrospektiven/Sprint-2.adoc[Feedback]
+link:../Retrospektiven/Sprint-2.adoc[Ergebnis Sprint 2 Retrospektive]
 
 ==== Maßnahmen
 

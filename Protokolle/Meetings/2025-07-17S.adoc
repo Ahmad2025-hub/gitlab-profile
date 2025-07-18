@@ -1,6 +1,6 @@
 :issues-base: ../../issues/
 
-= Protokoll 2025-07-17S: Sprint-Retrospektive & Sprint Review 
+= Protokoll 2025-07-17S: Sprint-Retrospektive & Sprint Review
 :toc:
 :toc-title:
 :toclevels: 2
@@ -20,6 +20,7 @@
 .Teilnehmer
 [%collapsible]
 ====
+. Samuel Hauk (Sponsor)
 . Ahmad Al Khatib
 . Benjamin Klopf
 . Daniel Kretschmer
@@ -29,12 +30,10 @@
 . Judith Schmiedchen
 . Julia Liese
 . Kevin Viehweger
-. Mate Karoly Varadi
+. Máté Károly Váradi
 . Matthes Böttcher
-. Mohammed Ahmed Ali Omar
 . Mose Schmiedel
 . Parnian Hajian
-. Ramon Hinke
 . Wanda Silberhorn
 . Yannick Poitzsch
 ====
@@ -43,8 +42,7 @@
 
 === Stand-up
 
-Leitung: @daniel.kretschmer
-
+Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
 [cols="1,1,1"]
@@ -53,11 +51,11 @@ Dauer: 10 Minuten
 
 |Benjamin
 |Issue weiter bearbeitet
-|Issues beenden 
+|Issues beenden
 
 |Daniel
 |Issues weiter bearbeitet, Reviews gemacht, Retro vorbereitet
-|Abgabe vorbereiten und alles was ansteht noch beenden
+|Abgabe vorbereiten und offene Punkte abschließen
 
 |Florian
 |Deploymentfehler lösen, HauKILab, Experiment vorbereiten
@@ -65,23 +63,23 @@ Dauer: 10 Minuten
 
 |Jakob
 |Reviews gemacht, Experiment fertiggestellt
-|HauKILab finalisieren, alles was noch offen ist
+|HauKILab finalisieren, Sprint abschließen
 
 |Jonas
-|Reviews gemacht, Issue zum Mergen fertiggestellt 
-|Alles was noch offen ist 
+|Reviews gemacht, Issue zum Mergen fertiggestellt
+|Sprint abschließen
 
 |Judith
 |Video angepasst und fertiggestellt
-|Alles was noch ansteht 
+|Sprint abschließen
 
 |Julia
 |Pipeline für Tests bearbeitet
 |Reviews beenden
 
 |Kevin
-|Start-/ und Endfolie fürs Video fertiggestellt, Issues fertiggestellt 
-|Video finalisieren, Protokoll schreiben und fertig machen
+|Start- und Endfolie fürs Video fertiggestellt, Issues fertiggestellt
+|Video finalisieren, Protokoll schreiben
 
 |Mate
 |Issues fertiggestellt und weiter bearbeitet
@@ -89,7 +87,7 @@ Dauer: 10 Minuten
 
 |Matthes
 |Issues bearbeitet und fertiggestellt, HauKI Funktionalität
-|Issues fertigstellen und was noch offen ist
+|Issues fertigstellen
 
 |Mose
 |HauKIvaluation deployed, Tests für HauKIvaluation schreiben
@@ -97,65 +95,67 @@ Dauer: 10 Minuten
 
 |Parni
 |Issues bearbeitet, finalisiert und reviewed
-|Alles was noch gemacht werden kann 
+|Sprint abschließen
 
 |Wanda
 |Reviews, Issues finalisiert
-|Alles was noch gemacht werden kann
+|Sprint abschließen
 
 |Yannick
 |Reviews, Hilfestellung bei Issues gegeben
-|Alles was noch gemacht werden kann
+|Sprint abschließen
 |===
 
-=== Anmerkungen von Mastern
+=== Aktueller Stand
 
 Dauer: 15 Minuten
 
-==== Supabase / Server
-- Supabase ist aktuell nicht von außen erreichbar, da der HTWK-Server den Zugriff einschränkt
-- Lösungsidee für den nächsten Sprint: Umstellung der Architektur, sodass keine lokale Supabase-Instanz mehr installiert werden muss
-- Stattdessen soll nur eine Verbindung zur zentralen Supabase bestehen
-- Zugangsdaten für die Instanzen werden noch bereitgestellt
-- Geplant sind zwei Instanzen: *Staging* und *Production*
+==== Supabase/Server
 
-==== Fragentool / HauKIvaluation
-- Das Fragentool wurde gestartet
-- In HauKIvaluation stehen bereits Fragen und Antworten aus den Experimentideen zur Verfügung
-- Fragen ohne zusätzlichen Kontext werden noch an die Modelle geschickt, um deren Antworten zu evaluieren
+* Supabase ist aktuell nicht von außen erreichbar, da der HTWK-Server den Zugriff einschränkt
+** Lösungsidee für den nächsten Sprint: Anpassung der Konfiguration mit Subdomain.
+* Geplant sind zwei Instanzen: *Staging* und *Production*
+** Sodass keine lokale Supabase-Instanz mehr installiert werden muss
+* Zugangsdaten für die Instanzen werden noch bereitgestellt
 
-=== Retrospektive Sprint 3 Ergebnis
+==== Fragentool/HauKIvaluation
 
-17.07.2025 – Dauer: 01:02:25 – 15 Teilnehmende – 40 Antworten – 1 Whiteboard – Maßnahmen (5 Neu, 8 Abgeschlossen)
+* Das Fragentool wurde gestartet
+* In HauKIvaluation stehen bereits Fragen und Antworten aus den Experimentideen zur Verfügung
+* Fragen ohne zusätzlichen Kontext werden noch an die Modelle geschickt, um deren Antworten zu evaluieren
 
-link:../Retrospektiven/Sprint-3.adoc[Feedback]
+=== Sprint 3 Retrospektive
+
+Leitung: @florian.wolf.1 +
+Dauer: 60 Minuten
+
+Zusammenfassung: 40 Antworten – Maßnahmen (5 Neu, 8 Abgeschlossen)
+
+link:../Retrospektiven/Sprint-3.adoc[Ergebnis Sprint 3 Retrospektive]
 
 === Maßnahmen
 
 ==== Neu
-* *Projektübersicht*
+
+* Projektübersicht
 ** Nach StandUp Übersicht über Fortschritt im Projekt und nächste Ziele geben
 ** Klärung der Verantwortung
-** Verantwortlich: Florian Wolf
 
-* *Idee für Projektgruppen weiterdenken*
+* Idee für Projektgruppen weiterdenken
 ** Konzept überlegen, wie man Projektgruppen sinnvoll nutzen kann
 ** Fokus soll weiterhin der Lernaspekt bleiben, nicht Performance
-** Verantwortlich: Florian Wolf
 
-* *Klarer über die Bearbeitung in den Issues kommunizieren*
-** Verantwortlich: Florian Wolf
+* Klarer über die Bearbeitung in den Issues kommunizieren
 
-* *Spirit des StandUps anpassen*
+* Spirit des Stand-ups anpassen
 ** Weg von „Ich habe was gemacht“ zu „Was habe ich genau gemacht“
 ** Es ist nicht schlimm, nichts gemacht zu haben – Fokus auf Infos fürs Team
-** Verantwortlich: Florian Wolf
 
-* *Teamwork beibehalten bzw. noch stärker fokussieren*
-** Verantwortlich: Florian Wolf
+* Teamwork beibehalten bzw. noch stärker fokussieren
 
 ==== Abgeschlossen
-* Mehr ins Protokoll schauen 
+
+* Mehr ins Protokoll schauen
 * Rückmeldungen in der gesamten Gruppe aktiv erfragen
 * Aktion „Warmer Rücken“ zum Abschluss des Semesters
 * Erneut Info an Prof. Both / Hr. Höppner
@@ -165,61 +165,60 @@ link:../Retrospektiven/Sprint-3.adoc[Feedback]
 
 === Sprint 3 Review
 
+Leitung: @florian.wolf.1 +
 Dauer: 60 Minuten
 
 ==== Ablauf
 
 * Vorstellung des Projektposters
-* Vorstellung von HauKIChat v0  
-* Vorstellung von HauKIvaluation  
-* Vorstellung von HauKIbase   
-* Diskussion der Erwartungen von Samuel  
-* MVP-Demonstration mit Vergleich der Antworten  
-* Präsentation des Videos 
+* Vorstellung von HauKIChat v0
+* Vorstellung von HauKIvaluation
+* Vorstellung von HauKIbase
+* Diskussion der Erwartungen von Samuel
+* MVP-Demonstration mit Vergleich der Antworten
+* Präsentation des Videos
 
 ==== Produktvorstellung
 
-* *Vorstellung des Posters von Wanda und Julia*
-+
-- Positives Feedback aus dem Team und vom Sponsor
+* Vorstellung des Posters von Wanda und Julia
+** Positives Feedback aus dem Team und vom Sponsor
 
-* *HauKIChat v0*
+* HauKIChat v0
 +
-Beispielfrage (von Samuel):  
-_Eine Klientin hat für ihren 12-jährigen Sohn den Unterhaltsvorschuss gestrichen bekommen. Ich habe den Ablehnungsbescheid beim Jobcenter eingereicht, damit die Leistung entsprechend angepasst wird. Nun hat das Jobcenter mir die Leistung mit der Begründung gestrichen, dass der Unterhaltsvorschuss gültig sei bzw. gezahlt werden muss. Informiere mich zu meinen Möglichkeiten, hier in den Widerspruch zu gehen._  
-+
-Weitere Nachfrage: _Gibt es Urteile dazu?_  
-+
-- Überprüfung und Recherche der vorgeschlagenen Urteile ergab mittelmäßiges Ergebnis
-- Strukturierung der Antwort wurde positiv hervorgehoben
+Beispielfrage (von Samuel):
+_Eine Klientin hat für ihren 12-jährigen Sohn den Unterhaltsvorschuss gestrichen bekommen. Ich habe den Ablehnungsbescheid beim Jobcenter eingereicht, damit die Leistung entsprechend angepasst wird. Nun hat das Jobcenter mir die Leistung mit der Begründung gestrichen, dass der Unterhaltsvorschuss gültig sei bzw. gezahlt werden muss. Informiere mich zu meinen Möglichkeiten, hier in den Widerspruch zu gehen._
 
-* *HauKIvaluation*
-+
-- Fragen kommen aus den zugeschickten Beispielen und wurden erweitert  
-- Rückmeldungen werden in *hilfreich* / *unzureichend* bewertet  
+** Weitere Nachfrage: _Gibt es Urteile dazu?_
+*** Überprüfung und Recherche der vorgeschlagenen Urteile ergab mittelmäßiges Ergebnis
+* Strukturierung der Antwort wurde positiv hervorgehoben
 
-* *HauKIbase*
-+
-- Supabase-Instanz, die auf dem HTWK-Server läuft
+* HauKIvaluation
+** Fragen kommen aus den zugeschickten Beispielen und wurden erweitert
+** Rückmeldungen werden in *hilfreich*/*unzureichend* bewertet
 
-* *Erwartungen von Samuel*
-+
-- *HauKI Lab* ist sehr gut, da es als Qualitätssiegel wirkt und nach außen Seriosität vermittelt  
-- Er ist sehr zufrieden und glücklich mit den bisherigen Ergebnissen  
+* HauKIbase
+** Supabase-Instanz, die auf dem HTWK-Server läuft
 
-* *MVP*
-+
-- Excel-Tabelle mit verschiedenen Antwortmöglichkeiten  
-- Antworten sollen von Samuel gerankt werden  
-- Ergebnis: Bis auf eine Antwort liefert HauKI die bessere Antwort im Vergleich zu anderen Modellen
+* Erwartungen von Samuel
+* *HauKI Lab* ist sehr gut, da es als Qualitätssiegel wirkt und nach außen Seriosität vermittelt
+* Er ist sehr zufrieden und glücklich mit den bisherigen Ergebnissen
 
-* *Video*
+* Bewertung Ziel des MVPs
 +
-- Positives Feedback zum Video
+Ziel war es nachweislich bessere Antworten als marktübliche Teilnehmer zum Thema “Widersprüche zu Leistungen nach dem Sozialgesetzbuch” bieten zu können.
+
+** Excel-Tabelle mit Antworten zu 10 Fragen
+*** Je 3 generierte Antworten. Immer eine von HauKI und 2 weitere zufällig ausgewählte Modelle aus ChatGPT-4.1, Claude-3.7-Sonnet, Mistral-Large-2411, DeepSeek-v3-0324 und Grok-4
+** Antworten wurden von Samuel gerankt
+* Ergebnis: Bis auf eine Antwort liefert HauKI die bessere Antwort im Vergleich zu anderen Modellen
+
+* Video
+** Positives Feedback zum Video
 
 == Agenda
 
 . Stand-up
-. Anmerkungen von Mastern
+. Aktueller Stand
 . Sprint-Retrospektive
-. Review 
+. Sprint Review
+. Ausblick auf Sprint 4 bzw. nächstes Semester
