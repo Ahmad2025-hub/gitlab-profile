@@ -92,7 +92,7 @@ Dauer: 15 Minuten
 |Issue bearbeitet.
 |Reviews durchführen und weitere Issue bearbeiten.
 
-|Parni 
+|Parni Hajian
 |Issue bearbeitet und Untertitel für das Video erstellt.
 |Reviews durchführen und Merge vorbereiten.
 
