@@ -76,7 +76,7 @@ Dauer: 15 Minuten
 |Reviews durchführen.
 
 |Ahmad Al Khatib
-|An dem Issue gearbeitet.
+|An zugewiesenem Issue gearbeitet.
 |Offenes Issue abschließen.
 
 |Jonas Schwabe
