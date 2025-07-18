@@ -101,7 +101,7 @@ Dauer: 15 Minuten
 
 |Yannick Poitzsch
 |An zugewiesenem Issue gearbeitet.
-|Offene Issue fertigstellen.
+|Offene Issues fertigstellen.
 
 |Máté Károly Váradi
 |Zugewiesenes Issue fertiggestellt.
