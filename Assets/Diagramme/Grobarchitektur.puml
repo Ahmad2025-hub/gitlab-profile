@@ -49,15 +49,15 @@ EvalUI <--> Evaluation
 Evaluation <--> Supabase
 Supabase --> Core
 
-Core <-right-> Ollama
-Core <-down-> OpenAI
+Core <-right- Ollama
+Core <-down- OpenAI
 
 Ollama -right-> LocalLLM
 OpenAI -right-> OpenRouter
 
 Devs --> Editor
 Editor --> MakeExp
-MakeExp --> OpenAI
+MakeExp <-- OpenAI
 MakeExp <-right-> Supabase : Datenaustausch
 
 @enduml
