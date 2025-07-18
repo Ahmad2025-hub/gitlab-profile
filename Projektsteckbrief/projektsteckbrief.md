@@ -22,11 +22,12 @@ Insgesamt soll die Anwendung den Betreuungsalltag spürbar erleichtern und so ei
 
 ### Userstories
 
-* Als rechtlich Betreuende muss ich konkrete Handlungsempfehlungen bei Fragen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch erhalten, damit ich schneller und sicherer entscheiden kann.
-* Als ehrenamtlicher Betreuer muss ich einfache verständliche Erklärungen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch bekommen, um Unsicherheiten in der Betreuung zu vermeiden.
-* Als Fachperson muss ich durch Experimente erzeugte Antworten bewerten können, um die Antwortqualität des Chatbots systematisch zu verbessern.
+- Als rechtlich Betreuende muss ich konkrete Handlungsempfehlungen bei Fragen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch erhalten, damit ich schneller und sicherer entscheiden kann.
+- Als ehrenamtlicher Betreuer muss ich einfache verständliche Erklärungen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch bekommen, um Unsicherheiten in der Betreuung zu vermeiden.
+- Als Fachperson muss ich durch Experimente erzeugte Antworten bewerten können, um die Antwortqualität des Chatbots systematisch zu verbessern.
 
 ### Ausblick
+
 Um die Praxistauglichkeit und Qualität von hauKI weiter zu verbessern, sind für die nächste Projektphase folgende Schritte geplant:
 
 - **Erweiterung des Fragenkatalogs:** Durch die kontinuierliche Sammlung und Analyse realer Nutzeranfragen soll der Chatbot künftig noch präzisere und kontextgerechtere Handlungsempfehlungen geben können.
@@ -45,12 +46,15 @@ Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Ko
 4. **hauKIlab** – Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden u. a. ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
 
 ### Entity-Relationship-Modell
+
 ![ER-Diagramm](./Assets/Supabase-Schema.png)
 
 ### Architektur
+
 ![Architektur](./Assets/Architektur-HauKI.png)
 
 ### Webanwendung HauKIvaluation und HauKIchat
+
 ![Webansicht](./Assets/Mockup-HauKI.png)
 
 ### Tech Stack
