@@ -104,7 +104,6 @@ https://my.echometerapp.com/r/lz2ibMILG52
 1 Stimme
 
 * Tests
-* Both auf Dienstreise begleiten
 
 === Wovon sollten wir mehr machen?
 
@@ -152,11 +151,3 @@ https://my.echometerapp.com/r/lz2ibMILG52
 3 Stimmen
 
 * Uns von HTWK-Organisation/Infrastruktur mobben lassen
-* Jakob mobben
-
-==== Vertrauen in Modulverantwortliche
-
-2 Stimmen
-
-* Auf Both vertrauen
-* Irgendjemandem an der Hochschule vertrauen
