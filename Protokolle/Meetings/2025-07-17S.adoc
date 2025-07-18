@@ -1,0 +1,225 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-17S: Sprint-Retrospektive & Sprint Review 
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-17
+|15:30 bis 19:00 Uhr
+|LI119-S
+|@kevin.viehweger
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Al Khatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Mate Karoly Varadi
+. Matthes Böttcher
+. Mohammed Ahmed Ali Omar
+. Mose Schmiedel
+. Parnian Hajian
+. Ramon Hinke
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Ergebnisse
+
+=== Stand-up
+
+Leitung: @florian.wolf.1
+
+Dauer: 10 Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Benjamin
+|Issue weiter bearbeitet
+|Issues beenden 
+
+|Daniel
+|Issues weiter bearbeitet, Reviews gemacht, Retro vorbereitet
+|Abgabe vorbereiten und alles was ansteht noch beenden
+
+|Florian
+|Deploymentfehler lösen, HauKILab, Experiment vorbereiten
+|Verbindung zu HauKIbase hinkriegen
+
+|Jakob
+|Reviews gemacht, Experiment fertiggestellt
+|HauKILab finalisieren, alles was noch offen ist
+
+|Jonas
+|Reviews gemacht, Issue zum Mergen fertiggestellt 
+|Alles was noch offen ist 
+
+|Judith
+|Video angepasst und fertiggestellt
+|Alles was noch ansteht 
+
+|Julia
+|Pipeline für Tests bearbeitet
+|Reviews beenden
+
+|Kevin
+|Start-/ und Endfolie fürs Video fertiggestellt, Issues fertiggestellt 
+|Video finalisieren, Protokoll schreiben und fertig machen
+
+|Mate
+|Issues fertiggestellt und weiter bearbeitet
+|Deploymentpipeline für Supabase finalisieren
+
+|Matthes
+|Issues bearbeitet und fertiggestellt, HauKI Funktionalität
+|Issues fertigstellen und was noch offen ist
+
+|Mose
+|HauKIvaluation deployed, Tests für HauKIvaluation schreiben
+|Installationsanleitung schreiben, HauKIvaluation
+
+|Parni
+|Issues bearbeitet, finalisiert und reviewed
+|Alles was noch gemacht werden kann 
+
+|Wanda
+|Reviews, Issues finalisiert
+|Alles was noch gemacht werden kann
+
+|Yannick
+|Reviews, Hilfestellung bei Issues gegeben
+|Alles was noch gemacht werden kann
+|===
+
+= Anmerkungen von Mastern
+
+Dauer: 15 Minuten
+
+==== Supabase / Server
+- Supabase ist aktuell nicht von außen erreichbar, da der HTWK-Server den Zugriff einschränkt
+- Lösungsidee für den nächsten Sprint: Umstellung der Architektur, sodass keine lokale Supabase-Instanz mehr installiert werden muss
+- Stattdessen soll nur eine Verbindung zur zentralen Supabase bestehen
+- Zugangsdaten für die Instanzen werden noch bereitgestellt
+- Geplant sind zwei Instanzen: *Staging* und *Production*
+
+==== Fragentool / HauKIvaluation
+- Das Fragentool wurde gestartet
+- In HauKIvaluation stehen bereits Fragen und Antworten aus den Experimentideen zur Verfügung
+- Fragen ohne zusätzlichen Kontext werden noch an die Modelle geschickt, um deren Antworten zu evaluieren
+
+= Retrospektive Sprint 3 Ergebnis
+
+17.07.2025 – Dauer: 01:02:25 – 15 Teilnehmende – 40 Antworten – 1 Whiteboard – Maßnahmen (5 Neu, 8 Abgeschlossen)
+
+link:../Retrospektiven/Sprint-3.adoc[Feedback]
+
+== Maßnahmen
+
+=== Neu
+* *Projektübersicht*
+** Nach StandUp Übersicht über Fortschritt im Projekt und nächste Ziele geben
+** Klärung der Verantwortung
+** Verantwortlich: Florian Wolf
+
+* *Idee für Projektgruppen weiterdenken*
+** Konzept überlegen, wie man Projektgruppen sinnvoll nutzen kann
+** Fokus soll weiterhin der Lernaspekt bleiben, nicht Performance
+** Verantwortlich: Florian Wolf
+
+* *Klarer über die Bearbeitung in den Issues kommunizieren*
+** Verantwortlich: Florian Wolf
+
+* *Spirit des StandUps anpassen*
+** Weg von „Ich habe was gemacht“ zu „Was habe ich genau gemacht“
+** Es ist nicht schlimm, nichts gemacht zu haben – Fokus auf Infos fürs Team
+** Verantwortlich: Florian Wolf
+
+* *Teamwork beibehalten bzw. noch stärker fokussieren*
+** Verantwortlich: Florian Wolf
+
+=== Abgeschlossen
+* Mehr ins Protokoll schauen 
+* Rückmeldungen in der gesamten Gruppe aktiv erfragen
+* Aktion „Warmer Rücken“ zum Abschluss des Semesters
+* Erneut Info an Prof. Both / Hr. Höppner
+* Zeiten tracken, die durch Organisation auf Seiten der Modulverantwortlichen versäumt wurden
+* Bekanntgabe, dass Issues geschätzt werden können über Mattermost
+* Tool zum Ticket-Estimation heraussuchen
+
+= Sprint 3 Review
+
+Dauer: 60 Minuten
+
+==== Ablauf
+
+* Vorstellung des Projektposters
+* Vorstellung von HauKIChat v0  
+* Vorstellung von HauKIvaluation  
+* Vorstellung von HauKIbase   
+* Diskussion der Erwartungen von Samuel  
+* MVP-Demonstration mit Vergleich der Antworten  
+* Präsentation des Videos 
+
+==== Produktvorstellung
+
+* *Vorstellung des Posters von Wanda und Julia*
++
+- Positives Feedback aus dem Team und vom Sponsor
+
+* *HauKIChat v0*
++
+Beispielfrage (von Samuel):  
+_Eine Klientin hat für ihren 12-jährigen Sohn den Unterhaltsvorschuss gestrichen bekommen. Ich habe den Ablehnungsbescheid beim Jobcenter eingereicht, damit die Leistung entsprechend angepasst wird. Nun hat das Jobcenter mir die Leistung mit der Begründung gestrichen, dass der Unterhaltsvorschuss gültig sei bzw. gezahlt werden muss. Informiere mich zu meinen Möglichkeiten, hier in den Widerspruch zu gehen._  
++
+Weitere Nachfrage: _Gibt es Urteile dazu?_  
++
+- Überprüfung und Recherche der vorgeschlagenen Urteile ergab mittelmäßiges Ergebnis
+- Strukturierung der Antwort wurde positiv hervorgehoben
+
+* *HauKIvaluation*
++
+- Fragen kommen aus den zugeschickten Beispielen und wurden erweitert  
+- Rückmeldungen werden in *hilfreich* / *unzureichend* bewertet  
+
+* *HauKIbase*
++
+- Supabase-Instanz, die auf dem HTWK-Server läuft
+
+* *Erwartungen von Samuel*
++
+- *HauKI Lab* ist sehr gut, da es als Qualitätssiegel wirkt und nach außen Seriosität vermittelt  
+- Er ist sehr zufrieden und glücklich mit den bisherigen Ergebnissen  
+
+* *MVP*
++
+- Excel-Tabelle mit verschiedenen Antwortmöglichkeiten  
+- Antworten sollen von Samuel gerankt werden  
+- Ergebnis: Bis auf eine Antwort liefert HauKI die bessere Antwort im Vergleich zu anderen Modellen
+
+* *Video*
++
+- Positives Feedback zum Video
+
+== Agenda
+
+. Stand-up
+. Anmerkungen von Mastern
+. Sprint-Retrospektive
+. Review 
