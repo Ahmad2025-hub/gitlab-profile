@@ -27,13 +27,13 @@
 . Jakob Glück
 . Jonas Schwabe
 . Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
 . Máté Károly Váradi
 . Matthes Böttcher
 . Mose Schmiedel
 . Wanda Silberhorn
 . Yannick Poitzsch
-. Kevin Viehweger
-. Julia Liese
 ====
 
 == Ergebnisse
@@ -122,7 +122,7 @@ Dauer: 20 Minuten
 
 === Planung Sprintabschluss
 
-Leitung: @daniel.kretschmer
+Leitung: @daniel.kretschmer +
 Dauer: 10 Minuten
 
 * Einzelne Issues sind noch offen, es wird erwartet, dass diese zeitnah in Bearbeitung gehen
