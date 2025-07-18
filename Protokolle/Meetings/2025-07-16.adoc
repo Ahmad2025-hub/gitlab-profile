@@ -44,8 +44,7 @@
 Leitung: Daniel Kretschmer +
 Dauer: 30 Minuten
 
-Die Projektvision wurde zu Beginn von Kevin Viehweger vorgestellt.  
-Am Ende des Meetings übernahm Yannick Poitzsch erneut die Darstellung.
+Die Projektvision wurde zu Beginn von @kevin.viehweger und am Ende von @yannick.poitzsch vorgestellt.
 
 === Stand-up
 
