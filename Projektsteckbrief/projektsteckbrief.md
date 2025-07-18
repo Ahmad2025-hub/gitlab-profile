@@ -66,7 +66,7 @@ Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Ko
 
 Für die Umsetzung des Projekts kommen folgende Technologien zum Einsatz:
 
-- **Open WebUI** – als Webserver und Reverse Proxy
+- **Open WebUI** – Open-Source-Frontend zur einfachen Interaktion mitder LLM
 - **Svelte(Kit)** – für die moderne, performante Web-Frontend-Entwicklung
 - **Python**
 - **FastAPI** – für die Entwicklung der serverseitigen APIs
