@@ -67,12 +67,12 @@ Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Ko
 
 Für die Umsetzung des Projekts kommen folgende Technologien zum Einsatz:
 
-- **Nginx** – als Webserver und Reverse Proxy
-- **Python FastAPI** – für die Entwicklung der serverseitigen APIs
+- **Open WebUI** – als Webserver und Reverse Proxy
 - **SvelteKit** – für die moderne, performante Web-Frontend-Entwicklung
+- **Python FastAPI** – für die Entwicklung der serverseitigen APIs
 - **Docker** – zur Containerisierung der Anwendungskomponenten
-- **Playwright** – für automatisierte End-to-End-Tests
 - **Supabase (PostgreSQL)** – als Datenbanklösung und Authentifizierungs-Backend
+- **Playwright** – für automatisierte End-to-End-Tests
 
 ## Projektsponsor und Team
 
