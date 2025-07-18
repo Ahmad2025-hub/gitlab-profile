@@ -100,7 +100,7 @@ Dauer: 15 Minuten
 |Video finalisieren.
 
 |Yannick Poitzsch
-|Issue bearbeitet.
+|An zugewiesenem Issue gearbeitet.
 |Offene Issue fertigstellen.
 
 |Máté Károly Váradi
