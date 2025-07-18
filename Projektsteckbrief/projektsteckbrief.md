@@ -45,10 +45,10 @@ Um die Praxistauglichkeit und Qualität von HauKI weiter zu verbessern, sind fü
 
 Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Komponenten:
 
-1. **HauKIchat** – Ein nutzungsfreundlicher Chatbot, der rechtlich Betreuende im konkreten Fallkontext unterstützt.
-2. **HauKI** – Eine auf bestehenden Sprachmodellen basierende Komponente, die durch gezielte Kontextanreicherung domänenspezifisches Wissen einbindet.
-3. **HauKIvaluation** – Eine Bewertungsplattform, auf der Fachpersonen die Qualität der Antworten einschätzen. Diese Rückmeldungen dienen der Entwicklung von Qualitätsmetriken und kontinuierlichen Verbesserungen.
-4. **HauKIlab** – Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden unter anderem ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
+1. **HauKIchat:** Ein nutzungsfreundlicher Chatbot, der rechtlich Betreuende im konkreten Fallkontext unterstützt.
+2. **HauKI:** Eine auf bestehenden Sprachmodellen basierende Komponente, die durch gezielte Kontextanreicherung domänenspezifisches Wissen einbindet.
+3. **HauKIvaluation:** Eine Bewertungsplattform, auf der Fachpersonen die Qualität der Antworten einschätzen. Diese Rückmeldungen dienen der Entwicklung von Qualitätsmetriken und kontinuierlichen Verbesserungen.
+4. **HauKIlab:** Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden unter anderem ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
 
 ### Datenbankschema
 
@@ -66,13 +66,13 @@ Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Ko
 
 Für die Umsetzung des Projekts kommen folgende Technologien zum Einsatz:
 
-- **Open WebUI** – Open-Source-Frontend zur einfachen Interaktion mitder LLM
-- **Svelte(Kit)** – für die moderne, performante Web-Frontend-Entwicklung
-- **Python**
-- **FastAPI** – für die Entwicklung der serverseitigen APIs
-- **Docker** – zur Containerisierung der Anwendungskomponenten
-- **Supabase** – als Datenbanklösung und Authentifizierungs-Backend
-- **Playwright** – für automatisierte End-to-End-Tests
+- **Open WebUI:** als Basis für den Chatbot zur einfachen Interaktion mit LLMs
+- **Svelte(Kit):** für moderne und performante Web-Frontend-Entwicklung
+- **Python:** als vielseitige Skriptsprache
+- **FastAPI:** für die Entwicklung Services im Backend
+- **Docker:** zur Containerisierung der Anwendungskomponenten
+- **Supabase:** als Datenbanklösung und Authentifizierungs-Backend
+- **Playwright:** für automatisierte End-to-End-Tests
 
 ## Projektsponsor und Team
 
