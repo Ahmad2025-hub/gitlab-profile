@@ -113,7 +113,7 @@ Dauer: 15 Minuten
 
 |Julia Liese
 |Poster überarbeitet, Reviews durchgeführt und zugewiesenes Issue überarbeitet.
-|Weitere Reviews durchführen
+|Weitere Reviews durchführen.
 |===
 
 === Daily Scrum Diskussion
