@@ -56,7 +56,7 @@ Dauer: 15 Minuten
 |Person |Erledigt (Done) |Geplant (To-Do)
 
 |Wanda Silberhorn
-|Plakat überarbeitet, an einem Experiment gearbeitet und Reviews durchgeführt
+|Plakat überarbeitet, an einem Experiment gearbeitet und Reviews durchgeführt.
 |Noch offene Issues abschließen, zusätzliche Reviews durchführen.
 
 |Benjamin Klopf 
@@ -68,11 +68,11 @@ Dauer: 15 Minuten
 |Reviews durchführen.
 
 |Florian Wolf
-|Anmerkungen zu HauKIlabs bearbeitet und Reviews durchgeführt.
+|Anmerkungen zu HauKIlab bearbeitet und Reviews durchgeführt.
 |Fragen an Samu senden und weitere Reviews bearbeiten.
 
 |Mose Schmiedel
-|Haukivaluation bearbeitet und die Datenbank bearbeitet.
+|HauKIvaluation bearbeitet und die Datenbank bearbeitet.
 |Reviews durchführen.
 
 |Ahmad Al Khatib
@@ -121,7 +121,7 @@ Dauer: 15 Minuten
 Leitung: @mose.schmiedel +
 Dauer: 25 Minuten
 
-=== Hinweise zu Merge Requests & Rebase
+==== Hinweise zu Merge Requests & Rebase
 
 * Merge Requests sollen grundsätzlich gegen den `main`-Branch erstellt werden.
 * Wenn ein Merge Request auf einem anderen basiert (z. B. durch Rebase), soll der übergeordnete MR in der *Dependencies*-Sektion referenziert werden.
@@ -129,11 +129,11 @@ Dauer: 25 Minuten
 
 === Noch offene Aufgaben
 
-* Haukivaluation: Verbindung zur Datenbank herstellen sowie Daten laden und speichern.
+* HauKIvaluation: Verbindung zur Datenbank herstellen sowie Daten laden und speichern.
 
 === Abschluss des Meetings
 
-* Der aktuelle Stand von HauKibase und der Evaluation wurde besprochen.
+* Der aktuelle Stand von HauKIbase und der Evaluation wurde besprochen.
 
 == Agenda
 
