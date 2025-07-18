@@ -85,7 +85,7 @@ Dauer: 15 Minuten
 
 |Jakob Glück
 |An zugewiesenem Issue gearbeitet und Experiment durchgeführt.
-|Offene Issue fertigstellen.
+|Offene Issues fertigstellen.
 
 |Matthes Böttcher
 |Issue bearbeitet.
