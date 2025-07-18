@@ -48,7 +48,7 @@ Die Projektvision wurde zu Beginn von @kevin.viehweger und am Ende von @yannick.
 
 === Stand-up
 
-Leitung: Daniel Kretschmer +
+Leitung: @daniel.kretschmer +
 Dauer: 15 Minuten
 
 [cols="1,1,1"]
