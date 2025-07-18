@@ -17,6 +17,8 @@ Die Betreuungsintelligenz soll den Arbeitsalltag von rechtlichen Betreuern durch
 
 == Links
 
+link:Projektsteckbrief/projektsteckbrief.md[Projektsteckbrief]
+
 https://mattermost.dit.htwk-leipzig.de/projekt2025-h-betreuungsintelligenz/[Mattermost]
 
 https://bildungsportal.sachsen.de/opal/auth/RepositoryEntry/48865050636/BusinessGroup/48865017879[Opal Gruppe]
