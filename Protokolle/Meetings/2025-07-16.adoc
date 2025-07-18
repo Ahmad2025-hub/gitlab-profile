@@ -125,7 +125,7 @@ Dauer: 25 Minuten
 * Protokolle sollen – auch wenn sie unvollständig sind – noch am Tag des Meetings als Merge Request bereitgestellt werden.
 ** Ziel ist es, dem Team möglichst schnell einen Überblick über den Stand und die Inhalte des Treffens zu geben.
 
-=== Fragen zu Merge Requests (im Zusammenhang mit Rebase)
+=== Hinweise zu Merge Requests & Rebase
 
 * Merge Requests sollen in der Regel gegen den `main`-Branch erstellt werden.
 * Wenn ein Merge Request auf einem anderen Merge Request basiert (z. B. durch einen Rebase), muss der übergeordnete Merge Request in der *Dependencies* referenziert werden.
