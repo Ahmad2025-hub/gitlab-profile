@@ -88,7 +88,7 @@ Dauer: 15 Minuten
 |Offene Issues fertigstellen.
 
 |Matthes Böttcher
-|Issue bearbeitet.
+|An zugewiesenem Issue gearbeitet.
 |Reviews durchführen und weitere Issue bearbeiten.
 
 |Parni Hajian
