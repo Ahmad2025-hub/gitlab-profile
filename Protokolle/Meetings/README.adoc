@@ -31,6 +31,7 @@ Die Kürzel für die Protokolle sind wie folgt aufgebaut
 
 == Archiv
 
+* link:{meeting-protocol-base}2025-07-16.adoc[2025-07-16: Projektstatus vor dem Abschluss]
 * link:{meeting-protocol-base}2025-07-09K.adoc[2025-07-09K: Produktivität & Raumplanung]
 * link:{meeting-protocol-base}2025-07-09.adoc[2025-07-09: Vorstellung HauKIlabs]
 * link:{meeting-protocol-base}2025-07-03.adoc[2025-07-03: Fortschrittsanalyse und Schätzung neuer Issues]
