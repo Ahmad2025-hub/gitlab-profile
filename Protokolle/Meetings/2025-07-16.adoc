@@ -57,7 +57,7 @@ Dauer: 15 Minuten
 
 |Wanda Silberhorn
 |Plakat überarbeitet, an einem Experiment gearbeitet und Reviews durchgeführt
-|Noch offene Issue abschließen, zusätzliches Review durchführen.
+|Noch offene Issues abschließen, zusätzliche Reviews durchführen.
 
 |Benjamin Klopf 
 |An zugewiesenem Issue gearbeitet.
