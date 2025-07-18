@@ -18,7 +18,7 @@ Diese Kontextpakete werden in Experimenten in HauKIlab erprobt.
 Um deren Erfolg zu messen, werden Antworten regelmäßig auf der Plattform HauKIvaluation durch Fachexpertinnen bewertet.
 So sollen durch einen empirischen Ansatz Erkenntnisse schrittweise durch praktische Erprobung und Analyse gewonnen werden.
 
-Ziel unseres MVPs (Minimum Viable Product) ist es, im Themenbereich Widersprüche im Sozialgesetzbuch präzisere und hilfreichere Antworten zu liefern als herkömmliche große Sprachmodelle (LLMs).
+Ziel unseres MVPs (Minimum Viable Product) ist es, im Themenbereich Widersprüche zu Leistungen nach dem Sozialgesetzbuch präzisere und hilfreichere Antworten zu liefern als herkömmliche große Sprachmodelle (LLMs).
 
 Unsere Lösung soll dabei mehrere zentrale Anforderungen erfüllen:
 Sie bietet einen intuitiv bedienbaren Chatbot, der bestehende Arbeitsabläufe nicht ersetzt, sondern sinnvoll ergänzt.
@@ -26,7 +26,7 @@ Gleichzeitig ermöglicht sie den Zugriff auf geprüftes, verständlich aufbereit
 Darüber hinaus liefert HauKI fallbezogene, situationsspezifische Handlungsempfehlungen, die insbesondere bei unklaren Zuständigkeiten für mehr Handlungssicherheit sorgen.
 Insgesamt soll die Anwendung den Betreuungsalltag spürbar erleichtern und so einen Beitrag zur Qualitätssteigerung in der rechtlichen Betreuung leisten.
 
-### Userstories
+### User Stories
 
 - Als rechtlich Betreuende muss ich konkrete Handlungsempfehlungen bei Fragen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch erhalten, damit ich schneller und sicherer entscheiden kann.
 - Als ehrenamtlicher Betreuer muss ich einfache verständliche Erklärungen zu Widersprüchen zu Leistungen nach Sozialgesetzbuch bekommen, um Unsicherheiten in der Betreuung zu vermeiden.
