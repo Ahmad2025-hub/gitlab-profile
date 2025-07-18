@@ -118,7 +118,7 @@ Dauer: 15 Minuten
 
 === Daily Scrum Diskussion
 
-Leitung: Mose Schmiedel +
+Leitung: @mose.schmiedel +
 Dauer: 25 Minuten
 
 * Protokolle sollen – auch wenn sie unvollständig sind – noch am Tag des Meetings als Merge Request bereitgestellt werden.
