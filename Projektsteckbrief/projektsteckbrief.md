@@ -45,9 +45,9 @@ Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Ko
 3. **HauKIvaluation** – Eine Bewertungsplattform, auf der Fachpersonen die Qualität der Antworten einschätzen. Diese Rückmeldungen dienen der Entwicklung von Qualitätsmetriken und kontinuierlichen Verbesserungen.
 4. **HauKIlab** – Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden u. a. ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
 
-### Entity-Relationship-Modell
+### Datenbankschema
 
-![ER-Diagramm](./Assets/Supabase-Schema.png)
+![Datenbankschema](./Assets/Supabase-Schema.png)
 
 ### Architektur
 
