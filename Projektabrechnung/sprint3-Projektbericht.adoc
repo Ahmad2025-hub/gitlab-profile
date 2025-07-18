@@ -19,7 +19,7 @@ Ebenso können neue Chats gestartet werden, sodass man mehrere Chatverläufe abs
 
 === Minimum Viable Product (MVP)
 
-Im MVP der Betreuungsintelligenz kommt zu dem Pilotsystem eine weitere Weboberfläche hinzu, welche es ermöglicht Antworten, welche während des Optimierungsprozesses von HauKI generiert wurden, zu bewerten.
+Im MVP der Betreuungsintelligenz kommt zu dem Pilotsystem eine weitere Weboberfläche hinzu, welche es ermöglicht, Antworten, welche während des Optimierungsprozesses von HauKI generiert wurden, zu bewerten.
 Diese ist im Webbrowser über die URL http://sp23.imn.htwk-leipzig.de/evaluation öffentlich erreichbar.
 Über die Weboberfläche werden dem Nutzer eine Liste von Fragen und zugehörigen Antworten angezeigt.
 Dabei erscheinen pro Frage drei Antworten: Eine beantwortet durch HauKI, zwei beantwortet durch Kontrollmodelle.
