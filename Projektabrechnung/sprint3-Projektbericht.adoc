@@ -23,6 +23,6 @@ Im MVP der Betreuungsintelligenz kommt zu dem Pilotsystem eine weitere Weboberfl
 Diese ist im Webbrowser über die URL http://sp23.imn.htwk-leipzig.de/evaluation öffentlich erreichbar.
 Über die Weboberfläche werden dem Nutzer eine Liste von Fragen und zugehörigen Antworten angezeigt.
 Dabei erscheinen pro Frage drei Antworten: Eine beantwortet durch HauKI, zwei beantwortet durch Kontrollmodelle.
-Pro Antwort kann vom Nutzer eine Bewertung "hilfreich" oder "unzureichend" abgegeben werden.
+Pro Antwort kann vom Nutzer eine Bewertung "nützlich" oder "unzureichend" abgegeben werden.
 Die Bewertungen können solange verändert werden, bis sie mit Klick auf einen Knopf "Bewertungen absenden" an das Backend-System übermittelt und dort gespeichert werden.
 Antworten, für welche schon eine Bewertung übermittelt wurde, werden danach nicht noch einmal angezeigt.
