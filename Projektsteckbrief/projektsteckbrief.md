@@ -28,22 +28,22 @@ Insgesamt soll die Anwendung den Betreuungsalltag spürbar erleichtern und so ei
 
 ### Ausblick
 
-Um die Praxistauglichkeit und Qualität von hauKI weiter zu verbessern, sind für die nächste Projektphase folgende Schritte geplant:
+Um die Praxistauglichkeit und Qualität von HauKI weiter zu verbessern, sind für die nächste Projektphase folgende Schritte geplant:
 
 - **Erweiterung des Fragenkatalogs:** Durch die kontinuierliche Sammlung und Analyse realer Nutzeranfragen soll der Chatbot künftig noch präzisere und kontextgerechtere Handlungsempfehlungen geben können.
-- **Entwicklung von Qualitätsmetriken:** Basierend auf den Rückmeldungen in hauKIvaluation werden systematische Metriken zur Bewertung der Antwortqualität entwickelt – als Grundlage für gezielte Optimierungsschritte.
+- **Entwicklung von Qualitätsmetriken:** Basierend auf den Rückmeldungen in HauKIvaluation werden systematische Metriken zur Bewertung der Antwortqualität entwickelt – als Grundlage für gezielte Optimierungsschritte.
 - **Zugänglichmachung für weitere Betreuende:** Die Anwendung soll schrittweise weiteren Berufs- und ehrenamtlichen Betreuerinnen zur Verfügung gestellt werden, um breiteres Feedback und neue Anwendungsfälle zu generieren.
 - **Klientenspezifische Chatstruktur:** Eine geplante Funktion zur Gliederung von Chats nach einzelnen Klienten erleichtert die Nachverfolgbarkeit und unterstützt bei der Dokumentation von Fällen.
-- **Dokumentenverarbeitung und -erstellung:** Perspektivisch soll hauKI in der Lage sein, Dokumente zu analysieren, Informationen daraus zu extrahieren und automatisch passende Vorlagen zu erstellen – etwa für Anträge oder Widersprüche.
+- **Dokumentenverarbeitung und -erstellung:** Perspektivisch soll HauKI in der Lage sein, Dokumente zu analysieren, Informationen daraus zu extrahieren und automatisch passende Vorlagen zu erstellen – etwa für Anträge oder Widersprüche.
 
 ## Umsetzung
 
 Das Projekt wird als modulare Webanwendung umgesetzt und besteht aus mehreren Komponenten:
 
-1. **hauKIchat** – Ein nutzerfreundlicher Chatbot, der rechtlich Betreuende im konkreten Fallkontext unterstützt.
-2. **hauKI** – Eine auf bestehenden Sprachmodellen basierende Komponente, die durch gezielte Kontextanreicherung domänenspezifisches Wissen einbindet.
-3. **hauKIvaluation** – Eine Bewertungsplattform, auf der Fachpersonen die Qualität der Antworten einschätzen. Diese Rückmeldungen dienen der Entwicklung von Qualitätsmetriken und kontinuierlichen Verbesserungen.
-4. **hauKIlab** – Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden u. a. ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
+1. **HauKIchat** – Ein nutzerfreundlicher Chatbot, der rechtlich Betreuende im konkreten Fallkontext unterstützt.
+2. **HauKI** – Eine auf bestehenden Sprachmodellen basierende Komponente, die durch gezielte Kontextanreicherung domänenspezifisches Wissen einbindet.
+3. **HauKIvaluation** – Eine Bewertungsplattform, auf der Fachpersonen die Qualität der Antworten einschätzen. Diese Rückmeldungen dienen der Entwicklung von Qualitätsmetriken und kontinuierlichen Verbesserungen.
+4. **HauKIlab** – Eine Experimentierumgebung zur iterativen Weiterentwicklung. Hier werden u. a. ein wachsender Fragenkatalog, Expertinnenfeedback und verschiedene Strategien zur Kontextanreicherung getestet.
 
 ### Entity-Relationship-Modell
 
