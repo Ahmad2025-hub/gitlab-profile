@@ -127,9 +127,9 @@ Dauer: 25 Minuten
 
 === Hinweise zu Merge Requests & Rebase
 
-* Merge Requests sollen in der Regel gegen den `main`-Branch erstellt werden.
-* Wenn ein Merge Request auf einem anderen Merge Request basiert (z. B. durch einen Rebase), muss der übergeordnete Merge Request in der *Dependencies* referenziert werden.
-* So bleibt nachvollziehbar, in welcher Reihenfolge Merge Requests abgearbeitet werden müssen.
+* Merge Requests sollen grundsätzlich gegen den `main`-Branch erstellt werden.
+* Wenn ein Merge Request auf einem anderen basiert (z. B. durch Rebase), soll der übergeordnete MR in der *Dependencies*-Sektion referenziert werden.
+* Dadurch bleibt die Abarbeitungsreihenfolge der Merge Requests nachvollziehbar.
 
 === Noch offene Aufgaben
 
