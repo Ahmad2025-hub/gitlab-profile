@@ -21,20 +21,20 @@
 [%collapsible]
 ====
 . Ahmad Al Khatib  
+. Benjamin Klopf  
 . Daniel Kretschmer  
 . Florian Wolf  
 . Jakob Glück  
 . Jonas Schwabe  
 . Judith Schmiedchen  
 . Julia Liese  
+. Kevin Viehweger  
 . Máté Károly Váradi  
 . Matthes Böttcher  
 . Mose Schmiedel  
+. Parnian Hajian  
 . Wanda Silberhorn  
-. Yannick Poitzsch  
-. Benjmain Klopf
-. Kevin Viehweger
-. Parnian Hajian
+. Yannick Poitzsch
 ====
 
 == Ergebnisse
