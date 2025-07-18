@@ -1,0 +1,137 @@
+:issues-base: ../../issues/
+
+= Protokoll 2025-07-10: Video & Architektur, Fortschritt HauKIvaluation
+:toc:
+:toc-title:
+:toclevels: 2
+
+== Formalia
+
+[cols="1,1,1,1"]
+|===
+|Datum |Zeit |Ort |Protokollführer
+
+|2025-07-10
+|18:00 bis 19:30 Uhr
+|LI119-S
+|@ahmad.al_khatib
+|===
+
+.Teilnehmer
+[%collapsible]
+====
+. Ahmad Alkhatib
+. Benjamin Klopf
+. Daniel Kretschmer
+. Florian Wolf
+. Jakob Glück
+. Jonas Schwabe
+. Judith Schmiedchen
+. Julia Liese
+. Kevin Viehweger
+. Máté Károly Váradi
+. Matthes Böttcher
+. Mose Schmiedel
+. Wanda Silberhorn
+. Yannick Poitzsch
+====
+
+== Ergebnisse
+
+=== Wiedergabe der Projektvision
+
+Leitung: @daniel.kretschmer +
+Dauer: 10 Minuten
+
+Die Projektvision wurde zu Beginn von @benjamin.klopf vorgestellt.
+Auf die Vorstellung am Ende wurde ausnahmsweise verzichtet.
+
+=== Stand-up
+
+Leitung: @daniel.kretschmer +
+Dauer: 20 Minuten
+
+[cols="1,1,1"]
+|===
+|Person |Erledigt (Done) |Geplant (To-Do)
+
+|Julia
+|SQL-Statements erstellt, am Poster gearbeitet, Video-Issue bearbeitet und Fragen Issue wurden ins Review gebracht
+|Weitere Issues abschließen
+
+|Kevin
+|Feinkonzept für das Video erstellt, am Videodreh teilgenommen
+|Videoschnitt übernehmen
+
+|Máté
+|An seinen Issues gearbeitet
+|Weiterbearbeitung, Issues abschließen
+
+|Judith
+|Am Formular-Issue gearbeitet, am Videodreh teilgenommen
+|Weiter an offenen Issues arbeiten
+
+|Matthes
+|Issues bearbeitet, eines in Review-Status gestellt
+|Review durchführen, nächstes Issue angehen
+
+|Yannick
+|Protokoll erstellt, an Docker-Problemen gearbeitet
+|Docker Probleme abschließen, Datenbankanbindung ermöglichen
+
+|Mose
+|Pair Programming mit Yannick, Probleme gelöst, am Videodreh teilgenommen
+|HauKIvaluation bis nächste Woche deployen, Reviews übernehmen
+
+|Daniel
+|Konsultation mit Höppner, Reviews gemacht, am Videodreh teilgenommen
+|HauKIvaluation Samu bereitstellen
+
+|Jakob
+|Docker für Deployment geschrieben, HauKIvaluation in Review gestellt, am Videodreh teilgenommen
+|Weitere Umsetzung, Team unterstützen
+
+|Florian
+|Probleme mit HauKIvaluation, neue Issues erstellt, GitLab-Probleme bearbeitet
+|Offene Punkte abschließen und Issues veröffentlichen
+
+|Jonas
+|Issues bearbeitet
+|Issues abschließen
+
+|Benjamin
+|Issues bearbeitet
+|Issues weiter bearbeiten
+
+|Wanda
+|Am Videodreh teilgenommen, Grafik fürs Plakat erstellt
+|Ton schneiden, Plakat fertigstellen, Reviews übernehmen
+|===
+
+=== Daily Scrum Diskussion
+
+Leitung: @daniel.kretschmer +
+Dauer: 20 Minuten
+
+* Das Video-Team ist mit dem bisherigen Ergebnis zufrieden.
+** Der Schnitt soll bis nächste Woche abgeschlossen sein und am Donnerstag das fertige Video gezeigt werden.
+* Pair Programming kann zur Wissensverteilung und für produktiveres Arbeiten genutzt werden.
+** Organisation kann beispielsweise über Mattermost erfolgen.
+* Nutzung der GitLab To-Do-Liste kann zur besseren Organisation und Übersicht beitragen.
+* Visualisierung der Systemarchitektur kann in link:{issues-base}276[#276] eingesehen werden.
+
+=== Planung Sprintabschluss
+
+Leitung: @daniel.kretschmer +
+Dauer: 10 Minuten
+
+* Einzelne Issues sind noch offen, es wird erwartet, dass diese zeitnah in Bearbeitung gehen
+* Fokus auf Abschluss von HauKIvaluation (Frontend, DB-Verbindung, Bewertungssystem)
+* Abschluss Video und Poster bis Donnerstag nächster Woche
+* Pair Programming kann gerne genutzt werden
+
+== Agenda
+
+. Wiedergabe Projektvision
+. Stand-up
+. Daily Scrum Diskussion
