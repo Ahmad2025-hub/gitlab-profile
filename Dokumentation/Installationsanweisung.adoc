@@ -1,0 +1,110 @@
+== Installationsanweisung
+
+=== Voraussetzungen
+
+* https://www.docker.com/[Docker]
+* https://docs.docker.com/compose/install/[Docker Compose]
+
+NOTE: Hier muss tatsächlich Docker verwendet werden und nicht ein anderer "kompatibler" Container-Manager wie Podman, da https://github.com/open-webui/open-webui[OpenWebUI] nur für die Verwendung mit Docker entwickelt wurde.
+
+* https://git-scm.com/[Git]
+* make
+* bash
+
+==== Debian/Ubuntu  
+
+[source,bash]
+----
+sudo apt install docker.io docker-compose git make bash
+----
+
+==== Fedora
+
+[source,bash]
+----
+sudo dnf install docker-cli docker-compose git make bash
+----
+
+==== Arch Linux
+
+[source,bash]
+----
+sudo pacman -S docker docker-compose git make bash
+----
+
+=== Installation
+
+Für die Installation gibt es ein Shell-Skript, welches die notwendige Ordner-Struktur erstellt und danach die HauKI-Software installiert.
+[source,bash]
+----
+#!/bin/bash
+
+dockerbin=${DOCKER_BIN-"podman"}
+HOME=${HOME:-/}
+
+set -e # Abbruch bei Fehlern
+
+apps=(hauki haukibase open-webui-fork haukivaluation)
+
+echo "📦 Cloning repositories..."
+
+mkdir -p $HOME/opt/data
+
+for app in "${apps[@]}"; do
+    mkdir -p "$HOME/etc/${app}"
+    git clone "git@gitlab.dit.htwk-leipzig.de:projekt2025-h-hauk-betreuungsintelligenz/${app}.git" "$HOME/opt/${app}"
+done
+
+echo "🏗️ Building docker images..."
+
+cd $HOME/opt/haukibase
+chmod +x scripts/*.sh
+./scripts/init-volumes.sh
+${dockerbin} --env-file .env up -d db imgproxy analytics rest storage auth meta kong studio supavisor realtime
+
+cd $HOME/opt/hauki
+${dockerbin} up --build -d
+
+cd $HOME/opt/haukivaluation
+${dockerbin} -f docker-compose.yaml up -d --build
+
+cd $HOME/opt/open-webui-fork
+${dockerbin} -f docker-compose.yaml up -d --build
+
+cd $HOME/opt/haukibase
+${dockerbin} --env-file .env up -d nginx
+
+echo "🚀 Installation finished!"
+----
+
+Es muss im GitLab DIT Account noch ein persönlicher Public SSH-Key hinterlegt werden.
+
+Das obige Shell-Skript sollte in eine Datei namens `install.sh` abgelegt werden.
+Die Installation erfolgt dann mit einem einzigen Befehl:
+
+[source,bash]
+----
+sudo bash install.sh
+----
+
+=== Anmerkung zum Linux-Pool-Rechner
+Auf dem Linux-Pool-Rechner hat der Benutzer keine `root`-Rechte und kann deshalb nicht an Port 80 binden.
+Hier muss in der Docker-Compose-Datei von HauKIbase `/opt/haukibase/docker-compose.yml` der Port 80 geändert zu einem benutzbaren Port geändert werden.
+Hierfür sollte der Abschnitt `nginx` wie folgt angepasst werden:
+
+[source,yaml]
+----
+nginx:
+    container_name: hauki-nginx
+    image: nginx:latest
+    restart: unless-stopped
+    ports:
+        - "8080:80"
+    volumes:
+        - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    command: [nginx-debug, "-g", "daemon off;"]
+    networks:
+        - haukinet
+----
+
+Danach muss die Installation wiederholt werden.
