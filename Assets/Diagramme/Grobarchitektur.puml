@@ -42,15 +42,15 @@ LegalUsers --> ChatUI
 ExpertUsers --> EvalUI
 
 
-ChatUI --> WebUI
+ChatUI <--> WebUI
 WebUI -left-> Core
 EvalUI <--> Evaluation
 
 Evaluation <--> Supabase
 Supabase --> Core
 
-Core -right-> Ollama
-Core -down-> OpenAI
+Core <-right-> Ollama
+Core <-down-> OpenAI
 
 Ollama -right-> LocalLLM
 OpenAI -right-> OpenRouter
