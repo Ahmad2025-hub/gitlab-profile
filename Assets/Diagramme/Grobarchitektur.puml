@@ -21,7 +21,7 @@ package "Benutzeroberfläche" {
 
 package "Server" {
   [HauKIvaluation] as Evaluation
-  [Supabase] as Supabase
+  database Supabase
   [HauKI] as Core
   [Open WebUI] as WebUI
 }
