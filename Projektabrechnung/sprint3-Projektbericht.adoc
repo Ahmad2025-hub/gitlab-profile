@@ -8,7 +8,7 @@
 
 === Pilot
 
-Die Pilotversion der Betreuungsintelligenz umfasst ein Chatsystem, welches es ermöglicht mit dem KI-Modell für Widersprüche für Sozialleistungen nach SGB ("HauKI") zu kommunizieren.
+Die Pilotversion der Betreuungsintelligenz umfasst ein Chatsystem, welches es ermöglicht mit dem KI-Modell für Widersprüche zu Sozialleistungen nach dem Sozialgesetzbuch ("HauKI") zu kommunizieren.
 Dieses System ist mittels Webbrowser über die URL http://sp23.imn.htwk-leipzig.de/ öffentlich erreichbar.
 Für die Nutzung des Chatsystems ist ein Benutzerkonto erforderlich.
 Um das Pilotsystem zu testen wurde ein Testbenutzer mit der E-Mail-Adresse `user@test.com` und dem Passwort `test` angelegt.
