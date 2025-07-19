@@ -1,0 +1,200 @@
+= Abgabe: Sprint 3
+:toc:
+:toc-title:
+
+Zur Abschlusspräsentation muss der MVP und die Präsentation eines Projekt-Posters durchgeführt werden.
+Außerdem wird die Video-Präsentation abgespielt.
+Selbstverständlich müssen alle Teammitglieder an dieser Prüfungsleistung teilnehmen.
+
+Nachfolgend sind die Anforderungen für den 3. Sprint dargestellt.
+Diese entsprechen den Themen, die bereits in der Vorlesung besprochen wurden und Informationen zu Ihrem Projekt.
+Ziel des 3. Sprints ist es, ein nutzbares MVP zu entwickeln, also eine durch reale Nutzer aufrufbare und nutzbare Anwendung.
+
+Wie vielfach diskutiert, ist unsere dringende Empfehlung alle Anstrengungen auf die Etablierung eines MVP zu richten und falls nötig, weitere Kompromisse bezüglich der Anforderungen zu machen.
+Das MVP muss auf dem (zur Verfügung gestellten) Team-Server deployed/installiert sein.
+
+== 1. Abgabe
+
+Bis zum o. g. Datum müssen die nachfolgenden Informationen in Form einer Text-Datei eingereicht werden.
+Die Text-Datei muss den Namen projekt_X.txt besitzen, wobei X durch die Buchstabenkennung des Projektes ausgetauscht werden muss.
+Die Datei muss nur die URL Ihres Hauptrepository beinhalten.
+Die Abgabe muss nur von einem Teammitglied pro Team eingereicht werden.
+
+Am Ende dieses Sprints (also vor Ablauf des letzten Tages im Sprint) muss das Tag "sprint3" in allen Git Repositorys des Projektteams gesetzt werden (vgl. https://www.atlassian.com/de/git/tutorials/inspecting-a-repository/git-tag).
+Verspätete Abgaben (inklusive Tagging des Repositorys und Erfüllung der nachfolgend genannten Anforderungen) werden wie angekündigt mit einer Notenreduzierung für das gesamte Team bestraft (siehe Vorlesung).
+
+Hinweis: Helfen Sie sich gegenseitig ("Vier Augen sehen mehr als zwei.")!
+
+== 2. Daten im Haupt-Repository
+
+=== a) README.adoc
+
+Im Root-Verzeichnis dieses Git-Repository muss eine Datei README.adoc (AsciiDoctor-Format) existieren, die mindestens die Inhalte enthält bzw. verlinkt, welche nachfolgend dargestellt sind (bitte nutzen Sie ADOC-Überschriften zur Strukturierung und das TOC Macro).
+Soweit nicht nachfolgend verändert, müssen die gleichen Informationen wie im Sprint 1 und Sprint 2 abgelegt werden.
+Achten Sie darauf, diese Informationen entsprechend zu aktualisieren.
+
+Erstellen oder aktualisieren Sie den Abschnitt "Architektur".
+Ebendort muss eine Darstellung der Komponenten-Architektur (Grobarchitektur) erfolgen.
+Achten Sie auf die Abgrenzung der Kontexte und nachvollziehbare Schnittstellen für die relevanten Prozesse.
+Die Darstellung muss als PlantUML-Diagramm (Mermaid ist ebenfalls erlaubt) erfolgen.
+
+Hinweis: Achten Sie auf Konsistenz zu den durchgeführten Aufgaben.
+
+Erstellen oder aktualisieren Sie den Abschnitt "Funktionalitäten".
+Ebendort muss die verfügbare Funktionalität Ihrer Anwendung dargestellt werden.
+Am Beginn dieses Abschnitts muss die Installationsanweisung verlinkt sein (s. u.).
+Für jede durch Nutzer ausführbare Funktionalität muss ein Sequenzdiagramm abgebildet werden, welches die typische Nutzung (Happy Path) darstellt.
+Nach jedem dieser Sequenzdiagramme muss jeweils https://docs.asciidoctor.org/asciidoc/latest/macros/audio-and-video/#video-macro-syntax[ein Screencast (Video) dargestellt] werden, welches diese Funktionalität in der realen Anwendung zeigt.
+
+Selbstverständlich dürfen Sie Teile der Funktionalität in einzelne Datei auslagern, solange diese entsprechend in der README.adoc verlinkt sind.
+
+=== b) Issues
+
+Bis zum o. g. Datum müssen alle aktuellen GitLab-Issues (also genau diejenigen, die im aktuellen Sprint bearbeitet wurde) hier abgelegt werden.
+Diese exportieren Sie auf Ihrer Issues-Seite (https://gitlab.dit.htwk-leipzig.de/<group>/<project>/-/issues, Export-Button).
+Starten Sie diesen Prozess nicht zu spät, da der Versand an Ihre E-Mail-Adresse erfolgt.
+Legen Sie diese Datei mit dem Namen sprint3.csv im Ordner "Projektabrechnung" (in Ihrem Haupt-Repository) ab.
+Vorbedingungen:
+Alle Issues des Sprint 3 müssen dem GitLab-Milestone "Sprint 3" hinzugefügt werden (vgl. https://docs.gitlab.com/ee/user/project/milestones/).
+Dieser kann dann auch leicht zum Filtern der Issues genutzt werden kann.
+Alle Issues, die erst im nachfolgenden oder späteren Sprint bearbeitet werden sollen, müssen entsprechend dem GitLab-Milestone "Sprint 4" (für das kommende Wintersemester) usw. zugeordnet sein.
+Erfassen Sie Ihre Zeitaufwände in Minuten in dem Feld "Time Spent" zu jedem Issue, siehe https://docs.gitlab.com/ee/user/project/time_tracking.html.
+
+Hinweis: Dies wird für den Sprint 3 nicht durch die Dozenten ausgewertet und dient vorerst Ihrer eigenen Kontrolle bzw. Gewöhnung an den Prozess.
+
+Hinweis: Nur die so erfassten Issues und deren Inhalte (z. B. verlinkten Commits usw.) werden später in die Bewertung einbezogen.
+
+=== c) Projektbericht
+
+Legen Sie die Datei sprint3-Projektbericht.adoc im Ordner "Projektabrechnung" mit den folgenden Inhalten ab.
+Überschrift 1. Ordnung: "Projektbericht: 3. Sprint"
+TOC-Makro (sodass alle nachfolgenden Namen automatisch im Inhaltsverzeichnis darstellt werden)
+Danach muss für jedes aktive Teammitglied eine Überschrift 2. Ordnung angelegt sein.
+Hinter dem Namen muss eine kompakte Rollenbezeichnung eingefügt sein, also ein oder mehrere Begriffe, die die eigenen Aufgaben im Team gut repräsentieren).
+In dem nachfolgenden Abschnitt müssen folgende Inhalte abgelegt sein:
+Der erfasste Zeitaufwand in Stunden (nur die selbst geleisteten Stunden)
+Eine Tabelle mit 3 Spalten:
+Thema (Es ist gewünscht, die zusammenhängenden Aufgaben zu einem Thema zusammenzufassen und kompakt, aber verständlich dazustellen)
+Issues (Formt: #..., sodass sie klickbar sind)
+Logischerweise können hier nur Issues genannt werden, die auch in der Issue-Tabelle (s. o.) genannt und dieser Person zugeordnet sind.
+Prozentangabe (prozentualer Anteil der abgerechneten Sprint-Stunden dieser Person, die für das Thema aufgewendet wurden)
+Eine Beschreibung der Funktionalität Ihres MVP aus Nutzersicht.
+Legen Sie dafür eine Überschrift 2. Ordnung "Beschreibung der gelieferten Funktionalität" an.
+
+Hinweis: Hier können Userstories wiederverwendet werden.
+Achten Sie aber darauf, so konkret wie möglich zu beschreiben, was eine Person tun sollte, um eine Beziehung zur konkreten Funktionalität zu ermöglichen (Orientierung: Eine intelligente Person ohne Vorwissen muss in der Lage sein, die Anwendung zu bedienen).
+
+Hinweis: Idealerweise nutzen Sie diese Aufbereitung auch in dem Sprint Review Meeting mit den Projektsponsoren.
+
+== 3. Anforderungen an das Projekt bzw. die Implementierung
+
+Wir folgende dem "Issue-First" Projektparadigma.
+Jede Aufgabe muss in einem GitLab-Issue repräsentiert werden.
+Jedes Issue muss einen Abschnitt Definition of Done (DoD) beinhalten.
+Empfehlung: Nutzen Sie Vorlagen für GitLab Issues.
+In jedem Issue muss nachvollziehbar sein, wie die Aufgabe gelöst wurde.
+Jedes Commit oder PullRequest muss in dem zugehörigen Issue in einem Kommentar verlinkt sein
+
+Hinweis: automatische Prozesse sind dabei (in Ihrem Sinn) zu bevorzugen.
+
+Jedes GitLab Issue, das eine Aufgabe beschreibt, die Quellcode hinzufügt/anpasst o. ä. muss ein passendes PlantUML-Diagramm beinhalten.
+Beispiele:
+Falls ein Prozess etabliert oder angepasst wird, könnte ein Sequenzdiagramm angemessen sein.
+Wird eine neue Schnittstelle etabliert, könnte ein Klassendiagramm angemessen sein, um das Softwaredesign darzustellen.
+
+Hinweis: Nutzen Sie dieses Diagramm nicht nur als Dokumentation, sondern bereits in der Planung, um Transparenz für die geplanten Softwareartefakte für Ihre Teammitglieder sicherzustellen.
+
+Jede Funktionalität muss nachweislich getestet sein, um abgeschlossen werden zu können.
+Funktionalität (bzw. deren Tickets), die im Sprint als abgeschlossen markiert wurde, aber nicht nachvollziehbar getestet wurde, wird nicht in die Bewertung aufgenommen (Auftraggeber würden dafür nicht zahlen!).
+Selbstverständlich gilt dies auch bei Änderungen/Anpassungen/Korrekturen der Funktionalität.
+Dies kann auf zwei Wegen geschehen:
+automatisch ausführbare Tests (z. B. Unittests, End-2-End-Frontend-Tests): Im Issue müssen die entsprechenden Tests durch einen direkten Link zu der Zeile im Quellcode so verlinkt sein, sodass diese Tests direkt auffindbar sind (verlinken Sie keine Branches, die später gelöscht werden).
+Empfehlung: Nehmen Sie in Ihr GitLab Issue einen Abschnitt "Qualitätssicherung" in den DoD-Abschnitt auf.
+Voraussetzung: Es wurde ein CI-Prozess im GitLab nachweisbar etabliert, der automatisch durchgeführt wird.
+manuelle Tests: Diese Tests müssen dem zugehörigen Issue als Screencast-Video angehängt werden.
+In dem Video muss genau die geforderte Funktionalität des Issues nachvollziehbar getestet worden sein.
+Videos dürfen nur für den Nachweis einer Funktionalität zu einem Zeitpunkt genutzt werden.
+Sie dürfen also nicht wiederverwendet werden!
+
+Hinweis: Achten Sie auf die Datengröße und reduzieren Sie die Auflösung des Videos.
+
+Eine vollständige Installationsanweisung muss an einer passenden Stelle im Repository im ADOC-Format abgelegt werden (z. B. im gleichen Ordner wie die Datei docker-compose.yml).
+Die Installationsanleitung muss zwingend kopierbare Befehle beinhalten, die auf einem Linux-PC im Computerpool und gleichzeitig auf einer (neuen) Serverinstanz ausführbar ist.
+Dies beinhaltet auch die nötigen Daten(strukturen), um die Anwendungsfunktionalität (s. o.) auszuführen.
+
+Hinweis: Testen Sie unbedingt die Installationsanleitung in der realen Umgebung.
+
+Idealerweise nutzen Sie ein einzelnen Installations-/Ausführungs-Script oder integrieren alles in die Datei docker-compose.yml.
+
+== 4. Abnahme des Piloten durch den Projektsponsor:
+
+Diese Abnahme erfolgt im Sprint Review Meeting und sollte normalerweise unter Anwesenheit eines Dozenten stattfinden.
+Wir empfehlen, diese Termine bis 04.07.2025 abzusprechen.
+Jeder dieser Termine muss bis zum 11.07.2025 im OPAL-Plan eingetragen werden und den genauen Zeitpunkt sowie Raum/Videokonferenzlink angeben!
+
+Im Notfall ist auch eine Abnahme in schriftlicher Form möglich.
+Diese muss ebenfalls bis zum Ende des Sprints (s. o.) feststehen, also per E-Mail vom Projektsponsor bei allen Dozenten eingetroffen sein.
+
+== 5. projektsteckbrief.md (hier Markdown!)
+
+Der Projektsteckbrief muss am Beginn der zentralen README.adoc verlinkt sein.
+
+Der Projektsteckbrief soll aus 4 Teilen bzw. Elementen bestehen und 1-2 gedruckte A4-Seiten umfassen.
+Der Projektsteckbrief kann auch Informationen liefern, die über das aktuelle Semester hinausgehen (z. B. umzusetzende Ziele für das nächste Semester, soweit bekannt).
+
+Technische Anforderungen: Legen Sie die Datei projektsteckbrief.md und alle weiteren benötigten Dateien (z. B. eingebettete Bilder) in einem gemeinsamen Ordner ab, sodass dieser Ordner später für die Web-Veröffentlichung direkt kopiert werden kann.
+
+Wir empfehlen folgende Inhalte:
+
+. Motivation +
+Hier gilt es zu beschreiben, warum das Projekt gestartet wurde.
+Leser sollen erkennen, dass das Projekt einen realen Hintergrund hat und wichtig ist.
+Typischerweise werden hier auch die Beispiele und Personas genannt.
+
+. Ziele und Vorgehen +
+Hier gilt es zu beschreiben, welche konkreten Ziele im Projekt verfolgt wurden/werden.
+Es werden also typischerweise Features (funktionale Eigenschaften) und nicht-funktionale Eigenschaften benannt.
+
+. Umsetzung +
+Hier gilt es zu beschreiben, wie das Projekt umgesetzt wurde (z. B. als Webanwendung), welche Komponenten implementiert wurden (bzw. noch vorgesehen sind), welche Tech.-Stacks, Werkzeuge, Frameworks, usw. verwendet werden.
+
+. Projektsponsor und Team +
+Die Namen der Teammitglieder sollen aufgezählt werden.
+Sollten Teammitglieder keine Freigabe für die Namensnennung geben (was vollkommen ok ist), so nennen Sie diese Personen auf dem Poster stellvertretend mit „n.n.“ (auch mehrfach), sodass immer erkennbar ist, wie viele Personen an dem Projekt teilgenommen haben.
+Geben Sie hier keine Matrikelnummern an.
+
+. Bilder/Skizzen +
+Medien, die ebenso in die Webseite eingebettet werden sollten.
+Genutzt werden könnten hier beispielsweise:
+
+* aussagekräftige Screenshots der implementierten Anwendung
+* Logo des Projektsponsors (wenn vom Projektsponsor freigegeben)
+* Logo des Projektes
+* Design-Thinking-Prototypen
+* Mockups
+* Ablaufdiagramme (Sequenzdiagramme)
+* Klassendiagramme
+* Foto vom Team (beachten Sie das Recht am eigenen Bild, wenn dies Teammitglieder wünschen)
+
+=== Anmerkungen:
+
+Idealerweise geben Sie mit dem Projektsteckbrief anderen den Eindruck, was besonders in Ihrem Projekt ist und dass Sie das Thema professionell bearbeiten. +
+Die Medien (5.) müssen direkt eingebunden sein. Logischerweise bedingt dies, dass sie ebenso im Repository abgelegt sind. +
+Sie könnten selbstverständlich Teile des Projektsteckbriefs auch im Video und im Poster wiederverwenden.
+
+Hinweis: Selbstverständlich können/sollten Sie Inhalte aus anderen Abgaben wiederverwenden.
+
+== Anmerkungen
+
+Im Web wird später der Projektsteckbrief, das Video und das Poster veröffentlicht. +
+Fragen zu den Servern und GitLab beantwortet nur Herr Stolze (eher Server) und Herr Fichna (eher GitLab), wobei Herr Geilhufe für administrative GitLab-Fragen kontaktiert werden kann.
+Bitte setzen Sie aber die Dozenten dieses Moduls als CC bei entsprechenden E-Mails, um sicherzugehen, dass wir nur so bei Problemfällen helfen können. +
+Bereiten Sie die Artefakte so früh wie möglich vor und klären Sie mögliche Fragen nicht in der letzten Woche vor der Abgabe. +
+Selbstverständlich müssen nicht alle Informationen in einer (langen) AsciiDoctor-Datei platziert werden, sondern können auf verschiedene (aber verlinkte) Dateien verteilt werden.
+Alle verlinkten Daten müssen in einem projekteigenen Git Repository abgelegt werden.
+Erlaubt sind Bild-, Markdown- oder PDF-Dateien für die geforderten Ergebnisse.
+ADOC-Dateien sind aber empfohlen. +
+Begutachtet wird unter anderem (1.) die Nutzbarkeit des MVPs und (2.) die Qualität der Umsetzung (siehe Vorlesung).
+Für unsere Analyse ziehen wir die Inhalte der Git Repositorys heran, aber nur den Stand, der mit “sprint3” getagt wurde.
+Zur Betrachtung der Beiträge der einzelnen Personen ziehen wir auch die Git-Historie heran.
+Für alle anderen Aspekte wird 5.  (s. o.) betrachtet.
